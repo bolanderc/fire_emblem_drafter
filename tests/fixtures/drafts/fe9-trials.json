@@ -1,5 +1,6 @@
 {
   "options": {
+    "both_routes_cleared": false,
     "campaign": "trial-maps",
     "completed_story_clears": 15,
     "difficulty": "hard",
@@ -531,7 +532,116 @@
         ]
       }
     ],
-    "class_assignments": [],
+    "class_assignments": [
+      {
+        "assigned_class_id": "paladin",
+        "canon_class_id": "paladin",
+        "character_id": "titania",
+        "earliest_reclass_chapter_id": "",
+        "intermediate_class_ids": [],
+        "promotion_class_id": "",
+        "promotion_weapon_type": ""
+      },
+      {
+        "assigned_class_id": "sniper",
+        "canon_class_id": "sniper",
+        "character_id": "shinon",
+        "earliest_reclass_chapter_id": "",
+        "intermediate_class_ids": [],
+        "promotion_class_id": "",
+        "promotion_weapon_type": ""
+      },
+      {
+        "assigned_class_id": "knight",
+        "canon_class_id": "knight",
+        "character_id": "gatrie",
+        "earliest_reclass_chapter_id": "",
+        "intermediate_class_ids": [],
+        "promotion_class_id": "general",
+        "promotion_weapon_type": ""
+      },
+      {
+        "assigned_class_id": "mage",
+        "canon_class_id": "mage",
+        "character_id": "soren",
+        "earliest_reclass_chapter_id": "",
+        "intermediate_class_ids": [],
+        "promotion_class_id": "sage",
+        "promotion_weapon_type": ""
+      },
+      {
+        "assigned_class_id": "myrmidon",
+        "canon_class_id": "myrmidon",
+        "character_id": "mia",
+        "earliest_reclass_chapter_id": "",
+        "intermediate_class_ids": [],
+        "promotion_class_id": "swordmaster",
+        "promotion_weapon_type": ""
+      },
+      {
+        "assigned_class_id": "tiger",
+        "canon_class_id": "tiger",
+        "character_id": "mordecai",
+        "earliest_reclass_chapter_id": "",
+        "intermediate_class_ids": [],
+        "promotion_class_id": "",
+        "promotion_weapon_type": ""
+      },
+      {
+        "assigned_class_id": "thief",
+        "canon_class_id": "thief",
+        "character_id": "volke",
+        "earliest_reclass_chapter_id": "",
+        "intermediate_class_ids": [],
+        "promotion_class_id": "assassin",
+        "promotion_weapon_type": ""
+      },
+      {
+        "assigned_class_id": "knight",
+        "canon_class_id": "knight",
+        "character_id": "brom",
+        "earliest_reclass_chapter_id": "",
+        "intermediate_class_ids": [],
+        "promotion_class_id": "general",
+        "promotion_weapon_type": ""
+      },
+      {
+        "assigned_class_id": "halberdier",
+        "canon_class_id": "halberdier",
+        "character_id": "devdan",
+        "earliest_reclass_chapter_id": "",
+        "intermediate_class_ids": [],
+        "promotion_class_id": "",
+        "promotion_weapon_type": ""
+      },
+      {
+        "assigned_class_id": "wyvern-lord",
+        "canon_class_id": "wyvern-lord",
+        "character_id": "haar",
+        "earliest_reclass_chapter_id": "",
+        "intermediate_class_ids": [],
+        "promotion_class_id": "",
+        "promotion_weapon_type": ""
+      },
+      {
+        "assigned_class_id": "paladin",
+        "canon_class_id": "paladin",
+        "character_id": "petrine",
+        "earliest_reclass_chapter_id": "",
+        "intermediate_class_ids": [],
+        "promotion_class_id": "",
+        "promotion_weapon_type": ""
+      },
+      {
+        "assigned_class_id": "king-daein",
+        "canon_class_id": "king-daein",
+        "character_id": "ashnard",
+        "earliest_reclass_chapter_id": "",
+        "intermediate_class_ids": [],
+        "promotion_class_id": "",
+        "promotion_weapon_type": ""
+      }
+    ],
     "coverage_feasible": null,
     "drafted": [
       {

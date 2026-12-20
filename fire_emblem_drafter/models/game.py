@@ -110,8 +110,16 @@ class Game:
                 raise ValueError("Each character needs a class profile")
             for profile in self.class_profiles:
                 canon = classes.get(profile.canon_class_id)
-                if canon is None or (profile.reclass_set and profile.reclass_set not in canon.reclass_sets):
+                if (canon is None or (profile.reclass_set and profile.reclass_set not in canon.reclass_sets)
+                        or (profile.promotion_override is not None
+                            and not set(profile.promotion_override) <= set(canon.promotion_choices))):
                     raise ValueError(f"Invalid class profile: {profile.character_id}")
+            tiers = {"trainee": 0, "base": 1, "advanced": 2}
             for unit_class in self.classes:
-                if unit_class.promotion_class_id and unit_class.promotion_class_id not in classes:
+                if not set(unit_class.promotion_choices) <= classes.keys():
                     raise ValueError(f"Unknown promotion: {unit_class.id}")
+                if unit_class.promotion_class_id and unit_class.branching_promotion_class_ids:
+                    raise ValueError(f"Conflicting promotion definitions: {unit_class.id}")
+                if any(tiers.get(classes[target].tier, -1) <= tiers.get(unit_class.tier, 2)
+                       for target in unit_class.promotion_choices):
+                    raise ValueError(f"Promotion must advance tiers: {unit_class.id}")

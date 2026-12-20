@@ -1,5 +1,6 @@
 {
   "options": {
+    "both_routes_cleared": false,
     "campaign": "hard",
     "completed_story_clears": 1,
     "difficulty": "normal",
@@ -2079,105 +2080,135 @@
         "canon_class_id": "knight",
         "character_id": "draug",
         "earliest_reclass_chapter_id": "hard:4",
-        "promotion_class_id": "berserker"
+        "intermediate_class_ids": [],
+        "promotion_class_id": "berserker",
+        "promotion_weapon_type": ""
       },
       {
         "assigned_class_id": "cavalier",
         "canon_class_id": "curate",
         "character_id": "wrys",
         "earliest_reclass_chapter_id": "hard:4",
-        "promotion_class_id": "paladin"
+        "intermediate_class_ids": [],
+        "promotion_class_id": "paladin",
+        "promotion_weapon_type": ""
       },
       {
         "assigned_class_id": "hunter",
         "canon_class_id": "mercenary",
         "character_id": "ogma",
         "earliest_reclass_chapter_id": "hard:4",
-        "promotion_class_id": "horseman"
+        "intermediate_class_ids": [],
+        "promotion_class_id": "horseman",
+        "promotion_weapon_type": ""
       },
       {
         "assigned_class_id": "fighter",
         "canon_class_id": "fighter",
         "character_id": "cord",
         "earliest_reclass_chapter_id": "hard:4",
-        "promotion_class_id": "warrior"
+        "intermediate_class_ids": [],
+        "promotion_class_id": "warrior",
+        "promotion_weapon_type": ""
       },
       {
         "assigned_class_id": "fighter",
         "canon_class_id": "pirate",
         "character_id": "darros",
         "earliest_reclass_chapter_id": "hard:4",
-        "promotion_class_id": "warrior"
+        "intermediate_class_ids": [],
+        "promotion_class_id": "warrior",
+        "promotion_weapon_type": ""
       },
       {
         "assigned_class_id": "thief",
         "canon_class_id": "thief",
         "character_id": "rickard",
         "earliest_reclass_chapter_id": "",
-        "promotion_class_id": ""
+        "intermediate_class_ids": [],
+        "promotion_class_id": "",
+        "promotion_weapon_type": ""
       },
       {
         "assigned_class_id": "mage",
         "canon_class_id": "myrmidon",
         "character_id": "athena",
         "earliest_reclass_chapter_id": "hard:7",
-        "promotion_class_id": "sage"
+        "intermediate_class_ids": [],
+        "promotion_class_id": "sage",
+        "promotion_weapon_type": ""
       },
       {
         "assigned_class_id": "sniper",
         "canon_class_id": "paladin",
         "character_id": "midia",
         "earliest_reclass_chapter_id": "hard:12x",
-        "promotion_class_id": ""
+        "intermediate_class_ids": [],
+        "promotion_class_id": "",
+        "promotion_weapon_type": ""
       },
       {
         "assigned_class_id": "horseman",
         "canon_class_id": "general",
         "character_id": "horace",
         "earliest_reclass_chapter_id": "hard:13",
-        "promotion_class_id": ""
+        "intermediate_class_ids": [],
+        "promotion_class_id": "",
+        "promotion_weapon_type": ""
       },
       {
         "assigned_class_id": "ballistician",
         "canon_class_id": "ballistician",
         "character_id": "beck",
         "earliest_reclass_chapter_id": "",
-        "promotion_class_id": ""
+        "intermediate_class_ids": [],
+        "promotion_class_id": "",
+        "promotion_weapon_type": ""
       },
       {
         "assigned_class_id": "warrior",
         "canon_class_id": "hero",
         "character_id": "astram",
         "earliest_reclass_chapter_id": "hard:14",
-        "promotion_class_id": ""
+        "intermediate_class_ids": [],
+        "promotion_class_id": "",
+        "promotion_weapon_type": ""
       },
       {
         "assigned_class_id": "sniper",
         "canon_class_id": "paladin",
         "character_id": "arran",
         "earliest_reclass_chapter_id": "hard:17",
-        "promotion_class_id": ""
+        "intermediate_class_ids": [],
+        "promotion_class_id": "",
+        "promotion_weapon_type": ""
       },
       {
         "assigned_class_id": "general",
         "canon_class_id": "sorcerer",
         "character_id": "etzel",
         "earliest_reclass_chapter_id": "hard:18",
-        "promotion_class_id": ""
+        "intermediate_class_ids": [],
+        "promotion_class_id": "",
+        "promotion_weapon_type": ""
       },
       {
         "assigned_class_id": "berserker",
         "canon_class_id": "warrior",
         "character_id": "ymir",
         "earliest_reclass_chapter_id": "hard:21",
-        "promotion_class_id": ""
+        "intermediate_class_ids": [],
+        "promotion_class_id": "",
+        "promotion_weapon_type": ""
       },
       {
         "assigned_class_id": "manakete",
         "canon_class_id": "manakete",
         "character_id": "nagi",
         "earliest_reclass_chapter_id": "",
-        "promotion_class_id": ""
+        "intermediate_class_ids": [],
+        "promotion_class_id": "",
+        "promotion_weapon_type": ""
       }
     ],
     "coverage_feasible": null,

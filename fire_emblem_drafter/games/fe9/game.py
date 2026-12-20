@@ -1,6 +1,7 @@
 from ...models import Game, RouteChoice, RouteRestriction
 from .chapters import CHAPTERS, POSTLUDE_CAMPAIGN
 from .characters import CHARACTERS
+from .classes import CLASSES, CLASS_PROFILES
 from .supports import INNATE_SUPPORTS, build_supports
 
 _CAMPAIGNS = ("story", POSTLUDE_CAMPAIGN)
@@ -27,4 +28,6 @@ FE9 = Game(
     postlude_campaign=POSTLUDE_CAMPAIGN,
     postlude_uses_clears=True,
     innate_supports=INNATE_SUPPORTS,
+    classes=CLASSES,
+    class_profiles=CLASS_PROFILES,
 )

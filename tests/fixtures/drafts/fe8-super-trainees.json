@@ -1,0 +1,2138 @@
+{
+  "options": {
+    "both_routes_cleared": true,
+    "campaign": "ephraim",
+    "completed_story_clears": 1,
+    "difficulty": "normal",
+    "excluded_characters": [],
+    "include_gaidens": false,
+    "include_lyn": false,
+    "include_postlude": false,
+    "include_tower": false,
+    "linked_gba_games": [],
+    "lord_scope": "commanders",
+    "lords_count_toward_size": true,
+    "new_game_plus": false,
+    "randomize_classes": true,
+    "require_chapter_coverage": true,
+    "require_lords": false,
+    "required_characters": [
+      "ross",
+      "amelia",
+      "ewan"
+    ],
+    "route_choices": {},
+    "seed": 42,
+    "team_size": 12,
+    "tower_size": null,
+    "transferred_a_supports": []
+  },
+  "result": {
+    "campaign": "ephraim",
+    "chapter_coverage": [
+      {
+        "chapter": {
+          "available_character_ids": [
+            "eirika",
+            "seth"
+          ],
+          "campaign": "ephraim",
+          "free_guest_character_ids": [],
+          "id": "ephraim:p",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "The Fall of Renais",
+          "number": "P",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "seth"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "eirika",
+            "seth",
+            "franz",
+            "gilliam"
+          ],
+          "campaign": "ephraim",
+          "free_guest_character_ids": [],
+          "id": "ephraim:1",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "Escape!",
+          "number": "1",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "seth"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "eirika",
+            "seth",
+            "franz",
+            "gilliam",
+            "vanessa",
+            "moulder",
+            "ross",
+            "garcia"
+          ],
+          "campaign": "ephraim",
+          "free_guest_character_ids": [],
+          "id": "ephraim:2",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "The Protected",
+          "number": "2",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "seth",
+          "vanessa",
+          "moulder",
+          "ross"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "eirika",
+            "seth",
+            "franz",
+            "gilliam",
+            "vanessa",
+            "moulder",
+            "ross",
+            "garcia",
+            "neimi",
+            "colm"
+          ],
+          "campaign": "ephraim",
+          "free_guest_character_ids": [],
+          "id": "ephraim:3",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "The Bandits of Borgo",
+          "number": "3",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "seth",
+          "vanessa",
+          "moulder",
+          "ross",
+          "colm"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "eirika",
+            "seth",
+            "franz",
+            "gilliam",
+            "vanessa",
+            "moulder",
+            "ross",
+            "garcia",
+            "neimi",
+            "colm",
+            "artur",
+            "lute"
+          ],
+          "campaign": "ephraim",
+          "free_guest_character_ids": [],
+          "id": "ephraim:4",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "Ancient Horrors",
+          "number": "4",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "seth",
+          "vanessa",
+          "moulder",
+          "ross",
+          "colm"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "eirika",
+            "seth",
+            "franz",
+            "gilliam",
+            "vanessa",
+            "moulder",
+            "ross",
+            "garcia",
+            "neimi",
+            "colm",
+            "artur",
+            "lute",
+            "natasha",
+            "joshua"
+          ],
+          "campaign": "ephraim",
+          "free_guest_character_ids": [],
+          "id": "ephraim:5",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "The Empire's Reach",
+          "number": "5",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "seth",
+          "vanessa",
+          "moulder",
+          "ross",
+          "colm"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "ephraim",
+            "forde",
+            "kyle"
+          ],
+          "campaign": "ephraim",
+          "free_guest_character_ids": [
+            "orson"
+          ],
+          "id": "ephraim:5x",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "Unbroken Heart",
+          "number": "5X",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "ephraim"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "eirika",
+            "seth",
+            "franz",
+            "gilliam",
+            "vanessa",
+            "moulder",
+            "ross",
+            "garcia",
+            "neimi",
+            "colm",
+            "artur",
+            "lute",
+            "natasha",
+            "joshua"
+          ],
+          "campaign": "ephraim",
+          "free_guest_character_ids": [],
+          "id": "ephraim:6",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "Victims of War",
+          "number": "6",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "seth",
+          "vanessa",
+          "moulder",
+          "ross",
+          "colm"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "eirika",
+            "seth",
+            "franz",
+            "gilliam",
+            "vanessa",
+            "moulder",
+            "ross",
+            "garcia",
+            "neimi",
+            "colm",
+            "artur",
+            "lute",
+            "natasha",
+            "joshua"
+          ],
+          "campaign": "ephraim",
+          "free_guest_character_ids": [],
+          "id": "ephraim:7",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "Waterside Renvall",
+          "number": "7",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "seth",
+          "vanessa",
+          "moulder",
+          "ross",
+          "colm"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "eirika",
+            "seth",
+            "franz",
+            "gilliam",
+            "vanessa",
+            "moulder",
+            "ross",
+            "garcia",
+            "neimi",
+            "colm",
+            "artur",
+            "lute",
+            "natasha",
+            "joshua",
+            "ephraim",
+            "forde",
+            "kyle"
+          ],
+          "campaign": "ephraim",
+          "free_guest_character_ids": [],
+          "id": "ephraim:8",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "It's a Trap!",
+          "number": "8",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "seth",
+          "vanessa",
+          "moulder",
+          "ross",
+          "colm",
+          "ephraim"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "seth",
+            "franz",
+            "gilliam",
+            "vanessa",
+            "moulder",
+            "ross",
+            "garcia",
+            "neimi",
+            "colm",
+            "artur",
+            "lute",
+            "natasha",
+            "joshua",
+            "ephraim",
+            "forde",
+            "kyle",
+            "tana",
+            "amelia"
+          ],
+          "campaign": "ephraim",
+          "free_guest_character_ids": [],
+          "id": "ephraim:9",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "Fort Rigwald",
+          "number": "9",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "seth",
+          "vanessa",
+          "moulder",
+          "ross",
+          "colm",
+          "ephraim",
+          "amelia"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "seth",
+            "franz",
+            "gilliam",
+            "vanessa",
+            "moulder",
+            "ross",
+            "garcia",
+            "neimi",
+            "colm",
+            "artur",
+            "lute",
+            "natasha",
+            "joshua",
+            "ephraim",
+            "forde",
+            "kyle",
+            "tana",
+            "amelia",
+            "cormag",
+            "duessel"
+          ],
+          "campaign": "ephraim",
+          "free_guest_character_ids": [],
+          "id": "ephraim:10",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "Turning Traitor",
+          "number": "10",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "seth",
+          "vanessa",
+          "moulder",
+          "ross",
+          "colm",
+          "ephraim",
+          "amelia"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "seth",
+            "franz",
+            "gilliam",
+            "vanessa",
+            "moulder",
+            "ross",
+            "garcia",
+            "neimi",
+            "colm",
+            "artur",
+            "lute",
+            "natasha",
+            "joshua",
+            "ephraim",
+            "forde",
+            "kyle",
+            "tana",
+            "amelia",
+            "larachel",
+            "dozla",
+            "cormag",
+            "duessel"
+          ],
+          "campaign": "ephraim",
+          "free_guest_character_ids": [],
+          "id": "ephraim:11",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "Phantom Ship",
+          "number": "11",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "seth",
+          "vanessa",
+          "moulder",
+          "ross",
+          "colm",
+          "ephraim",
+          "amelia"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "seth",
+            "franz",
+            "gilliam",
+            "vanessa",
+            "moulder",
+            "ross",
+            "garcia",
+            "neimi",
+            "colm",
+            "artur",
+            "lute",
+            "natasha",
+            "joshua",
+            "ephraim",
+            "forde",
+            "kyle",
+            "tana",
+            "amelia",
+            "marisa",
+            "larachel",
+            "dozla",
+            "ewan",
+            "cormag",
+            "duessel"
+          ],
+          "campaign": "ephraim",
+          "free_guest_character_ids": [],
+          "id": "ephraim:12",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "Landing at Taizel",
+          "number": "12",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "seth",
+          "vanessa",
+          "moulder",
+          "ross",
+          "colm",
+          "ephraim",
+          "amelia",
+          "ewan"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "seth",
+            "franz",
+            "gilliam",
+            "vanessa",
+            "moulder",
+            "ross",
+            "garcia",
+            "neimi",
+            "colm",
+            "artur",
+            "lute",
+            "natasha",
+            "joshua",
+            "ephraim",
+            "forde",
+            "kyle",
+            "tana",
+            "amelia",
+            "gerik",
+            "tethys",
+            "marisa",
+            "larachel",
+            "dozla",
+            "ewan",
+            "cormag",
+            "duessel"
+          ],
+          "campaign": "ephraim",
+          "free_guest_character_ids": [],
+          "id": "ephraim:13",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "Fluorspar's Oath",
+          "number": "13",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "seth",
+          "vanessa",
+          "moulder",
+          "ross",
+          "colm",
+          "ephraim",
+          "amelia",
+          "tethys",
+          "ewan"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "seth",
+            "franz",
+            "gilliam",
+            "vanessa",
+            "moulder",
+            "ross",
+            "garcia",
+            "neimi",
+            "colm",
+            "artur",
+            "lute",
+            "natasha",
+            "joshua",
+            "ephraim",
+            "forde",
+            "kyle",
+            "tana",
+            "amelia",
+            "gerik",
+            "tethys",
+            "marisa",
+            "larachel",
+            "dozla",
+            "ewan",
+            "cormag",
+            "rennac",
+            "duessel"
+          ],
+          "campaign": "ephraim",
+          "free_guest_character_ids": [],
+          "id": "ephraim:14",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "Father and Son",
+          "number": "14",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "seth",
+          "vanessa",
+          "moulder",
+          "ross",
+          "colm",
+          "ephraim",
+          "amelia",
+          "tethys",
+          "ewan",
+          "rennac"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "eirika",
+            "seth",
+            "franz",
+            "gilliam",
+            "vanessa",
+            "moulder",
+            "ross",
+            "garcia",
+            "neimi",
+            "colm",
+            "artur",
+            "lute",
+            "natasha",
+            "joshua",
+            "ephraim",
+            "forde",
+            "kyle",
+            "tana",
+            "amelia",
+            "innes",
+            "gerik",
+            "tethys",
+            "marisa",
+            "larachel",
+            "dozla",
+            "saleh",
+            "ewan",
+            "cormag",
+            "rennac",
+            "duessel",
+            "knoll"
+          ],
+          "campaign": "ephraim",
+          "free_guest_character_ids": [],
+          "id": "ephraim:15",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "Scorched Sand",
+          "number": "15",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "seth",
+          "vanessa",
+          "moulder",
+          "ross",
+          "colm",
+          "ephraim",
+          "amelia",
+          "tethys",
+          "saleh",
+          "ewan",
+          "rennac"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "eirika",
+            "seth",
+            "franz",
+            "gilliam",
+            "vanessa",
+            "moulder",
+            "ross",
+            "garcia",
+            "neimi",
+            "colm",
+            "artur",
+            "lute",
+            "natasha",
+            "joshua",
+            "ephraim",
+            "forde",
+            "kyle",
+            "tana",
+            "amelia",
+            "innes",
+            "gerik",
+            "tethys",
+            "marisa",
+            "larachel",
+            "dozla",
+            "saleh",
+            "ewan",
+            "cormag",
+            "rennac",
+            "duessel",
+            "knoll",
+            "myrrh"
+          ],
+          "campaign": "ephraim",
+          "free_guest_character_ids": [],
+          "id": "ephraim:16",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "Ruled by Madness",
+          "number": "16",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "seth",
+          "vanessa",
+          "moulder",
+          "ross",
+          "colm",
+          "ephraim",
+          "amelia",
+          "tethys",
+          "saleh",
+          "ewan",
+          "rennac"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "eirika",
+            "seth",
+            "franz",
+            "gilliam",
+            "vanessa",
+            "moulder",
+            "ross",
+            "garcia",
+            "neimi",
+            "colm",
+            "artur",
+            "lute",
+            "natasha",
+            "joshua",
+            "ephraim",
+            "forde",
+            "kyle",
+            "tana",
+            "amelia",
+            "innes",
+            "gerik",
+            "tethys",
+            "marisa",
+            "larachel",
+            "dozla",
+            "saleh",
+            "ewan",
+            "cormag",
+            "rennac",
+            "duessel",
+            "knoll",
+            "myrrh",
+            "syrene"
+          ],
+          "campaign": "ephraim",
+          "free_guest_character_ids": [],
+          "id": "ephraim:17",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "River of Regrets",
+          "number": "17",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "seth",
+          "vanessa",
+          "moulder",
+          "ross",
+          "colm",
+          "ephraim",
+          "amelia",
+          "tethys",
+          "saleh",
+          "ewan",
+          "rennac",
+          "syrene"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "eirika",
+            "seth",
+            "franz",
+            "gilliam",
+            "vanessa",
+            "moulder",
+            "ross",
+            "garcia",
+            "neimi",
+            "colm",
+            "artur",
+            "lute",
+            "natasha",
+            "joshua",
+            "ephraim",
+            "forde",
+            "kyle",
+            "tana",
+            "amelia",
+            "innes",
+            "gerik",
+            "tethys",
+            "marisa",
+            "larachel",
+            "dozla",
+            "saleh",
+            "ewan",
+            "cormag",
+            "rennac",
+            "duessel",
+            "knoll",
+            "myrrh",
+            "syrene"
+          ],
+          "campaign": "ephraim",
+          "free_guest_character_ids": [],
+          "id": "ephraim:18",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "Two Faces of Evil",
+          "number": "18",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "seth",
+          "vanessa",
+          "moulder",
+          "ross",
+          "colm",
+          "ephraim",
+          "amelia",
+          "tethys",
+          "saleh",
+          "ewan",
+          "rennac",
+          "syrene"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "eirika",
+            "seth",
+            "franz",
+            "gilliam",
+            "vanessa",
+            "moulder",
+            "ross",
+            "garcia",
+            "neimi",
+            "colm",
+            "artur",
+            "lute",
+            "natasha",
+            "joshua",
+            "ephraim",
+            "forde",
+            "kyle",
+            "tana",
+            "amelia",
+            "innes",
+            "gerik",
+            "tethys",
+            "marisa",
+            "larachel",
+            "dozla",
+            "saleh",
+            "ewan",
+            "cormag",
+            "rennac",
+            "duessel",
+            "knoll",
+            "myrrh",
+            "syrene"
+          ],
+          "campaign": "ephraim",
+          "free_guest_character_ids": [],
+          "id": "ephraim:19",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "Last Hope",
+          "number": "19",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "seth",
+          "vanessa",
+          "moulder",
+          "ross",
+          "colm",
+          "ephraim",
+          "amelia",
+          "tethys",
+          "saleh",
+          "ewan",
+          "rennac",
+          "syrene"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "eirika",
+            "seth",
+            "franz",
+            "gilliam",
+            "vanessa",
+            "moulder",
+            "ross",
+            "garcia",
+            "neimi",
+            "colm",
+            "artur",
+            "lute",
+            "natasha",
+            "joshua",
+            "ephraim",
+            "forde",
+            "kyle",
+            "tana",
+            "amelia",
+            "innes",
+            "gerik",
+            "tethys",
+            "marisa",
+            "larachel",
+            "dozla",
+            "saleh",
+            "ewan",
+            "cormag",
+            "rennac",
+            "duessel",
+            "knoll",
+            "myrrh",
+            "syrene"
+          ],
+          "campaign": "ephraim",
+          "free_guest_character_ids": [],
+          "id": "ephraim:20",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "Darkling Woods",
+          "number": "20",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "seth",
+          "vanessa",
+          "moulder",
+          "ross",
+          "colm",
+          "ephraim",
+          "amelia",
+          "tethys",
+          "saleh",
+          "ewan",
+          "rennac",
+          "syrene"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "eirika",
+            "seth",
+            "franz",
+            "gilliam",
+            "vanessa",
+            "moulder",
+            "ross",
+            "garcia",
+            "neimi",
+            "colm",
+            "artur",
+            "lute",
+            "natasha",
+            "joshua",
+            "ephraim",
+            "forde",
+            "kyle",
+            "tana",
+            "amelia",
+            "innes",
+            "gerik",
+            "tethys",
+            "marisa",
+            "larachel",
+            "dozla",
+            "saleh",
+            "ewan",
+            "cormag",
+            "rennac",
+            "duessel",
+            "knoll",
+            "myrrh",
+            "syrene"
+          ],
+          "campaign": "ephraim",
+          "free_guest_character_ids": [],
+          "id": "ephraim:f1",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "Sacred Stone (Part 1)",
+          "number": "F1",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "seth",
+          "vanessa",
+          "moulder",
+          "ross",
+          "colm",
+          "ephraim",
+          "amelia",
+          "tethys",
+          "saleh",
+          "ewan",
+          "rennac",
+          "syrene"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "eirika",
+            "seth",
+            "franz",
+            "gilliam",
+            "vanessa",
+            "moulder",
+            "ross",
+            "garcia",
+            "neimi",
+            "colm",
+            "artur",
+            "lute",
+            "natasha",
+            "joshua",
+            "ephraim",
+            "forde",
+            "kyle",
+            "tana",
+            "amelia",
+            "innes",
+            "gerik",
+            "tethys",
+            "marisa",
+            "larachel",
+            "dozla",
+            "saleh",
+            "ewan",
+            "cormag",
+            "rennac",
+            "duessel",
+            "knoll",
+            "myrrh",
+            "syrene"
+          ],
+          "campaign": "ephraim",
+          "free_guest_character_ids": [],
+          "id": "ephraim:f2",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "Sacred Stone (Part 2)",
+          "number": "F2",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "seth",
+          "vanessa",
+          "moulder",
+          "ross",
+          "colm",
+          "ephraim",
+          "amelia",
+          "tethys",
+          "saleh",
+          "ewan",
+          "rennac",
+          "syrene"
+        ]
+      }
+    ],
+    "class_assignments": [
+      {
+        "assigned_class_id": "paladin",
+        "canon_class_id": "paladin",
+        "character_id": "seth",
+        "earliest_reclass_chapter_id": "",
+        "intermediate_class_ids": [],
+        "promotion_class_id": "",
+        "promotion_weapon_type": ""
+      },
+      {
+        "assigned_class_id": "pegasus-knight",
+        "canon_class_id": "pegasus-knight",
+        "character_id": "vanessa",
+        "earliest_reclass_chapter_id": "",
+        "intermediate_class_ids": [],
+        "promotion_class_id": "falcon-knight",
+        "promotion_weapon_type": ""
+      },
+      {
+        "assigned_class_id": "priest",
+        "canon_class_id": "priest",
+        "character_id": "moulder",
+        "earliest_reclass_chapter_id": "",
+        "intermediate_class_ids": [],
+        "promotion_class_id": "bishop",
+        "promotion_weapon_type": ""
+      },
+      {
+        "assigned_class_id": "journeyman",
+        "canon_class_id": "journeyman",
+        "character_id": "ross",
+        "earliest_reclass_chapter_id": "",
+        "intermediate_class_ids": [
+          "journeyman-2"
+        ],
+        "promotion_class_id": "journeyman-3",
+        "promotion_weapon_type": ""
+      },
+      {
+        "assigned_class_id": "thief",
+        "canon_class_id": "thief",
+        "character_id": "colm",
+        "earliest_reclass_chapter_id": "",
+        "intermediate_class_ids": [],
+        "promotion_class_id": "assassin",
+        "promotion_weapon_type": ""
+      },
+      {
+        "assigned_class_id": "lord",
+        "canon_class_id": "lord",
+        "character_id": "ephraim",
+        "earliest_reclass_chapter_id": "",
+        "intermediate_class_ids": [],
+        "promotion_class_id": "great-lord",
+        "promotion_weapon_type": ""
+      },
+      {
+        "assigned_class_id": "recruit",
+        "canon_class_id": "recruit",
+        "character_id": "amelia",
+        "earliest_reclass_chapter_id": "",
+        "intermediate_class_ids": [
+          "cavalier"
+        ],
+        "promotion_class_id": "paladin",
+        "promotion_weapon_type": ""
+      },
+      {
+        "assigned_class_id": "dancer",
+        "canon_class_id": "dancer",
+        "character_id": "tethys",
+        "earliest_reclass_chapter_id": "",
+        "intermediate_class_ids": [],
+        "promotion_class_id": "",
+        "promotion_weapon_type": ""
+      },
+      {
+        "assigned_class_id": "sage",
+        "canon_class_id": "sage",
+        "character_id": "saleh",
+        "earliest_reclass_chapter_id": "",
+        "intermediate_class_ids": [],
+        "promotion_class_id": "",
+        "promotion_weapon_type": ""
+      },
+      {
+        "assigned_class_id": "pupil",
+        "canon_class_id": "pupil",
+        "character_id": "ewan",
+        "earliest_reclass_chapter_id": "",
+        "intermediate_class_ids": [
+          "pupil-2"
+        ],
+        "promotion_class_id": "sage",
+        "promotion_weapon_type": ""
+      },
+      {
+        "assigned_class_id": "rogue",
+        "canon_class_id": "rogue",
+        "character_id": "rennac",
+        "earliest_reclass_chapter_id": "",
+        "intermediate_class_ids": [],
+        "promotion_class_id": "",
+        "promotion_weapon_type": ""
+      },
+      {
+        "assigned_class_id": "falcon-knight",
+        "canon_class_id": "falcon-knight",
+        "character_id": "syrene",
+        "earliest_reclass_chapter_id": "",
+        "intermediate_class_ids": [],
+        "promotion_class_id": "",
+        "promotion_weapon_type": ""
+      }
+    ],
+    "coverage_feasible": null,
+    "drafted": [
+      {
+        "characters": [
+          {
+            "affinity": "anima",
+            "draft_slot_id": "",
+            "free": false,
+            "id": "seth",
+            "is_lord": false,
+            "name": "Seth",
+            "postlude_minimum_clears": 0,
+            "postlude_unlock": "",
+            "recruitment_chapter_ids": [
+              "eirika:p",
+              "ephraim:p"
+            ],
+            "recruitment_requirement": "",
+            "support_partner_ids": [
+              "eirika",
+              "franz",
+              "garcia",
+              "natasha",
+              "cormag"
+            ]
+          }
+        ],
+        "id": "seth"
+      },
+      {
+        "characters": [
+          {
+            "affinity": "anima",
+            "draft_slot_id": "",
+            "free": false,
+            "id": "vanessa",
+            "is_lord": false,
+            "name": "Vanessa",
+            "postlude_minimum_clears": 0,
+            "postlude_unlock": "",
+            "recruitment_chapter_ids": [
+              "eirika:1",
+              "ephraim:1"
+            ],
+            "recruitment_requirement": "",
+            "support_partner_ids": [
+              "moulder",
+              "syrene",
+              "lute",
+              "forde",
+              "innes"
+            ]
+          }
+        ],
+        "id": "vanessa"
+      },
+      {
+        "characters": [
+          {
+            "affinity": "anima",
+            "draft_slot_id": "",
+            "free": false,
+            "id": "moulder",
+            "is_lord": false,
+            "name": "Moulder",
+            "postlude_minimum_clears": 0,
+            "postlude_unlock": "",
+            "recruitment_chapter_ids": [
+              "eirika:1",
+              "ephraim:1"
+            ],
+            "recruitment_requirement": "",
+            "support_partner_ids": [
+              "gilliam",
+              "vanessa",
+              "colm",
+              "syrene"
+            ]
+          }
+        ],
+        "id": "moulder"
+      },
+      {
+        "characters": [
+          {
+            "affinity": "fire",
+            "draft_slot_id": "",
+            "free": false,
+            "id": "ross",
+            "is_lord": false,
+            "name": "Ross",
+            "postlude_minimum_clears": 0,
+            "postlude_unlock": "",
+            "recruitment_chapter_ids": [
+              "eirika:2",
+              "ephraim:2"
+            ],
+            "recruitment_requirement": "",
+            "support_partner_ids": [
+              "garcia",
+              "lute",
+              "amelia",
+              "ewan",
+              "gerik"
+            ]
+          }
+        ],
+        "id": "ross"
+      },
+      {
+        "characters": [
+          {
+            "affinity": "light",
+            "draft_slot_id": "",
+            "free": false,
+            "id": "colm",
+            "is_lord": false,
+            "name": "Colm",
+            "postlude_minimum_clears": 0,
+            "postlude_unlock": "",
+            "recruitment_chapter_ids": [
+              "eirika:3",
+              "ephraim:3"
+            ],
+            "recruitment_requirement": "",
+            "support_partner_ids": [
+              "moulder",
+              "neimi",
+              "marisa",
+              "rennac",
+              "kyle"
+            ]
+          }
+        ],
+        "id": "colm"
+      },
+      {
+        "characters": [
+          {
+            "affinity": "fire",
+            "draft_slot_id": "",
+            "free": false,
+            "id": "ephraim",
+            "is_lord": true,
+            "name": "Ephraim",
+            "postlude_minimum_clears": 0,
+            "postlude_unlock": "",
+            "recruitment_chapter_ids": [
+              "eirika:5x",
+              "eirika:8",
+              "eirika:15",
+              "ephraim:5x",
+              "ephraim:8"
+            ],
+            "recruitment_requirement": "",
+            "support_partner_ids": [
+              "eirika",
+              "kyle",
+              "forde",
+              "myrrh",
+              "larachel",
+              "duessel",
+              "tana"
+            ]
+          }
+        ],
+        "id": "ephraim"
+      },
+      {
+        "characters": [
+          {
+            "affinity": "thunder",
+            "draft_slot_id": "",
+            "free": false,
+            "id": "amelia",
+            "is_lord": false,
+            "name": "Amelia",
+            "postlude_minimum_clears": 0,
+            "postlude_unlock": "",
+            "recruitment_chapter_ids": [
+              "eirika:9",
+              "eirika:13",
+              "ephraim:9"
+            ],
+            "recruitment_requirement": "",
+            "support_partner_ids": [
+              "franz",
+              "ross",
+              "neimi",
+              "ewan",
+              "duessel"
+            ]
+          }
+        ],
+        "id": "amelia"
+      },
+      {
+        "characters": [
+          {
+            "affinity": "fire",
+            "draft_slot_id": "",
+            "free": false,
+            "id": "tethys",
+            "is_lord": false,
+            "name": "Tethys",
+            "postlude_minimum_clears": 0,
+            "postlude_unlock": "",
+            "recruitment_chapter_ids": [
+              "eirika:10",
+              "ephraim:13"
+            ],
+            "recruitment_requirement": "",
+            "support_partner_ids": [
+              "artur",
+              "gerik",
+              "ewan",
+              "marisa",
+              "rennac"
+            ]
+          }
+        ],
+        "id": "tethys"
+      },
+      {
+        "characters": [
+          {
+            "affinity": "wind",
+            "draft_slot_id": "",
+            "free": false,
+            "id": "saleh",
+            "is_lord": false,
+            "name": "Saleh",
+            "postlude_minimum_clears": 0,
+            "postlude_unlock": "",
+            "recruitment_chapter_ids": [
+              "eirika:12",
+              "ephraim:15"
+            ],
+            "recruitment_requirement": "",
+            "support_partner_ids": [
+              "eirika",
+              "gerik",
+              "myrrh",
+              "ewan"
+            ]
+          }
+        ],
+        "id": "saleh"
+      },
+      {
+        "characters": [
+          {
+            "affinity": "light",
+            "draft_slot_id": "",
+            "free": false,
+            "id": "ewan",
+            "is_lord": false,
+            "name": "Ewan",
+            "postlude_minimum_clears": 0,
+            "postlude_unlock": "",
+            "recruitment_chapter_ids": [
+              "eirika:12",
+              "ephraim:12"
+            ],
+            "recruitment_requirement": "",
+            "support_partner_ids": [
+              "ross",
+              "amelia",
+              "tethys",
+              "dozla",
+              "saleh"
+            ]
+          }
+        ],
+        "id": "ewan"
+      },
+      {
+        "characters": [
+          {
+            "affinity": "dark",
+            "draft_slot_id": "",
+            "free": false,
+            "id": "rennac",
+            "is_lord": false,
+            "name": "Rennac",
+            "postlude_minimum_clears": 0,
+            "postlude_unlock": "",
+            "recruitment_chapter_ids": [
+              "eirika:14",
+              "ephraim:14"
+            ],
+            "recruitment_requirement": "",
+            "support_partner_ids": [
+              "colm",
+              "tethys",
+              "larachel",
+              "dozla"
+            ]
+          }
+        ],
+        "id": "rennac"
+      },
+      {
+        "characters": [
+          {
+            "affinity": "thunder",
+            "draft_slot_id": "",
+            "free": false,
+            "id": "syrene",
+            "is_lord": false,
+            "name": "Syrene",
+            "postlude_minimum_clears": 0,
+            "postlude_unlock": "",
+            "recruitment_chapter_ids": [
+              "eirika:17",
+              "ephraim:17"
+            ],
+            "recruitment_requirement": "",
+            "support_partner_ids": [
+              "gilliam",
+              "vanessa",
+              "moulder",
+              "kyle",
+              "tana"
+            ]
+          }
+        ],
+        "id": "syrene"
+      }
+    ],
+    "free": [],
+    "game_id": "fe8",
+    "include_lyn": false,
+    "include_postlude": false,
+    "innate_supports": [],
+    "postlude_unlocks": [],
+    "prologue_casualties": null,
+    "required_chapters": [],
+    "routes": [],
+    "supports": [
+      {
+        "affinities": [
+          "anima",
+          "anima"
+        ],
+        "bonuses": [
+          {
+            "attack": 1,
+            "avoid": 5,
+            "critical": 0,
+            "critical_avoid": 5,
+            "defense": 1,
+            "hit": 0
+          },
+          {
+            "attack": 2,
+            "avoid": 10,
+            "critical": 0,
+            "critical_avoid": 10,
+            "defense": 2,
+            "hit": 0
+          },
+          {
+            "attack": 3,
+            "avoid": 15,
+            "critical": 0,
+            "critical_avoid": 15,
+            "defense": 3,
+            "hit": 0
+          }
+        ],
+        "chapter_requirements": null,
+        "character_ids": [
+          "vanessa",
+          "moulder"
+        ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
+        "starting_rank": ""
+      },
+      {
+        "affinities": [
+          "anima",
+          "thunder"
+        ],
+        "bonuses": [
+          {
+            "attack": 0,
+            "avoid": 5,
+            "critical": 2,
+            "critical_avoid": 5,
+            "defense": 1,
+            "hit": 0
+          },
+          {
+            "attack": 1,
+            "avoid": 10,
+            "critical": 5,
+            "critical_avoid": 10,
+            "defense": 2,
+            "hit": 0
+          },
+          {
+            "attack": 1,
+            "avoid": 15,
+            "critical": 7,
+            "critical_avoid": 15,
+            "defense": 3,
+            "hit": 0
+          }
+        ],
+        "chapter_requirements": null,
+        "character_ids": [
+          "vanessa",
+          "syrene"
+        ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
+        "starting_rank": ""
+      },
+      {
+        "affinities": [
+          "anima",
+          "light"
+        ],
+        "bonuses": [
+          {
+            "attack": 1,
+            "avoid": 2,
+            "critical": 2,
+            "critical_avoid": 2,
+            "defense": 1,
+            "hit": 2
+          },
+          {
+            "attack": 2,
+            "avoid": 5,
+            "critical": 5,
+            "critical_avoid": 5,
+            "defense": 2,
+            "hit": 5
+          },
+          {
+            "attack": 3,
+            "avoid": 7,
+            "critical": 7,
+            "critical_avoid": 7,
+            "defense": 3,
+            "hit": 7
+          }
+        ],
+        "chapter_requirements": null,
+        "character_ids": [
+          "moulder",
+          "colm"
+        ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
+        "starting_rank": ""
+      },
+      {
+        "affinities": [
+          "anima",
+          "thunder"
+        ],
+        "bonuses": [
+          {
+            "attack": 0,
+            "avoid": 5,
+            "critical": 2,
+            "critical_avoid": 5,
+            "defense": 1,
+            "hit": 0
+          },
+          {
+            "attack": 1,
+            "avoid": 10,
+            "critical": 5,
+            "critical_avoid": 10,
+            "defense": 2,
+            "hit": 0
+          },
+          {
+            "attack": 1,
+            "avoid": 15,
+            "critical": 7,
+            "critical_avoid": 15,
+            "defense": 3,
+            "hit": 0
+          }
+        ],
+        "chapter_requirements": null,
+        "character_ids": [
+          "moulder",
+          "syrene"
+        ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
+        "starting_rank": ""
+      },
+      {
+        "affinities": [
+          "fire",
+          "thunder"
+        ],
+        "bonuses": [
+          {
+            "attack": 0,
+            "avoid": 5,
+            "critical": 5,
+            "critical_avoid": 2,
+            "defense": 0,
+            "hit": 2
+          },
+          {
+            "attack": 1,
+            "avoid": 10,
+            "critical": 10,
+            "critical_avoid": 5,
+            "defense": 1,
+            "hit": 5
+          },
+          {
+            "attack": 1,
+            "avoid": 15,
+            "critical": 15,
+            "critical_avoid": 7,
+            "defense": 1,
+            "hit": 7
+          }
+        ],
+        "chapter_requirements": null,
+        "character_ids": [
+          "ross",
+          "amelia"
+        ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
+        "starting_rank": ""
+      },
+      {
+        "affinities": [
+          "fire",
+          "light"
+        ],
+        "bonuses": [
+          {
+            "attack": 1,
+            "avoid": 2,
+            "critical": 5,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 5
+          },
+          {
+            "attack": 2,
+            "avoid": 5,
+            "critical": 10,
+            "critical_avoid": 0,
+            "defense": 1,
+            "hit": 10
+          },
+          {
+            "attack": 3,
+            "avoid": 7,
+            "critical": 15,
+            "critical_avoid": 0,
+            "defense": 1,
+            "hit": 15
+          }
+        ],
+        "chapter_requirements": null,
+        "character_ids": [
+          "ross",
+          "ewan"
+        ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
+        "starting_rank": ""
+      },
+      {
+        "affinities": [
+          "light",
+          "dark"
+        ],
+        "bonuses": [
+          {
+            "attack": 0,
+            "avoid": 2,
+            "critical": 5,
+            "critical_avoid": 2,
+            "defense": 0,
+            "hit": 5
+          },
+          {
+            "attack": 1,
+            "avoid": 5,
+            "critical": 10,
+            "critical_avoid": 5,
+            "defense": 1,
+            "hit": 10
+          },
+          {
+            "attack": 1,
+            "avoid": 7,
+            "critical": 15,
+            "critical_avoid": 7,
+            "defense": 1,
+            "hit": 15
+          }
+        ],
+        "chapter_requirements": null,
+        "character_ids": [
+          "colm",
+          "rennac"
+        ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
+        "starting_rank": ""
+      },
+      {
+        "affinities": [
+          "thunder",
+          "light"
+        ],
+        "bonuses": [
+          {
+            "attack": 0,
+            "avoid": 2,
+            "critical": 5,
+            "critical_avoid": 2,
+            "defense": 1,
+            "hit": 2
+          },
+          {
+            "attack": 1,
+            "avoid": 5,
+            "critical": 10,
+            "critical_avoid": 5,
+            "defense": 2,
+            "hit": 5
+          },
+          {
+            "attack": 1,
+            "avoid": 7,
+            "critical": 15,
+            "critical_avoid": 7,
+            "defense": 3,
+            "hit": 7
+          }
+        ],
+        "chapter_requirements": null,
+        "character_ids": [
+          "amelia",
+          "ewan"
+        ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
+        "starting_rank": ""
+      },
+      {
+        "affinities": [
+          "fire",
+          "light"
+        ],
+        "bonuses": [
+          {
+            "attack": 1,
+            "avoid": 2,
+            "critical": 5,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 5
+          },
+          {
+            "attack": 2,
+            "avoid": 5,
+            "critical": 10,
+            "critical_avoid": 0,
+            "defense": 1,
+            "hit": 10
+          },
+          {
+            "attack": 3,
+            "avoid": 7,
+            "critical": 15,
+            "critical_avoid": 0,
+            "defense": 1,
+            "hit": 15
+          }
+        ],
+        "chapter_requirements": null,
+        "character_ids": [
+          "tethys",
+          "ewan"
+        ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
+        "starting_rank": ""
+      },
+      {
+        "affinities": [
+          "fire",
+          "dark"
+        ],
+        "bonuses": [
+          {
+            "attack": 0,
+            "avoid": 5,
+            "critical": 5,
+            "critical_avoid": 2,
+            "defense": 0,
+            "hit": 5
+          },
+          {
+            "attack": 1,
+            "avoid": 10,
+            "critical": 10,
+            "critical_avoid": 5,
+            "defense": 0,
+            "hit": 10
+          },
+          {
+            "attack": 1,
+            "avoid": 15,
+            "critical": 15,
+            "critical_avoid": 7,
+            "defense": 0,
+            "hit": 15
+          }
+        ],
+        "chapter_requirements": null,
+        "character_ids": [
+          "tethys",
+          "rennac"
+        ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
+        "starting_rank": ""
+      },
+      {
+        "affinities": [
+          "wind",
+          "light"
+        ],
+        "bonuses": [
+          {
+            "attack": 1,
+            "avoid": 0,
+            "critical": 5,
+            "critical_avoid": 2,
+            "defense": 0,
+            "hit": 5
+          },
+          {
+            "attack": 2,
+            "avoid": 0,
+            "critical": 10,
+            "critical_avoid": 5,
+            "defense": 1,
+            "hit": 10
+          },
+          {
+            "attack": 3,
+            "avoid": 0,
+            "critical": 15,
+            "critical_avoid": 7,
+            "defense": 1,
+            "hit": 15
+          }
+        ],
+        "chapter_requirements": null,
+        "character_ids": [
+          "saleh",
+          "ewan"
+        ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
+        "starting_rank": ""
+      }
+    ],
+    "tower": null
+  },
+  "summary": {
+    "character_ids": [
+      "seth",
+      "vanessa",
+      "moulder",
+      "ross",
+      "colm",
+      "ephraim",
+      "amelia",
+      "tethys",
+      "saleh",
+      "ewan",
+      "rennac",
+      "syrene"
+    ],
+    "covered_chapter_ids": [
+      "ephraim:p",
+      "ephraim:1",
+      "ephraim:2",
+      "ephraim:3",
+      "ephraim:4",
+      "ephraim:5",
+      "ephraim:5x",
+      "ephraim:6",
+      "ephraim:7",
+      "ephraim:8",
+      "ephraim:9",
+      "ephraim:10",
+      "ephraim:11",
+      "ephraim:12",
+      "ephraim:13",
+      "ephraim:14",
+      "ephraim:15",
+      "ephraim:16",
+      "ephraim:17",
+      "ephraim:18",
+      "ephraim:19",
+      "ephraim:20",
+      "ephraim:f1",
+      "ephraim:f2"
+    ],
+    "drafted_names": [
+      "Seth",
+      "Vanessa",
+      "Moulder",
+      "Ross",
+      "Colm",
+      "Ephraim",
+      "Amelia",
+      "Tethys",
+      "Saleh",
+      "Ewan",
+      "Rennac",
+      "Syrene"
+    ],
+    "free_names": [],
+    "required_route_ids": [],
+    "team_size": 12,
+    "tower_size": null
+  }
+}
