@@ -1,5 +1,5 @@
 from dataclasses import dataclass
-from typing import Tuple
+from typing import Optional, Tuple
 
 from ..models import Chapter, Character, InnateSupport, RouteChoice, Support
 
@@ -44,6 +44,16 @@ class PostludeUnlock:
 
 
 @dataclass(frozen=True)
+class TowerResult:
+    initial_character_ids: Tuple[str, ...]
+    late_character_ids: Tuple[str, ...] = ()
+
+    @property
+    def size(self) -> int:
+        return len(self.initial_character_ids)
+
+
+@dataclass(frozen=True)
 class DraftResult:
     game_id: str
     campaign: str
@@ -57,6 +67,8 @@ class DraftResult:
     include_postlude: bool = False
     postlude_unlocks: Tuple[PostludeUnlock, ...] = ()
     innate_supports: Tuple[InnateSupport, ...] = ()
+    tower: Optional[TowerResult] = None
+    coverage_feasible: Optional[bool] = None
 
     @property
     def team_size(self) -> int:

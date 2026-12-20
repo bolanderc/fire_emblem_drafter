@@ -14,6 +14,7 @@ class Character:
     draft_slot_id: str = ""
     postlude_unlock: str = ""
     postlude_minimum_clears: int = 0
+    recruitment_requirement: str = ""
 
     @property
     def slot_id(self) -> str:

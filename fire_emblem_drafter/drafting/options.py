@@ -18,3 +18,8 @@ class DraftOptions:
     completed_story_clears: int = 1
     difficulty: str = "normal"
     linked_gba_games: Tuple[str, ...] = ()
+    lord_scope: str = "commanders"
+    include_tower: bool = False
+    tower_size: Optional[int] = None
+    new_game_plus: bool = False
+    transferred_a_supports: Tuple[Tuple[str, str], ...] = ()

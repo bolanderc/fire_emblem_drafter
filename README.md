@@ -1,6 +1,6 @@
 # Fire Emblem Drafter
 
-A Python library for generating legal Fire Emblem teams, finding compatible support pairings, and reporting required routes and map coverage. Version 0.3.0 supports Fire Emblem: The Blazing Blade (FE7), Fire Emblem: The Sacred Stones (FE8), and Fire Emblem: Path of Radiance (FE9).
+A Python library for generating legal Fire Emblem teams, finding compatible support pairings, and reporting required routes and map coverage. Version 0.4.0 supports The Blazing Blade (FE7), The Sacred Stones (FE8), Path of Radiance (FE9), and Radiant Dawn (FE10).
 
 ## Installation
 
@@ -48,7 +48,7 @@ The same seed and options reproduce a draft. A missing seed produces a new rando
 
 | Option | Behavior |
 | --- | --- |
-| `campaign` | FE7: `lyn`, `eliwood`, `hector`. FE8: `eirika`, `ephraim`, `creature-campaign`. FE9: `story`, `trial-maps` |
+| `campaign` | FE7: `lyn`, `eliwood`, `hector`. FE8: `eirika`, `ephraim`, `creature-campaign`. FE9: `story`, `trial-maps`. FE10: `story` |
 | `team_size` | Number of counted draft slots |
 | `include_lyn` | Include Lyn's story before a main campaign |
 | `include_postlude` | Include Creature Campaign after either FE8 story route or Trial Maps after FE9's story |
@@ -61,10 +61,15 @@ The same seed and options reproduce a draft. A missing seed produces a new rando
 | `completed_story_clears` | FE9 Trial Maps: full story clears at postlude entry (default 1) |
 | `difficulty` | FE9 Trial Maps: highest cleared difficulty, `easy`, `normal` (default), or `hard` |
 | `linked_gba_games` | FE9 Trial Maps: tuple containing `fe7`, `fe8`, or both (default empty) |
+| `lord_scope` | FE10: `commanders` (default) or `protagonists` for Ike and Micaiah |
+| `include_tower` | FE10: generate a Tower subset, with maximum legal size by default |
+| `tower_size` | FE10: optional exact initial Tower size (7–17); implies `include_tower` |
+| `new_game_plus` | FE10: permit Pelleas and Lehran after loading Clear Data (default `False`) |
+| `transferred_a_supports` | FE10: tuple of FE9 A-support character ID pairs (default empty) |
 
 ### Chapter coverage
 
-Map coverage is enabled by default for FE7, FE8 and FE9, including reachable optional gaidens and postgame maps. A recruited unit counts on the first map where they can act, and temporary departures are taken into account. The result lists compatible maps and the selected characters usable on each one. Automatically free units such as Merlinus and free guests such as Orson never satisfy coverage. Required free lords can satisfy it.
+Map coverage is enabled by default for all supported games, including reachable optional gaidens and postgame maps. A recruited unit counts on the first map where they can act, and temporary departures are taken into account. The result lists compatible maps and the selected characters usable on each one. Automatically free units such as Merlinus and free guests such as Orson never satisfy coverage. Required free lords can satisfy it.
 
 For example, excluding Hector from an FE7 Hector-mode draft requires Matthew to cover the opening map. With `require_chapter_coverage=False`, FE7 drafts may select teams that leave some maps uncovered, matching the original 0.1.0 drafting behavior. Uncovered maps remain visible in the result.
 
@@ -160,12 +165,68 @@ for bond in result.innate_supports:
 
 The clear count includes the story clear in a combined draft. Unlocked bonus units can cover Trial Maps immediately, including a standalone draft consisting only of unlocked bonus units. Their unlock requirements are reported in `postlude_unlocks`. Normal support pairs in Trial Maps represent supports carried over from the completed story; Trial Maps do not build new ranks. The engine assumes recruitment and survival on the chosen route and does not simulate actual save state, deployment, levels, or combat.
 
+### Radiant Dawn
+
+Use `FE10` with `campaign="story"`. There are 73 playable character records across 43 maps, including the Black Knight as a temporary free guest. The default draft pool has 70 regular characters; New Game+ adds Pelleas and Lehran. Micaiah is required by default map coverage because the Black Knight cannot satisfy coverage in 1-9.
+
+The `commanders` lord policy includes Micaiah, Ike, Elincia, Nephenee, Lucia, Geoffrey and Tibarn. The `protagonists` policy includes Micaiah and Ike. Both use the shared `require_lords` and counted/free options.
+
+Jill and Zihark can independently stay with Micaiah or join Ike during Part III. The engine checks the restrictions against the selected team's map coverage.
+
+| Route | Choices |
+| --- | --- |
+| `jill-defection` | `jill-stay`, `jill-early` (3-7), `jill-late` (3-E) |
+| `zihark-defection` | `zihark-stay`, `zihark-early` (3-7), `zihark-late` (3-E) |
+
+Units who defect early can act with Micaiah in 3-6 and then with Ike from 3-7. Units who defect in 3-E remain available to Micaiah in 3-12 and 3-13. Defection assumes successful recruitment, including use of the normal recruiters or the relevant transferred support.
+
+#### Part IV army coverage
+
+One campaign-wide draft is checked for a feasible split into the Silver (4-P, 4-3), Greil (4-1, 4-4), and Hawk (4-2, 4-5) armies. Forced assignments reserve army capacity even for undrafted characters. Flexible recruits may be assigned to any one army. Late arrivals are restricted to their actual maps and cannot cover an earlier map of that army.
+
+The bounded search uses distinct-unit matching constraints for the three armies. A single flexible unit cannot satisfy two uncovered armies at once. `chapter_coverage` lists selected units usable on a given map across compatible allocations, and `coverage_feasible` indicates whether the entire campaign can be covered simultaneously. With coverage disabled, it can be false even when some individually possible map coverages overlap. The player can choose any feasible assignment.
+
+#### Tower of Guidance
+
+```python
+from fire_emblem_drafter import FE10, DraftOptions, draft
+
+result = draft(FE10, DraftOptions(
+    campaign="story",
+    team_size=20,
+    include_tower=True,
+    tower_size=12,
+    new_game_plus=True,
+    required_characters=("pelleas", "nasir"),
+    route_choices={"jill-defection": "jill-stay"},
+    transferred_a_supports=(("oscar", "tanith"),),
+    seed=42,
+))
+
+print(result.tower.initial_character_ids)
+print(result.tower.late_character_ids)
+print(result.coverage_feasible)
+```
+
+The optional Tower subset requires Ike, Micaiah, Sothe, Sanaki, Ena, Kurthnaga and at least one heron in the campaign draft. These mandatory units and the chosen heron follow the counted/free lord policy, even if the general lord requirement is off. The initial Tower selection contains all six mandatory characters, one heron and up to ten other drafted units. Other herons can still be drafted for the earlier campaign. Specify `tower_size` to select an exact number of initial usable drafted or required-free units, counting the mandatory characters and heron. Omit the size to select as many as legally fit.
+
+Nasir and Gareth may be recruited in 4-E-4, and Lehran in 4-E-5. Each is a normal counted draft candidate and is included in `late_character_ids` when selected. They occupy no initial Tower slots. The Tower coverage report respects the chosen subset and late arrivals. Without the optional selection, coverage checks the possibility of deploying a usable drafted character in each Tower map.
+
+Pelleas requires sparing him in 3-13 on a New Game+ playthrough. Lehran requires the Black Knight's deployment in 1-E and his surviving a fight with Ike in 3-7, triggering Ike's memory scene in 4-E-2. These requirements are exposed through each character's `recruitment_requirement`.
+
+#### Buddy and bond supports
+
+FE10 uses eight affinities with stronger Heaven and Earth bonuses and rounds half-points up after combining and scaling the affinities. Any compatible pair can establish one buddy relationship, and each character can have only one buddy at a time. The draft lists possible pairings that can share a map under compatible routes, army assignments and the Tower subset when requested. Lehran and the Black Knight cannot establish buddy supports. Micaiah and Sothe start at A.
+
+The 43 default playable-character bond pairs provide equal critical and critical avoidance bonuses when adjacent. Extra bonds can be supplied through valid disjoint FE9 A-support pairs; transfers add a +5 bond where no default bond exists. A valid FE9 pair with an unavailable FE10 counterpart has no effect. The result lists usable bonds in `innate_supports`, with `critical_bonus` and `critical_avoid_bonus`. The pool identifies possible relationships without assigning actual buddy ranks, simulating support points, or enforcing combat and recruitment actions.
+
 ## Project structure
 
 - `fire_emblem_drafter/models/` contains the shared character, chapter, game, support and route objects.
 - `fire_emblem_drafter/games/fe7/` contains FE7-specific data and mechanics.
 - `fire_emblem_drafter/games/fe8/` contains FE8 story and postlogue data.
 - `fire_emblem_drafter/games/fe9/` contains FE9 story, Trial Maps and Tellius support mechanics.
+- `fire_emblem_drafter/games/fe10/` contains FE10 story, army and Tower constraints, and buddy/bond support mechanics.
 - `fire_emblem_drafter/drafting/` contains draft options, results and the shared engine.
 - `legacy/fireemblemrandomizer.py` preserves the original script and its existing data for future game implementations.
 
@@ -205,3 +266,14 @@ See [CHANGELOG.md](CHANGELOG.md) for release history.
 - [Fire Emblem Wiki — Affinity and innate bonuses](https://fireemblemwiki.org/wiki/Support_bonuses_in_Fire_Emblem:_Path_of_Radiance)
 - [Serenes Forest — Trial Maps](https://serenesforest.net/path-of-radiance/miscellaneous/trial-maps/)
 - [Fire Emblem Wiki — Affinities](https://fireemblemwiki.org/wiki/Affinity)
+
+## FE10 sources
+
+- [Fire Emblem Wiki — Chapter list](https://fireemblemwiki.org/wiki/List_of_chapters_in_Fire_Emblem:_Radiant_Dawn)
+- [Fire Emblem Wiki — Availability, army allocation and Tower deployment](https://fireemblemwiki.org/wiki/Availability_chart/Radiant_Dawn)
+- [Serenes Forest — Recruitment](https://serenesforest.net/radiant-dawn/characters/recruitment/)
+- [Serenes Forest — Re-recruitment](https://serenesforest.net/radiant-dawn/characters/re-recruitment/)
+- [Serenes Forest — Character affinities](https://serenesforest.net/radiant-dawn/characters/other-data/)
+- [Serenes Forest — Buddy supports](https://serenesforest.net/radiant-dawn/characters/supports/buddy-supports/)
+- [Serenes Forest — Bond supports](https://serenesforest.net/radiant-dawn/characters/supports/bond-supports/)
+- [Serenes Forest — Data transfer](https://serenesforest.net/radiant-dawn/miscellaneous/data-transfer/)
