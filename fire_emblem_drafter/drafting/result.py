@@ -28,6 +28,22 @@ class RouteResult:
 
 
 @dataclass(frozen=True)
+class ChapterCoverage:
+    chapter: Chapter
+    usable_character_ids: Tuple[str, ...]
+
+    @property
+    def covered(self) -> bool:
+        return bool(self.usable_character_ids)
+
+
+@dataclass(frozen=True)
+class PostludeUnlock:
+    character_id: str
+    requirement: str
+
+
+@dataclass(frozen=True)
 class DraftResult:
     game_id: str
     campaign: str
@@ -37,6 +53,9 @@ class DraftResult:
     supports: Tuple[Support, ...]
     routes: Tuple[RouteResult, ...]
     required_chapters: Tuple[Chapter, ...] = ()
+    chapter_coverage: Tuple[ChapterCoverage, ...] = ()
+    include_postlude: bool = False
+    postlude_unlocks: Tuple[PostludeUnlock, ...] = ()
 
     @property
     def team_size(self) -> int:

@@ -12,6 +12,7 @@ class Character:
     is_lord: bool = False
     free: bool = False
     draft_slot_id: str = ""
+    postlude_unlock: str = ""
 
     @property
     def slot_id(self) -> str:

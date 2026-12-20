@@ -3,15 +3,34 @@ import random
 from dataclasses import dataclass
 from typing import Dict, Iterable, List, Tuple
 
-from ..models import Character, Game, RouteChoice
+from ..models import Chapter, Character, Game, RouteChoice
+from .coverage import covering_slots
 from .options import DraftOptions
-from .result import DraftEntry, DraftResult, RouteResult
+from .result import ChapterCoverage, DraftEntry, DraftResult, PostludeUnlock, RouteResult
 
 
 @dataclass
 class _Scenario:
     choices: Tuple[RouteChoice, ...]
     entries: Dict[str, DraftEntry]
+    chapters: Tuple[Chapter, ...]
+
+    def coverage_requirements(self, postlude: str, require_coverage: bool) -> List[set]:
+        """Return the legal slots for each map that needs coverage."""
+        slot_by_character = {
+            character.id: slot_id
+            for slot_id, entry in self.entries.items()
+            for character in entry.characters
+            if not character.free
+        }
+        return [
+            {slot_by_character[character_id] for character_id in chapter.available_character_ids
+             if character_id in slot_by_character}
+            for chapter in self.chapters
+            # Postgame bonus characters are locked initially, so a starter is
+            # required even when story chapter coverage is disabled.
+            if require_coverage or chapter.campaign == postlude
+        ]
 
 
 def _entries(characters: Iterable[Character]) -> Dict[str, DraftEntry]:
@@ -47,17 +66,26 @@ def _eligible_scenarios(game: Game, options: DraftOptions, campaigns: set) -> Li
     for choices in itertools.product(*alternatives):
         chosen = {choice.id for choice in choices}
         excluded = {character_id for choice in choices for character_id in choice.excluded_character_ids}
-        available_chapters = {
-            chapter.id for chapter in game.chapters
+        chapters = tuple(
+            chapter for chapter in game.chapters
             if chapter.campaign in campaigns
             and (chapter.route_choice_id is None or chapter.route_choice_id in chosen)
+            and (not chapter.requires_prelude or options.include_lyn)
+        )
+        chapter_ids = {chapter.id for chapter in chapters}
+        postlude_active = bool(game.postlude_campaign and game.postlude_campaign in campaigns)
+        postlude_starters = {
+            character_id for chapter in chapters if chapter.campaign == game.postlude_campaign
+            for character_id in chapter.available_character_ids
         }
         characters = (
             character for character in game.characters
             if character.id not in excluded
-            and available_chapters.intersection(character.recruitment_chapter_ids)
+            and (chapter_ids.intersection(character.recruitment_chapter_ids)
+                 or character.id in postlude_starters
+                 or (postlude_active and character.postlude_unlock))
         )
-        scenarios.append(_Scenario(choices, _entries(characters)))
+        scenarios.append(_Scenario(choices, _entries(characters), chapters))
     return scenarios
 
 
@@ -83,13 +111,21 @@ def draft(game: Game, options: DraftOptions) -> DraftResult:
         raise ValueError("Team size must be a nonnegative integer")
     if options.include_lyn and (not game.prelude_campaign or options.campaign == game.prelude_campaign):
         raise ValueError("A prelude requires a supported main campaign")
+    if options.include_postlude and not game.postlude_campaign:
+        raise ValueError("This game has no supported postlude")
     campaigns = {options.campaign}
     if options.include_lyn:
         campaigns.add(game.prelude_campaign)
-    chapter_ids = {chapter.id for chapter in game.chapters if chapter.campaign in campaigns}
+    if options.include_postlude:
+        campaigns.add(game.postlude_campaign)
+    postlude_active = bool(game.postlude_campaign and game.postlude_campaign in campaigns)
+    scenarios = _eligible_scenarios(game, options, campaigns)
+    available_ids = {
+        character.id for scenario in scenarios for entry in scenario.entries.values()
+        for character in entry.characters
+    }
     campaign_characters = tuple(
-        character for character in game.characters
-        if chapter_ids.intersection(character.recruitment_chapter_ids)
+        character for character in game.characters if character.id in available_ids
     )
     campaign_slots = _entries(campaign_characters)
     required = _slot_ids(game, options.required_characters)
@@ -104,20 +140,24 @@ def draft(game: Game, options: DraftOptions) -> DraftResult:
     if required & excluded:
         raise ValueError("A character cannot be both required and excluded")
     if not required <= campaign_slots.keys():
-        raise ValueError("A required character is unavailable in the selected campaign")
+        raise ValueError("A required character is unavailable in the selected campaign or route")
     # Character-level requirements matter when multiple characters share a draft slot.
-    available_ids = {character.id for character in campaign_characters}
     all_ids = {character.id for character in game.characters}
-    if not set(options.required_characters).intersection(all_ids) <= available_ids:
-        raise ValueError("A required character is unavailable in the selected campaign")
+    required_character_ids = set(options.required_characters).intersection(all_ids)
+    if not required_character_ids <= available_ids:
+        raise ValueError("A required character is unavailable in the selected campaign or route")
 
     counted_required = required - free_slots
     if len(counted_required) > options.team_size:
         raise ValueError("Team size is smaller than the number of required draft slots")
     valid_scenarios = []
-    for scenario in _eligible_scenarios(game, options, campaigns):
+    for scenario in scenarios:
         eligible = set(scenario.entries) - excluded
-        if required <= eligible and len(eligible - free_slots) >= options.team_size:
+        scenario_character_ids = {
+            character.id for entry in scenario.entries.values() for character in entry.characters
+        }
+        if (required <= eligible and required_character_ids <= scenario_character_ids
+                and len(eligible - free_slots) >= options.team_size):
             scenario.entries = {
                 key: entry for key, entry in scenario.entries.items() if key in eligible
             }
@@ -126,15 +166,37 @@ def draft(game: Game, options: DraftOptions) -> DraftResult:
         raise ValueError("No legal team satisfies the requested size, characters and routes")
 
     rng = random.Random(options.seed)
-    scenario = rng.choice(valid_scenarios)
-    candidates = [key for key in scenario.entries if key not in required]
-    picked = counted_required | set(rng.sample(candidates, options.team_size - len(counted_required)))
+    remaining_scenarios = valid_scenarios[:]
+    budget = options.team_size - len(counted_required)
+    while remaining_scenarios:
+        scenario = rng.choice(remaining_scenarios)
+        remaining_scenarios.remove(scenario)
+        requirements = scenario.coverage_requirements(game.postlude_campaign, options.require_chapter_coverage)
+        coverage_slots = covering_slots(requirements, required, budget, rng)
+        if coverage_slots is not None:
+            break
+    else:
+        if postlude_active and not options.require_chapter_coverage:
+            raise ValueError("No legal team has an available postlude starter")
+        if postlude_active:
+            raise ValueError("No legal team covers every required map and has an available postlude starter")
+        raise ValueError("No legal team covers every required map")
+
+    candidates = [key for key in scenario.entries if key not in required | coverage_slots]
+    picked = counted_required | coverage_slots | set(rng.sample(candidates, budget - len(coverage_slots)))
     selected = picked | free_slots
     drafted = tuple(entry for key, entry in scenario.entries.items() if key in picked)
     free = tuple(entry for key, entry in scenario.entries.items() if key in free_slots)
 
     # A route used while sampling need not be a requirement of the final team.
-    compatible = [candidate for candidate in valid_scenarios if selected <= candidate.entries.keys()]
+    compatible = [
+        candidate for candidate in valid_scenarios
+        if selected <= candidate.entries.keys()
+        and all(candidate.entries[key] == scenario.entries[key] for key in selected)
+        and all(selected & slots for slots in candidate.coverage_requirements(
+            game.postlude_campaign, options.require_chapter_coverage,
+        ))
+    ]
     compatible_choice_ids = {choice.id for candidate in compatible for choice in candidate.choices}
     routes = tuple(
         RouteResult(
@@ -161,4 +223,20 @@ def draft(game: Game, options: DraftOptions) -> DraftResult:
                 required_chapter_ids.add(joins[0].id)
     required_chapters = tuple(chapter for chapter in game.chapters if chapter.id in required_chapter_ids)
 
-    return DraftResult(game.id, options.campaign, options.include_lyn, drafted, free, supports, routes, required_chapters)
+    compatible_chapter_ids = {chapter.id for candidate in compatible for chapter in candidate.chapters}
+    chapter_coverage = tuple(
+        ChapterCoverage(chapter, tuple(
+            character_id for character_id in chapter.available_character_ids
+            if character_id in support_ids
+        ))
+        for chapter in game.chapters if chapter.id in compatible_chapter_ids
+    )
+    postlude_unlocks = tuple(
+        PostludeUnlock(character.id, character.postlude_unlock)
+        for entry in drafted for character in entry.characters if character.postlude_unlock
+    )
+
+    return DraftResult(
+        game.id, options.campaign, options.include_lyn, drafted, free, supports, routes,
+        required_chapters, chapter_coverage, postlude_active, postlude_unlocks,
+    )

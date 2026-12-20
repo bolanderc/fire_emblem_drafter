@@ -18,6 +18,7 @@ class Game:
     route_restrictions: Tuple[RouteRestriction, ...] = ()
     support_campaigns: Tuple[str, ...] = ()
     prelude_campaign: str = ""
+    postlude_campaign: str = ""
 
     def __post_init__(self) -> None:
         characters = {character.id: character for character in self.characters}
@@ -34,6 +35,8 @@ class Game:
             len(restriction.choices) for restriction in self.route_restrictions
         ):
             raise ValueError("Route restriction and choice IDs must be unique")
+        if self.postlude_campaign and self.postlude_campaign not in self.campaigns:
+            raise ValueError("Unknown postlude campaign")
         for restriction in self.route_restrictions:
             if not restriction.choices or not set(restriction.campaigns) <= set(self.campaigns):
                 raise ValueError(f"Invalid route restriction: {restriction.id}")
@@ -48,6 +51,12 @@ class Game:
                 or chapter.campaign not in choices[chapter.route_choice_id].campaigns
             ):
                 raise ValueError(f"Unknown or inapplicable chapter route: {chapter.id}")
+            available = set(chapter.available_character_ids)
+            guests = set(chapter.free_guest_character_ids)
+            if not (available | guests) <= characters.keys() or available & guests:
+                raise ValueError(f"Invalid available characters or guests: {chapter.id}")
+            if chapter.requires_prelude and not self.prelude_campaign:
+                raise ValueError(f"Chapter requires an undefined prelude: {chapter.id}")
         pairs = set()
         partners = {character.id: set() for character in self.characters}
         for support in self.supports:
@@ -61,7 +70,10 @@ class Game:
             partners[first].add(second)
             partners[second].add(first)
         for character in self.characters:
-            if not character.recruitment_chapter_ids or not set(character.recruitment_chapter_ids) <= chapters.keys():
+            if character.postlude_unlock and not self.postlude_campaign:
+                raise ValueError(f"Character requires an undefined postlude: {character.id}")
+            if ((not character.recruitment_chapter_ids and not character.postlude_unlock)
+                    or not set(character.recruitment_chapter_ids) <= chapters.keys()):
                 raise ValueError(f"Invalid recruitment chapters: {character.id}")
             if set(character.support_partner_ids) != partners[character.id]:
                 raise ValueError(f"Support partners do not match game supports: {character.id}")
