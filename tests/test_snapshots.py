@@ -1,0 +1,111 @@
+"""Exact fixed-seed draft results for every supported campaign."""
+
+import json
+import sys
+import unittest
+from dataclasses import asdict
+from pathlib import Path
+
+from fire_emblem_drafter import FE7, FE8, FE9, FE10, DraftOptions, draft
+
+
+FIXTURE_DIR = Path(__file__).parent / "fixtures" / "drafts"
+
+# Keep the cases explicit so that the inputs are reviewable alongside fixture
+# changes. The four installed-package CI examples use these same options.
+CASES = (
+    ("fe7-lyn", FE7, DraftOptions("lyn", 8, require_lords=True, seed=42)),
+    ("fe7-eliwood", FE7, DraftOptions("eliwood", 12, seed=42)),
+    ("fe7-hector", FE7, DraftOptions("hector", 12, seed=42)),
+    ("fe7-eliwood-lyn", FE7, DraftOptions(
+        "eliwood", 12, include_lyn=True, require_lords=True,
+        lords_count_toward_size=False, required_characters=("ninian",), seed=42,
+    )),
+    ("fe7-hector-lyn", FE7, DraftOptions(
+        "hector", 12, include_lyn=True, required_characters=("geitz", "harken"), seed=42,
+    )),
+    ("fe8-eirika", FE8, DraftOptions("eirika", 12, seed=42)),
+    ("fe8-ephraim", FE8, DraftOptions("ephraim", 12, seed=42)),
+    ("fe8-creature", FE8, DraftOptions(
+        "creature-campaign", 12, required_characters=("lyon",), seed=42,
+    )),
+    ("fe8-eirika-creature", FE8, DraftOptions(
+        "eirika", 12, include_postlude=True, required_characters=("orson",),
+        require_lords=True, lords_count_toward_size=False, seed=42,
+    )),
+    ("fe8-ephraim-creature", FE8, DraftOptions("ephraim", 12, include_postlude=True, seed=42)),
+    ("fe9-story", FE9, DraftOptions("story", 12, seed=42)),
+    ("fe9-trials", FE9, DraftOptions(
+        "trial-maps", 12, completed_story_clears=15, difficulty="hard",
+        linked_gba_games=("fe7", "fe8"), required_characters=("ashnard", "petrine"),
+        seed=42,
+    )),
+    ("fe9-story-trials", FE9, DraftOptions("story", 12, include_postlude=True, seed=42)),
+    ("fe9-expanded-trials", FE9, DraftOptions(
+        "story", 12, include_postlude=True, completed_story_clears=5,
+        difficulty="hard", linked_gba_games=("fe7", "fe8"),
+        required_characters=("jill", "shiharam"),
+        route_choices={"black-knight": "nasir", "royal-laguz": "tibarn"}, seed=42,
+    )),
+    ("fe10-story", FE10, DraftOptions("story", 15, seed=42)),
+    ("fe10-tower", FE10, DraftOptions("story", 20, tower_size=12, new_game_plus=True, seed=42)),
+    ("fe10-advanced", FE10, DraftOptions(
+        "story", 20, include_tower=True, new_game_plus=True, require_lords=True,
+        lords_count_toward_size=False,
+        required_characters=("pelleas", "nasir", "gareth", "lehran", "oscar", "tanith", "jill", "zihark"),
+        route_choices={"jill-defection": "jill-stay", "zihark-defection": "zihark-early"},
+        transferred_a_supports=(("oscar", "tanith"),), seed=42,
+    )),
+)
+
+
+def snapshot(game, options):
+    result = draft(game, options)
+    return {
+        "options": asdict(options),
+        "result": asdict(result),
+        "summary": {
+            "team_size": result.team_size,
+            "drafted_names": [entry.name for entry in result.drafted],
+            "free_names": [entry.name for entry in result.free],
+            "character_ids": [character.id for character in result.characters],
+            "covered_chapter_ids": [entry.chapter.id for entry in result.chapter_coverage if entry.covered],
+            "required_route_ids": [route.id for route in result.routes if route.required],
+            "tower_size": result.tower.size if result.tower else None,
+        },
+    }
+
+
+def canonical_json(value):
+    return json.dumps(value, indent=2, sort_keys=True, ensure_ascii=False) + "\n"
+
+
+class DraftSnapshotTests(unittest.TestCase):
+    def test_expected_outputs(self):
+        for name, game, options in CASES:
+            with self.subTest(case=name):
+                path = FIXTURE_DIR / f"{name}.json"
+                expected = path.read_text(encoding="utf-8")
+                actual = canonical_json(snapshot(game, options))
+                self.assertEqual(expected, actual)
+
+    def test_fixture_inventory(self):
+        self.assertEqual(
+            {path.stem for path in FIXTURE_DIR.glob("*.json")},
+            {name for name, _, _ in CASES},
+        )
+
+
+def update_snapshots():
+    FIXTURE_DIR.mkdir(parents=True, exist_ok=True)
+    for name, game, options in CASES:
+        path = FIXTURE_DIR / f"{name}.json"
+        path.write_text(canonical_json(snapshot(game, options)), encoding="utf-8")
+        print(f"Updated {path.name}")
+
+
+if __name__ == "__main__":
+    if sys.argv[1:] == ["--update-snapshots"]:
+        update_snapshots()
+    else:
+        unittest.main()
