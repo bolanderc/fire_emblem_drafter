@@ -130,6 +130,12 @@ def draft(game: Game, options: DraftOptions) -> DraftResult:
         raise ValueError(f"Unknown campaign: {options.campaign}")
     if isinstance(options.team_size, bool) or not isinstance(options.team_size, int) or options.team_size < 0:
         raise ValueError("Team size must be a nonnegative integer")
+    if game.id == "fe10":
+        from ..games.fe10.drafting import draft_radiant_dawn
+        return draft_radiant_dawn(game, options)
+    if (options.include_tower or options.tower_size is not None or options.new_game_plus
+            or options.transferred_a_supports or options.lord_scope != "commanders"):
+        raise ValueError("Radiant Dawn options require FE10")
     if options.include_lyn and (not game.prelude_campaign or options.campaign == game.prelude_campaign):
         raise ValueError("A prelude requires a supported main campaign")
     if options.include_postlude and not game.postlude_campaign:
