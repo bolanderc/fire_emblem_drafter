@@ -35,3 +35,4 @@ class InnateSupport:
     critical_bonus: int = 0
     critical_immunity: bool = False
     campaigns: Tuple[str, ...] = ()
+    critical_avoid_bonus: int = 0

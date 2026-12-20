@@ -81,6 +81,8 @@ class Game:
             if (len(set(support.character_ids)) != 2
                     or not set(support.character_ids) <= characters.keys()
                     or not set(support.campaigns) <= set(self.campaigns)
+                    or support.critical_avoid_bonus < 0
+                    or (support.critical_immunity and support.critical_avoid_bonus)
                     or (support.critical_bonus > 0) == support.critical_immunity):
                 raise ValueError(f"Invalid innate support: {support.character_ids}")
         for character in self.characters:
