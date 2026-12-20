@@ -14,3 +14,5 @@ class Chapter:
     available_character_ids: Tuple[str, ...] = ()
     free_guest_character_ids: Tuple[str, ...] = ()
     requires_prelude: bool = False
+    minimum_clear_difficulty: str = ""
+    linked_game_ids: Tuple[str, ...] = ()

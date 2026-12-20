@@ -1,6 +1,6 @@
 import itertools
 import random
-from dataclasses import dataclass
+from dataclasses import dataclass, replace
 from typing import Dict, Iterable, List, Tuple
 
 from ..models import Chapter, Character, Game, RouteChoice
@@ -15,7 +15,7 @@ class _Scenario:
     entries: Dict[str, DraftEntry]
     chapters: Tuple[Chapter, ...]
 
-    def coverage_requirements(self, postlude: str, require_coverage: bool) -> List[set]:
+    def coverage_requirements(self, locked_postlude: str, require_coverage: bool) -> List[set]:
         """Return the legal slots for each map that needs coverage."""
         slot_by_character = {
             character.id: slot_id
@@ -29,7 +29,7 @@ class _Scenario:
             for chapter in self.chapters
             # Postgame bonus characters are locked initially, so a starter is
             # required even when story chapter coverage is disabled.
-            if require_coverage or chapter.campaign == postlude
+            if require_coverage or chapter.campaign == locked_postlude
         ]
 
 
@@ -71,6 +71,11 @@ def _eligible_scenarios(game: Game, options: DraftOptions, campaigns: set) -> Li
             if chapter.campaign in campaigns
             and (chapter.route_choice_id is None or chapter.route_choice_id in chosen)
             and (not chapter.requires_prelude or options.include_lyn)
+            and (not chapter.minimum_clear_difficulty or
+                 _DIFFICULTIES.index(options.difficulty) >=
+                 _DIFFICULTIES.index(chapter.minimum_clear_difficulty))
+            and (not chapter.linked_game_ids or
+                 set(chapter.linked_game_ids).intersection(options.linked_gba_games))
         )
         chapter_ids = {chapter.id for chapter in chapters}
         postlude_active = bool(game.postlude_campaign and game.postlude_campaign in campaigns)
@@ -81,12 +86,28 @@ def _eligible_scenarios(game: Game, options: DraftOptions, campaigns: set) -> Li
         characters = (
             character for character in game.characters
             if character.id not in excluded
+            and (not character.postlude_minimum_clears or (
+                postlude_active and options.completed_story_clears >= character.postlude_minimum_clears
+            ))
             and (chapter_ids.intersection(character.recruitment_chapter_ids)
                  or character.id in postlude_starters
                  or (postlude_active and character.postlude_unlock))
         )
-        scenarios.append(_Scenario(choices, _entries(characters), chapters))
+        entries = _entries(characters)
+        if postlude_active and game.postlude_uses_clears:
+            eligible_ids = {character.id for entry in entries.values() for character in entry.characters}
+            chapters = tuple(
+                replace(chapter, available_character_ids=tuple(
+                    character_id for character_id in chapter.available_character_ids
+                    if character_id in eligible_ids
+                )) if chapter.campaign == game.postlude_campaign else chapter
+                for chapter in chapters
+            )
+        scenarios.append(_Scenario(choices, entries, chapters))
     return scenarios
+
+
+_DIFFICULTIES = ("easy", "normal", "hard")
 
 
 def _slot_ids(game: Game, character_ids: Iterable[str]) -> set:
@@ -119,6 +140,16 @@ def draft(game: Game, options: DraftOptions) -> DraftResult:
     if options.include_postlude:
         campaigns.add(game.postlude_campaign)
     postlude_active = bool(game.postlude_campaign and game.postlude_campaign in campaigns)
+    if postlude_active and game.postlude_uses_clears:
+        if (isinstance(options.completed_story_clears, bool)
+                or not isinstance(options.completed_story_clears, int)
+                or options.completed_story_clears < 1):
+            raise ValueError("Trial Maps require at least one completed story clear")
+        if options.difficulty not in _DIFFICULTIES:
+            raise ValueError("Clear difficulty must be easy, normal or hard")
+        if not set(options.linked_gba_games) <= {"fe7", "fe8"}:
+            raise ValueError("Linked GBA games must be fe7 or fe8")
+    locked_postlude = "" if game.postlude_uses_clears else game.postlude_campaign
     scenarios = _eligible_scenarios(game, options, campaigns)
     available_ids = {
         character.id for scenario in scenarios for entry in scenario.entries.values()
@@ -171,14 +202,14 @@ def draft(game: Game, options: DraftOptions) -> DraftResult:
     while remaining_scenarios:
         scenario = rng.choice(remaining_scenarios)
         remaining_scenarios.remove(scenario)
-        requirements = scenario.coverage_requirements(game.postlude_campaign, options.require_chapter_coverage)
+        requirements = scenario.coverage_requirements(locked_postlude, options.require_chapter_coverage)
         coverage_slots = covering_slots(requirements, required, budget, rng)
         if coverage_slots is not None:
             break
     else:
-        if postlude_active and not options.require_chapter_coverage:
+        if postlude_active and locked_postlude and not options.require_chapter_coverage:
             raise ValueError("No legal team has an available postlude starter")
-        if postlude_active:
+        if postlude_active and locked_postlude:
             raise ValueError("No legal team covers every required map and has an available postlude starter")
         raise ValueError("No legal team covers every required map")
 
@@ -194,7 +225,7 @@ def draft(game: Game, options: DraftOptions) -> DraftResult:
         if selected <= candidate.entries.keys()
         and all(candidate.entries[key] == scenario.entries[key] for key in selected)
         and all(selected & slots for slots in candidate.coverage_requirements(
-            game.postlude_campaign, options.require_chapter_coverage,
+            locked_postlude, options.require_chapter_coverage,
         ))
     ]
     compatible_choice_ids = {choice.id for candidate in compatible for choice in candidate.choices}
@@ -214,6 +245,11 @@ def draft(game: Game, options: DraftOptions) -> DraftResult:
         support for support in game.supports
         if options.campaign in game.support_campaigns and set(support.character_ids) <= support_ids
     )
+    innate_supports = tuple(
+        support for support in game.innate_supports
+        if set(support.character_ids) <= support_ids
+        and (not support.campaigns or campaigns.intersection(support.campaigns))
+    )
     required_chapter_ids = set()
     for entry in drafted + free:
         for character in entry.characters:
@@ -223,13 +259,23 @@ def draft(game: Game, options: DraftOptions) -> DraftResult:
                 required_chapter_ids.add(joins[0].id)
     required_chapters = tuple(chapter for chapter in game.chapters if chapter.id in required_chapter_ids)
 
-    compatible_chapter_ids = {chapter.id for candidate in compatible for chapter in candidate.chapters}
+    compatible_chapters = {}
+    for candidate in compatible:
+        for chapter in candidate.chapters:
+            compatible_chapters.setdefault(chapter.id, set()).update(chapter.available_character_ids)
+    report_chapters = (
+        replace(chapter, available_character_ids=tuple(
+            character_id for character_id in chapter.available_character_ids
+            if character_id in compatible_chapters[chapter.id]
+        )) if game.postlude_uses_clears and chapter.campaign == game.postlude_campaign else chapter
+        for chapter in game.chapters if chapter.id in compatible_chapters
+    )
     chapter_coverage = tuple(
         ChapterCoverage(chapter, tuple(
             character_id for character_id in chapter.available_character_ids
             if character_id in support_ids
         ))
-        for chapter in game.chapters if chapter.id in compatible_chapter_ids
+        for chapter in report_chapters
     )
     postlude_unlocks = tuple(
         PostludeUnlock(character.id, character.postlude_unlock)
@@ -238,5 +284,5 @@ def draft(game: Game, options: DraftOptions) -> DraftResult:
 
     return DraftResult(
         game.id, options.campaign, options.include_lyn, drafted, free, supports, routes,
-        required_chapters, chapter_coverage, postlude_active, postlude_unlocks,
+        required_chapters, chapter_coverage, postlude_active, postlude_unlocks, innate_supports,
     )

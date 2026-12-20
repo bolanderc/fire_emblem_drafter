@@ -4,7 +4,7 @@ from typing import Tuple
 from .chapter import Chapter
 from .character import Character
 from .route import RouteRestriction
-from .support import Support
+from .support import InnateSupport, Support
 
 
 @dataclass(frozen=True)
@@ -19,6 +19,8 @@ class Game:
     support_campaigns: Tuple[str, ...] = ()
     prelude_campaign: str = ""
     postlude_campaign: str = ""
+    postlude_uses_clears: bool = False
+    innate_supports: Tuple[InnateSupport, ...] = ()
 
     def __post_init__(self) -> None:
         characters = {character.id: character for character in self.characters}
@@ -69,9 +71,25 @@ class Game:
                 raise ValueError(f"Support affinity mismatch: {support.character_ids}")
             partners[first].add(second)
             partners[second].add(first)
+            requirements = support.chapter_requirements
+            if requirements is not None and (
+                len(requirements) != 3 or sorted(requirements) != list(requirements)
+                or requirements[0] < 0
+            ):
+                raise ValueError(f"Invalid support chapter requirements: {support.character_ids}")
+        for support in self.innate_supports:
+            if (len(set(support.character_ids)) != 2
+                    or not set(support.character_ids) <= characters.keys()
+                    or not set(support.campaigns) <= set(self.campaigns)
+                    or (support.critical_bonus > 0) == support.critical_immunity):
+                raise ValueError(f"Invalid innate support: {support.character_ids}")
         for character in self.characters:
             if character.postlude_unlock and not self.postlude_campaign:
                 raise ValueError(f"Character requires an undefined postlude: {character.id}")
+            if character.postlude_minimum_clears and (
+                not self.postlude_uses_clears or not character.postlude_unlock
+            ):
+                raise ValueError(f"Invalid postlude clear requirement: {character.id}")
             if ((not character.recruitment_chapter_ids and not character.postlude_unlock)
                     or not set(character.recruitment_chapter_ids) <= chapters.keys()):
                 raise ValueError(f"Invalid recruitment chapters: {character.id}")

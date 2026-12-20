@@ -13,6 +13,7 @@ class Character:
     free: bool = False
     draft_slot_id: str = ""
     postlude_unlock: str = ""
+    postlude_minimum_clears: int = 0
 
     @property
     def slot_id(self) -> str:
