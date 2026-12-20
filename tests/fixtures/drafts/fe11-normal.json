@@ -1,0 +1,2667 @@
+{
+  "options": {
+    "campaign": "normal",
+    "completed_story_clears": 1,
+    "difficulty": "normal",
+    "excluded_characters": [],
+    "include_gaidens": false,
+    "include_lyn": false,
+    "include_postlude": false,
+    "include_tower": false,
+    "linked_gba_games": [],
+    "lord_scope": "commanders",
+    "lords_count_toward_size": true,
+    "new_game_plus": false,
+    "randomize_classes": false,
+    "require_chapter_coverage": true,
+    "require_lords": false,
+    "required_characters": [
+      "frey",
+      "norne"
+    ],
+    "route_choices": {},
+    "seed": 42,
+    "team_size": 12,
+    "tower_size": null,
+    "transferred_a_supports": []
+  },
+  "result": {
+    "campaign": "normal",
+    "chapter_coverage": [
+      {
+        "chapter": {
+          "available_character_ids": [
+            "marth"
+          ],
+          "campaign": "normal",
+          "free_guest_character_ids": [],
+          "id": "normal:p1",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "Prologue I",
+          "number": "p1",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "marth"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "marth",
+            "frey",
+            "abel"
+          ],
+          "campaign": "normal",
+          "free_guest_character_ids": [],
+          "id": "normal:p2",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "Prologue II",
+          "number": "p2",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "marth",
+          "frey"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "marth",
+            "frey",
+            "abel",
+            "cain",
+            "jagen"
+          ],
+          "campaign": "normal",
+          "free_guest_character_ids": [],
+          "id": "normal:p3",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "Prologue III",
+          "number": "p3",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "marth",
+          "frey"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "marth",
+            "frey",
+            "abel",
+            "cain",
+            "jagen",
+            "gordin"
+          ],
+          "campaign": "normal",
+          "free_guest_character_ids": [],
+          "id": "normal:p4",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "Prologue IV",
+          "number": "p4",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "marth",
+          "frey"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "marth",
+            "frey",
+            "cain",
+            "jagen",
+            "draug",
+            "norne",
+            "caeda",
+            "wrys"
+          ],
+          "campaign": "normal",
+          "free_guest_character_ids": [],
+          "id": "normal:1",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "Marth Embarks",
+          "number": "1",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "marth",
+          "frey",
+          "norne"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "marth",
+            "frey",
+            "cain",
+            "jagen",
+            "draug",
+            "norne",
+            "caeda",
+            "wrys",
+            "ogma",
+            "barst",
+            "bord",
+            "cord",
+            "castor",
+            "darros"
+          ],
+          "campaign": "normal",
+          "free_guest_character_ids": [],
+          "id": "normal:2",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "The Pirates of Galder",
+          "number": "2",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "marth",
+          "frey",
+          "norne",
+          "barst"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "marth",
+            "frey",
+            "cain",
+            "jagen",
+            "draug",
+            "norne",
+            "caeda",
+            "wrys",
+            "ogma",
+            "barst",
+            "bord",
+            "cord",
+            "castor",
+            "darros",
+            "julian",
+            "lena",
+            "navarre"
+          ],
+          "campaign": "normal",
+          "free_guest_character_ids": [],
+          "id": "normal:3",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "A Brush in the Teeth",
+          "number": "3",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "marth",
+          "frey",
+          "norne",
+          "barst",
+          "lena"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "marth",
+            "frey",
+            "cain",
+            "jagen",
+            "draug",
+            "norne",
+            "caeda",
+            "wrys",
+            "ogma",
+            "barst",
+            "bord",
+            "cord",
+            "castor",
+            "darros",
+            "julian",
+            "lena",
+            "navarre",
+            "merric",
+            "matthis"
+          ],
+          "campaign": "normal",
+          "free_guest_character_ids": [],
+          "id": "normal:4",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "Battle in the Lea",
+          "number": "4",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "marth",
+          "frey",
+          "norne",
+          "barst",
+          "lena"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "marth",
+            "frey",
+            "cain",
+            "jagen",
+            "draug",
+            "norne",
+            "caeda",
+            "wrys",
+            "ogma",
+            "barst",
+            "bord",
+            "cord",
+            "castor",
+            "darros",
+            "julian",
+            "lena",
+            "navarre",
+            "merric",
+            "matthis",
+            "hardin",
+            "wolf",
+            "sedgar",
+            "roshea",
+            "vyland",
+            "wendell"
+          ],
+          "campaign": "normal",
+          "free_guest_character_ids": [],
+          "id": "normal:5",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "Champions of Aurelis",
+          "number": "5",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "marth",
+          "frey",
+          "norne",
+          "barst",
+          "lena",
+          "wolf",
+          "vyland"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "marth",
+            "frey",
+            "cain",
+            "jagen",
+            "draug",
+            "norne",
+            "caeda",
+            "wrys",
+            "ogma",
+            "barst",
+            "bord",
+            "cord",
+            "castor",
+            "darros",
+            "julian",
+            "lena",
+            "navarre",
+            "merric",
+            "matthis",
+            "hardin",
+            "wolf",
+            "sedgar",
+            "roshea",
+            "vyland",
+            "wendell",
+            "rickard"
+          ],
+          "campaign": "normal",
+          "free_guest_character_ids": [],
+          "id": "normal:6",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "Fire Emblem",
+          "number": "6",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "marth",
+          "frey",
+          "norne",
+          "barst",
+          "lena",
+          "wolf",
+          "vyland"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "marth",
+            "frey",
+            "cain",
+            "jagen",
+            "draug",
+            "norne",
+            "caeda",
+            "wrys",
+            "ogma",
+            "barst",
+            "bord",
+            "cord",
+            "castor",
+            "darros",
+            "julian",
+            "lena",
+            "navarre",
+            "merric",
+            "matthis",
+            "hardin",
+            "wolf",
+            "sedgar",
+            "roshea",
+            "vyland",
+            "wendell",
+            "rickard",
+            "bantu"
+          ],
+          "campaign": "normal",
+          "free_guest_character_ids": [],
+          "id": "normal:7",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "Lefcandith Gauntlet",
+          "number": "7",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "marth",
+          "frey",
+          "norne",
+          "barst",
+          "lena",
+          "wolf",
+          "vyland"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "marth",
+            "frey",
+            "cain",
+            "jagen",
+            "draug",
+            "norne",
+            "caeda",
+            "wrys",
+            "ogma",
+            "barst",
+            "bord",
+            "cord",
+            "castor",
+            "darros",
+            "julian",
+            "lena",
+            "navarre",
+            "merric",
+            "matthis",
+            "hardin",
+            "wolf",
+            "sedgar",
+            "roshea",
+            "vyland",
+            "wendell",
+            "rickard",
+            "bantu",
+            "caesar",
+            "radd",
+            "roger"
+          ],
+          "campaign": "normal",
+          "free_guest_character_ids": [],
+          "id": "normal:8",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "Port Warren",
+          "number": "8",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "marth",
+          "frey",
+          "norne",
+          "barst",
+          "lena",
+          "wolf",
+          "vyland"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "marth",
+            "frey",
+            "cain",
+            "jagen",
+            "draug",
+            "norne",
+            "caeda",
+            "wrys",
+            "ogma",
+            "barst",
+            "bord",
+            "cord",
+            "castor",
+            "darros",
+            "julian",
+            "lena",
+            "navarre",
+            "merric",
+            "matthis",
+            "hardin",
+            "wolf",
+            "sedgar",
+            "roshea",
+            "vyland",
+            "wendell",
+            "rickard",
+            "bantu",
+            "caesar",
+            "radd",
+            "roger",
+            "jeorge"
+          ],
+          "campaign": "normal",
+          "free_guest_character_ids": [],
+          "id": "normal:9",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "The Pyrathi Dragon",
+          "number": "9",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "marth",
+          "frey",
+          "norne",
+          "barst",
+          "lena",
+          "wolf",
+          "vyland"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "marth",
+            "frey",
+            "cain",
+            "jagen",
+            "draug",
+            "norne",
+            "caeda",
+            "wrys",
+            "ogma",
+            "barst",
+            "bord",
+            "cord",
+            "castor",
+            "darros",
+            "julian",
+            "lena",
+            "navarre",
+            "merric",
+            "matthis",
+            "hardin",
+            "wolf",
+            "sedgar",
+            "roshea",
+            "vyland",
+            "wendell",
+            "rickard",
+            "bantu",
+            "caesar",
+            "radd",
+            "roger",
+            "jeorge",
+            "maria",
+            "minerva"
+          ],
+          "campaign": "normal",
+          "free_guest_character_ids": [],
+          "id": "normal:10",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "Princess Minerva",
+          "number": "10",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "marth",
+          "frey",
+          "norne",
+          "barst",
+          "lena",
+          "wolf",
+          "vyland",
+          "minerva"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "marth",
+            "frey",
+            "cain",
+            "jagen",
+            "draug",
+            "norne",
+            "caeda",
+            "wrys",
+            "ogma",
+            "barst",
+            "bord",
+            "cord",
+            "castor",
+            "darros",
+            "julian",
+            "lena",
+            "navarre",
+            "merric",
+            "matthis",
+            "hardin",
+            "wolf",
+            "sedgar",
+            "roshea",
+            "vyland",
+            "wendell",
+            "rickard",
+            "bantu",
+            "caesar",
+            "radd",
+            "roger",
+            "jeorge",
+            "maria",
+            "minerva",
+            "linde",
+            "jake"
+          ],
+          "campaign": "normal",
+          "free_guest_character_ids": [],
+          "id": "normal:11",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "Knorda Market",
+          "number": "11",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "marth",
+          "frey",
+          "norne",
+          "barst",
+          "lena",
+          "wolf",
+          "vyland",
+          "minerva",
+          "linde"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "marth",
+            "frey",
+            "cain",
+            "jagen",
+            "draug",
+            "norne",
+            "caeda",
+            "wrys",
+            "ogma",
+            "barst",
+            "bord",
+            "cord",
+            "castor",
+            "darros",
+            "julian",
+            "lena",
+            "navarre",
+            "merric",
+            "matthis",
+            "hardin",
+            "wolf",
+            "sedgar",
+            "roshea",
+            "vyland",
+            "wendell",
+            "rickard",
+            "bantu",
+            "caesar",
+            "radd",
+            "roger",
+            "jeorge",
+            "maria",
+            "minerva",
+            "linde",
+            "jake",
+            "midia",
+            "dolph",
+            "macellan",
+            "tomas",
+            "boah"
+          ],
+          "campaign": "normal",
+          "free_guest_character_ids": [],
+          "id": "normal:12",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "The Ageless Palace",
+          "number": "12",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "marth",
+          "frey",
+          "norne",
+          "barst",
+          "lena",
+          "wolf",
+          "vyland",
+          "minerva",
+          "linde",
+          "dolph"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "marth",
+            "frey",
+            "cain",
+            "jagen",
+            "draug",
+            "norne",
+            "caeda",
+            "wrys",
+            "ogma",
+            "barst",
+            "bord",
+            "cord",
+            "castor",
+            "darros",
+            "julian",
+            "lena",
+            "navarre",
+            "merric",
+            "matthis",
+            "hardin",
+            "wolf",
+            "sedgar",
+            "roshea",
+            "vyland",
+            "wendell",
+            "rickard",
+            "bantu",
+            "caesar",
+            "radd",
+            "roger",
+            "jeorge",
+            "maria",
+            "minerva",
+            "linde",
+            "jake",
+            "midia",
+            "dolph",
+            "macellan",
+            "tomas",
+            "boah",
+            "beck",
+            "astram"
+          ],
+          "campaign": "normal",
+          "free_guest_character_ids": [],
+          "id": "normal:13",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "The Wooden Cavalry",
+          "number": "13",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "marth",
+          "frey",
+          "norne",
+          "barst",
+          "lena",
+          "wolf",
+          "vyland",
+          "minerva",
+          "linde",
+          "dolph",
+          "astram"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "marth",
+            "frey",
+            "cain",
+            "jagen",
+            "draug",
+            "norne",
+            "caeda",
+            "wrys",
+            "ogma",
+            "barst",
+            "bord",
+            "cord",
+            "castor",
+            "darros",
+            "julian",
+            "lena",
+            "navarre",
+            "merric",
+            "matthis",
+            "hardin",
+            "wolf",
+            "sedgar",
+            "roshea",
+            "vyland",
+            "wendell",
+            "rickard",
+            "bantu",
+            "caesar",
+            "radd",
+            "roger",
+            "jeorge",
+            "maria",
+            "minerva",
+            "linde",
+            "jake",
+            "midia",
+            "dolph",
+            "macellan",
+            "tomas",
+            "boah",
+            "beck",
+            "astram",
+            "palla",
+            "catria"
+          ],
+          "campaign": "normal",
+          "free_guest_character_ids": [],
+          "id": "normal:14",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "Land of Sorrow",
+          "number": "14",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "marth",
+          "frey",
+          "norne",
+          "barst",
+          "lena",
+          "wolf",
+          "vyland",
+          "minerva",
+          "linde",
+          "dolph",
+          "astram",
+          "catria"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "marth",
+            "frey",
+            "cain",
+            "jagen",
+            "draug",
+            "norne",
+            "caeda",
+            "wrys",
+            "ogma",
+            "barst",
+            "bord",
+            "cord",
+            "castor",
+            "darros",
+            "julian",
+            "lena",
+            "navarre",
+            "merric",
+            "matthis",
+            "hardin",
+            "wolf",
+            "sedgar",
+            "roshea",
+            "vyland",
+            "wendell",
+            "rickard",
+            "bantu",
+            "caesar",
+            "radd",
+            "roger",
+            "jeorge",
+            "maria",
+            "minerva",
+            "linde",
+            "jake",
+            "midia",
+            "dolph",
+            "macellan",
+            "tomas",
+            "boah",
+            "beck",
+            "astram",
+            "palla",
+            "catria"
+          ],
+          "campaign": "normal",
+          "free_guest_character_ids": [],
+          "id": "normal:15",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "An Oasis of Magic",
+          "number": "15",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "marth",
+          "frey",
+          "norne",
+          "barst",
+          "lena",
+          "wolf",
+          "vyland",
+          "minerva",
+          "linde",
+          "dolph",
+          "astram",
+          "catria"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "marth",
+            "frey",
+            "cain",
+            "jagen",
+            "draug",
+            "norne",
+            "caeda",
+            "wrys",
+            "ogma",
+            "barst",
+            "bord",
+            "cord",
+            "castor",
+            "darros",
+            "julian",
+            "lena",
+            "navarre",
+            "merric",
+            "matthis",
+            "hardin",
+            "wolf",
+            "sedgar",
+            "roshea",
+            "vyland",
+            "wendell",
+            "rickard",
+            "bantu",
+            "caesar",
+            "radd",
+            "roger",
+            "jeorge",
+            "maria",
+            "minerva",
+            "linde",
+            "jake",
+            "midia",
+            "dolph",
+            "macellan",
+            "tomas",
+            "boah",
+            "beck",
+            "astram",
+            "palla",
+            "catria",
+            "arran",
+            "samson",
+            "xane"
+          ],
+          "campaign": "normal",
+          "free_guest_character_ids": [],
+          "id": "normal:16",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "The Battle for Altea",
+          "number": "16",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "marth",
+          "frey",
+          "norne",
+          "barst",
+          "lena",
+          "wolf",
+          "vyland",
+          "minerva",
+          "linde",
+          "dolph",
+          "astram",
+          "catria"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "marth",
+            "frey",
+            "cain",
+            "jagen",
+            "draug",
+            "norne",
+            "caeda",
+            "wrys",
+            "ogma",
+            "barst",
+            "bord",
+            "cord",
+            "castor",
+            "darros",
+            "julian",
+            "lena",
+            "navarre",
+            "merric",
+            "matthis",
+            "hardin",
+            "wolf",
+            "sedgar",
+            "roshea",
+            "vyland",
+            "wendell",
+            "rickard",
+            "bantu",
+            "caesar",
+            "radd",
+            "roger",
+            "jeorge",
+            "maria",
+            "minerva",
+            "linde",
+            "jake",
+            "midia",
+            "dolph",
+            "macellan",
+            "tomas",
+            "boah",
+            "beck",
+            "astram",
+            "palla",
+            "catria",
+            "arran",
+            "samson",
+            "xane"
+          ],
+          "campaign": "normal",
+          "free_guest_character_ids": [],
+          "id": "normal:17",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "Star and Savior",
+          "number": "17",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "marth",
+          "frey",
+          "norne",
+          "barst",
+          "lena",
+          "wolf",
+          "vyland",
+          "minerva",
+          "linde",
+          "dolph",
+          "astram",
+          "catria"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "marth",
+            "frey",
+            "cain",
+            "jagen",
+            "draug",
+            "norne",
+            "caeda",
+            "wrys",
+            "ogma",
+            "barst",
+            "bord",
+            "cord",
+            "castor",
+            "darros",
+            "julian",
+            "lena",
+            "navarre",
+            "merric",
+            "matthis",
+            "hardin",
+            "wolf",
+            "sedgar",
+            "roshea",
+            "vyland",
+            "wendell",
+            "rickard",
+            "bantu",
+            "caesar",
+            "radd",
+            "roger",
+            "jeorge",
+            "maria",
+            "minerva",
+            "linde",
+            "jake",
+            "midia",
+            "dolph",
+            "macellan",
+            "tomas",
+            "boah",
+            "beck",
+            "astram",
+            "palla",
+            "catria",
+            "arran",
+            "samson",
+            "xane",
+            "est"
+          ],
+          "campaign": "normal",
+          "free_guest_character_ids": [],
+          "id": "normal:18",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "The Sable Order",
+          "number": "18",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "marth",
+          "frey",
+          "norne",
+          "barst",
+          "lena",
+          "wolf",
+          "vyland",
+          "minerva",
+          "linde",
+          "dolph",
+          "astram",
+          "catria"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "marth",
+            "frey",
+            "cain",
+            "jagen",
+            "draug",
+            "norne",
+            "caeda",
+            "wrys",
+            "ogma",
+            "barst",
+            "bord",
+            "cord",
+            "castor",
+            "darros",
+            "julian",
+            "lena",
+            "navarre",
+            "merric",
+            "matthis",
+            "hardin",
+            "wolf",
+            "sedgar",
+            "roshea",
+            "vyland",
+            "wendell",
+            "rickard",
+            "bantu",
+            "caesar",
+            "radd",
+            "roger",
+            "jeorge",
+            "maria",
+            "minerva",
+            "linde",
+            "jake",
+            "midia",
+            "dolph",
+            "macellan",
+            "tomas",
+            "boah",
+            "beck",
+            "astram",
+            "palla",
+            "catria",
+            "arran",
+            "samson",
+            "xane",
+            "est",
+            "tiki"
+          ],
+          "campaign": "normal",
+          "free_guest_character_ids": [],
+          "id": "normal:19",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "Manakete Princess",
+          "number": "19",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "marth",
+          "frey",
+          "norne",
+          "barst",
+          "lena",
+          "wolf",
+          "vyland",
+          "minerva",
+          "linde",
+          "dolph",
+          "astram",
+          "catria"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "marth",
+            "frey",
+            "cain",
+            "jagen",
+            "draug",
+            "norne",
+            "caeda",
+            "wrys",
+            "ogma",
+            "barst",
+            "bord",
+            "cord",
+            "castor",
+            "darros",
+            "julian",
+            "lena",
+            "navarre",
+            "merric",
+            "matthis",
+            "hardin",
+            "wolf",
+            "sedgar",
+            "roshea",
+            "vyland",
+            "wendell",
+            "rickard",
+            "bantu",
+            "caesar",
+            "radd",
+            "roger",
+            "jeorge",
+            "maria",
+            "minerva",
+            "linde",
+            "jake",
+            "midia",
+            "dolph",
+            "macellan",
+            "tomas",
+            "boah",
+            "beck",
+            "astram",
+            "palla",
+            "catria",
+            "arran",
+            "samson",
+            "xane",
+            "est",
+            "tiki",
+            "lorenz"
+          ],
+          "campaign": "normal",
+          "free_guest_character_ids": [],
+          "id": "normal:20",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "Camus the Sable",
+          "number": "20",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "marth",
+          "frey",
+          "norne",
+          "barst",
+          "lena",
+          "wolf",
+          "vyland",
+          "minerva",
+          "linde",
+          "dolph",
+          "astram",
+          "catria"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "marth",
+            "frey",
+            "cain",
+            "jagen",
+            "draug",
+            "norne",
+            "caeda",
+            "wrys",
+            "ogma",
+            "barst",
+            "bord",
+            "cord",
+            "castor",
+            "darros",
+            "julian",
+            "lena",
+            "navarre",
+            "merric",
+            "matthis",
+            "hardin",
+            "wolf",
+            "sedgar",
+            "roshea",
+            "vyland",
+            "wendell",
+            "rickard",
+            "bantu",
+            "caesar",
+            "radd",
+            "roger",
+            "jeorge",
+            "maria",
+            "minerva",
+            "linde",
+            "jake",
+            "midia",
+            "dolph",
+            "macellan",
+            "tomas",
+            "boah",
+            "beck",
+            "astram",
+            "palla",
+            "catria",
+            "arran",
+            "samson",
+            "xane",
+            "est",
+            "tiki",
+            "lorenz"
+          ],
+          "campaign": "normal",
+          "free_guest_character_ids": [],
+          "id": "normal:21",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "Clash in Macedon",
+          "number": "21",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "marth",
+          "frey",
+          "norne",
+          "barst",
+          "lena",
+          "wolf",
+          "vyland",
+          "minerva",
+          "linde",
+          "dolph",
+          "astram",
+          "catria"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "marth",
+            "frey",
+            "cain",
+            "jagen",
+            "draug",
+            "norne",
+            "caeda",
+            "wrys",
+            "ogma",
+            "barst",
+            "bord",
+            "cord",
+            "castor",
+            "darros",
+            "julian",
+            "lena",
+            "navarre",
+            "merric",
+            "matthis",
+            "hardin",
+            "wolf",
+            "sedgar",
+            "roshea",
+            "vyland",
+            "wendell",
+            "rickard",
+            "bantu",
+            "caesar",
+            "radd",
+            "roger",
+            "jeorge",
+            "maria",
+            "minerva",
+            "linde",
+            "jake",
+            "midia",
+            "dolph",
+            "macellan",
+            "tomas",
+            "boah",
+            "beck",
+            "astram",
+            "palla",
+            "catria",
+            "arran",
+            "samson",
+            "xane",
+            "est",
+            "tiki",
+            "lorenz"
+          ],
+          "campaign": "normal",
+          "free_guest_character_ids": [],
+          "id": "normal:22",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "A Knight-Filled Sky",
+          "number": "22",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "marth",
+          "frey",
+          "norne",
+          "barst",
+          "lena",
+          "wolf",
+          "vyland",
+          "minerva",
+          "linde",
+          "dolph",
+          "astram",
+          "catria"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "marth",
+            "frey",
+            "cain",
+            "jagen",
+            "draug",
+            "norne",
+            "caeda",
+            "wrys",
+            "ogma",
+            "barst",
+            "bord",
+            "cord",
+            "castor",
+            "darros",
+            "julian",
+            "lena",
+            "navarre",
+            "merric",
+            "matthis",
+            "hardin",
+            "wolf",
+            "sedgar",
+            "roshea",
+            "vyland",
+            "wendell",
+            "rickard",
+            "bantu",
+            "caesar",
+            "radd",
+            "roger",
+            "jeorge",
+            "maria",
+            "minerva",
+            "linde",
+            "jake",
+            "midia",
+            "dolph",
+            "macellan",
+            "tomas",
+            "boah",
+            "beck",
+            "astram",
+            "palla",
+            "catria",
+            "arran",
+            "samson",
+            "xane",
+            "est",
+            "tiki",
+            "lorenz"
+          ],
+          "campaign": "normal",
+          "free_guest_character_ids": [],
+          "id": "normal:23",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "Dark Pontifex",
+          "number": "23",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "marth",
+          "frey",
+          "norne",
+          "barst",
+          "lena",
+          "wolf",
+          "vyland",
+          "minerva",
+          "linde",
+          "dolph",
+          "astram",
+          "catria"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "marth",
+            "frey",
+            "cain",
+            "jagen",
+            "draug",
+            "norne",
+            "caeda",
+            "wrys",
+            "ogma",
+            "barst",
+            "bord",
+            "cord",
+            "castor",
+            "darros",
+            "julian",
+            "lena",
+            "navarre",
+            "merric",
+            "matthis",
+            "hardin",
+            "wolf",
+            "sedgar",
+            "roshea",
+            "vyland",
+            "wendell",
+            "rickard",
+            "bantu",
+            "caesar",
+            "radd",
+            "roger",
+            "jeorge",
+            "maria",
+            "minerva",
+            "linde",
+            "jake",
+            "midia",
+            "dolph",
+            "macellan",
+            "tomas",
+            "boah",
+            "beck",
+            "astram",
+            "palla",
+            "catria",
+            "arran",
+            "samson",
+            "xane",
+            "est",
+            "tiki",
+            "lorenz",
+            "elice"
+          ],
+          "campaign": "normal",
+          "free_guest_character_ids": [],
+          "id": "normal:24",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "The Dragonkin Realm",
+          "number": "24",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "marth",
+          "frey",
+          "norne",
+          "barst",
+          "lena",
+          "wolf",
+          "vyland",
+          "minerva",
+          "linde",
+          "dolph",
+          "astram",
+          "catria"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "marth",
+            "frey",
+            "cain",
+            "jagen",
+            "draug",
+            "norne",
+            "caeda",
+            "wrys",
+            "ogma",
+            "barst",
+            "bord",
+            "cord",
+            "castor",
+            "darros",
+            "julian",
+            "lena",
+            "navarre",
+            "merric",
+            "matthis",
+            "hardin",
+            "wolf",
+            "sedgar",
+            "roshea",
+            "vyland",
+            "wendell",
+            "rickard",
+            "bantu",
+            "caesar",
+            "radd",
+            "roger",
+            "jeorge",
+            "maria",
+            "minerva",
+            "linde",
+            "jake",
+            "midia",
+            "dolph",
+            "macellan",
+            "tomas",
+            "boah",
+            "beck",
+            "astram",
+            "palla",
+            "catria",
+            "arran",
+            "samson",
+            "xane",
+            "est",
+            "tiki",
+            "lorenz",
+            "elice",
+            "gotoh"
+          ],
+          "campaign": "normal",
+          "free_guest_character_ids": [],
+          "id": "normal:endgame",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "Chosen by Fate",
+          "number": "endgame",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "marth",
+          "frey",
+          "norne",
+          "barst",
+          "lena",
+          "wolf",
+          "vyland",
+          "minerva",
+          "linde",
+          "dolph",
+          "astram",
+          "catria"
+        ]
+      }
+    ],
+    "class_assignments": [
+      {
+        "assigned_class_id": "lord",
+        "canon_class_id": "lord",
+        "character_id": "marth",
+        "earliest_reclass_chapter_id": "",
+        "promotion_class_id": ""
+      },
+      {
+        "assigned_class_id": "cavalier",
+        "canon_class_id": "cavalier",
+        "character_id": "frey",
+        "earliest_reclass_chapter_id": "normal:4",
+        "promotion_class_id": "paladin"
+      },
+      {
+        "assigned_class_id": "archer",
+        "canon_class_id": "archer",
+        "character_id": "norne",
+        "earliest_reclass_chapter_id": "normal:4",
+        "promotion_class_id": "sniper"
+      },
+      {
+        "assigned_class_id": "fighter",
+        "canon_class_id": "fighter",
+        "character_id": "barst",
+        "earliest_reclass_chapter_id": "normal:4",
+        "promotion_class_id": "warrior"
+      },
+      {
+        "assigned_class_id": "cleric",
+        "canon_class_id": "cleric",
+        "character_id": "lena",
+        "earliest_reclass_chapter_id": "normal:4",
+        "promotion_class_id": "bishop"
+      },
+      {
+        "assigned_class_id": "horseman",
+        "canon_class_id": "horseman",
+        "character_id": "wolf",
+        "earliest_reclass_chapter_id": "normal:6",
+        "promotion_class_id": ""
+      },
+      {
+        "assigned_class_id": "cavalier",
+        "canon_class_id": "cavalier",
+        "character_id": "vyland",
+        "earliest_reclass_chapter_id": "normal:6",
+        "promotion_class_id": "paladin"
+      },
+      {
+        "assigned_class_id": "dracoknight",
+        "canon_class_id": "dracoknight",
+        "character_id": "minerva",
+        "earliest_reclass_chapter_id": "normal:11",
+        "promotion_class_id": ""
+      },
+      {
+        "assigned_class_id": "mage",
+        "canon_class_id": "mage",
+        "character_id": "linde",
+        "earliest_reclass_chapter_id": "normal:12",
+        "promotion_class_id": "sage"
+      },
+      {
+        "assigned_class_id": "knight",
+        "canon_class_id": "knight",
+        "character_id": "dolph",
+        "earliest_reclass_chapter_id": "normal:13",
+        "promotion_class_id": "general"
+      },
+      {
+        "assigned_class_id": "hero",
+        "canon_class_id": "hero",
+        "character_id": "astram",
+        "earliest_reclass_chapter_id": "normal:14",
+        "promotion_class_id": ""
+      },
+      {
+        "assigned_class_id": "pegasus-knight",
+        "canon_class_id": "pegasus-knight",
+        "character_id": "catria",
+        "earliest_reclass_chapter_id": "normal:15",
+        "promotion_class_id": "dracoknight"
+      }
+    ],
+    "coverage_feasible": null,
+    "drafted": [
+      {
+        "characters": [
+          {
+            "affinity": "",
+            "draft_slot_id": "",
+            "free": false,
+            "id": "marth",
+            "is_lord": true,
+            "name": "Marth",
+            "postlude_minimum_clears": 0,
+            "postlude_unlock": "",
+            "recruitment_chapter_ids": [
+              "normal:p1",
+              "hard:1"
+            ],
+            "recruitment_requirement": "",
+            "support_partner_ids": [
+              "caeda",
+              "elice",
+              "frey",
+              "abel",
+              "cain",
+              "jagen",
+              "gordin",
+              "draug",
+              "norne",
+              "wrys",
+              "castor",
+              "darros",
+              "merric",
+              "hardin",
+              "wendell",
+              "rickard",
+              "athena",
+              "jeorge",
+              "maria",
+              "minerva",
+              "linde",
+              "boah",
+              "horace",
+              "beck",
+              "catria",
+              "arran",
+              "samson",
+              "xane",
+              "etzel",
+              "tiki",
+              "ymir",
+              "nagi",
+              "gotoh"
+            ]
+          }
+        ],
+        "id": "marth"
+      },
+      {
+        "characters": [
+          {
+            "affinity": "",
+            "draft_slot_id": "",
+            "free": false,
+            "id": "frey",
+            "is_lord": false,
+            "name": "Frey",
+            "postlude_minimum_clears": 0,
+            "postlude_unlock": "",
+            "recruitment_chapter_ids": [
+              "normal:p2"
+            ],
+            "recruitment_requirement": "Normal mode only",
+            "support_partner_ids": [
+              "marth",
+              "palla",
+              "catria"
+            ]
+          }
+        ],
+        "id": "frey"
+      },
+      {
+        "characters": [
+          {
+            "affinity": "",
+            "draft_slot_id": "",
+            "free": false,
+            "id": "norne",
+            "is_lord": false,
+            "name": "Norne",
+            "postlude_minimum_clears": 0,
+            "postlude_unlock": "",
+            "recruitment_chapter_ids": [
+              "normal:p4"
+            ],
+            "recruitment_requirement": "Normal mode; finish the prologue with at most four survivors before Draug joins",
+            "support_partner_ids": [
+              "gordin",
+              "draug",
+              "marth"
+            ]
+          }
+        ],
+        "id": "norne"
+      },
+      {
+        "characters": [
+          {
+            "affinity": "",
+            "draft_slot_id": "",
+            "free": false,
+            "id": "barst",
+            "is_lord": false,
+            "name": "Barst",
+            "postlude_minimum_clears": 0,
+            "postlude_unlock": "",
+            "recruitment_chapter_ids": [
+              "normal:2",
+              "hard:2"
+            ],
+            "recruitment_requirement": "",
+            "support_partner_ids": [
+              "ogma",
+              "bord",
+              "cord"
+            ]
+          }
+        ],
+        "id": "barst"
+      },
+      {
+        "characters": [
+          {
+            "affinity": "",
+            "draft_slot_id": "",
+            "free": false,
+            "id": "lena",
+            "is_lord": false,
+            "name": "Lena",
+            "postlude_minimum_clears": 0,
+            "postlude_unlock": "",
+            "recruitment_chapter_ids": [
+              "normal:3",
+              "hard:3"
+            ],
+            "recruitment_requirement": "",
+            "support_partner_ids": [
+              "julian",
+              "matthis",
+              "jake"
+            ]
+          }
+        ],
+        "id": "lena"
+      },
+      {
+        "characters": [
+          {
+            "affinity": "",
+            "draft_slot_id": "",
+            "free": false,
+            "id": "wolf",
+            "is_lord": false,
+            "name": "Wolf",
+            "postlude_minimum_clears": 0,
+            "postlude_unlock": "",
+            "recruitment_chapter_ids": [
+              "normal:5",
+              "hard:5"
+            ],
+            "recruitment_requirement": "",
+            "support_partner_ids": [
+              "hardin"
+            ]
+          }
+        ],
+        "id": "wolf"
+      },
+      {
+        "characters": [
+          {
+            "affinity": "",
+            "draft_slot_id": "",
+            "free": false,
+            "id": "vyland",
+            "is_lord": false,
+            "name": "Vyland",
+            "postlude_minimum_clears": 0,
+            "postlude_unlock": "",
+            "recruitment_chapter_ids": [
+              "normal:5",
+              "hard:5"
+            ],
+            "recruitment_requirement": "",
+            "support_partner_ids": [
+              "hardin"
+            ]
+          }
+        ],
+        "id": "vyland"
+      },
+      {
+        "characters": [
+          {
+            "affinity": "",
+            "draft_slot_id": "",
+            "free": false,
+            "id": "minerva",
+            "is_lord": false,
+            "name": "Minerva",
+            "postlude_minimum_clears": 0,
+            "postlude_unlock": "",
+            "recruitment_chapter_ids": [
+              "normal:10",
+              "hard:10"
+            ],
+            "recruitment_requirement": "Recruit Maria first, then speak to Minerva with Marth",
+            "support_partner_ids": [
+              "maria",
+              "marth",
+              "jake",
+              "palla",
+              "catria",
+              "est"
+            ]
+          }
+        ],
+        "id": "minerva"
+      },
+      {
+        "characters": [
+          {
+            "affinity": "",
+            "draft_slot_id": "",
+            "free": false,
+            "id": "linde",
+            "is_lord": false,
+            "name": "Linde",
+            "postlude_minimum_clears": 0,
+            "postlude_unlock": "",
+            "recruitment_chapter_ids": [
+              "normal:11",
+              "hard:11"
+            ],
+            "recruitment_requirement": "",
+            "support_partner_ids": [
+              "marth",
+              "merric",
+              "jake"
+            ]
+          }
+        ],
+        "id": "linde"
+      },
+      {
+        "characters": [
+          {
+            "affinity": "",
+            "draft_slot_id": "",
+            "free": false,
+            "id": "dolph",
+            "is_lord": false,
+            "name": "Dolph",
+            "postlude_minimum_clears": 0,
+            "postlude_unlock": "",
+            "recruitment_chapter_ids": [
+              "normal:12",
+              "hard:12"
+            ],
+            "recruitment_requirement": "",
+            "support_partner_ids": [
+              "midia",
+              "macellan",
+              "tomas",
+              "boah"
+            ]
+          }
+        ],
+        "id": "dolph"
+      },
+      {
+        "characters": [
+          {
+            "affinity": "",
+            "draft_slot_id": "",
+            "free": false,
+            "id": "astram",
+            "is_lord": false,
+            "name": "Astram",
+            "postlude_minimum_clears": 0,
+            "postlude_unlock": "",
+            "recruitment_chapter_ids": [
+              "normal:13",
+              "hard:13"
+            ],
+            "recruitment_requirement": "Recruit Astram with Midia",
+            "support_partner_ids": [
+              "midia",
+              "boah"
+            ]
+          }
+        ],
+        "id": "astram"
+      },
+      {
+        "characters": [
+          {
+            "affinity": "",
+            "draft_slot_id": "",
+            "free": false,
+            "id": "catria",
+            "is_lord": false,
+            "name": "Catria",
+            "postlude_minimum_clears": 0,
+            "postlude_unlock": "",
+            "recruitment_chapter_ids": [
+              "normal:14",
+              "hard:14"
+            ],
+            "recruitment_requirement": "",
+            "support_partner_ids": [
+              "frey",
+              "cain",
+              "marth",
+              "minerva"
+            ]
+          }
+        ],
+        "id": "catria"
+      }
+    ],
+    "free": [],
+    "game_id": "fe11",
+    "include_lyn": false,
+    "include_postlude": false,
+    "innate_supports": [],
+    "postlude_unlocks": [],
+    "prologue_casualties": {
+      "additional_loss_character_ids": [
+        "abel"
+      ],
+      "decoy_character_id": "gordin"
+    },
+    "required_chapters": [],
+    "routes": [
+      {
+        "compatible_choices": [
+          {
+            "excluded_character_ids": [
+              "samson"
+            ],
+            "id": "arran",
+            "name": "Arran",
+            "requirement": "Visit Arran's village"
+          },
+          {
+            "excluded_character_ids": [
+              "arran"
+            ],
+            "id": "samson",
+            "name": "Samson",
+            "requirement": "Visit Samson's village"
+          }
+        ],
+        "id": "arran-samson",
+        "name": "Altea villages"
+      },
+      {
+        "compatible_choices": [
+          {
+            "excluded_character_ids": [
+              "nagi"
+            ],
+            "id": "gotoh",
+            "name": "Gotoh",
+            "requirement": "Skip Chapter 24x"
+          }
+        ],
+        "id": "finale",
+        "name": "Endgame recruit"
+      }
+    ],
+    "supports": [
+      {
+        "affinities": [
+          "",
+          ""
+        ],
+        "bonuses": [
+          {
+            "attack": 0,
+            "avoid": 5,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 5
+          },
+          {
+            "attack": 0,
+            "avoid": 10,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 10
+          },
+          {
+            "attack": 0,
+            "avoid": 10,
+            "critical": 5,
+            "critical_avoid": 5,
+            "defense": 0,
+            "hit": 10
+          }
+        ],
+        "chapter_requirements": [
+          5,
+          9,
+          14
+        ],
+        "character_ids": [
+          "frey",
+          "marth"
+        ],
+        "directional": true,
+        "maximum_rank": "A",
+        "starting_points": 0,
+        "starting_rank": ""
+      },
+      {
+        "affinities": [
+          "",
+          ""
+        ],
+        "bonuses": [
+          {
+            "attack": 0,
+            "avoid": 5,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 5
+          },
+          {
+            "attack": 0,
+            "avoid": 10,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 10
+          },
+          {
+            "attack": 0,
+            "avoid": 10,
+            "critical": 5,
+            "critical_avoid": 5,
+            "defense": 0,
+            "hit": 10
+          }
+        ],
+        "chapter_requirements": [
+          5,
+          10,
+          35
+        ],
+        "character_ids": [
+          "frey",
+          "catria"
+        ],
+        "directional": true,
+        "maximum_rank": "B",
+        "starting_points": 0,
+        "starting_rank": ""
+      },
+      {
+        "affinities": [
+          "",
+          ""
+        ],
+        "bonuses": [
+          {
+            "attack": 0,
+            "avoid": 5,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 5
+          },
+          {
+            "attack": 0,
+            "avoid": 10,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 10
+          },
+          {
+            "attack": 0,
+            "avoid": 10,
+            "critical": 5,
+            "critical_avoid": 5,
+            "defense": 0,
+            "hit": 10
+          }
+        ],
+        "chapter_requirements": [
+          5,
+          10,
+          16
+        ],
+        "character_ids": [
+          "norne",
+          "marth"
+        ],
+        "directional": true,
+        "maximum_rank": "A",
+        "starting_points": 0,
+        "starting_rank": ""
+      },
+      {
+        "affinities": [
+          "",
+          ""
+        ],
+        "bonuses": [
+          {
+            "attack": 0,
+            "avoid": 5,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 5
+          },
+          {
+            "attack": 0,
+            "avoid": 10,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 10
+          },
+          {
+            "attack": 0,
+            "avoid": 10,
+            "critical": 5,
+            "critical_avoid": 5,
+            "defense": 0,
+            "hit": 10
+          }
+        ],
+        "chapter_requirements": [
+          5,
+          8,
+          13
+        ],
+        "character_ids": [
+          "minerva",
+          "marth"
+        ],
+        "directional": true,
+        "maximum_rank": "A",
+        "starting_points": 0,
+        "starting_rank": ""
+      },
+      {
+        "affinities": [
+          "",
+          ""
+        ],
+        "bonuses": [
+          {
+            "attack": 0,
+            "avoid": 5,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 5
+          },
+          {
+            "attack": 0,
+            "avoid": 10,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 10
+          },
+          {
+            "attack": 0,
+            "avoid": 10,
+            "critical": 5,
+            "critical_avoid": 5,
+            "defense": 0,
+            "hit": 10
+          }
+        ],
+        "chapter_requirements": [
+          5,
+          8,
+          13
+        ],
+        "character_ids": [
+          "linde",
+          "marth"
+        ],
+        "directional": true,
+        "maximum_rank": "A",
+        "starting_points": 0,
+        "starting_rank": ""
+      },
+      {
+        "affinities": [
+          "",
+          ""
+        ],
+        "bonuses": [
+          {
+            "attack": 0,
+            "avoid": 5,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 5
+          },
+          {
+            "attack": 0,
+            "avoid": 10,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 10
+          },
+          {
+            "attack": 0,
+            "avoid": 10,
+            "critical": 5,
+            "critical_avoid": 5,
+            "defense": 0,
+            "hit": 10
+          }
+        ],
+        "chapter_requirements": [
+          5,
+          11,
+          35
+        ],
+        "character_ids": [
+          "catria",
+          "marth"
+        ],
+        "directional": true,
+        "maximum_rank": "B",
+        "starting_points": 0,
+        "starting_rank": ""
+      },
+      {
+        "affinities": [
+          "",
+          ""
+        ],
+        "bonuses": [
+          {
+            "attack": 0,
+            "avoid": 5,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 5
+          },
+          {
+            "attack": 0,
+            "avoid": 10,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 10
+          },
+          {
+            "attack": 0,
+            "avoid": 10,
+            "critical": 5,
+            "critical_avoid": 5,
+            "defense": 0,
+            "hit": 10
+          }
+        ],
+        "chapter_requirements": [
+          4,
+          8,
+          13
+        ],
+        "character_ids": [
+          "catria",
+          "minerva"
+        ],
+        "directional": true,
+        "maximum_rank": "A",
+        "starting_points": 4,
+        "starting_rank": "C"
+      },
+      {
+        "affinities": [
+          "",
+          ""
+        ],
+        "bonuses": [
+          {
+            "attack": 0,
+            "avoid": 5,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 5
+          },
+          {
+            "attack": 0,
+            "avoid": 10,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 10
+          },
+          {
+            "attack": 0,
+            "avoid": 10,
+            "critical": 5,
+            "critical_avoid": 5,
+            "defense": 0,
+            "hit": 10
+          }
+        ],
+        "chapter_requirements": [
+          5,
+          11,
+          35
+        ],
+        "character_ids": [
+          "catria",
+          "frey"
+        ],
+        "directional": true,
+        "maximum_rank": "B",
+        "starting_points": 0,
+        "starting_rank": ""
+      }
+    ],
+    "tower": null
+  },
+  "summary": {
+    "character_ids": [
+      "marth",
+      "frey",
+      "norne",
+      "barst",
+      "lena",
+      "wolf",
+      "vyland",
+      "minerva",
+      "linde",
+      "dolph",
+      "astram",
+      "catria"
+    ],
+    "covered_chapter_ids": [
+      "normal:p1",
+      "normal:p2",
+      "normal:p3",
+      "normal:p4",
+      "normal:1",
+      "normal:2",
+      "normal:3",
+      "normal:4",
+      "normal:5",
+      "normal:6",
+      "normal:7",
+      "normal:8",
+      "normal:9",
+      "normal:10",
+      "normal:11",
+      "normal:12",
+      "normal:13",
+      "normal:14",
+      "normal:15",
+      "normal:16",
+      "normal:17",
+      "normal:18",
+      "normal:19",
+      "normal:20",
+      "normal:21",
+      "normal:22",
+      "normal:23",
+      "normal:24",
+      "normal:endgame"
+    ],
+    "drafted_names": [
+      "Marth",
+      "Frey",
+      "Norne",
+      "Barst",
+      "Lena",
+      "Wolf",
+      "Vyland",
+      "Minerva",
+      "Linde",
+      "Dolph",
+      "Astram",
+      "Catria"
+    ],
+    "free_names": [],
+    "required_route_ids": [
+      "finale"
+    ],
+    "team_size": 12,
+    "tower_size": null
+  }
+}

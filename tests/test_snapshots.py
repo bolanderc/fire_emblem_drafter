@@ -6,13 +6,13 @@ import unittest
 from dataclasses import asdict
 from pathlib import Path
 
-from fire_emblem_drafter import FE7, FE8, FE9, FE10, DraftOptions, draft
+from fire_emblem_drafter import FE7, FE8, FE9, FE10, FE11, DraftOptions, draft
 
 
 FIXTURE_DIR = Path(__file__).parent / "fixtures" / "drafts"
 
 # Keep the cases explicit so that the inputs are reviewable alongside fixture
-# changes. The four installed-package CI examples use these same options.
+# changes. The installed-package CI examples use these same options.
 CASES = (
     ("fe7-lyn", FE7, DraftOptions("lyn", 8, require_lords=True, seed=42)),
     ("fe7-eliwood", FE7, DraftOptions("eliwood", 12, seed=42)),
@@ -55,6 +55,21 @@ CASES = (
         required_characters=("pelleas", "nasir", "gareth", "lehran", "oscar", "tanith", "jill", "zihark"),
         route_choices={"jill-defection": "jill-stay", "zihark-defection": "zihark-early"},
         transferred_a_supports=(("oscar", "tanith"),), seed=42,
+    )),
+    ("fe11-hard", FE11, DraftOptions("hard", 12, seed=42)),
+    ("fe11-hard-randomized", FE11, DraftOptions("hard", 12, randomize_classes=True, seed=42)),
+    ("fe11-normal", FE11, DraftOptions(
+        "normal", 12, required_characters=("frey", "norne"), seed=42,
+    )),
+    ("fe11-normal-gaidens-randomized", FE11, DraftOptions(
+        "normal", 12, include_gaidens=True, randomize_classes=True,
+        required_characters=("frey", "norne", "athena", "horace", "etzel", "ymir"),
+        require_lords=True, lords_count_toward_size=False, seed=42,
+    )),
+    ("fe11-hard-nagi", FE11, DraftOptions(
+        "hard", 15, include_gaidens=True, randomize_classes=True,
+        required_characters=("nagi", "athena", "horace", "etzel", "ymir"),
+        route_choices={"finale": "nagi"}, seed=42,
     )),
 )
 
