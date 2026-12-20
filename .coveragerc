@@ -1,0 +1,8 @@
+[run]
+branch = True
+source = fire_emblem_drafter
+
+[report]
+show_missing = True
+precision = 2
+fail_under = 90

@@ -5,3 +5,7 @@ build/
 dist/
 .venv/
 *randomizer_report.txt
+.coverage
+.coverage.*
+coverage.xml
+htmlcov/
