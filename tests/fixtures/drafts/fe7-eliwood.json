@@ -1,0 +1,2503 @@
+{
+  "options": {
+    "campaign": "eliwood",
+    "completed_story_clears": 1,
+    "difficulty": "normal",
+    "excluded_characters": [],
+    "include_lyn": false,
+    "include_postlude": false,
+    "include_tower": false,
+    "linked_gba_games": [],
+    "lord_scope": "commanders",
+    "lords_count_toward_size": true,
+    "new_game_plus": false,
+    "require_chapter_coverage": true,
+    "require_lords": false,
+    "required_characters": [],
+    "route_choices": {},
+    "seed": 42,
+    "team_size": 12,
+    "tower_size": null,
+    "transferred_a_supports": []
+  },
+  "result": {
+    "campaign": "eliwood",
+    "chapter_coverage": [
+      {
+        "chapter": {
+          "available_character_ids": [
+            "dorcas",
+            "eliwood",
+            "marcus",
+            "lowen",
+            "rebecca",
+            "bartre"
+          ],
+          "campaign": "eliwood",
+          "free_guest_character_ids": [],
+          "id": "eliwood:11",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "Taking Leave",
+          "number": "11",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "dorcas",
+          "lowen"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "dorcas",
+            "eliwood",
+            "marcus",
+            "lowen",
+            "rebecca",
+            "bartre",
+            "hector",
+            "oswin"
+          ],
+          "campaign": "eliwood",
+          "free_guest_character_ids": [],
+          "id": "eliwood:12",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "Birds of a Feather",
+          "number": "12",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "dorcas",
+          "lowen",
+          "hector"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "dorcas",
+            "serra",
+            "matthew",
+            "eliwood",
+            "marcus",
+            "lowen",
+            "rebecca",
+            "bartre",
+            "hector",
+            "oswin",
+            "guy"
+          ],
+          "campaign": "eliwood",
+          "free_guest_character_ids": [],
+          "id": "eliwood:13",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "In Search of Truth",
+          "number": "13",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "dorcas",
+          "serra",
+          "lowen",
+          "hector"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "dorcas",
+            "serra",
+            "matthew",
+            "eliwood",
+            "marcus",
+            "lowen",
+            "rebecca",
+            "bartre",
+            "hector",
+            "oswin",
+            "guy"
+          ],
+          "campaign": "eliwood",
+          "free_guest_character_ids": [],
+          "id": "eliwood:13x",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "The Peddler Merlinus",
+          "number": "13x",
+          "optional": true,
+          "requirement": "Visit the northwest village in Chapter 13.",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "dorcas",
+          "serra",
+          "lowen",
+          "hector"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "dorcas",
+            "serra",
+            "erk",
+            "matthew",
+            "eliwood",
+            "marcus",
+            "lowen",
+            "rebecca",
+            "bartre",
+            "hector",
+            "oswin",
+            "guy",
+            "merlinus",
+            "priscilla"
+          ],
+          "campaign": "eliwood",
+          "free_guest_character_ids": [],
+          "id": "eliwood:14",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "False Friends",
+          "number": "14",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "dorcas",
+          "serra",
+          "erk",
+          "lowen",
+          "hector",
+          "priscilla"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "lyn",
+            "sain",
+            "kent",
+            "florina",
+            "wil",
+            "dorcas",
+            "serra",
+            "erk",
+            "matthew",
+            "eliwood",
+            "marcus",
+            "lowen",
+            "rebecca",
+            "bartre",
+            "hector",
+            "oswin",
+            "guy",
+            "merlinus",
+            "priscilla"
+          ],
+          "campaign": "eliwood",
+          "free_guest_character_ids": [],
+          "id": "eliwood:15",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "Noble Lady of Caelin",
+          "number": "15",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "sain",
+          "kent",
+          "dorcas",
+          "serra",
+          "erk",
+          "lowen",
+          "hector",
+          "priscilla"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "lyn",
+            "sain",
+            "kent",
+            "florina",
+            "wil",
+            "dorcas",
+            "serra",
+            "erk",
+            "matthew",
+            "lucius",
+            "eliwood",
+            "marcus",
+            "lowen",
+            "rebecca",
+            "bartre",
+            "hector",
+            "oswin",
+            "guy",
+            "merlinus",
+            "priscilla",
+            "raven"
+          ],
+          "campaign": "eliwood",
+          "free_guest_character_ids": [],
+          "id": "eliwood:16",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "Whereabouts Unknown",
+          "number": "16",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "sain",
+          "kent",
+          "dorcas",
+          "serra",
+          "erk",
+          "lowen",
+          "hector",
+          "priscilla"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "lyn",
+            "sain",
+            "kent",
+            "florina",
+            "wil",
+            "dorcas",
+            "serra",
+            "erk",
+            "matthew",
+            "lucius",
+            "eliwood",
+            "marcus",
+            "lowen",
+            "rebecca",
+            "bartre",
+            "hector",
+            "oswin",
+            "guy",
+            "merlinus",
+            "priscilla",
+            "raven",
+            "canas"
+          ],
+          "campaign": "eliwood",
+          "free_guest_character_ids": [],
+          "id": "eliwood:16x",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "The Port of Badon",
+          "number": "16x",
+          "optional": true,
+          "requirement": "Keep at least one Caelin soldier alive in the preceding chapter.",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "sain",
+          "kent",
+          "dorcas",
+          "serra",
+          "erk",
+          "lowen",
+          "hector",
+          "priscilla"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "lyn",
+            "sain",
+            "kent",
+            "florina",
+            "wil",
+            "dorcas",
+            "serra",
+            "erk",
+            "matthew",
+            "lucius",
+            "eliwood",
+            "marcus",
+            "lowen",
+            "rebecca",
+            "bartre",
+            "hector",
+            "oswin",
+            "guy",
+            "merlinus",
+            "priscilla",
+            "raven",
+            "canas"
+          ],
+          "campaign": "eliwood",
+          "free_guest_character_ids": [],
+          "id": "eliwood:17",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "Pirate Ship",
+          "number": "17",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "sain",
+          "kent",
+          "dorcas",
+          "serra",
+          "erk",
+          "lowen",
+          "hector",
+          "priscilla"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "lyn",
+            "sain",
+            "kent",
+            "florina",
+            "wil",
+            "dorcas",
+            "serra",
+            "erk",
+            "matthew",
+            "lucius",
+            "eliwood",
+            "marcus",
+            "lowen",
+            "rebecca",
+            "bartre",
+            "hector",
+            "oswin",
+            "guy",
+            "merlinus",
+            "priscilla",
+            "raven",
+            "canas",
+            "dart",
+            "fiora"
+          ],
+          "campaign": "eliwood",
+          "free_guest_character_ids": [],
+          "id": "eliwood:18",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "The Dread Isle",
+          "number": "18",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "sain",
+          "kent",
+          "dorcas",
+          "serra",
+          "erk",
+          "lowen",
+          "hector",
+          "priscilla"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "lyn",
+            "sain",
+            "kent",
+            "florina",
+            "wil",
+            "dorcas",
+            "serra",
+            "erk",
+            "matthew",
+            "lucius",
+            "eliwood",
+            "marcus",
+            "lowen",
+            "rebecca",
+            "bartre",
+            "hector",
+            "oswin",
+            "guy",
+            "merlinus",
+            "priscilla",
+            "raven",
+            "canas",
+            "dart",
+            "fiora"
+          ],
+          "campaign": "eliwood",
+          "free_guest_character_ids": [],
+          "id": "eliwood:18x",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "Imprisoner of Magic",
+          "number": "18x",
+          "optional": true,
+          "requirement": "Finish The Dread Isle within 15 turns.",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "sain",
+          "kent",
+          "dorcas",
+          "serra",
+          "erk",
+          "lowen",
+          "hector",
+          "priscilla"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "lyn",
+            "sain",
+            "kent",
+            "florina",
+            "wil",
+            "dorcas",
+            "serra",
+            "erk",
+            "matthew",
+            "lucius",
+            "eliwood",
+            "marcus",
+            "lowen",
+            "rebecca",
+            "bartre",
+            "hector",
+            "oswin",
+            "guy",
+            "merlinus",
+            "priscilla",
+            "raven",
+            "canas",
+            "dart",
+            "fiora",
+            "legault"
+          ],
+          "campaign": "eliwood",
+          "free_guest_character_ids": [],
+          "id": "eliwood:19",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "Dragon's Gate",
+          "number": "19",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "sain",
+          "kent",
+          "dorcas",
+          "serra",
+          "erk",
+          "lowen",
+          "hector",
+          "priscilla"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "lyn",
+            "sain",
+            "kent",
+            "florina",
+            "wil",
+            "dorcas",
+            "serra",
+            "erk",
+            "matthew",
+            "lucius",
+            "eliwood",
+            "marcus",
+            "lowen",
+            "rebecca",
+            "bartre",
+            "hector",
+            "oswin",
+            "guy",
+            "merlinus",
+            "priscilla",
+            "raven",
+            "canas",
+            "dart",
+            "fiora",
+            "legault",
+            "ninian"
+          ],
+          "campaign": "eliwood",
+          "free_guest_character_ids": [],
+          "id": "eliwood:20",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "New Resolve",
+          "number": "20",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "sain",
+          "kent",
+          "dorcas",
+          "serra",
+          "erk",
+          "lowen",
+          "hector",
+          "priscilla"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "lyn",
+            "sain",
+            "kent",
+            "florina",
+            "wil",
+            "dorcas",
+            "serra",
+            "erk",
+            "rath",
+            "matthew",
+            "lucius",
+            "eliwood",
+            "marcus",
+            "lowen",
+            "rebecca",
+            "bartre",
+            "hector",
+            "oswin",
+            "guy",
+            "merlinus",
+            "priscilla",
+            "raven",
+            "canas",
+            "dart",
+            "fiora",
+            "legault",
+            "ninian",
+            "isadora",
+            "heath"
+          ],
+          "campaign": "eliwood",
+          "free_guest_character_ids": [],
+          "id": "eliwood:21",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "Kinship's Bond",
+          "number": "21",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "sain",
+          "kent",
+          "dorcas",
+          "serra",
+          "erk",
+          "lowen",
+          "hector",
+          "priscilla"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "lyn",
+            "sain",
+            "kent",
+            "florina",
+            "wil",
+            "dorcas",
+            "serra",
+            "erk",
+            "rath",
+            "matthew",
+            "lucius",
+            "eliwood",
+            "marcus",
+            "lowen",
+            "rebecca",
+            "bartre",
+            "hector",
+            "oswin",
+            "guy",
+            "merlinus",
+            "priscilla",
+            "raven",
+            "canas",
+            "dart",
+            "fiora",
+            "legault",
+            "ninian",
+            "isadora",
+            "heath",
+            "hawkeye"
+          ],
+          "campaign": "eliwood",
+          "free_guest_character_ids": [],
+          "id": "eliwood:22",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "Living Legend",
+          "number": "22",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "sain",
+          "kent",
+          "dorcas",
+          "serra",
+          "erk",
+          "lowen",
+          "hector",
+          "priscilla",
+          "hawkeye"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "lyn",
+            "sain",
+            "kent",
+            "florina",
+            "wil",
+            "dorcas",
+            "serra",
+            "erk",
+            "rath",
+            "matthew",
+            "lucius",
+            "eliwood",
+            "marcus",
+            "lowen",
+            "rebecca",
+            "bartre",
+            "hector",
+            "oswin",
+            "guy",
+            "merlinus",
+            "priscilla",
+            "raven",
+            "canas",
+            "dart",
+            "fiora",
+            "legault",
+            "ninian",
+            "isadora",
+            "heath",
+            "hawkeye"
+          ],
+          "campaign": "eliwood",
+          "free_guest_character_ids": [],
+          "id": "eliwood:22x",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "Genesis",
+          "number": "22x",
+          "optional": true,
+          "requirement": "Recruit and keep Hawkeye alive and earn more than 700 EXP in Living Legend.",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "sain",
+          "kent",
+          "dorcas",
+          "serra",
+          "erk",
+          "lowen",
+          "hector",
+          "priscilla",
+          "hawkeye"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "lyn",
+            "sain",
+            "kent",
+            "florina",
+            "wil",
+            "dorcas",
+            "serra",
+            "erk",
+            "rath",
+            "matthew",
+            "lucius",
+            "eliwood",
+            "marcus",
+            "lowen",
+            "rebecca",
+            "bartre",
+            "hector",
+            "oswin",
+            "guy",
+            "merlinus",
+            "priscilla",
+            "raven",
+            "canas",
+            "dart",
+            "fiora",
+            "legault",
+            "ninian",
+            "isadora",
+            "heath",
+            "hawkeye",
+            "geitz"
+          ],
+          "campaign": "eliwood",
+          "free_guest_character_ids": [],
+          "id": "eliwood:23:linus",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "Four-Fanged Offense (Linus)",
+          "number": "23",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": "linus"
+        },
+        "usable_character_ids": [
+          "sain",
+          "kent",
+          "dorcas",
+          "serra",
+          "erk",
+          "lowen",
+          "hector",
+          "priscilla",
+          "hawkeye"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "lyn",
+            "sain",
+            "kent",
+            "florina",
+            "wil",
+            "dorcas",
+            "serra",
+            "erk",
+            "rath",
+            "matthew",
+            "lucius",
+            "wallace",
+            "eliwood",
+            "marcus",
+            "lowen",
+            "rebecca",
+            "bartre",
+            "hector",
+            "oswin",
+            "guy",
+            "merlinus",
+            "priscilla",
+            "raven",
+            "canas",
+            "dart",
+            "fiora",
+            "legault",
+            "ninian",
+            "isadora",
+            "heath",
+            "hawkeye"
+          ],
+          "campaign": "eliwood",
+          "free_guest_character_ids": [],
+          "id": "eliwood:23:lloyd",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "Four-Fanged Offense (Lloyd)",
+          "number": "23",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": "lloyd"
+        },
+        "usable_character_ids": [
+          "sain",
+          "kent",
+          "dorcas",
+          "serra",
+          "erk",
+          "lowen",
+          "hector",
+          "priscilla",
+          "hawkeye"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "lyn",
+            "sain",
+            "kent",
+            "florina",
+            "wil",
+            "dorcas",
+            "serra",
+            "erk",
+            "rath",
+            "matthew",
+            "lucius",
+            "wallace",
+            "eliwood",
+            "marcus",
+            "lowen",
+            "rebecca",
+            "bartre",
+            "hector",
+            "oswin",
+            "guy",
+            "merlinus",
+            "priscilla",
+            "raven",
+            "canas",
+            "dart",
+            "fiora",
+            "legault",
+            "ninian",
+            "isadora",
+            "heath",
+            "hawkeye",
+            "geitz",
+            "pent",
+            "louise"
+          ],
+          "campaign": "eliwood",
+          "free_guest_character_ids": [],
+          "id": "eliwood:24",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "Unfulfilled Heart",
+          "number": "24",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "sain",
+          "kent",
+          "dorcas",
+          "serra",
+          "erk",
+          "lowen",
+          "hector",
+          "priscilla",
+          "hawkeye"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "lyn",
+            "sain",
+            "kent",
+            "florina",
+            "wil",
+            "dorcas",
+            "serra",
+            "erk",
+            "rath",
+            "matthew",
+            "lucius",
+            "wallace",
+            "eliwood",
+            "marcus",
+            "lowen",
+            "rebecca",
+            "bartre",
+            "hector",
+            "oswin",
+            "guy",
+            "merlinus",
+            "priscilla",
+            "raven",
+            "canas",
+            "dart",
+            "fiora",
+            "legault",
+            "ninian",
+            "isadora",
+            "heath",
+            "hawkeye",
+            "geitz",
+            "pent",
+            "louise",
+            "karel",
+            "harken"
+          ],
+          "campaign": "eliwood",
+          "free_guest_character_ids": [],
+          "id": "eliwood:25:kenneth",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "Pale Flower of Darkness (Kenneth)",
+          "number": "25",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": "kenneth"
+        },
+        "usable_character_ids": [
+          "sain",
+          "kent",
+          "dorcas",
+          "serra",
+          "erk",
+          "lowen",
+          "hector",
+          "priscilla",
+          "hawkeye"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "lyn",
+            "sain",
+            "kent",
+            "florina",
+            "wil",
+            "dorcas",
+            "serra",
+            "erk",
+            "rath",
+            "matthew",
+            "lucius",
+            "wallace",
+            "eliwood",
+            "marcus",
+            "lowen",
+            "rebecca",
+            "bartre",
+            "hector",
+            "oswin",
+            "guy",
+            "merlinus",
+            "priscilla",
+            "raven",
+            "canas",
+            "dart",
+            "fiora",
+            "legault",
+            "ninian",
+            "isadora",
+            "heath",
+            "hawkeye",
+            "geitz",
+            "pent",
+            "louise",
+            "karel",
+            "harken"
+          ],
+          "campaign": "eliwood",
+          "free_guest_character_ids": [],
+          "id": "eliwood:25:jerme",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "Pale Flower of Darkness (Jerme)",
+          "number": "25",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": "jerme"
+        },
+        "usable_character_ids": [
+          "sain",
+          "kent",
+          "dorcas",
+          "serra",
+          "erk",
+          "lowen",
+          "hector",
+          "priscilla",
+          "hawkeye"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "lyn",
+            "sain",
+            "kent",
+            "florina",
+            "wil",
+            "dorcas",
+            "serra",
+            "erk",
+            "rath",
+            "matthew",
+            "lucius",
+            "wallace",
+            "eliwood",
+            "marcus",
+            "lowen",
+            "rebecca",
+            "bartre",
+            "hector",
+            "oswin",
+            "guy",
+            "merlinus",
+            "priscilla",
+            "raven",
+            "canas",
+            "dart",
+            "fiora",
+            "legault",
+            "ninian",
+            "isadora",
+            "heath",
+            "hawkeye",
+            "geitz",
+            "pent",
+            "louise",
+            "karel",
+            "harken",
+            "nino"
+          ],
+          "campaign": "eliwood",
+          "free_guest_character_ids": [],
+          "id": "eliwood:26",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "Battle Before Dawn",
+          "number": "26",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "sain",
+          "kent",
+          "dorcas",
+          "serra",
+          "erk",
+          "lowen",
+          "hector",
+          "priscilla",
+          "hawkeye",
+          "nino"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "lyn",
+            "sain",
+            "kent",
+            "florina",
+            "wil",
+            "dorcas",
+            "serra",
+            "erk",
+            "rath",
+            "matthew",
+            "lucius",
+            "wallace",
+            "eliwood",
+            "marcus",
+            "lowen",
+            "rebecca",
+            "bartre",
+            "hector",
+            "oswin",
+            "guy",
+            "merlinus",
+            "priscilla",
+            "raven",
+            "canas",
+            "dart",
+            "fiora",
+            "legault",
+            "ninian",
+            "isadora",
+            "heath",
+            "hawkeye",
+            "geitz",
+            "pent",
+            "louise",
+            "karel",
+            "harken",
+            "nino",
+            "jaffar"
+          ],
+          "campaign": "eliwood",
+          "free_guest_character_ids": [],
+          "id": "eliwood:26x",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "Night of Farewells",
+          "number": "26x",
+          "optional": true,
+          "requirement": "Recruit Nino, have her speak to Jaffar, and keep Jaffar alive.",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "sain",
+          "kent",
+          "dorcas",
+          "serra",
+          "erk",
+          "lowen",
+          "hector",
+          "priscilla",
+          "hawkeye",
+          "nino"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "lyn",
+            "sain",
+            "kent",
+            "florina",
+            "wil",
+            "dorcas",
+            "serra",
+            "erk",
+            "rath",
+            "matthew",
+            "lucius",
+            "wallace",
+            "eliwood",
+            "marcus",
+            "lowen",
+            "rebecca",
+            "bartre",
+            "hector",
+            "oswin",
+            "guy",
+            "merlinus",
+            "priscilla",
+            "raven",
+            "canas",
+            "dart",
+            "fiora",
+            "legault",
+            "ninian",
+            "isadora",
+            "heath",
+            "hawkeye",
+            "geitz",
+            "pent",
+            "louise",
+            "karel",
+            "harken",
+            "nino",
+            "jaffar",
+            "vaida"
+          ],
+          "campaign": "eliwood",
+          "free_guest_character_ids": [],
+          "id": "eliwood:27",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "Cog of Destiny",
+          "number": "27",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "sain",
+          "kent",
+          "dorcas",
+          "serra",
+          "erk",
+          "lowen",
+          "hector",
+          "priscilla",
+          "hawkeye",
+          "nino",
+          "vaida"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "lyn",
+            "sain",
+            "kent",
+            "florina",
+            "wil",
+            "dorcas",
+            "serra",
+            "erk",
+            "rath",
+            "matthew",
+            "nils",
+            "lucius",
+            "wallace",
+            "eliwood",
+            "marcus",
+            "lowen",
+            "rebecca",
+            "bartre",
+            "hector",
+            "oswin",
+            "guy",
+            "priscilla",
+            "raven",
+            "canas",
+            "dart",
+            "fiora",
+            "legault",
+            "isadora",
+            "heath",
+            "hawkeye",
+            "geitz",
+            "pent",
+            "louise",
+            "karel",
+            "harken",
+            "nino",
+            "jaffar",
+            "vaida"
+          ],
+          "campaign": "eliwood",
+          "free_guest_character_ids": [],
+          "id": "eliwood:28",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "Valorous Roland",
+          "number": "28",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "sain",
+          "kent",
+          "dorcas",
+          "serra",
+          "erk",
+          "lowen",
+          "hector",
+          "priscilla",
+          "hawkeye",
+          "nino",
+          "vaida"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "lyn",
+            "sain",
+            "kent",
+            "florina",
+            "wil",
+            "dorcas",
+            "serra",
+            "erk",
+            "rath",
+            "matthew",
+            "lucius",
+            "wallace",
+            "eliwood",
+            "marcus",
+            "lowen",
+            "rebecca",
+            "bartre",
+            "hector",
+            "oswin",
+            "guy",
+            "merlinus",
+            "priscilla",
+            "raven",
+            "canas",
+            "dart",
+            "fiora",
+            "legault",
+            "isadora",
+            "heath",
+            "hawkeye",
+            "geitz",
+            "pent",
+            "louise",
+            "karel",
+            "harken",
+            "nino",
+            "jaffar",
+            "vaida"
+          ],
+          "campaign": "eliwood",
+          "free_guest_character_ids": [],
+          "id": "eliwood:29",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "Sands of Time",
+          "number": "29",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "sain",
+          "kent",
+          "dorcas",
+          "serra",
+          "erk",
+          "lowen",
+          "hector",
+          "priscilla",
+          "hawkeye",
+          "nino",
+          "vaida"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "lyn",
+            "sain",
+            "kent",
+            "florina",
+            "wil",
+            "dorcas",
+            "serra",
+            "erk",
+            "rath",
+            "matthew",
+            "lucius",
+            "wallace",
+            "eliwood",
+            "marcus",
+            "lowen",
+            "rebecca",
+            "bartre",
+            "hector",
+            "oswin",
+            "guy",
+            "merlinus",
+            "priscilla",
+            "raven",
+            "canas",
+            "dart",
+            "fiora",
+            "legault",
+            "isadora",
+            "heath",
+            "hawkeye",
+            "geitz",
+            "pent",
+            "louise",
+            "karel",
+            "harken",
+            "nino",
+            "jaffar",
+            "vaida"
+          ],
+          "campaign": "eliwood",
+          "free_guest_character_ids": [],
+          "id": "eliwood:29x",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "Battle Preparations",
+          "number": "29x",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "sain",
+          "kent",
+          "dorcas",
+          "serra",
+          "erk",
+          "lowen",
+          "hector",
+          "priscilla",
+          "hawkeye",
+          "nino",
+          "vaida"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "lyn",
+            "sain",
+            "kent",
+            "florina",
+            "wil",
+            "dorcas",
+            "serra",
+            "erk",
+            "rath",
+            "matthew",
+            "nils",
+            "lucius",
+            "wallace",
+            "eliwood",
+            "marcus",
+            "lowen",
+            "rebecca",
+            "bartre",
+            "hector",
+            "oswin",
+            "guy",
+            "merlinus",
+            "priscilla",
+            "raven",
+            "canas",
+            "dart",
+            "fiora",
+            "legault",
+            "isadora",
+            "heath",
+            "hawkeye",
+            "geitz",
+            "pent",
+            "louise",
+            "karel",
+            "harken",
+            "nino",
+            "jaffar",
+            "vaida",
+            "renault"
+          ],
+          "campaign": "eliwood",
+          "free_guest_character_ids": [],
+          "id": "eliwood:30",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "Victory or Death",
+          "number": "30",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "sain",
+          "kent",
+          "dorcas",
+          "serra",
+          "erk",
+          "lowen",
+          "hector",
+          "priscilla",
+          "hawkeye",
+          "nino",
+          "vaida"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "lyn",
+            "sain",
+            "kent",
+            "florina",
+            "wil",
+            "dorcas",
+            "serra",
+            "erk",
+            "rath",
+            "matthew",
+            "nils",
+            "lucius",
+            "wallace",
+            "eliwood",
+            "marcus",
+            "lowen",
+            "rebecca",
+            "bartre",
+            "hector",
+            "oswin",
+            "guy",
+            "priscilla",
+            "raven",
+            "canas",
+            "dart",
+            "fiora",
+            "legault",
+            "isadora",
+            "heath",
+            "hawkeye",
+            "geitz",
+            "pent",
+            "louise",
+            "karel",
+            "harken",
+            "nino",
+            "jaffar",
+            "vaida",
+            "renault",
+            "athos"
+          ],
+          "campaign": "eliwood",
+          "free_guest_character_ids": [],
+          "id": "eliwood:f1",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "Light (Part 1)",
+          "number": "F1",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "sain",
+          "kent",
+          "dorcas",
+          "serra",
+          "erk",
+          "lowen",
+          "hector",
+          "priscilla",
+          "hawkeye",
+          "nino",
+          "vaida",
+          "athos"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "lyn",
+            "sain",
+            "kent",
+            "florina",
+            "wil",
+            "dorcas",
+            "serra",
+            "erk",
+            "rath",
+            "matthew",
+            "nils",
+            "lucius",
+            "wallace",
+            "eliwood",
+            "marcus",
+            "lowen",
+            "rebecca",
+            "bartre",
+            "hector",
+            "oswin",
+            "guy",
+            "priscilla",
+            "raven",
+            "canas",
+            "dart",
+            "fiora",
+            "legault",
+            "isadora",
+            "heath",
+            "hawkeye",
+            "geitz",
+            "pent",
+            "louise",
+            "karel",
+            "harken",
+            "nino",
+            "jaffar",
+            "vaida",
+            "renault",
+            "athos"
+          ],
+          "campaign": "eliwood",
+          "free_guest_character_ids": [],
+          "id": "eliwood:f2",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "Light (Part 2)",
+          "number": "F2",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "sain",
+          "kent",
+          "dorcas",
+          "serra",
+          "erk",
+          "lowen",
+          "hector",
+          "priscilla",
+          "hawkeye",
+          "nino",
+          "vaida",
+          "athos"
+        ]
+      }
+    ],
+    "coverage_feasible": null,
+    "drafted": [
+      {
+        "characters": [
+          {
+            "affinity": "wind",
+            "draft_slot_id": "",
+            "free": false,
+            "id": "sain",
+            "is_lord": false,
+            "name": "Sain",
+            "postlude_minimum_clears": 0,
+            "postlude_unlock": "",
+            "recruitment_chapter_ids": [
+              "lyn:1",
+              "eliwood:15",
+              "hector:16"
+            ],
+            "recruitment_requirement": "",
+            "support_partner_ids": [
+              "rebecca",
+              "serra",
+              "priscilla",
+              "kent",
+              "fiora",
+              "louise",
+              "isadora"
+            ]
+          }
+        ],
+        "id": "sain"
+      },
+      {
+        "characters": [
+          {
+            "affinity": "anima",
+            "draft_slot_id": "",
+            "free": false,
+            "id": "kent",
+            "is_lord": false,
+            "name": "Kent",
+            "postlude_minimum_clears": 0,
+            "postlude_unlock": "",
+            "recruitment_chapter_ids": [
+              "lyn:1",
+              "eliwood:15",
+              "hector:16"
+            ],
+            "recruitment_requirement": "",
+            "support_partner_ids": [
+              "lyn",
+              "sain",
+              "fiora",
+              "farina",
+              "wallace",
+              "heath"
+            ]
+          }
+        ],
+        "id": "kent"
+      },
+      {
+        "characters": [
+          {
+            "affinity": "fire",
+            "draft_slot_id": "",
+            "free": false,
+            "id": "dorcas",
+            "is_lord": false,
+            "name": "Dorcas",
+            "postlude_minimum_clears": 0,
+            "postlude_unlock": "",
+            "recruitment_chapter_ids": [
+              "lyn:4",
+              "eliwood:11",
+              "hector:12"
+            ],
+            "recruitment_requirement": "",
+            "support_partner_ids": [
+              "bartre",
+              "geitz",
+              "oswin",
+              "vaida",
+              "farina"
+            ]
+          }
+        ],
+        "id": "dorcas"
+      },
+      {
+        "characters": [
+          {
+            "affinity": "thunder",
+            "draft_slot_id": "",
+            "free": false,
+            "id": "serra",
+            "is_lord": false,
+            "name": "Serra",
+            "postlude_minimum_clears": 0,
+            "postlude_unlock": "",
+            "recruitment_chapter_ids": [
+              "lyn:5",
+              "eliwood:13",
+              "hector:12"
+            ],
+            "recruitment_requirement": "",
+            "support_partner_ids": [
+              "hector",
+              "oswin",
+              "matthew",
+              "florina",
+              "sain",
+              "lucius",
+              "erk"
+            ]
+          }
+        ],
+        "id": "serra"
+      },
+      {
+        "characters": [
+          {
+            "affinity": "thunder",
+            "draft_slot_id": "",
+            "free": false,
+            "id": "erk",
+            "is_lord": false,
+            "name": "Erk",
+            "postlude_minimum_clears": 0,
+            "postlude_unlock": "",
+            "recruitment_chapter_ids": [
+              "lyn:5",
+              "eliwood:14",
+              "hector:14"
+            ],
+            "recruitment_requirement": "",
+            "support_partner_ids": [
+              "serra",
+              "louise",
+              "nino",
+              "pent",
+              "priscilla"
+            ]
+          }
+        ],
+        "id": "erk"
+      },
+      {
+        "characters": [
+          {
+            "affinity": "fire",
+            "draft_slot_id": "",
+            "free": false,
+            "id": "lowen",
+            "is_lord": false,
+            "name": "Lowen",
+            "postlude_minimum_clears": 0,
+            "postlude_unlock": "",
+            "recruitment_chapter_ids": [
+              "eliwood:11",
+              "hector:12"
+            ],
+            "recruitment_requirement": "",
+            "support_partner_ids": [
+              "eliwood",
+              "marcus",
+              "isadora",
+              "harken",
+              "rebecca"
+            ]
+          }
+        ],
+        "id": "lowen"
+      },
+      {
+        "characters": [
+          {
+            "affinity": "thunder",
+            "draft_slot_id": "",
+            "free": false,
+            "id": "hector",
+            "is_lord": true,
+            "name": "Hector",
+            "postlude_minimum_clears": 0,
+            "postlude_unlock": "",
+            "recruitment_chapter_ids": [
+              "eliwood:12",
+              "hector:11"
+            ],
+            "recruitment_requirement": "",
+            "support_partner_ids": [
+              "eliwood",
+              "lyn",
+              "oswin",
+              "matthew",
+              "florina",
+              "serra",
+              "farina"
+            ]
+          }
+        ],
+        "id": "hector"
+      },
+      {
+        "characters": [
+          {
+            "affinity": "wind",
+            "draft_slot_id": "",
+            "free": false,
+            "id": "priscilla",
+            "is_lord": false,
+            "name": "Priscilla",
+            "postlude_minimum_clears": 0,
+            "postlude_unlock": "",
+            "recruitment_chapter_ids": [
+              "eliwood:14",
+              "eliwood:15",
+              "hector:14",
+              "hector:15"
+            ],
+            "recruitment_requirement": "",
+            "support_partner_ids": [
+              "oswin",
+              "guy",
+              "erk",
+              "raven",
+              "lucius",
+              "sain",
+              "heath"
+            ]
+          }
+        ],
+        "id": "priscilla"
+      },
+      {
+        "characters": [
+          {
+            "affinity": "wind",
+            "draft_slot_id": "",
+            "free": false,
+            "id": "hawkeye",
+            "is_lord": false,
+            "name": "Hawkeye",
+            "postlude_minimum_clears": 0,
+            "postlude_unlock": "",
+            "recruitment_chapter_ids": [
+              "eliwood:22",
+              "hector:23"
+            ],
+            "recruitment_requirement": "",
+            "support_partner_ids": [
+              "ninian",
+              "pent",
+              "louise"
+            ]
+          }
+        ],
+        "id": "hawkeye"
+      },
+      {
+        "characters": [
+          {
+            "affinity": "fire",
+            "draft_slot_id": "",
+            "free": false,
+            "id": "nino",
+            "is_lord": false,
+            "name": "Nino",
+            "postlude_minimum_clears": 0,
+            "postlude_unlock": "",
+            "recruitment_chapter_ids": [
+              "eliwood:26",
+              "hector:28"
+            ],
+            "recruitment_requirement": "",
+            "support_partner_ids": [
+              "rebecca",
+              "merlinus",
+              "erk",
+              "florina",
+              "canas",
+              "legault",
+              "jaffar"
+            ]
+          }
+        ],
+        "id": "nino"
+      },
+      {
+        "characters": [
+          {
+            "affinity": "fire",
+            "draft_slot_id": "",
+            "free": false,
+            "id": "vaida",
+            "is_lord": false,
+            "name": "Vaida",
+            "postlude_minimum_clears": 0,
+            "postlude_unlock": "",
+            "recruitment_chapter_ids": [
+              "eliwood:27",
+              "hector:29"
+            ],
+            "recruitment_requirement": "",
+            "support_partner_ids": [
+              "dorcas",
+              "merlinus",
+              "canas",
+              "heath",
+              "wallace",
+              "harken",
+              "karla"
+            ]
+          }
+        ],
+        "id": "vaida"
+      },
+      {
+        "characters": [
+          {
+            "affinity": "anima",
+            "draft_slot_id": "",
+            "free": false,
+            "id": "athos",
+            "is_lord": false,
+            "name": "Athos",
+            "postlude_minimum_clears": 0,
+            "postlude_unlock": "",
+            "recruitment_chapter_ids": [
+              "eliwood:f1",
+              "hector:f1"
+            ],
+            "recruitment_requirement": "",
+            "support_partner_ids": []
+          }
+        ],
+        "id": "athos"
+      }
+    ],
+    "free": [
+      {
+        "characters": [
+          {
+            "affinity": "dark",
+            "draft_slot_id": "",
+            "free": true,
+            "id": "merlinus",
+            "is_lord": false,
+            "name": "Merlinus",
+            "postlude_minimum_clears": 0,
+            "postlude_unlock": "",
+            "recruitment_chapter_ids": [
+              "eliwood:14",
+              "eliwood:16",
+              "hector:14",
+              "hector:17"
+            ],
+            "recruitment_requirement": "",
+            "support_partner_ids": [
+              "marcus",
+              "nino",
+              "vaida"
+            ]
+          }
+        ],
+        "id": "merlinus"
+      }
+    ],
+    "game_id": "fe7",
+    "include_lyn": false,
+    "include_postlude": false,
+    "innate_supports": [],
+    "postlude_unlocks": [],
+    "required_chapters": [],
+    "routes": [
+      {
+        "compatible_choices": [
+          {
+            "excluded_character_ids": [
+              "wallace"
+            ],
+            "id": "linus",
+            "name": "Linus",
+            "requirement": "Train the three lords to at least 50 combined levels."
+          },
+          {
+            "excluded_character_ids": [
+              "geitz"
+            ],
+            "id": "lloyd",
+            "name": "Lloyd",
+            "requirement": "Keep the three lords below 50 combined levels."
+          }
+        ],
+        "id": "four-fanged-offense",
+        "name": "Four-Fanged Offense"
+      },
+      {
+        "compatible_choices": [
+          {
+            "excluded_character_ids": [],
+            "id": "kenneth",
+            "name": "Kenneth",
+            "requirement": "Earn at least as much main-story EXP with Erk, Serra, Priscilla and Lucius as with Dorcas, Bartre, Guy and Raven."
+          },
+          {
+            "excluded_character_ids": [],
+            "id": "jerme",
+            "name": "Jerme",
+            "requirement": "Earn more main-story EXP with Dorcas, Bartre, Guy and Raven than with Erk, Serra, Priscilla and Lucius."
+          }
+        ],
+        "id": "pale-flower-of-darkness",
+        "name": "Pale Flower of Darkness"
+      },
+      {
+        "compatible_choices": [
+          {
+            "excluded_character_ids": [
+              "harken"
+            ],
+            "id": "karel",
+            "name": "Karel",
+            "requirement": "By the end of turn 9, defeat at least two of the three qualifying promoted enemies on Kenneth's map or open at least four doors on Jerme's map. Then speak to Karel with the main lord or Lyn."
+          },
+          {
+            "excluded_character_ids": [
+              "karel"
+            ],
+            "id": "harken",
+            "name": "Harken",
+            "requirement": "By the end of turn 9, defeat fewer than two of the three qualifying promoted enemies on Kenneth's map or open fewer than four doors on Jerme's map. Then speak to Harken with a compatible recruiter."
+          }
+        ],
+        "id": "pale-flower-recruit",
+        "name": "Pale Flower of Darkness recruit"
+      }
+    ],
+    "supports": [
+      {
+        "affinities": [
+          "fire",
+          "fire"
+        ],
+        "bonuses": [
+          {
+            "attack": 1,
+            "avoid": 5,
+            "critical": 5,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 5
+          },
+          {
+            "attack": 2,
+            "avoid": 10,
+            "critical": 10,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 10
+          },
+          {
+            "attack": 3,
+            "avoid": 15,
+            "critical": 15,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 15
+          }
+        ],
+        "chapter_requirements": null,
+        "character_ids": [
+          "dorcas",
+          "vaida"
+        ],
+        "starting_rank": ""
+      },
+      {
+        "affinities": [
+          "thunder",
+          "thunder"
+        ],
+        "bonuses": [
+          {
+            "attack": 0,
+            "avoid": 5,
+            "critical": 5,
+            "critical_avoid": 5,
+            "defense": 1,
+            "hit": 0
+          },
+          {
+            "attack": 0,
+            "avoid": 10,
+            "critical": 10,
+            "critical_avoid": 10,
+            "defense": 2,
+            "hit": 0
+          },
+          {
+            "attack": 0,
+            "avoid": 15,
+            "critical": 15,
+            "critical_avoid": 15,
+            "defense": 3,
+            "hit": 0
+          }
+        ],
+        "chapter_requirements": null,
+        "character_ids": [
+          "hector",
+          "serra"
+        ],
+        "starting_rank": ""
+      },
+      {
+        "affinities": [
+          "thunder",
+          "wind"
+        ],
+        "bonuses": [
+          {
+            "attack": 0,
+            "avoid": 2,
+            "critical": 5,
+            "critical_avoid": 5,
+            "defense": 0,
+            "hit": 2
+          },
+          {
+            "attack": 1,
+            "avoid": 5,
+            "critical": 10,
+            "critical_avoid": 10,
+            "defense": 1,
+            "hit": 5
+          },
+          {
+            "attack": 1,
+            "avoid": 7,
+            "critical": 15,
+            "critical_avoid": 15,
+            "defense": 1,
+            "hit": 7
+          }
+        ],
+        "chapter_requirements": null,
+        "character_ids": [
+          "serra",
+          "sain"
+        ],
+        "starting_rank": ""
+      },
+      {
+        "affinities": [
+          "thunder",
+          "thunder"
+        ],
+        "bonuses": [
+          {
+            "attack": 0,
+            "avoid": 5,
+            "critical": 5,
+            "critical_avoid": 5,
+            "defense": 1,
+            "hit": 0
+          },
+          {
+            "attack": 0,
+            "avoid": 10,
+            "critical": 10,
+            "critical_avoid": 10,
+            "defense": 2,
+            "hit": 0
+          },
+          {
+            "attack": 0,
+            "avoid": 15,
+            "critical": 15,
+            "critical_avoid": 15,
+            "defense": 3,
+            "hit": 0
+          }
+        ],
+        "chapter_requirements": null,
+        "character_ids": [
+          "serra",
+          "erk"
+        ],
+        "starting_rank": ""
+      },
+      {
+        "affinities": [
+          "thunder",
+          "fire"
+        ],
+        "bonuses": [
+          {
+            "attack": 0,
+            "avoid": 5,
+            "critical": 5,
+            "critical_avoid": 2,
+            "defense": 0,
+            "hit": 2
+          },
+          {
+            "attack": 1,
+            "avoid": 10,
+            "critical": 10,
+            "critical_avoid": 5,
+            "defense": 1,
+            "hit": 5
+          },
+          {
+            "attack": 1,
+            "avoid": 15,
+            "critical": 15,
+            "critical_avoid": 7,
+            "defense": 1,
+            "hit": 7
+          }
+        ],
+        "chapter_requirements": null,
+        "character_ids": [
+          "erk",
+          "nino"
+        ],
+        "starting_rank": ""
+      },
+      {
+        "affinities": [
+          "thunder",
+          "wind"
+        ],
+        "bonuses": [
+          {
+            "attack": 0,
+            "avoid": 2,
+            "critical": 5,
+            "critical_avoid": 5,
+            "defense": 0,
+            "hit": 2
+          },
+          {
+            "attack": 1,
+            "avoid": 5,
+            "critical": 10,
+            "critical_avoid": 10,
+            "defense": 1,
+            "hit": 5
+          },
+          {
+            "attack": 1,
+            "avoid": 7,
+            "critical": 15,
+            "critical_avoid": 15,
+            "defense": 1,
+            "hit": 7
+          }
+        ],
+        "chapter_requirements": null,
+        "character_ids": [
+          "erk",
+          "priscilla"
+        ],
+        "starting_rank": ""
+      },
+      {
+        "affinities": [
+          "wind",
+          "wind"
+        ],
+        "bonuses": [
+          {
+            "attack": 1,
+            "avoid": 0,
+            "critical": 5,
+            "critical_avoid": 5,
+            "defense": 0,
+            "hit": 5
+          },
+          {
+            "attack": 2,
+            "avoid": 0,
+            "critical": 10,
+            "critical_avoid": 10,
+            "defense": 0,
+            "hit": 10
+          },
+          {
+            "attack": 3,
+            "avoid": 0,
+            "critical": 15,
+            "critical_avoid": 15,
+            "defense": 0,
+            "hit": 15
+          }
+        ],
+        "chapter_requirements": null,
+        "character_ids": [
+          "priscilla",
+          "sain"
+        ],
+        "starting_rank": ""
+      },
+      {
+        "affinities": [
+          "anima",
+          "wind"
+        ],
+        "bonuses": [
+          {
+            "attack": 1,
+            "avoid": 2,
+            "critical": 2,
+            "critical_avoid": 5,
+            "defense": 0,
+            "hit": 2
+          },
+          {
+            "attack": 2,
+            "avoid": 5,
+            "critical": 5,
+            "critical_avoid": 10,
+            "defense": 1,
+            "hit": 5
+          },
+          {
+            "attack": 3,
+            "avoid": 7,
+            "critical": 7,
+            "critical_avoid": 15,
+            "defense": 1,
+            "hit": 7
+          }
+        ],
+        "chapter_requirements": null,
+        "character_ids": [
+          "kent",
+          "sain"
+        ],
+        "starting_rank": ""
+      }
+    ],
+    "tower": null
+  },
+  "summary": {
+    "character_ids": [
+      "sain",
+      "kent",
+      "dorcas",
+      "serra",
+      "erk",
+      "lowen",
+      "hector",
+      "priscilla",
+      "hawkeye",
+      "nino",
+      "vaida",
+      "athos",
+      "merlinus"
+    ],
+    "covered_chapter_ids": [
+      "eliwood:11",
+      "eliwood:12",
+      "eliwood:13",
+      "eliwood:13x",
+      "eliwood:14",
+      "eliwood:15",
+      "eliwood:16",
+      "eliwood:16x",
+      "eliwood:17",
+      "eliwood:18",
+      "eliwood:18x",
+      "eliwood:19",
+      "eliwood:20",
+      "eliwood:21",
+      "eliwood:22",
+      "eliwood:22x",
+      "eliwood:23:linus",
+      "eliwood:23:lloyd",
+      "eliwood:24",
+      "eliwood:25:kenneth",
+      "eliwood:25:jerme",
+      "eliwood:26",
+      "eliwood:26x",
+      "eliwood:27",
+      "eliwood:28",
+      "eliwood:29",
+      "eliwood:29x",
+      "eliwood:30",
+      "eliwood:f1",
+      "eliwood:f2"
+    ],
+    "drafted_names": [
+      "Sain",
+      "Kent",
+      "Dorcas",
+      "Serra",
+      "Erk",
+      "Lowen",
+      "Hector",
+      "Priscilla",
+      "Hawkeye",
+      "Nino",
+      "Vaida",
+      "Athos"
+    ],
+    "free_names": [
+      "Merlinus"
+    ],
+    "required_route_ids": [],
+    "team_size": 12,
+    "tower_size": null
+  }
+}
