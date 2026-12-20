@@ -1,6 +1,10 @@
 """Chapters and optional branches in FE7's three campaigns."""
 
+from dataclasses import replace
+
 from ...models import Chapter
+from ..availability import recruited_by
+from .characters import CHARACTERS
 
 _LYN_CHAPTERS = (
     ("p", "A Girl from the Plains"),
@@ -69,6 +73,7 @@ def _chapter(campaign: str, reference: str, name: str, requirement: str = "") ->
         route_choice_id=route or None,
         optional=bool(requirement),
         requirement=requirement,
+        requires_prelude=reference == "19xx",
     )
 
 
@@ -81,8 +86,33 @@ def _main_chapters(campaign: str):
     )
 
 
-CHAPTERS = (
+_CHAPTERS = (
     tuple(_chapter("lyn", *row) for row in _LYN_CHAPTERS)
     + _main_chapters("eliwood")
     + _main_chapters("hector")
 )
+
+
+def _with_availability(chapter: Chapter) -> Chapter:
+    unavailable = set()
+    if chapter.campaign != "lyn":
+        # Ninian leaves for good after Cog of Destiny; Nils replaces her but
+        # cannot deploy for Sands of Time or Battle Preparations.
+        if chapter.id in (
+            "eliwood:28", "eliwood:29", "eliwood:29x", "eliwood:30", "eliwood:f1", "eliwood:f2",
+            "hector:30", "hector:31", "hector:31x", "hector:32", "hector:32x", "hector:f1", "hector:f2",
+        ):
+            unavailable.add("ninian")
+        if chapter.id in ("eliwood:29", "eliwood:29x", "hector:31", "hector:31x"):
+            unavailable.add("nils")
+        if chapter.id in (
+            "eliwood:28", "hector:30", "eliwood:f1", "eliwood:f2", "hector:f1", "hector:f2", "hector:32x",
+        ):
+            unavailable.add("merlinus")
+    return replace(chapter, available_character_ids=tuple(
+        character_id for character_id in recruited_by(CHARACTERS, _CHAPTERS, chapter)
+        if character_id not in unavailable
+    ))
+
+
+CHAPTERS = tuple(_with_availability(chapter) for chapter in _CHAPTERS)

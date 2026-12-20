@@ -29,4 +29,6 @@ jobs:
         run: python -m unittest discover -s tests -v
       - name: Verify installed package
         working-directory: ${{ runner.temp }}
-        run: python -c "from fire_emblem_drafter import FE7, DraftOptions, draft; assert draft(FE7, DraftOptions('hector', 12, seed=42)).team_size == 12"
+        run: |
+          python -c "from fire_emblem_drafter import FE7, DraftOptions, draft; result = draft(FE7, DraftOptions('hector', 12, seed=42)); assert result.team_size == 12 and all(map_.covered for map_ in result.chapter_coverage)"
+          python -c "from fire_emblem_drafter import FE8, DraftOptions, draft; result = draft(FE8, DraftOptions('ephraim', 12, include_postlude=True, seed=42)); assert result.team_size == 12 and all(map_.covered for map_ in result.chapter_coverage)"
