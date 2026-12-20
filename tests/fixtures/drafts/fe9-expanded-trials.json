@@ -4,6 +4,7 @@
     "completed_story_clears": 5,
     "difficulty": "hard",
     "excluded_characters": [],
+    "include_gaidens": false,
     "include_lyn": false,
     "include_postlude": true,
     "include_tower": false,
@@ -14,6 +15,7 @@
     "lord_scope": "commanders",
     "lords_count_toward_size": true,
     "new_game_plus": false,
+    "randomize_classes": false,
     "require_chapter_coverage": true,
     "require_lords": false,
     "required_characters": [
@@ -2158,6 +2160,7 @@
         ]
       }
     ],
+    "class_assignments": [],
     "coverage_feasible": null,
     "drafted": [
       {
@@ -2483,6 +2486,7 @@
         "requirement": "Complete the story 5 times"
       }
     ],
+    "prologue_casualties": null,
     "required_chapters": [],
     "routes": [
       {
@@ -2556,6 +2560,9 @@
           "gatrie",
           "ilyana"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -2598,6 +2605,9 @@
           "bastian",
           "volke"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -2640,6 +2650,9 @@
           "kieran",
           "oscar"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -2682,6 +2695,9 @@
           "ike",
           "reyson"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -2724,6 +2740,9 @@
           "ike",
           "oscar"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -2766,6 +2785,9 @@
           "ike",
           "soren"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       }
     ],

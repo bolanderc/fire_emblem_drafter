@@ -5,6 +5,7 @@ from .chapter import Chapter
 from .character import Character
 from .route import RouteRestriction
 from .support import InnateSupport, Support
+from .unit_class import CharacterClassProfile, UnitClass
 
 
 @dataclass(frozen=True)
@@ -21,6 +22,8 @@ class Game:
     postlude_campaign: str = ""
     postlude_uses_clears: bool = False
     innate_supports: Tuple[InnateSupport, ...] = ()
+    classes: Tuple[UnitClass, ...] = ()
+    class_profiles: Tuple[CharacterClassProfile, ...] = ()
 
     def __post_init__(self) -> None:
         characters = {character.id: character for character in self.characters}
@@ -62,8 +65,9 @@ class Game:
         pairs = set()
         partners = {character.id: set() for character in self.characters}
         for support in self.supports:
-            pair = frozenset(support.character_ids)
-            if len(pair) != 2 or not pair <= characters.keys() or pair in pairs:
+            members = frozenset(support.character_ids)
+            pair = support.character_ids if support.directional else members
+            if len(members) != 2 or not members <= characters.keys() or pair in pairs:
                 raise ValueError(f"Invalid support pair: {support.character_ids}")
             pairs.add(pair)
             first, second = support.character_ids
@@ -97,3 +101,17 @@ class Game:
                 raise ValueError(f"Invalid recruitment chapters: {character.id}")
             if set(character.support_partner_ids) != partners[character.id]:
                 raise ValueError(f"Support partners do not match game supports: {character.id}")
+        if self.classes or self.class_profiles:
+            classes = {unit_class.id: unit_class for unit_class in self.classes}
+            profiles = {profile.character_id: profile for profile in self.class_profiles}
+            if len(classes) != len(self.classes) or len(profiles) != len(self.class_profiles):
+                raise ValueError("Class and class profile IDs must be unique")
+            if profiles.keys() != characters.keys():
+                raise ValueError("Each character needs a class profile")
+            for profile in self.class_profiles:
+                canon = classes.get(profile.canon_class_id)
+                if canon is None or (profile.reclass_set and profile.reclass_set not in canon.reclass_sets):
+                    raise ValueError(f"Invalid class profile: {profile.character_id}")
+            for unit_class in self.classes:
+                if unit_class.promotion_class_id and unit_class.promotion_class_id not in classes:
+                    raise ValueError(f"Unknown promotion: {unit_class.id}")

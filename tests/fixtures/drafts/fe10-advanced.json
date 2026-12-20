@@ -4,6 +4,7 @@
     "completed_story_clears": 1,
     "difficulty": "normal",
     "excluded_characters": [],
+    "include_gaidens": false,
     "include_lyn": false,
     "include_postlude": false,
     "include_tower": true,
@@ -11,6 +12,7 @@
     "lord_scope": "commanders",
     "lords_count_toward_size": false,
     "new_game_plus": true,
+    "randomize_classes": false,
     "require_chapter_coverage": true,
     "require_lords": true,
     "required_characters": [
@@ -2262,6 +2264,7 @@
         ]
       }
     ],
+    "class_assignments": [],
     "coverage_feasible": true,
     "drafted": [
       {
@@ -5234,6 +5237,7 @@
       }
     ],
     "postlude_unlocks": [],
+    "prologue_casualties": null,
     "required_chapters": [],
     "routes": [
       {
@@ -5298,6 +5302,9 @@
           "micaiah",
           "edward"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -5336,6 +5343,9 @@
           "micaiah",
           "sothe"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": "A"
       },
       {
@@ -5374,6 +5384,9 @@
           "micaiah",
           "ilyana"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -5412,6 +5425,9 @@
           "micaiah",
           "jill"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -5450,6 +5466,9 @@
           "micaiah",
           "zihark"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -5488,6 +5507,9 @@
           "micaiah",
           "tormod"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -5526,6 +5548,9 @@
           "micaiah",
           "rafiel"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -5564,6 +5589,9 @@
           "micaiah",
           "nephenee"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -5602,6 +5630,9 @@
           "micaiah",
           "lucia"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -5640,6 +5671,9 @@
           "micaiah",
           "astrid"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -5678,6 +5712,9 @@
           "micaiah",
           "calill"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -5716,6 +5753,9 @@
           "micaiah",
           "ike"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -5754,6 +5794,9 @@
           "micaiah",
           "mist"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -5792,6 +5835,9 @@
           "micaiah",
           "oscar"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -5830,6 +5876,9 @@
           "micaiah",
           "kyza"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -5868,6 +5917,9 @@
           "micaiah",
           "janaff"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -5906,6 +5958,9 @@
           "micaiah",
           "tanith"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -5944,6 +5999,9 @@
           "micaiah",
           "sanaki"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -5982,6 +6040,9 @@
           "micaiah",
           "caineghis"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -6020,6 +6081,9 @@
           "micaiah",
           "kurthnaga"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -6058,6 +6122,9 @@
           "micaiah",
           "ena"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -6096,6 +6163,9 @@
           "micaiah",
           "gareth"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -6134,6 +6204,9 @@
           "micaiah",
           "nasir"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -6172,6 +6245,9 @@
           "edward",
           "sothe"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -6210,6 +6286,9 @@
           "edward",
           "ilyana"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -6248,6 +6327,9 @@
           "edward",
           "jill"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -6286,6 +6368,9 @@
           "edward",
           "zihark"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -6324,6 +6409,9 @@
           "edward",
           "tormod"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -6362,6 +6450,9 @@
           "edward",
           "rafiel"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -6400,6 +6491,9 @@
           "edward",
           "elincia"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -6438,6 +6532,9 @@
           "edward",
           "nephenee"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -6476,6 +6573,9 @@
           "edward",
           "lucia"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -6514,6 +6614,9 @@
           "edward",
           "geoffrey"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -6552,6 +6655,9 @@
           "edward",
           "astrid"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -6590,6 +6696,9 @@
           "edward",
           "calill"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -6628,6 +6737,9 @@
           "edward",
           "ike"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -6666,6 +6778,9 @@
           "edward",
           "soren"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -6704,6 +6819,9 @@
           "edward",
           "mist"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -6742,6 +6860,9 @@
           "edward",
           "oscar"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -6780,6 +6901,9 @@
           "edward",
           "kyza"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -6818,6 +6942,9 @@
           "edward",
           "reyson"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -6856,6 +6983,9 @@
           "edward",
           "janaff"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -6894,6 +7024,9 @@
           "edward",
           "tanith"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -6932,6 +7065,9 @@
           "edward",
           "sanaki"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -6970,6 +7106,9 @@
           "edward",
           "tibarn"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -7008,6 +7147,9 @@
           "edward",
           "pelleas"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -7046,6 +7188,9 @@
           "edward",
           "oliver"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -7084,6 +7229,9 @@
           "edward",
           "caineghis"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -7122,6 +7270,9 @@
           "edward",
           "kurthnaga"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -7160,6 +7311,9 @@
           "edward",
           "ena"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -7198,6 +7352,9 @@
           "edward",
           "gareth"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -7236,6 +7393,9 @@
           "edward",
           "nasir"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -7274,6 +7434,9 @@
           "sothe",
           "ilyana"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -7312,6 +7475,9 @@
           "sothe",
           "jill"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -7350,6 +7516,9 @@
           "sothe",
           "zihark"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -7388,6 +7557,9 @@
           "sothe",
           "tormod"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -7426,6 +7598,9 @@
           "sothe",
           "rafiel"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -7464,6 +7639,9 @@
           "sothe",
           "nephenee"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -7502,6 +7680,9 @@
           "sothe",
           "lucia"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -7540,6 +7721,9 @@
           "sothe",
           "astrid"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -7578,6 +7762,9 @@
           "sothe",
           "calill"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -7616,6 +7803,9 @@
           "sothe",
           "ike"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -7654,6 +7844,9 @@
           "sothe",
           "mist"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -7692,6 +7885,9 @@
           "sothe",
           "oscar"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -7730,6 +7926,9 @@
           "sothe",
           "kyza"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -7768,6 +7967,9 @@
           "sothe",
           "janaff"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -7806,6 +8008,9 @@
           "sothe",
           "tanith"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -7844,6 +8049,9 @@
           "sothe",
           "sanaki"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -7882,6 +8090,9 @@
           "sothe",
           "caineghis"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -7920,6 +8131,9 @@
           "sothe",
           "kurthnaga"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -7958,6 +8172,9 @@
           "sothe",
           "ena"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -7996,6 +8213,9 @@
           "sothe",
           "gareth"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -8034,6 +8254,9 @@
           "sothe",
           "nasir"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -8072,6 +8295,9 @@
           "ilyana",
           "jill"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -8110,6 +8336,9 @@
           "ilyana",
           "zihark"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -8148,6 +8377,9 @@
           "ilyana",
           "tormod"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -8186,6 +8418,9 @@
           "ilyana",
           "rafiel"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -8224,6 +8459,9 @@
           "ilyana",
           "elincia"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -8262,6 +8500,9 @@
           "ilyana",
           "nephenee"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -8300,6 +8541,9 @@
           "ilyana",
           "lucia"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -8338,6 +8582,9 @@
           "ilyana",
           "geoffrey"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -8376,6 +8623,9 @@
           "ilyana",
           "astrid"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -8414,6 +8664,9 @@
           "ilyana",
           "calill"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -8452,6 +8705,9 @@
           "ilyana",
           "ike"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -8490,6 +8746,9 @@
           "ilyana",
           "soren"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -8528,6 +8787,9 @@
           "ilyana",
           "mist"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -8566,6 +8828,9 @@
           "ilyana",
           "oscar"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -8604,6 +8869,9 @@
           "ilyana",
           "kyza"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -8642,6 +8910,9 @@
           "ilyana",
           "reyson"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -8680,6 +8951,9 @@
           "ilyana",
           "janaff"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -8718,6 +8992,9 @@
           "ilyana",
           "tanith"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -8756,6 +9033,9 @@
           "ilyana",
           "sanaki"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -8794,6 +9074,9 @@
           "ilyana",
           "tibarn"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -8832,6 +9115,9 @@
           "ilyana",
           "pelleas"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -8870,6 +9156,9 @@
           "ilyana",
           "oliver"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -8908,6 +9197,9 @@
           "ilyana",
           "caineghis"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -8946,6 +9238,9 @@
           "ilyana",
           "kurthnaga"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -8984,6 +9279,9 @@
           "ilyana",
           "ena"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -9022,6 +9320,9 @@
           "ilyana",
           "gareth"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -9060,6 +9361,9 @@
           "ilyana",
           "nasir"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -9098,6 +9402,9 @@
           "jill",
           "zihark"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -9136,6 +9443,9 @@
           "jill",
           "tormod"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -9174,6 +9484,9 @@
           "jill",
           "rafiel"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -9212,6 +9525,9 @@
           "jill",
           "elincia"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -9250,6 +9566,9 @@
           "jill",
           "nephenee"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -9288,6 +9607,9 @@
           "jill",
           "lucia"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -9326,6 +9648,9 @@
           "jill",
           "geoffrey"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -9364,6 +9689,9 @@
           "jill",
           "astrid"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -9402,6 +9730,9 @@
           "jill",
           "calill"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -9440,6 +9771,9 @@
           "jill",
           "ike"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -9478,6 +9812,9 @@
           "jill",
           "soren"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -9516,6 +9853,9 @@
           "jill",
           "mist"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -9554,6 +9894,9 @@
           "jill",
           "oscar"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -9592,6 +9935,9 @@
           "jill",
           "kyza"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -9630,6 +9976,9 @@
           "jill",
           "reyson"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -9668,6 +10017,9 @@
           "jill",
           "janaff"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -9706,6 +10058,9 @@
           "jill",
           "tanith"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -9744,6 +10099,9 @@
           "jill",
           "sanaki"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -9782,6 +10140,9 @@
           "jill",
           "tibarn"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -9820,6 +10181,9 @@
           "jill",
           "pelleas"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -9858,6 +10222,9 @@
           "jill",
           "oliver"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -9896,6 +10263,9 @@
           "jill",
           "caineghis"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -9934,6 +10304,9 @@
           "jill",
           "kurthnaga"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -9972,6 +10345,9 @@
           "jill",
           "ena"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -10010,6 +10386,9 @@
           "jill",
           "gareth"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -10048,6 +10427,9 @@
           "jill",
           "nasir"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -10086,6 +10468,9 @@
           "zihark",
           "tormod"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -10124,6 +10509,9 @@
           "zihark",
           "rafiel"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -10162,6 +10550,9 @@
           "zihark",
           "elincia"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -10200,6 +10591,9 @@
           "zihark",
           "nephenee"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -10238,6 +10632,9 @@
           "zihark",
           "lucia"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -10276,6 +10673,9 @@
           "zihark",
           "geoffrey"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -10314,6 +10714,9 @@
           "zihark",
           "astrid"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -10352,6 +10755,9 @@
           "zihark",
           "calill"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -10390,6 +10796,9 @@
           "zihark",
           "ike"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -10428,6 +10837,9 @@
           "zihark",
           "soren"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -10466,6 +10878,9 @@
           "zihark",
           "mist"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -10504,6 +10919,9 @@
           "zihark",
           "oscar"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -10542,6 +10960,9 @@
           "zihark",
           "kyza"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -10580,6 +11001,9 @@
           "zihark",
           "reyson"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -10618,6 +11042,9 @@
           "zihark",
           "janaff"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -10656,6 +11083,9 @@
           "zihark",
           "tanith"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -10694,6 +11124,9 @@
           "zihark",
           "sanaki"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -10732,6 +11165,9 @@
           "zihark",
           "tibarn"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -10770,6 +11206,9 @@
           "zihark",
           "pelleas"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -10808,6 +11247,9 @@
           "zihark",
           "oliver"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -10846,6 +11288,9 @@
           "tormod",
           "rafiel"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -10884,6 +11329,9 @@
           "tormod",
           "nephenee"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -10922,6 +11370,9 @@
           "tormod",
           "lucia"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -10960,6 +11411,9 @@
           "tormod",
           "astrid"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -10998,6 +11452,9 @@
           "tormod",
           "calill"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -11036,6 +11493,9 @@
           "tormod",
           "ike"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -11074,6 +11534,9 @@
           "tormod",
           "soren"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -11112,6 +11575,9 @@
           "tormod",
           "mist"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -11150,6 +11616,9 @@
           "tormod",
           "oscar"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -11188,6 +11657,9 @@
           "tormod",
           "kyza"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -11226,6 +11698,9 @@
           "tormod",
           "janaff"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -11264,6 +11739,9 @@
           "tormod",
           "tanith"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -11302,6 +11780,9 @@
           "tormod",
           "sanaki"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -11340,6 +11821,9 @@
           "tormod",
           "oliver"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -11378,6 +11862,9 @@
           "tormod",
           "caineghis"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -11416,6 +11903,9 @@
           "tormod",
           "kurthnaga"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -11454,6 +11944,9 @@
           "tormod",
           "ena"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -11492,6 +11985,9 @@
           "tormod",
           "gareth"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -11530,6 +12026,9 @@
           "tormod",
           "nasir"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -11568,6 +12067,9 @@
           "rafiel",
           "nephenee"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -11606,6 +12108,9 @@
           "rafiel",
           "lucia"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -11644,6 +12149,9 @@
           "rafiel",
           "astrid"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -11682,6 +12190,9 @@
           "rafiel",
           "calill"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -11720,6 +12231,9 @@
           "rafiel",
           "ike"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -11758,6 +12272,9 @@
           "rafiel",
           "soren"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -11796,6 +12313,9 @@
           "rafiel",
           "mist"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -11834,6 +12354,9 @@
           "rafiel",
           "oscar"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -11872,6 +12395,9 @@
           "rafiel",
           "kyza"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -11910,6 +12436,9 @@
           "rafiel",
           "janaff"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -11948,6 +12477,9 @@
           "rafiel",
           "tanith"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -11986,6 +12518,9 @@
           "rafiel",
           "sanaki"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -12024,6 +12559,9 @@
           "rafiel",
           "oliver"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -12062,6 +12600,9 @@
           "rafiel",
           "caineghis"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -12100,6 +12641,9 @@
           "rafiel",
           "kurthnaga"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -12138,6 +12682,9 @@
           "rafiel",
           "ena"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -12176,6 +12723,9 @@
           "rafiel",
           "gareth"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -12214,6 +12764,9 @@
           "rafiel",
           "nasir"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -12252,6 +12805,9 @@
           "elincia",
           "nephenee"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -12290,6 +12846,9 @@
           "elincia",
           "lucia"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -12328,6 +12887,9 @@
           "elincia",
           "geoffrey"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -12366,6 +12928,9 @@
           "elincia",
           "astrid"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -12404,6 +12969,9 @@
           "elincia",
           "calill"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -12442,6 +13010,9 @@
           "elincia",
           "oscar"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -12480,6 +13051,9 @@
           "elincia",
           "kyza"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -12518,6 +13092,9 @@
           "elincia",
           "reyson"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -12556,6 +13133,9 @@
           "elincia",
           "janaff"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -12594,6 +13174,9 @@
           "elincia",
           "tanith"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -12632,6 +13215,9 @@
           "elincia",
           "tibarn"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -12670,6 +13256,9 @@
           "elincia",
           "pelleas"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -12708,6 +13297,9 @@
           "nephenee",
           "lucia"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -12746,6 +13338,9 @@
           "nephenee",
           "geoffrey"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -12784,6 +13379,9 @@
           "nephenee",
           "astrid"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -12822,6 +13420,9 @@
           "nephenee",
           "calill"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -12860,6 +13461,9 @@
           "nephenee",
           "ike"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -12898,6 +13502,9 @@
           "nephenee",
           "soren"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -12936,6 +13543,9 @@
           "nephenee",
           "mist"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -12974,6 +13584,9 @@
           "nephenee",
           "oscar"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -13012,6 +13625,9 @@
           "nephenee",
           "kyza"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -13050,6 +13666,9 @@
           "nephenee",
           "reyson"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -13088,6 +13707,9 @@
           "nephenee",
           "janaff"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -13126,6 +13748,9 @@
           "nephenee",
           "tanith"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -13164,6 +13789,9 @@
           "nephenee",
           "sanaki"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -13202,6 +13830,9 @@
           "nephenee",
           "tibarn"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -13240,6 +13871,9 @@
           "nephenee",
           "pelleas"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -13278,6 +13912,9 @@
           "nephenee",
           "oliver"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -13316,6 +13953,9 @@
           "lucia",
           "geoffrey"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -13354,6 +13994,9 @@
           "lucia",
           "astrid"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -13392,6 +14035,9 @@
           "lucia",
           "calill"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -13430,6 +14076,9 @@
           "lucia",
           "ike"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -13468,6 +14117,9 @@
           "lucia",
           "mist"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -13506,6 +14158,9 @@
           "lucia",
           "oscar"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -13544,6 +14199,9 @@
           "lucia",
           "kyza"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -13582,6 +14240,9 @@
           "lucia",
           "reyson"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -13620,6 +14281,9 @@
           "lucia",
           "janaff"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -13658,6 +14322,9 @@
           "lucia",
           "tanith"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -13696,6 +14363,9 @@
           "lucia",
           "sanaki"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -13734,6 +14404,9 @@
           "lucia",
           "tibarn"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -13772,6 +14445,9 @@
           "lucia",
           "pelleas"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -13810,6 +14486,9 @@
           "lucia",
           "caineghis"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -13848,6 +14527,9 @@
           "lucia",
           "kurthnaga"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -13886,6 +14568,9 @@
           "lucia",
           "ena"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -13924,6 +14609,9 @@
           "lucia",
           "gareth"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -13962,6 +14650,9 @@
           "lucia",
           "nasir"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -14000,6 +14691,9 @@
           "geoffrey",
           "astrid"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -14038,6 +14732,9 @@
           "geoffrey",
           "calill"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -14076,6 +14773,9 @@
           "geoffrey",
           "oscar"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -14114,6 +14814,9 @@
           "geoffrey",
           "kyza"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -14152,6 +14855,9 @@
           "geoffrey",
           "reyson"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -14190,6 +14896,9 @@
           "geoffrey",
           "janaff"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -14228,6 +14937,9 @@
           "geoffrey",
           "tanith"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -14266,6 +14978,9 @@
           "geoffrey",
           "tibarn"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -14304,6 +15019,9 @@
           "geoffrey",
           "pelleas"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -14342,6 +15060,9 @@
           "astrid",
           "calill"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -14380,6 +15101,9 @@
           "astrid",
           "ike"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -14418,6 +15142,9 @@
           "astrid",
           "soren"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -14456,6 +15183,9 @@
           "astrid",
           "mist"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -14494,6 +15224,9 @@
           "astrid",
           "oscar"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -14532,6 +15265,9 @@
           "astrid",
           "kyza"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -14570,6 +15306,9 @@
           "astrid",
           "reyson"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -14608,6 +15347,9 @@
           "astrid",
           "janaff"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -14646,6 +15388,9 @@
           "astrid",
           "tanith"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -14684,6 +15429,9 @@
           "astrid",
           "sanaki"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -14722,6 +15470,9 @@
           "astrid",
           "tibarn"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -14760,6 +15511,9 @@
           "astrid",
           "pelleas"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -14798,6 +15552,9 @@
           "astrid",
           "oliver"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -14836,6 +15593,9 @@
           "astrid",
           "caineghis"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -14874,6 +15634,9 @@
           "astrid",
           "kurthnaga"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -14912,6 +15675,9 @@
           "astrid",
           "ena"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -14950,6 +15716,9 @@
           "astrid",
           "gareth"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -14988,6 +15757,9 @@
           "astrid",
           "nasir"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -15026,6 +15798,9 @@
           "calill",
           "ike"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -15064,6 +15839,9 @@
           "calill",
           "soren"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -15102,6 +15880,9 @@
           "calill",
           "mist"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -15140,6 +15921,9 @@
           "calill",
           "oscar"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -15178,6 +15962,9 @@
           "calill",
           "kyza"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -15216,6 +16003,9 @@
           "calill",
           "reyson"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -15254,6 +16044,9 @@
           "calill",
           "janaff"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -15292,6 +16085,9 @@
           "calill",
           "tanith"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -15330,6 +16126,9 @@
           "calill",
           "sanaki"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -15368,6 +16167,9 @@
           "calill",
           "tibarn"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -15406,6 +16208,9 @@
           "calill",
           "pelleas"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -15444,6 +16249,9 @@
           "calill",
           "oliver"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -15482,6 +16290,9 @@
           "calill",
           "caineghis"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -15520,6 +16331,9 @@
           "calill",
           "kurthnaga"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -15558,6 +16372,9 @@
           "calill",
           "ena"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -15596,6 +16413,9 @@
           "calill",
           "gareth"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -15634,6 +16454,9 @@
           "calill",
           "nasir"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -15672,6 +16495,9 @@
           "ike",
           "soren"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -15710,6 +16536,9 @@
           "ike",
           "mist"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -15748,6 +16577,9 @@
           "ike",
           "oscar"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -15786,6 +16618,9 @@
           "ike",
           "kyza"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -15824,6 +16659,9 @@
           "ike",
           "reyson"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -15862,6 +16700,9 @@
           "ike",
           "janaff"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -15900,6 +16741,9 @@
           "ike",
           "tanith"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -15938,6 +16782,9 @@
           "ike",
           "sanaki"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -15976,6 +16823,9 @@
           "ike",
           "oliver"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -16014,6 +16864,9 @@
           "ike",
           "caineghis"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -16052,6 +16905,9 @@
           "ike",
           "kurthnaga"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -16090,6 +16946,9 @@
           "ike",
           "ena"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -16128,6 +16987,9 @@
           "ike",
           "gareth"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -16166,6 +17028,9 @@
           "ike",
           "nasir"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -16204,6 +17069,9 @@
           "soren",
           "mist"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -16242,6 +17110,9 @@
           "soren",
           "oscar"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -16280,6 +17151,9 @@
           "soren",
           "kyza"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -16318,6 +17192,9 @@
           "soren",
           "reyson"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -16356,6 +17233,9 @@
           "soren",
           "janaff"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -16394,6 +17274,9 @@
           "soren",
           "tanith"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -16432,6 +17315,9 @@
           "soren",
           "oliver"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -16470,6 +17356,9 @@
           "mist",
           "oscar"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -16508,6 +17397,9 @@
           "mist",
           "kyza"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -16546,6 +17438,9 @@
           "mist",
           "reyson"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -16584,6 +17479,9 @@
           "mist",
           "janaff"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -16622,6 +17520,9 @@
           "mist",
           "tanith"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -16660,6 +17561,9 @@
           "mist",
           "sanaki"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -16698,6 +17602,9 @@
           "mist",
           "oliver"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -16736,6 +17643,9 @@
           "mist",
           "caineghis"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -16774,6 +17684,9 @@
           "mist",
           "kurthnaga"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -16812,6 +17725,9 @@
           "mist",
           "ena"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -16850,6 +17766,9 @@
           "mist",
           "gareth"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -16888,6 +17807,9 @@
           "mist",
           "nasir"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -16926,6 +17848,9 @@
           "oscar",
           "kyza"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -16964,6 +17889,9 @@
           "oscar",
           "reyson"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -17002,6 +17930,9 @@
           "oscar",
           "janaff"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -17040,6 +17971,9 @@
           "oscar",
           "tanith"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -17078,6 +18012,9 @@
           "oscar",
           "sanaki"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -17116,6 +18053,9 @@
           "oscar",
           "tibarn"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -17154,6 +18094,9 @@
           "oscar",
           "pelleas"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -17192,6 +18135,9 @@
           "oscar",
           "oliver"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -17230,6 +18176,9 @@
           "kyza",
           "reyson"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -17268,6 +18217,9 @@
           "kyza",
           "janaff"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -17306,6 +18258,9 @@
           "kyza",
           "tanith"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -17344,6 +18299,9 @@
           "kyza",
           "sanaki"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -17382,6 +18340,9 @@
           "kyza",
           "tibarn"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -17420,6 +18381,9 @@
           "kyza",
           "pelleas"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -17458,6 +18422,9 @@
           "kyza",
           "oliver"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -17496,6 +18463,9 @@
           "reyson",
           "janaff"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -17534,6 +18504,9 @@
           "reyson",
           "tanith"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -17572,6 +18545,9 @@
           "reyson",
           "tibarn"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -17610,6 +18586,9 @@
           "reyson",
           "pelleas"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -17648,6 +18627,9 @@
           "janaff",
           "tanith"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -17686,6 +18668,9 @@
           "janaff",
           "sanaki"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -17724,6 +18709,9 @@
           "janaff",
           "tibarn"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -17762,6 +18750,9 @@
           "janaff",
           "pelleas"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -17800,6 +18791,9 @@
           "janaff",
           "oliver"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -17838,6 +18832,9 @@
           "janaff",
           "caineghis"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -17876,6 +18873,9 @@
           "janaff",
           "kurthnaga"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -17914,6 +18914,9 @@
           "janaff",
           "ena"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -17952,6 +18955,9 @@
           "janaff",
           "gareth"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -17990,6 +18996,9 @@
           "janaff",
           "nasir"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -18028,6 +19037,9 @@
           "tanith",
           "sanaki"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -18066,6 +19078,9 @@
           "tanith",
           "tibarn"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -18104,6 +19119,9 @@
           "tanith",
           "pelleas"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -18142,6 +19160,9 @@
           "tanith",
           "oliver"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -18180,6 +19201,9 @@
           "sanaki",
           "caineghis"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -18218,6 +19242,9 @@
           "sanaki",
           "kurthnaga"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -18256,6 +19283,9 @@
           "sanaki",
           "ena"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -18294,6 +19324,9 @@
           "sanaki",
           "gareth"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -18332,6 +19365,9 @@
           "sanaki",
           "nasir"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -18370,6 +19406,9 @@
           "tibarn",
           "pelleas"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -18408,6 +19447,9 @@
           "caineghis",
           "kurthnaga"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -18446,6 +19488,9 @@
           "caineghis",
           "ena"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -18484,6 +19529,9 @@
           "caineghis",
           "gareth"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -18522,6 +19570,9 @@
           "caineghis",
           "nasir"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -18560,6 +19611,9 @@
           "kurthnaga",
           "ena"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -18598,6 +19652,9 @@
           "kurthnaga",
           "gareth"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -18636,6 +19693,9 @@
           "kurthnaga",
           "nasir"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -18674,6 +19734,9 @@
           "ena",
           "gareth"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -18712,6 +19775,9 @@
           "ena",
           "nasir"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -18750,6 +19816,9 @@
           "gareth",
           "nasir"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       }
     ],
