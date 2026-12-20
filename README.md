@@ -1,6 +1,6 @@
 # Fire Emblem Drafter
 
-A Python library for generating legal Fire Emblem teams, finding compatible support pairings, and reporting required routes and map coverage. Version 0.5.0 supports The Blazing Blade (FE7), The Sacred Stones (FE8), Path of Radiance (FE9), Radiant Dawn (FE10), and Shadow Dragon (FE11).
+A Python library for generating legal Fire Emblem teams, finding compatible support pairings, and reporting required routes and map coverage. Version 0.5.1 supports The Blazing Blade (FE7), The Sacred Stones (FE8), Path of Radiance (FE9), Radiant Dawn (FE10), and Shadow Dragon (FE11).
 
 ## Installation
 
@@ -67,7 +67,8 @@ The same seed and options reproduce a draft. A missing seed produces a new rando
 | `new_game_plus` | FE10: permit Pelleas and Lehran after loading Clear Data (default `False`) |
 | `transferred_a_supports` | FE10: tuple of FE9 A-support character ID pairs (default empty) |
 | `include_gaidens` | FE11: permit feasible gaiden recruits (default `False`) |
-| `randomize_classes` | FE11: assign legal reclasses and their standard promotions (default `False`) |
+| `randomize_classes` | FE8: choose legal promotion paths. FE9: choose promotion weapon types. FE11: assign legal reclasses and their standard promotions (default `False`) |
+| `both_routes_cleared` | FE8: permit extra trainee branches after completing both Eirika's and Ephraim's routes (default `False`) |
 
 ### Chapter coverage
 
@@ -115,6 +116,22 @@ for unlock in result.postlude_unlocks:
 ```
 
 Postgame bonus characters start locked. The draft must contain an immediately usable story character or required free lord to begin unlocking them, even with the story coverage option disabled. The Tower of Valni and Lagdou Ruins floors are represented using the starting roster for coverage. Repeated runs and kills are unlock requirements reported for selected bonus characters. The engine leaves gold, levels, equipment, combat and skirmish management to the player. Bonus characters have no support partners and become usable after their unlock. Orson may be drafted for Creature Campaign without counting as drafted story coverage in Chapter 5x.
+
+#### Class promotions
+
+Every FE8 draft includes the canon recruitment class of each selected character and any fixed promotion. Set `randomize_classes=True` to choose a legal promotion for classes with multiple options. Ross, Amelia and Ewan receive a two-stage path reported in `intermediate_class_ids` and `promotion_class_id`. Fixed promotions, prepromotes and special classes retain their normal behavior. Players who have cleared both story routes can set `both_routes_cleared=True` to include the extra trainee paths, including in Creature Campaign.
+
+```python
+result = draft(FE8, DraftOptions(
+    "eirika", 12, required_characters=("ross", "amelia", "ewan"),
+    randomize_classes=True, both_routes_cleared=True, seed=42,
+))
+for assignment in result.class_assignments:
+    print(assignment.character_id, assignment.assigned_class_id,
+          assignment.intermediate_class_ids, assignment.promotion_class_id)
+```
+
+With randomization off, branching promotions remain unselected. Promotions are planned choices and assume the player can obtain the relevant items and meet the promotion conditions.
 
 ### Path of Radiance
 
@@ -166,6 +183,10 @@ for bond in result.innate_supports:
 ```
 
 The clear count includes the story clear in a combined draft. Unlocked bonus units can cover Trial Maps immediately, including a standalone draft consisting only of unlocked bonus units. Their unlock requirements are reported in `postlude_unlocks`. Normal support pairs in Trial Maps represent supports carried over from the completed story; Trial Maps do not build new ranks. The engine assumes recruitment and survival on the chosen route and does not simulate actual save state, deployment, levels, or combat.
+
+#### Class promotions
+
+FE9 drafts include canon recruitment classes and fixed promotions, including Volke's Assassin promotion. Sothe and laguz have no promotion. With `randomize_classes=True`, Oscar, Kieran, Astrid and Makalov receive one additional legal weapon type when promoting to Paladin, excluding their starting weapon. Soren, Ilyana and Tormod receive a choice of staff or knife when promoting to Sage. These choices appear in `promotion_weapon_type`. Already promoted characters retain their recruitment classes and existing weapon access. With randomization off, these optional weapon choices remain unselected. The class assignments for Trial Maps describe the same recruitment and promotion paths available in story play.
 
 ### Radiant Dawn
 
@@ -286,7 +307,7 @@ python -m coverage xml
 
 The coverage configuration measures the production `fire_emblem_drafter` package and requires at least 90% combined coverage. CI applies the same gate on Python 3.8 and 3.12 and uploads a coverage XML report for each version.
 
-The 22 fixed-seed JSON snapshots under `tests/fixtures/drafts/` capture all supported campaigns, optional game modes and representative special rules. Each contains its draft options, the complete structured result, and derived summary values. CI compares them using two different Python hash seeds.
+The 25 fixed-seed JSON snapshots under `tests/fixtures/drafts/` capture all supported campaigns, optional game modes and representative special rules. Each contains its draft options, the complete structured result, and derived summary values. CI compares them using two different Python hash seeds.
 
 Run the snapshot checks alone with:
 
@@ -320,6 +341,10 @@ See [CHANGELOG.md](CHANGELOG.md) for release history.
 - [Triangle Attack — Chapter reference](https://fe8.triangleattack.com/chapters)
 - [Fire Emblem Wiki — Creature Campaign](https://fireemblemwiki.org/wiki/Creature_Campaign)
 - [Fire Emblem Wiki — Affinities](https://fireemblemwiki.org/wiki/Affinity)
+- [Serenes Forest — Recruitment classes](https://serenesforest.net/the-sacred-stones/characters/base-stats/)
+- [Serenes Forest — Promotion branches](https://serenesforest.net/the-sacred-stones/classes/introduction/)
+- [Fire Emblem Wiki — Trainee promotion paths](https://fireemblemwiki.org/wiki/Class_change/Game_Boy_Advance_games)
+- [Serenes Forest — Super trainee unlock](https://serenesforest.net/the-sacred-stones/miscellaneous/super-trainees/)
 
 ## FE9 sources
 
@@ -330,6 +355,7 @@ See [CHANGELOG.md](CHANGELOG.md) for release history.
 - [Fire Emblem Wiki — Affinity and innate bonuses](https://fireemblemwiki.org/wiki/Support_bonuses_in_Fire_Emblem:_Path_of_Radiance)
 - [Serenes Forest — Trial Maps](https://serenesforest.net/path-of-radiance/miscellaneous/trial-maps/)
 - [Fire Emblem Wiki — Affinities](https://fireemblemwiki.org/wiki/Affinity)
+- [Serenes Forest — Recruitment classes and promotions](https://serenesforest.net/path-of-radiance/classes/introduction/)
 
 ## FE10 sources
 

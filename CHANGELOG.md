@@ -2,6 +2,15 @@
 
 ## [Unreleased]
 
+## [0.5.1] - 2026-12-20
+
+### Added
+
+- FE8 canon recruitment classes and seeded branching promotions, including both promotion stages for trainees. Extra trainee branches require `both_routes_cleared=True`.
+- FE9 canon recruitment classes and fixed promotions, with optional randomization of Paladin and Sage promotion weapon choices.
+- Reusable promotion branches, character-specific promotion eligibility, intermediate promotion classes and selected promotion weapon types.
+- Three fixed-seed promotion snapshots and regression checks for legal paths, unlocks and seed stability.
+
 ## [0.5.0] - 2026-12-20
 
 ### Added
