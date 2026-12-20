@@ -2,6 +2,20 @@
 
 ## [Unreleased]
 
+## [0.5.0] - 2026-12-20
+
+### Added
+
+- Shadow Dragon (FE11), with 59 named characters, Normal and Hard campaigns, and chapter-by-chapter coverage.
+- Optional gaiden recruitment, survivor limits, legal Normal prologue casualties, and mutually exclusive recruits.
+- Reusable class definitions, canon class assignments and seeded class randomization that respects recruitment tiers and chapter-specific family capacities.
+- Directional FE11 supports with starting points, chapter thresholds, rank bonuses and theoretical maximum ranks.
+- Five FE11 fixed-seed result snapshots, feasibility regression tests, and an installed-package CI smoke test.
+
+### Changed
+
+- Structured draft results include class assignments and prologue casualties. Support records include directional status, starting points and maximum rank. Existing FE7–FE10 seeded teams and support results are preserved.
+
 ## [0.4.1] - 2026-12-20
 
 ### Added

@@ -1,6 +1,6 @@
 # Fire Emblem Drafter
 
-A Python library for generating legal Fire Emblem teams, finding compatible support pairings, and reporting required routes and map coverage. Version 0.4.1 supports The Blazing Blade (FE7), The Sacred Stones (FE8), Path of Radiance (FE9), and Radiant Dawn (FE10).
+A Python library for generating legal Fire Emblem teams, finding compatible support pairings, and reporting required routes and map coverage. Version 0.5.0 supports The Blazing Blade (FE7), The Sacred Stones (FE8), Path of Radiance (FE9), Radiant Dawn (FE10), and Shadow Dragon (FE11).
 
 ## Installation
 
@@ -48,7 +48,7 @@ The same seed and options reproduce a draft. A missing seed produces a new rando
 
 | Option | Behavior |
 | --- | --- |
-| `campaign` | FE7: `lyn`, `eliwood`, `hector`. FE8: `eirika`, `ephraim`, `creature-campaign`. FE9: `story`, `trial-maps`. FE10: `story` |
+| `campaign` | FE7: `lyn`, `eliwood`, `hector`. FE8: `eirika`, `ephraim`, `creature-campaign`. FE9: `story`, `trial-maps`. FE10: `story`. FE11: `normal`, `hard` |
 | `team_size` | Number of counted draft slots |
 | `include_lyn` | Include Lyn's story before a main campaign |
 | `include_postlude` | Include Creature Campaign after either FE8 story route or Trial Maps after FE9's story |
@@ -66,6 +66,8 @@ The same seed and options reproduce a draft. A missing seed produces a new rando
 | `tower_size` | FE10: optional exact initial Tower size (7–17); implies `include_tower` |
 | `new_game_plus` | FE10: permit Pelleas and Lehran after loading Clear Data (default `False`) |
 | `transferred_a_supports` | FE10: tuple of FE9 A-support character ID pairs (default empty) |
+| `include_gaidens` | FE11: permit feasible gaiden recruits (default `False`) |
+| `randomize_classes` | FE11: assign legal reclasses and their standard promotions (default `False`) |
 
 ### Chapter coverage
 
@@ -220,6 +222,40 @@ FE10 uses eight affinities with stronger Heaven and Earth bonuses and rounds hal
 
 The 43 default playable-character bond pairs provide equal critical and critical avoidance bonuses when adjacent. Extra bonds can be supplied through valid disjoint FE9 A-support pairs; transfers add a +5 bond where no default bond exists. A valid FE9 pair with an unavailable FE10 counterpart has no effect. The result lists usable bonds in `innate_supports`, with `critical_bonus` and `critical_avoid_bonus`. The pool identifies possible relationships without assigning actual buddy ranks, simulating support points, or enforcing combat and recruitment actions.
 
+### Shadow Dragon
+
+Use `FE11` with `campaign="normal"` or `campaign="hard"`. The 59 named characters and 34 possible maps include Normal's four prologue maps and five optional gaidens. All five Hard difficulties share the same recruitment and chapter structure. Marth is the lord and can be counted or free using the common lord options.
+
+```python
+from fire_emblem_drafter import FE11, DraftOptions, draft
+
+result = draft(FE11, DraftOptions(
+    campaign="normal",
+    team_size=12,
+    include_gaidens=True,
+    randomize_classes=True,
+    seed=42,
+))
+
+for assignment in result.class_assignments:
+    print(assignment.character_id, assignment.assigned_class_id,
+          assignment.promotion_class_id, assignment.earliest_reclass_chapter_id)
+
+print(result.prologue_casualties)
+```
+
+Normal requires an undrafted prologue companion as the decoy. Drafting Norne requires an additional undrafted companion to be lost. Both decisions are returned in `prologue_casualties`; Hard skips the prologue and excludes Frey and Norne.
+
+The `arran-samson` route accepts `arran` or `samson`, and the `finale` route accepts `gotoh` or `nagi`. Nagi is also mutually exclusive with Tiki. Gaiden recruitment requires `include_gaidens=True`. Chapters 6x, 12x, 17x and 20x require at most 15 surviving units at the preceding checkpoint, including Marth and any undrafted units needed for subsequent drafted recruits. The engine assumes other undrafted units can be lost as necessary. Chapter 24x requires the Nagi route and forfeiting Tiki and Falchion. `required_chapters` identifies gaidens needed by the selected roster or requested route, while `chapter_coverage` includes feasible reachable maps.
+
+#### Classes
+
+Each character has a class profile and a canon recruitment class. The shared class catalog identifies reclass families, recruitment tiers, legal reclass sets and offline promotions. Default drafts return the canon classes. Randomized drafts preserve the character's recruitment tier and legal reclass set, leave unique classes fixed, and use normal offline promotions (including Pegasus Knight to Dracoknight). Reclassing starts at Chapter 4. The matching algorithm assigns a distinct family-capacity slot to each reclassable unit when its first preparation becomes available, assuming other units can be managed to accommodate the assignments. If an optional map is skipped, the assignment can be made at the next preparation. The same seed and roster options select the same characters with either class mode.
+
+#### Supports
+
+FE11's 126 directional relationships report the receiving character first and the supporting character second in `character_ids`. Each returned support includes starting points, cumulative C/B/A chapter thresholds, rank bonuses and `maximum_rank`, which is the highest theoretically attainable rank across compatible maps. Actual support points depend on which characters the player deploys together.
+
 ## Project structure
 
 - `fire_emblem_drafter/models/` contains the shared character, chapter, game, support and route objects.
@@ -227,6 +263,7 @@ The 43 default playable-character bond pairs provide equal critical and critical
 - `fire_emblem_drafter/games/fe8/` contains FE8 story and postlogue data.
 - `fire_emblem_drafter/games/fe9/` contains FE9 story, Trial Maps and Tellius support mechanics.
 - `fire_emblem_drafter/games/fe10/` contains FE10 story, army and Tower constraints, and buddy/bond support mechanics.
+- `fire_emblem_drafter/games/fe11/` contains FE11 recruitment, survivor constraints, class capacity matching and directional supports.
 - `fire_emblem_drafter/drafting/` contains draft options, results and the shared engine.
 - `legacy/fireemblemrandomizer.py` preserves the original script and its existing data for future game implementations.
 
@@ -249,7 +286,7 @@ python -m coverage xml
 
 The coverage configuration measures the production `fire_emblem_drafter` package and requires at least 90% combined coverage. CI applies the same gate on Python 3.8 and 3.12 and uploads a coverage XML report for each version.
 
-The 17 fixed-seed JSON snapshots under `tests/fixtures/drafts/` capture all supported campaigns, optional game modes and representative special rules. Each contains its draft options, the complete structured result, and derived summary values. CI compares them using two different Python hash seeds.
+The 22 fixed-seed JSON snapshots under `tests/fixtures/drafts/` capture all supported campaigns, optional game modes and representative special rules. Each contains its draft options, the complete structured result, and derived summary values. CI compares them using two different Python hash seeds.
 
 Run the snapshot checks alone with:
 
@@ -304,3 +341,14 @@ See [CHANGELOG.md](CHANGELOG.md) for release history.
 - [Serenes Forest — Buddy supports](https://serenesforest.net/radiant-dawn/characters/supports/buddy-supports/)
 - [Serenes Forest — Bond supports](https://serenesforest.net/radiant-dawn/characters/supports/bond-supports/)
 - [Serenes Forest — Data transfer](https://serenesforest.net/radiant-dawn/miscellaneous/data-transfer/)
+
+## FE11 sources
+
+- [Serenes Forest — Recruitment](https://serenesforest.net/shadow-dragon/characters/recruitment/)
+- [Serenes Forest — Directional support bonuses](https://serenesforest.net/shadow-dragon/characters/support-bonus/)
+- [Serenes Forest — Gaiden chapters](https://serenesforest.net/shadow-dragon/miscellaneous/gaiden-chapters/)
+- [Serenes Forest — Reclassing](https://serenesforest.net/shadow-dragon/classes/reclassing/)
+- [Fire Emblem Wiki — Chapter list](https://fireemblemwiki.org/wiki/List_of_chapters_in_Fire_Emblem:_Shadow_Dragon)
+- [Fire Emblem Wiki — Reclass family capacities](https://fireemblemwiki.org/wiki/Reclass)
+- [Fire Emblem Wiki — Prologue II](https://fireemblemwiki.org/wiki/Prologue_II)
+- [Fire Emblem Wiki — Prologue IV](https://fireemblemwiki.org/wiki/Prologue_IV)
