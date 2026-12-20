@@ -1,0 +1,51 @@
+from dataclasses import dataclass
+from typing import Tuple
+
+from ..models import Chapter, Character, RouteChoice, Support
+
+
+@dataclass(frozen=True)
+class DraftEntry:
+    """One draft slot, which may represent characters who share a slot."""
+
+    id: str
+    characters: Tuple[Character, ...]
+
+    @property
+    def name(self) -> str:
+        return "/".join(character.name for character in self.characters)
+
+
+@dataclass(frozen=True)
+class RouteResult:
+    id: str
+    name: str
+    compatible_choices: Tuple[RouteChoice, ...]
+
+    @property
+    def required(self) -> bool:
+        return len(self.compatible_choices) == 1
+
+
+@dataclass(frozen=True)
+class DraftResult:
+    game_id: str
+    campaign: str
+    include_lyn: bool
+    drafted: Tuple[DraftEntry, ...]
+    free: Tuple[DraftEntry, ...]
+    supports: Tuple[Support, ...]
+    routes: Tuple[RouteResult, ...]
+    required_chapters: Tuple[Chapter, ...] = ()
+
+    @property
+    def team_size(self) -> int:
+        return len(self.drafted)
+
+    @property
+    def characters(self) -> Tuple[Character, ...]:
+        return tuple(
+            character
+            for entry in self.drafted + self.free
+            for character in entry.characters
+        )

@@ -493,6 +493,8 @@ class Game:
                                "Heath", "Hawkeye", "Geitz", "Pent", "Louise",
                                "Karel", "Harken", "Nino", "Jaffar", "Vaida",
                                "Renault", "Athos"]
+            self.num_splits = 1
+            self.split_chars = [[["Wallace"], ["Geitz"]]]
             if self.mode == "Hector":
                 self.characters = np.append(self.characters, ["Farina", "Karla"])
             if self.mode == "Lyn".lower():
@@ -1462,6 +1464,6 @@ class Game:
                     f.write("\n\n")
         
         
-fe = Game(8)
-fe.randomize(12, all_chapters=True, force_lord=True, detailed_report=True)
+fe = Game(7)
+fe.randomize(12, all_chapters=True, force_lord=True, detailed_report=False)
         
