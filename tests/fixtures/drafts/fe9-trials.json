@@ -1,0 +1,987 @@
+{
+  "options": {
+    "campaign": "trial-maps",
+    "completed_story_clears": 15,
+    "difficulty": "hard",
+    "excluded_characters": [],
+    "include_lyn": false,
+    "include_postlude": false,
+    "include_tower": false,
+    "linked_gba_games": [
+      "fe7",
+      "fe8"
+    ],
+    "lord_scope": "commanders",
+    "lords_count_toward_size": true,
+    "new_game_plus": false,
+    "require_chapter_coverage": true,
+    "require_lords": false,
+    "required_characters": [
+      "ashnard",
+      "petrine"
+    ],
+    "route_choices": {},
+    "seed": 42,
+    "team_size": 12,
+    "tower_size": null,
+    "transferred_a_supports": []
+  },
+  "result": {
+    "campaign": "trial-maps",
+    "chapter_coverage": [
+      {
+        "chapter": {
+          "available_character_ids": [
+            "ike",
+            "titania",
+            "oscar",
+            "boyd",
+            "rhys",
+            "shinon",
+            "gatrie",
+            "soren",
+            "mia",
+            "ilyana",
+            "mist",
+            "rolf",
+            "marcia",
+            "lethe",
+            "mordecai",
+            "volke",
+            "kieran",
+            "brom",
+            "nephenee",
+            "zihark",
+            "sothe",
+            "jill",
+            "astrid",
+            "makalov",
+            "tormod",
+            "muarim",
+            "stefan",
+            "devdan",
+            "tanith",
+            "reyson",
+            "janaff",
+            "ulki",
+            "calill",
+            "tauroneo",
+            "haar",
+            "ranulf",
+            "bastian",
+            "lucia",
+            "geoffrey",
+            "largo",
+            "elincia",
+            "nasir",
+            "ena",
+            "tibarn",
+            "naesala",
+            "giffca",
+            "oliver",
+            "shiharam",
+            "petrine",
+            "bryce",
+            "ashnard"
+          ],
+          "campaign": "trial-maps",
+          "free_guest_character_ids": [],
+          "id": "trial:1",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "easy",
+          "name": "Hillside Battle",
+          "number": "1",
+          "optional": true,
+          "requirement": "Complete the story once",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "titania",
+          "shinon",
+          "gatrie",
+          "soren",
+          "mia",
+          "mordecai",
+          "volke",
+          "brom",
+          "devdan",
+          "haar",
+          "petrine",
+          "ashnard"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "ike",
+            "titania",
+            "oscar",
+            "boyd",
+            "rhys",
+            "shinon",
+            "gatrie",
+            "soren",
+            "mia",
+            "ilyana",
+            "mist",
+            "rolf",
+            "marcia",
+            "lethe",
+            "mordecai",
+            "volke",
+            "kieran",
+            "brom",
+            "nephenee",
+            "zihark",
+            "sothe",
+            "jill",
+            "astrid",
+            "makalov",
+            "tormod",
+            "muarim",
+            "stefan",
+            "devdan",
+            "tanith",
+            "reyson",
+            "janaff",
+            "ulki",
+            "calill",
+            "tauroneo",
+            "haar",
+            "ranulf",
+            "bastian",
+            "lucia",
+            "geoffrey",
+            "largo",
+            "elincia",
+            "nasir",
+            "ena",
+            "tibarn",
+            "naesala",
+            "giffca",
+            "oliver",
+            "shiharam",
+            "petrine",
+            "bryce",
+            "ashnard"
+          ],
+          "campaign": "trial-maps",
+          "free_guest_character_ids": [],
+          "id": "trial:2",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "normal",
+          "name": "Lonely Isle",
+          "number": "2",
+          "optional": true,
+          "requirement": "Clear Normal or Hard difficulty",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "titania",
+          "shinon",
+          "gatrie",
+          "soren",
+          "mia",
+          "mordecai",
+          "volke",
+          "brom",
+          "devdan",
+          "haar",
+          "petrine",
+          "ashnard"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "ike",
+            "titania",
+            "oscar",
+            "boyd",
+            "rhys",
+            "shinon",
+            "gatrie",
+            "soren",
+            "mia",
+            "ilyana",
+            "mist",
+            "rolf",
+            "marcia",
+            "lethe",
+            "mordecai",
+            "volke",
+            "kieran",
+            "brom",
+            "nephenee",
+            "zihark",
+            "sothe",
+            "jill",
+            "astrid",
+            "makalov",
+            "tormod",
+            "muarim",
+            "stefan",
+            "devdan",
+            "tanith",
+            "reyson",
+            "janaff",
+            "ulki",
+            "calill",
+            "tauroneo",
+            "haar",
+            "ranulf",
+            "bastian",
+            "lucia",
+            "geoffrey",
+            "largo",
+            "elincia",
+            "nasir",
+            "ena",
+            "tibarn",
+            "naesala",
+            "giffca",
+            "oliver",
+            "shiharam",
+            "petrine",
+            "bryce",
+            "ashnard"
+          ],
+          "campaign": "trial-maps",
+          "free_guest_character_ids": [],
+          "id": "trial:3",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "hard",
+          "name": "Strange Turn",
+          "number": "3",
+          "optional": true,
+          "requirement": "Clear Hard difficulty",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "titania",
+          "shinon",
+          "gatrie",
+          "soren",
+          "mia",
+          "mordecai",
+          "volke",
+          "brom",
+          "devdan",
+          "haar",
+          "petrine",
+          "ashnard"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "ike",
+            "titania",
+            "oscar",
+            "boyd",
+            "rhys",
+            "shinon",
+            "gatrie",
+            "soren",
+            "mia",
+            "ilyana",
+            "mist",
+            "rolf",
+            "marcia",
+            "lethe",
+            "mordecai",
+            "volke",
+            "kieran",
+            "brom",
+            "nephenee",
+            "zihark",
+            "sothe",
+            "jill",
+            "astrid",
+            "makalov",
+            "tormod",
+            "muarim",
+            "stefan",
+            "devdan",
+            "tanith",
+            "reyson",
+            "janaff",
+            "ulki",
+            "calill",
+            "tauroneo",
+            "haar",
+            "ranulf",
+            "bastian",
+            "lucia",
+            "geoffrey",
+            "largo",
+            "elincia",
+            "nasir",
+            "ena",
+            "tibarn",
+            "naesala",
+            "giffca",
+            "oliver",
+            "shiharam",
+            "petrine",
+            "bryce",
+            "ashnard"
+          ],
+          "campaign": "trial-maps",
+          "free_guest_character_ids": [],
+          "id": "trial:4",
+          "linked_game_ids": [
+            "fe7",
+            "fe8"
+          ],
+          "minimum_clear_difficulty": "easy",
+          "name": "Desperation",
+          "number": "4",
+          "optional": true,
+          "requirement": "Link either GBA game",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "titania",
+          "shinon",
+          "gatrie",
+          "soren",
+          "mia",
+          "mordecai",
+          "volke",
+          "brom",
+          "devdan",
+          "haar",
+          "petrine",
+          "ashnard"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "ike",
+            "titania",
+            "oscar",
+            "boyd",
+            "rhys",
+            "shinon",
+            "gatrie",
+            "soren",
+            "mia",
+            "ilyana",
+            "mist",
+            "rolf",
+            "marcia",
+            "lethe",
+            "mordecai",
+            "volke",
+            "kieran",
+            "brom",
+            "nephenee",
+            "zihark",
+            "sothe",
+            "jill",
+            "astrid",
+            "makalov",
+            "tormod",
+            "muarim",
+            "stefan",
+            "devdan",
+            "tanith",
+            "reyson",
+            "janaff",
+            "ulki",
+            "calill",
+            "tauroneo",
+            "haar",
+            "ranulf",
+            "bastian",
+            "lucia",
+            "geoffrey",
+            "largo",
+            "elincia",
+            "nasir",
+            "ena",
+            "tibarn",
+            "naesala",
+            "giffca",
+            "oliver",
+            "shiharam",
+            "petrine",
+            "bryce",
+            "ashnard"
+          ],
+          "campaign": "trial-maps",
+          "free_guest_character_ids": [],
+          "id": "trial:5",
+          "linked_game_ids": [
+            "fe7"
+          ],
+          "minimum_clear_difficulty": "easy",
+          "name": "Escape",
+          "number": "5",
+          "optional": true,
+          "requirement": "Link The Blazing Blade",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "titania",
+          "shinon",
+          "gatrie",
+          "soren",
+          "mia",
+          "mordecai",
+          "volke",
+          "brom",
+          "devdan",
+          "haar",
+          "petrine",
+          "ashnard"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "ike",
+            "titania",
+            "oscar",
+            "boyd",
+            "rhys",
+            "shinon",
+            "gatrie",
+            "soren",
+            "mia",
+            "ilyana",
+            "mist",
+            "rolf",
+            "marcia",
+            "lethe",
+            "mordecai",
+            "volke",
+            "kieran",
+            "brom",
+            "nephenee",
+            "zihark",
+            "sothe",
+            "jill",
+            "astrid",
+            "makalov",
+            "tormod",
+            "muarim",
+            "stefan",
+            "devdan",
+            "tanith",
+            "reyson",
+            "janaff",
+            "ulki",
+            "calill",
+            "tauroneo",
+            "haar",
+            "ranulf",
+            "bastian",
+            "lucia",
+            "geoffrey",
+            "largo",
+            "elincia",
+            "nasir",
+            "ena",
+            "tibarn",
+            "naesala",
+            "giffca",
+            "oliver",
+            "shiharam",
+            "petrine",
+            "bryce",
+            "ashnard"
+          ],
+          "campaign": "trial-maps",
+          "free_guest_character_ids": [],
+          "id": "trial:6",
+          "linked_game_ids": [
+            "fe8"
+          ],
+          "minimum_clear_difficulty": "easy",
+          "name": "Trapped",
+          "number": "6",
+          "optional": true,
+          "requirement": "Link The Sacred Stones",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "titania",
+          "shinon",
+          "gatrie",
+          "soren",
+          "mia",
+          "mordecai",
+          "volke",
+          "brom",
+          "devdan",
+          "haar",
+          "petrine",
+          "ashnard"
+        ]
+      }
+    ],
+    "coverage_feasible": null,
+    "drafted": [
+      {
+        "characters": [
+          {
+            "affinity": "light",
+            "draft_slot_id": "",
+            "free": false,
+            "id": "titania",
+            "is_lord": false,
+            "name": "Titania",
+            "postlude_minimum_clears": 0,
+            "postlude_unlock": "",
+            "recruitment_chapter_ids": [
+              "story:1"
+            ],
+            "recruitment_requirement": "",
+            "support_partner_ids": [
+              "mist",
+              "ike",
+              "boyd",
+              "rhys"
+            ]
+          }
+        ],
+        "id": "titania"
+      },
+      {
+        "characters": [
+          {
+            "affinity": "thunder",
+            "draft_slot_id": "",
+            "free": false,
+            "id": "shinon",
+            "is_lord": false,
+            "name": "Shinon",
+            "postlude_minimum_clears": 0,
+            "postlude_unlock": "",
+            "recruitment_chapter_ids": [
+              "story:3",
+              "story:19"
+            ],
+            "recruitment_requirement": "",
+            "support_partner_ids": [
+              "rolf",
+              "janaff",
+              "gatrie"
+            ]
+          }
+        ],
+        "id": "shinon"
+      },
+      {
+        "characters": [
+          {
+            "affinity": "light",
+            "draft_slot_id": "",
+            "free": false,
+            "id": "gatrie",
+            "is_lord": false,
+            "name": "Gatrie",
+            "postlude_minimum_clears": 0,
+            "postlude_unlock": "",
+            "recruitment_chapter_ids": [
+              "story:3",
+              "story:13"
+            ],
+            "recruitment_requirement": "",
+            "support_partner_ids": [
+              "ilyana",
+              "marcia",
+              "astrid",
+              "shinon"
+            ]
+          }
+        ],
+        "id": "gatrie"
+      },
+      {
+        "characters": [
+          {
+            "affinity": "dark",
+            "draft_slot_id": "",
+            "free": false,
+            "id": "soren",
+            "is_lord": false,
+            "name": "Soren",
+            "postlude_minimum_clears": 0,
+            "postlude_unlock": "",
+            "recruitment_chapter_ids": [
+              "story:4"
+            ],
+            "recruitment_requirement": "",
+            "support_partner_ids": [
+              "stefan",
+              "ike"
+            ]
+          }
+        ],
+        "id": "soren"
+      },
+      {
+        "characters": [
+          {
+            "affinity": "fire",
+            "draft_slot_id": "",
+            "free": false,
+            "id": "mia",
+            "is_lord": false,
+            "name": "Mia",
+            "postlude_minimum_clears": 0,
+            "postlude_unlock": "",
+            "recruitment_chapter_ids": [
+              "story:7"
+            ],
+            "recruitment_requirement": "",
+            "support_partner_ids": [
+              "rhys",
+              "ilyana",
+              "largo"
+            ]
+          }
+        ],
+        "id": "mia"
+      },
+      {
+        "characters": [
+          {
+            "affinity": "water",
+            "draft_slot_id": "",
+            "free": false,
+            "id": "mordecai",
+            "is_lord": false,
+            "name": "Mordecai",
+            "postlude_minimum_clears": 0,
+            "postlude_unlock": "",
+            "recruitment_chapter_ids": [
+              "story:10"
+            ],
+            "recruitment_requirement": "",
+            "support_partner_ids": [
+              "ilyana",
+              "mist",
+              "stefan",
+              "ulki",
+              "ranulf"
+            ]
+          }
+        ],
+        "id": "mordecai"
+      },
+      {
+        "characters": [
+          {
+            "affinity": "wind",
+            "draft_slot_id": "",
+            "free": false,
+            "id": "volke",
+            "is_lord": false,
+            "name": "Volke",
+            "postlude_minimum_clears": 0,
+            "postlude_unlock": "",
+            "recruitment_chapter_ids": [
+              "story:10"
+            ],
+            "recruitment_requirement": "",
+            "support_partner_ids": [
+              "bastian"
+            ]
+          }
+        ],
+        "id": "volke"
+      },
+      {
+        "characters": [
+          {
+            "affinity": "water",
+            "draft_slot_id": "",
+            "free": false,
+            "id": "brom",
+            "is_lord": false,
+            "name": "Brom",
+            "postlude_minimum_clears": 0,
+            "postlude_unlock": "",
+            "recruitment_chapter_ids": [
+              "story:11"
+            ],
+            "recruitment_requirement": "",
+            "support_partner_ids": [
+              "boyd",
+              "nephenee",
+              "zihark"
+            ]
+          }
+        ],
+        "id": "brom"
+      },
+      {
+        "characters": [
+          {
+            "affinity": "fire",
+            "draft_slot_id": "",
+            "free": false,
+            "id": "devdan",
+            "is_lord": false,
+            "name": "Devdan",
+            "postlude_minimum_clears": 0,
+            "postlude_unlock": "",
+            "recruitment_chapter_ids": [
+              "story:16"
+            ],
+            "recruitment_requirement": "",
+            "support_partner_ids": [
+              "nephenee",
+              "tormod",
+              "largo"
+            ]
+          }
+        ],
+        "id": "devdan"
+      },
+      {
+        "characters": [
+          {
+            "affinity": "wind",
+            "draft_slot_id": "",
+            "free": false,
+            "id": "haar",
+            "is_lord": false,
+            "name": "Haar",
+            "postlude_minimum_clears": 0,
+            "postlude_unlock": "",
+            "recruitment_chapter_ids": [
+              "story:23"
+            ],
+            "recruitment_requirement": "",
+            "support_partner_ids": [
+              "jill",
+              "makalov"
+            ]
+          }
+        ],
+        "id": "haar"
+      },
+      {
+        "characters": [
+          {
+            "affinity": "thunder",
+            "draft_slot_id": "",
+            "free": false,
+            "id": "petrine",
+            "is_lord": false,
+            "name": "Petrine",
+            "postlude_minimum_clears": 7,
+            "postlude_unlock": "Complete the story 7 times",
+            "recruitment_chapter_ids": [],
+            "recruitment_requirement": "",
+            "support_partner_ids": []
+          }
+        ],
+        "id": "petrine"
+      },
+      {
+        "characters": [
+          {
+            "affinity": "fire",
+            "draft_slot_id": "",
+            "free": false,
+            "id": "ashnard",
+            "is_lord": false,
+            "name": "Ashnard",
+            "postlude_minimum_clears": 15,
+            "postlude_unlock": "Complete the story 15 times",
+            "recruitment_chapter_ids": [],
+            "recruitment_requirement": "",
+            "support_partner_ids": []
+          }
+        ],
+        "id": "ashnard"
+      }
+    ],
+    "free": [],
+    "game_id": "fe9",
+    "include_lyn": false,
+    "include_postlude": true,
+    "innate_supports": [
+      {
+        "campaigns": [
+          "trial-maps"
+        ],
+        "character_ids": [
+          "ashnard",
+          "petrine"
+        ],
+        "critical_avoid_bonus": 0,
+        "critical_bonus": 0,
+        "critical_immunity": true
+      }
+    ],
+    "postlude_unlocks": [
+      {
+        "character_id": "petrine",
+        "requirement": "Complete the story 7 times"
+      },
+      {
+        "character_id": "ashnard",
+        "requirement": "Complete the story 15 times"
+      }
+    ],
+    "required_chapters": [],
+    "routes": [
+      {
+        "compatible_choices": [
+          {
+            "excluded_character_ids": [
+              "nasir"
+            ],
+            "id": "ena",
+            "name": "Ena",
+            "requirement": "Do not defeat the Black Knight"
+          },
+          {
+            "excluded_character_ids": [
+              "ena"
+            ],
+            "id": "nasir",
+            "name": "Nasir",
+            "requirement": "Defeat the Black Knight"
+          }
+        ],
+        "id": "black-knight",
+        "name": "Black Knight"
+      },
+      {
+        "compatible_choices": [
+          {
+            "excluded_character_ids": [
+              "naesala",
+              "giffca"
+            ],
+            "id": "tibarn",
+            "name": "Tibarn",
+            "requirement": "Choose Tibarn in Endgame"
+          },
+          {
+            "excluded_character_ids": [
+              "tibarn",
+              "giffca"
+            ],
+            "id": "naesala",
+            "name": "Naesala",
+            "requirement": "Choose Naesala in Endgame"
+          },
+          {
+            "excluded_character_ids": [
+              "tibarn",
+              "naesala"
+            ],
+            "id": "giffca",
+            "name": "Giffca",
+            "requirement": "Choose Giffca in Endgame"
+          }
+        ],
+        "id": "royal-laguz",
+        "name": "Royal laguz"
+      }
+    ],
+    "supports": [
+      {
+        "affinities": [
+          "light",
+          "thunder"
+        ],
+        "bonuses": [
+          {
+            "attack": 0,
+            "avoid": 2,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 1,
+            "hit": 2
+          },
+          {
+            "attack": 0,
+            "avoid": 5,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 2,
+            "hit": 5
+          },
+          {
+            "attack": 0,
+            "avoid": 7,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 3,
+            "hit": 7
+          }
+        ],
+        "chapter_requirements": [
+          3,
+          8,
+          10
+        ],
+        "character_ids": [
+          "gatrie",
+          "shinon"
+        ],
+        "starting_rank": ""
+      }
+    ],
+    "tower": null
+  },
+  "summary": {
+    "character_ids": [
+      "titania",
+      "shinon",
+      "gatrie",
+      "soren",
+      "mia",
+      "mordecai",
+      "volke",
+      "brom",
+      "devdan",
+      "haar",
+      "petrine",
+      "ashnard"
+    ],
+    "covered_chapter_ids": [
+      "trial:1",
+      "trial:2",
+      "trial:3",
+      "trial:4",
+      "trial:5",
+      "trial:6"
+    ],
+    "drafted_names": [
+      "Titania",
+      "Shinon",
+      "Gatrie",
+      "Soren",
+      "Mia",
+      "Mordecai",
+      "Volke",
+      "Brom",
+      "Devdan",
+      "Haar",
+      "Petrine",
+      "Ashnard"
+    ],
+    "free_names": [],
+    "required_route_ids": [],
+    "team_size": 12,
+    "tower_size": null
+  }
+}

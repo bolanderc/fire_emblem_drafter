@@ -1,0 +1,2476 @@
+{
+  "options": {
+    "campaign": "story",
+    "completed_story_clears": 1,
+    "difficulty": "normal",
+    "excluded_characters": [],
+    "include_lyn": false,
+    "include_postlude": false,
+    "include_tower": false,
+    "linked_gba_games": [],
+    "lord_scope": "commanders",
+    "lords_count_toward_size": true,
+    "new_game_plus": false,
+    "require_chapter_coverage": true,
+    "require_lords": false,
+    "required_characters": [],
+    "route_choices": {},
+    "seed": 42,
+    "team_size": 12,
+    "tower_size": null,
+    "transferred_a_supports": []
+  },
+  "result": {
+    "campaign": "story",
+    "chapter_coverage": [
+      {
+        "chapter": {
+          "available_character_ids": [
+            "ike"
+          ],
+          "campaign": "story",
+          "free_guest_character_ids": [],
+          "id": "story:p",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "Mercenaries",
+          "number": "p",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "ike"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "ike",
+            "titania",
+            "oscar",
+            "boyd"
+          ],
+          "campaign": "story",
+          "free_guest_character_ids": [],
+          "id": "story:1",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "The Battle Begins",
+          "number": "1",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "ike",
+          "oscar",
+          "boyd"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "ike",
+            "titania",
+            "oscar",
+            "boyd",
+            "rhys"
+          ],
+          "campaign": "story",
+          "free_guest_character_ids": [],
+          "id": "story:2",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "Rescue",
+          "number": "2",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "ike",
+          "oscar",
+          "boyd"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "ike",
+            "titania",
+            "shinon",
+            "gatrie"
+          ],
+          "campaign": "story",
+          "free_guest_character_ids": [],
+          "id": "story:3",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "Pirates Aground",
+          "number": "3",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "ike",
+          "gatrie"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "ike",
+            "titania",
+            "rhys",
+            "shinon",
+            "gatrie",
+            "soren"
+          ],
+          "campaign": "story",
+          "free_guest_character_ids": [],
+          "id": "story:4",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "Roadside Battle",
+          "number": "4",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "ike",
+          "gatrie",
+          "soren"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "ike",
+            "titania",
+            "oscar",
+            "boyd",
+            "rhys",
+            "shinon",
+            "gatrie",
+            "soren"
+          ],
+          "campaign": "story",
+          "free_guest_character_ids": [],
+          "id": "story:5",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "Flight!",
+          "number": "5",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "ike",
+          "oscar",
+          "boyd",
+          "gatrie",
+          "soren"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "ike",
+            "titania",
+            "oscar",
+            "boyd",
+            "rhys",
+            "soren"
+          ],
+          "campaign": "story",
+          "free_guest_character_ids": [],
+          "id": "story:6",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "A Brief Diversion",
+          "number": "6",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "ike",
+          "oscar",
+          "boyd",
+          "soren"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "ike",
+            "titania",
+            "oscar",
+            "boyd",
+            "rhys",
+            "shinon",
+            "gatrie",
+            "soren",
+            "mia"
+          ],
+          "campaign": "story",
+          "free_guest_character_ids": [],
+          "id": "story:7",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "Shades of Evil",
+          "number": "7",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "ike",
+          "oscar",
+          "boyd",
+          "gatrie",
+          "soren",
+          "mia"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "ike",
+            "titania",
+            "oscar",
+            "boyd",
+            "rhys",
+            "soren",
+            "mia",
+            "ilyana"
+          ],
+          "campaign": "story",
+          "free_guest_character_ids": [],
+          "id": "story:8",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "Despair and Hope",
+          "number": "8",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "ike",
+          "oscar",
+          "boyd",
+          "soren",
+          "mia",
+          "ilyana"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "ike",
+            "titania",
+            "oscar",
+            "boyd",
+            "rhys",
+            "soren",
+            "mia",
+            "ilyana",
+            "mist",
+            "rolf",
+            "marcia"
+          ],
+          "campaign": "story",
+          "free_guest_character_ids": [],
+          "id": "story:9",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "Gallia",
+          "number": "9",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "ike",
+          "oscar",
+          "boyd",
+          "soren",
+          "mia",
+          "ilyana"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "ike",
+            "titania",
+            "oscar",
+            "boyd",
+            "rhys",
+            "soren",
+            "mia",
+            "ilyana",
+            "mist",
+            "rolf",
+            "marcia",
+            "lethe",
+            "mordecai",
+            "volke"
+          ],
+          "campaign": "story",
+          "free_guest_character_ids": [],
+          "id": "story:10",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "Prisoner Release",
+          "number": "10",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "ike",
+          "oscar",
+          "boyd",
+          "soren",
+          "mia",
+          "ilyana",
+          "volke"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "ike",
+            "titania",
+            "oscar",
+            "boyd",
+            "rhys",
+            "soren",
+            "mia",
+            "ilyana",
+            "mist",
+            "rolf",
+            "marcia",
+            "lethe",
+            "mordecai",
+            "volke",
+            "kieran",
+            "brom",
+            "nephenee",
+            "zihark"
+          ],
+          "campaign": "story",
+          "free_guest_character_ids": [],
+          "id": "story:11",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "Blood Runs Red",
+          "number": "11",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "ike",
+          "oscar",
+          "boyd",
+          "soren",
+          "mia",
+          "ilyana",
+          "volke",
+          "kieran",
+          "nephenee"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "ike",
+            "titania",
+            "oscar",
+            "boyd",
+            "rhys",
+            "soren",
+            "mia",
+            "ilyana",
+            "mist",
+            "rolf",
+            "marcia",
+            "lethe",
+            "mordecai",
+            "volke",
+            "kieran",
+            "brom",
+            "nephenee",
+            "zihark",
+            "sothe",
+            "jill"
+          ],
+          "campaign": "story",
+          "free_guest_character_ids": [],
+          "id": "story:12",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "A Strange Land",
+          "number": "12",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "ike",
+          "oscar",
+          "boyd",
+          "soren",
+          "mia",
+          "ilyana",
+          "volke",
+          "kieran",
+          "nephenee"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "ike",
+            "titania",
+            "oscar",
+            "boyd",
+            "rhys",
+            "gatrie",
+            "soren",
+            "mia",
+            "ilyana",
+            "mist",
+            "rolf",
+            "marcia",
+            "lethe",
+            "mordecai",
+            "volke",
+            "kieran",
+            "brom",
+            "nephenee",
+            "zihark",
+            "sothe",
+            "jill",
+            "astrid"
+          ],
+          "campaign": "story",
+          "free_guest_character_ids": [],
+          "id": "story:13",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "A Guiding Wind",
+          "number": "13",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "ike",
+          "oscar",
+          "boyd",
+          "gatrie",
+          "soren",
+          "mia",
+          "ilyana",
+          "volke",
+          "kieran",
+          "nephenee"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "ike",
+            "titania",
+            "oscar",
+            "boyd",
+            "rhys",
+            "gatrie",
+            "soren",
+            "mia",
+            "ilyana",
+            "mist",
+            "rolf",
+            "marcia",
+            "lethe",
+            "mordecai",
+            "volke",
+            "kieran",
+            "brom",
+            "nephenee",
+            "zihark",
+            "sothe",
+            "jill",
+            "astrid",
+            "makalov"
+          ],
+          "campaign": "story",
+          "free_guest_character_ids": [],
+          "id": "story:14",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "Training",
+          "number": "14",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "ike",
+          "oscar",
+          "boyd",
+          "gatrie",
+          "soren",
+          "mia",
+          "ilyana",
+          "volke",
+          "kieran",
+          "nephenee"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "ike",
+            "titania",
+            "oscar",
+            "boyd",
+            "rhys",
+            "gatrie",
+            "soren",
+            "mia",
+            "ilyana",
+            "mist",
+            "rolf",
+            "marcia",
+            "lethe",
+            "mordecai",
+            "volke",
+            "kieran",
+            "brom",
+            "nephenee",
+            "zihark",
+            "sothe",
+            "jill",
+            "astrid",
+            "makalov",
+            "stefan"
+          ],
+          "campaign": "story",
+          "free_guest_character_ids": [],
+          "id": "story:15",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "The Feral Frontier",
+          "number": "15",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "ike",
+          "oscar",
+          "boyd",
+          "gatrie",
+          "soren",
+          "mia",
+          "ilyana",
+          "volke",
+          "kieran",
+          "nephenee"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "ike",
+            "titania",
+            "oscar",
+            "boyd",
+            "rhys",
+            "gatrie",
+            "soren",
+            "mia",
+            "ilyana",
+            "mist",
+            "rolf",
+            "marcia",
+            "lethe",
+            "mordecai",
+            "volke",
+            "kieran",
+            "brom",
+            "nephenee",
+            "zihark",
+            "sothe",
+            "jill",
+            "astrid",
+            "makalov",
+            "tormod",
+            "muarim",
+            "stefan",
+            "devdan"
+          ],
+          "campaign": "story",
+          "free_guest_character_ids": [],
+          "id": "story:16",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "The Atonement",
+          "number": "16",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "ike",
+          "oscar",
+          "boyd",
+          "gatrie",
+          "soren",
+          "mia",
+          "ilyana",
+          "volke",
+          "kieran",
+          "nephenee"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "ike",
+            "titania",
+            "oscar",
+            "boyd",
+            "rhys",
+            "gatrie",
+            "soren",
+            "mia",
+            "ilyana",
+            "mist",
+            "rolf",
+            "marcia",
+            "lethe",
+            "mordecai",
+            "volke",
+            "kieran",
+            "brom",
+            "nephenee",
+            "zihark",
+            "sothe",
+            "jill",
+            "astrid",
+            "makalov",
+            "tormod",
+            "muarim",
+            "stefan",
+            "devdan"
+          ],
+          "campaign": "story",
+          "free_guest_character_ids": [],
+          "id": "story:17-1",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "Day Breaks",
+          "number": "17-1",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "ike",
+          "oscar",
+          "boyd",
+          "gatrie",
+          "soren",
+          "mia",
+          "ilyana",
+          "volke",
+          "kieran",
+          "nephenee"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "ike",
+            "titania",
+            "oscar",
+            "boyd",
+            "rhys",
+            "gatrie",
+            "soren",
+            "mia",
+            "ilyana",
+            "mist",
+            "rolf",
+            "marcia",
+            "lethe",
+            "mordecai",
+            "volke",
+            "kieran",
+            "brom",
+            "nephenee",
+            "zihark",
+            "sothe",
+            "jill",
+            "astrid",
+            "makalov",
+            "tormod",
+            "muarim",
+            "stefan",
+            "devdan"
+          ],
+          "campaign": "story",
+          "free_guest_character_ids": [],
+          "id": "story:17-2",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "Day Breaks",
+          "number": "17-2",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "ike",
+          "oscar",
+          "boyd",
+          "gatrie",
+          "soren",
+          "mia",
+          "ilyana",
+          "volke",
+          "kieran",
+          "nephenee"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "ike",
+            "titania",
+            "oscar",
+            "boyd",
+            "rhys",
+            "gatrie",
+            "soren",
+            "mia",
+            "ilyana",
+            "mist",
+            "rolf",
+            "marcia",
+            "lethe",
+            "mordecai",
+            "volke",
+            "kieran",
+            "brom",
+            "nephenee",
+            "zihark",
+            "sothe",
+            "jill",
+            "astrid",
+            "makalov",
+            "tormod",
+            "muarim",
+            "stefan",
+            "devdan"
+          ],
+          "campaign": "story",
+          "free_guest_character_ids": [],
+          "id": "story:17-3",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "Day Breaks",
+          "number": "17-3",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "ike",
+          "oscar",
+          "boyd",
+          "gatrie",
+          "soren",
+          "mia",
+          "ilyana",
+          "volke",
+          "kieran",
+          "nephenee"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "ike",
+            "titania",
+            "oscar",
+            "boyd",
+            "rhys",
+            "gatrie",
+            "soren",
+            "mia",
+            "ilyana",
+            "mist",
+            "rolf",
+            "marcia",
+            "lethe",
+            "mordecai",
+            "volke",
+            "kieran",
+            "brom",
+            "nephenee",
+            "zihark",
+            "sothe",
+            "jill",
+            "astrid",
+            "makalov",
+            "tormod",
+            "muarim",
+            "stefan",
+            "devdan"
+          ],
+          "campaign": "story",
+          "free_guest_character_ids": [],
+          "id": "story:17-4",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "Day Breaks",
+          "number": "17-4",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "ike",
+          "oscar",
+          "boyd",
+          "gatrie",
+          "soren",
+          "mia",
+          "ilyana",
+          "volke",
+          "kieran",
+          "nephenee"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "ike",
+            "titania",
+            "oscar",
+            "boyd",
+            "rhys",
+            "gatrie",
+            "soren",
+            "mia",
+            "ilyana",
+            "mist",
+            "rolf",
+            "marcia",
+            "lethe",
+            "mordecai",
+            "volke",
+            "kieran",
+            "brom",
+            "nephenee",
+            "zihark",
+            "sothe",
+            "jill",
+            "astrid",
+            "makalov",
+            "tormod",
+            "muarim",
+            "stefan",
+            "devdan",
+            "tanith",
+            "reyson",
+            "janaff",
+            "ulki"
+          ],
+          "campaign": "story",
+          "free_guest_character_ids": [],
+          "id": "story:18",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "Crimea Marches",
+          "number": "18",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "ike",
+          "oscar",
+          "boyd",
+          "gatrie",
+          "soren",
+          "mia",
+          "ilyana",
+          "volke",
+          "kieran",
+          "nephenee",
+          "tanith"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "ike",
+            "titania",
+            "oscar",
+            "boyd",
+            "rhys",
+            "shinon",
+            "gatrie",
+            "soren",
+            "mia",
+            "ilyana",
+            "mist",
+            "rolf",
+            "marcia",
+            "lethe",
+            "mordecai",
+            "volke",
+            "kieran",
+            "brom",
+            "nephenee",
+            "zihark",
+            "sothe",
+            "jill",
+            "astrid",
+            "makalov",
+            "tormod",
+            "muarim",
+            "stefan",
+            "devdan",
+            "tanith",
+            "reyson",
+            "janaff",
+            "ulki"
+          ],
+          "campaign": "story",
+          "free_guest_character_ids": [],
+          "id": "story:19",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "Entrusted",
+          "number": "19",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "ike",
+          "oscar",
+          "boyd",
+          "gatrie",
+          "soren",
+          "mia",
+          "ilyana",
+          "volke",
+          "kieran",
+          "nephenee",
+          "tanith"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "ike",
+            "titania",
+            "oscar",
+            "boyd",
+            "rhys",
+            "shinon",
+            "gatrie",
+            "soren",
+            "mia",
+            "ilyana",
+            "mist",
+            "rolf",
+            "marcia",
+            "lethe",
+            "mordecai",
+            "volke",
+            "kieran",
+            "brom",
+            "nephenee",
+            "zihark",
+            "sothe",
+            "jill",
+            "astrid",
+            "makalov",
+            "tormod",
+            "muarim",
+            "stefan",
+            "devdan",
+            "tanith",
+            "reyson",
+            "janaff",
+            "ulki",
+            "calill"
+          ],
+          "campaign": "story",
+          "free_guest_character_ids": [],
+          "id": "story:20",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "Defending Talrega",
+          "number": "20",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "ike",
+          "oscar",
+          "boyd",
+          "gatrie",
+          "soren",
+          "mia",
+          "ilyana",
+          "volke",
+          "kieran",
+          "nephenee",
+          "tanith"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "ike",
+            "titania",
+            "oscar",
+            "boyd",
+            "rhys",
+            "shinon",
+            "gatrie",
+            "soren",
+            "mia",
+            "ilyana",
+            "mist",
+            "rolf",
+            "marcia",
+            "lethe",
+            "mordecai",
+            "volke",
+            "kieran",
+            "brom",
+            "nephenee",
+            "zihark",
+            "sothe",
+            "jill",
+            "astrid",
+            "makalov",
+            "tormod",
+            "muarim",
+            "stefan",
+            "devdan",
+            "tanith",
+            "reyson",
+            "janaff",
+            "ulki",
+            "calill",
+            "tauroneo"
+          ],
+          "campaign": "story",
+          "free_guest_character_ids": [],
+          "id": "story:21",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "Without a King",
+          "number": "21",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "ike",
+          "oscar",
+          "boyd",
+          "gatrie",
+          "soren",
+          "mia",
+          "ilyana",
+          "volke",
+          "kieran",
+          "nephenee",
+          "tanith"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "ike",
+            "titania",
+            "oscar",
+            "boyd",
+            "rhys",
+            "shinon",
+            "gatrie",
+            "soren",
+            "mia",
+            "ilyana",
+            "mist",
+            "rolf",
+            "marcia",
+            "lethe",
+            "mordecai",
+            "volke",
+            "kieran",
+            "brom",
+            "nephenee",
+            "zihark",
+            "sothe",
+            "jill",
+            "astrid",
+            "makalov",
+            "tormod",
+            "muarim",
+            "stefan",
+            "devdan",
+            "tanith",
+            "reyson",
+            "janaff",
+            "ulki",
+            "calill",
+            "tauroneo"
+          ],
+          "campaign": "story",
+          "free_guest_character_ids": [],
+          "id": "story:22",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "Solo",
+          "number": "22",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "ike",
+          "oscar",
+          "boyd",
+          "gatrie",
+          "soren",
+          "mia",
+          "ilyana",
+          "volke",
+          "kieran",
+          "nephenee",
+          "tanith"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "ike",
+            "titania",
+            "oscar",
+            "boyd",
+            "rhys",
+            "shinon",
+            "gatrie",
+            "soren",
+            "mia",
+            "ilyana",
+            "mist",
+            "rolf",
+            "marcia",
+            "lethe",
+            "mordecai",
+            "volke",
+            "kieran",
+            "brom",
+            "nephenee",
+            "zihark",
+            "sothe",
+            "jill",
+            "astrid",
+            "makalov",
+            "tormod",
+            "muarim",
+            "stefan",
+            "devdan",
+            "tanith",
+            "reyson",
+            "janaff",
+            "ulki",
+            "calill",
+            "tauroneo",
+            "haar",
+            "ranulf"
+          ],
+          "campaign": "story",
+          "free_guest_character_ids": [],
+          "id": "story:23",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "The Great Bridge",
+          "number": "23",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "ike",
+          "oscar",
+          "boyd",
+          "gatrie",
+          "soren",
+          "mia",
+          "ilyana",
+          "volke",
+          "kieran",
+          "nephenee",
+          "tanith",
+          "ranulf"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "ike",
+            "titania",
+            "oscar",
+            "boyd",
+            "rhys",
+            "shinon",
+            "gatrie",
+            "soren",
+            "mia",
+            "ilyana",
+            "mist",
+            "rolf",
+            "marcia",
+            "lethe",
+            "mordecai",
+            "volke",
+            "kieran",
+            "brom",
+            "nephenee",
+            "zihark",
+            "sothe",
+            "jill",
+            "astrid",
+            "makalov",
+            "tormod",
+            "muarim",
+            "stefan",
+            "devdan",
+            "tanith",
+            "reyson",
+            "janaff",
+            "ulki",
+            "calill",
+            "tauroneo",
+            "haar",
+            "ranulf",
+            "bastian",
+            "lucia"
+          ],
+          "campaign": "story",
+          "free_guest_character_ids": [],
+          "id": "story:24",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "Battle Reunion",
+          "number": "24",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "ike",
+          "oscar",
+          "boyd",
+          "gatrie",
+          "soren",
+          "mia",
+          "ilyana",
+          "volke",
+          "kieran",
+          "nephenee",
+          "tanith",
+          "ranulf"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "ike",
+            "titania",
+            "oscar",
+            "boyd",
+            "rhys",
+            "shinon",
+            "gatrie",
+            "soren",
+            "mia",
+            "ilyana",
+            "mist",
+            "rolf",
+            "marcia",
+            "lethe",
+            "mordecai",
+            "volke",
+            "kieran",
+            "brom",
+            "nephenee",
+            "zihark",
+            "sothe",
+            "jill",
+            "astrid",
+            "makalov",
+            "tormod",
+            "muarim",
+            "stefan",
+            "devdan",
+            "tanith",
+            "reyson",
+            "janaff",
+            "ulki",
+            "calill",
+            "tauroneo",
+            "haar",
+            "ranulf",
+            "bastian",
+            "lucia",
+            "geoffrey",
+            "largo"
+          ],
+          "campaign": "story",
+          "free_guest_character_ids": [],
+          "id": "story:25",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "Strange Lands",
+          "number": "25",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "ike",
+          "oscar",
+          "boyd",
+          "gatrie",
+          "soren",
+          "mia",
+          "ilyana",
+          "volke",
+          "kieran",
+          "nephenee",
+          "tanith",
+          "ranulf"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "ike",
+            "titania",
+            "oscar",
+            "boyd",
+            "rhys",
+            "shinon",
+            "gatrie",
+            "soren",
+            "mia",
+            "ilyana",
+            "mist",
+            "rolf",
+            "marcia",
+            "lethe",
+            "mordecai",
+            "volke",
+            "kieran",
+            "brom",
+            "nephenee",
+            "zihark",
+            "sothe",
+            "jill",
+            "astrid",
+            "makalov",
+            "tormod",
+            "muarim",
+            "stefan",
+            "devdan",
+            "tanith",
+            "reyson",
+            "janaff",
+            "ulki",
+            "calill",
+            "tauroneo",
+            "haar",
+            "ranulf",
+            "bastian",
+            "lucia",
+            "geoffrey",
+            "largo",
+            "elincia"
+          ],
+          "campaign": "story",
+          "free_guest_character_ids": [],
+          "id": "story:26",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "Clash!",
+          "number": "26",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "ike",
+          "oscar",
+          "boyd",
+          "gatrie",
+          "soren",
+          "mia",
+          "ilyana",
+          "volke",
+          "kieran",
+          "nephenee",
+          "tanith",
+          "ranulf"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "ike",
+            "titania",
+            "oscar",
+            "boyd",
+            "rhys",
+            "shinon",
+            "gatrie",
+            "soren",
+            "mia",
+            "ilyana",
+            "mist",
+            "rolf",
+            "marcia",
+            "lethe",
+            "mordecai",
+            "volke",
+            "kieran",
+            "brom",
+            "nephenee",
+            "zihark",
+            "sothe",
+            "jill",
+            "astrid",
+            "makalov",
+            "tormod",
+            "muarim",
+            "stefan",
+            "devdan",
+            "tanith",
+            "reyson",
+            "janaff",
+            "ulki",
+            "calill",
+            "tauroneo",
+            "haar",
+            "ranulf",
+            "bastian",
+            "lucia",
+            "geoffrey",
+            "largo",
+            "elincia"
+          ],
+          "campaign": "story",
+          "free_guest_character_ids": [],
+          "id": "story:27-1",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "Moment of Fate",
+          "number": "27-1",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "ike",
+          "oscar",
+          "boyd",
+          "gatrie",
+          "soren",
+          "mia",
+          "ilyana",
+          "volke",
+          "kieran",
+          "nephenee",
+          "tanith",
+          "ranulf"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "ike",
+            "mist"
+          ],
+          "campaign": "story",
+          "free_guest_character_ids": [],
+          "id": "story:27-2",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "Moment of Fate",
+          "number": "27-2",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "ike"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "ike",
+            "titania",
+            "oscar",
+            "boyd",
+            "rhys",
+            "shinon",
+            "gatrie",
+            "soren",
+            "mia",
+            "ilyana",
+            "mist",
+            "rolf",
+            "marcia",
+            "lethe",
+            "mordecai",
+            "volke",
+            "kieran",
+            "brom",
+            "nephenee",
+            "zihark",
+            "sothe",
+            "jill",
+            "astrid",
+            "makalov",
+            "tormod",
+            "muarim",
+            "stefan",
+            "devdan",
+            "tanith",
+            "reyson",
+            "janaff",
+            "ulki",
+            "calill",
+            "tauroneo",
+            "haar",
+            "ranulf",
+            "bastian",
+            "lucia",
+            "geoffrey",
+            "largo",
+            "nasir",
+            "ena"
+          ],
+          "campaign": "story",
+          "free_guest_character_ids": [],
+          "id": "story:28",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "Twisted Tower",
+          "number": "28",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "ike",
+          "oscar",
+          "boyd",
+          "gatrie",
+          "soren",
+          "mia",
+          "ilyana",
+          "volke",
+          "kieran",
+          "nephenee",
+          "tanith",
+          "ranulf"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "ike",
+            "titania",
+            "oscar",
+            "boyd",
+            "rhys",
+            "shinon",
+            "gatrie",
+            "soren",
+            "mia",
+            "ilyana",
+            "mist",
+            "rolf",
+            "marcia",
+            "lethe",
+            "mordecai",
+            "volke",
+            "kieran",
+            "brom",
+            "nephenee",
+            "zihark",
+            "sothe",
+            "jill",
+            "astrid",
+            "makalov",
+            "tormod",
+            "muarim",
+            "stefan",
+            "devdan",
+            "tanith",
+            "reyson",
+            "janaff",
+            "ulki",
+            "calill",
+            "tauroneo",
+            "haar",
+            "ranulf",
+            "bastian",
+            "lucia",
+            "geoffrey",
+            "largo",
+            "elincia",
+            "nasir",
+            "ena",
+            "tibarn",
+            "naesala",
+            "giffca"
+          ],
+          "campaign": "story",
+          "free_guest_character_ids": [],
+          "id": "story:endgame",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "Repatriation",
+          "number": "endgame",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "ike",
+          "oscar",
+          "boyd",
+          "gatrie",
+          "soren",
+          "mia",
+          "ilyana",
+          "volke",
+          "kieran",
+          "nephenee",
+          "tanith",
+          "ranulf"
+        ]
+      }
+    ],
+    "coverage_feasible": null,
+    "drafted": [
+      {
+        "characters": [
+          {
+            "affinity": "earth",
+            "draft_slot_id": "",
+            "free": false,
+            "id": "ike",
+            "is_lord": true,
+            "name": "Ike",
+            "postlude_minimum_clears": 0,
+            "postlude_unlock": "",
+            "recruitment_chapter_ids": [
+              "story:p"
+            ],
+            "recruitment_requirement": "",
+            "support_partner_ids": [
+              "lethe",
+              "reyson",
+              "ranulf",
+              "elincia",
+              "titania",
+              "oscar",
+              "soren"
+            ]
+          }
+        ],
+        "id": "ike"
+      },
+      {
+        "characters": [
+          {
+            "affinity": "earth",
+            "draft_slot_id": "",
+            "free": false,
+            "id": "oscar",
+            "is_lord": false,
+            "name": "Oscar",
+            "postlude_minimum_clears": 0,
+            "postlude_unlock": "",
+            "recruitment_chapter_ids": [
+              "story:1"
+            ],
+            "recruitment_requirement": "",
+            "support_partner_ids": [
+              "kieran",
+              "janaff",
+              "tanith",
+              "ike"
+            ]
+          }
+        ],
+        "id": "oscar"
+      },
+      {
+        "characters": [
+          {
+            "affinity": "fire",
+            "draft_slot_id": "",
+            "free": false,
+            "id": "boyd",
+            "is_lord": false,
+            "name": "Boyd",
+            "postlude_minimum_clears": 0,
+            "postlude_unlock": "",
+            "recruitment_chapter_ids": [
+              "story:1"
+            ],
+            "recruitment_requirement": "",
+            "support_partner_ids": [
+              "mist",
+              "brom",
+              "ulki",
+              "titania"
+            ]
+          }
+        ],
+        "id": "boyd"
+      },
+      {
+        "characters": [
+          {
+            "affinity": "light",
+            "draft_slot_id": "",
+            "free": false,
+            "id": "gatrie",
+            "is_lord": false,
+            "name": "Gatrie",
+            "postlude_minimum_clears": 0,
+            "postlude_unlock": "",
+            "recruitment_chapter_ids": [
+              "story:3",
+              "story:13"
+            ],
+            "recruitment_requirement": "",
+            "support_partner_ids": [
+              "ilyana",
+              "marcia",
+              "astrid",
+              "shinon"
+            ]
+          }
+        ],
+        "id": "gatrie"
+      },
+      {
+        "characters": [
+          {
+            "affinity": "dark",
+            "draft_slot_id": "",
+            "free": false,
+            "id": "soren",
+            "is_lord": false,
+            "name": "Soren",
+            "postlude_minimum_clears": 0,
+            "postlude_unlock": "",
+            "recruitment_chapter_ids": [
+              "story:4"
+            ],
+            "recruitment_requirement": "",
+            "support_partner_ids": [
+              "stefan",
+              "ike"
+            ]
+          }
+        ],
+        "id": "soren"
+      },
+      {
+        "characters": [
+          {
+            "affinity": "fire",
+            "draft_slot_id": "",
+            "free": false,
+            "id": "mia",
+            "is_lord": false,
+            "name": "Mia",
+            "postlude_minimum_clears": 0,
+            "postlude_unlock": "",
+            "recruitment_chapter_ids": [
+              "story:7"
+            ],
+            "recruitment_requirement": "",
+            "support_partner_ids": [
+              "rhys",
+              "ilyana",
+              "largo"
+            ]
+          }
+        ],
+        "id": "mia"
+      },
+      {
+        "characters": [
+          {
+            "affinity": "light",
+            "draft_slot_id": "",
+            "free": false,
+            "id": "ilyana",
+            "is_lord": false,
+            "name": "Ilyana",
+            "postlude_minimum_clears": 0,
+            "postlude_unlock": "",
+            "recruitment_chapter_ids": [
+              "story:8"
+            ],
+            "recruitment_requirement": "",
+            "support_partner_ids": [
+              "mia",
+              "gatrie",
+              "mordecai",
+              "zihark",
+              "lucia"
+            ]
+          }
+        ],
+        "id": "ilyana"
+      },
+      {
+        "characters": [
+          {
+            "affinity": "wind",
+            "draft_slot_id": "",
+            "free": false,
+            "id": "volke",
+            "is_lord": false,
+            "name": "Volke",
+            "postlude_minimum_clears": 0,
+            "postlude_unlock": "",
+            "recruitment_chapter_ids": [
+              "story:10"
+            ],
+            "recruitment_requirement": "",
+            "support_partner_ids": [
+              "bastian"
+            ]
+          }
+        ],
+        "id": "volke"
+      },
+      {
+        "characters": [
+          {
+            "affinity": "wind",
+            "draft_slot_id": "",
+            "free": false,
+            "id": "kieran",
+            "is_lord": false,
+            "name": "Kieran",
+            "postlude_minimum_clears": 0,
+            "postlude_unlock": "",
+            "recruitment_chapter_ids": [
+              "story:11"
+            ],
+            "recruitment_requirement": "",
+            "support_partner_ids": [
+              "marcia",
+              "oscar",
+              "rhys"
+            ]
+          }
+        ],
+        "id": "kieran"
+      },
+      {
+        "characters": [
+          {
+            "affinity": "wind",
+            "draft_slot_id": "",
+            "free": false,
+            "id": "nephenee",
+            "is_lord": false,
+            "name": "Nephenee",
+            "postlude_minimum_clears": 0,
+            "postlude_unlock": "",
+            "recruitment_chapter_ids": [
+              "story:11"
+            ],
+            "recruitment_requirement": "",
+            "support_partner_ids": [
+              "brom",
+              "devdan",
+              "calill"
+            ]
+          }
+        ],
+        "id": "nephenee"
+      },
+      {
+        "characters": [
+          {
+            "affinity": "earth",
+            "draft_slot_id": "",
+            "free": false,
+            "id": "tanith",
+            "is_lord": false,
+            "name": "Tanith",
+            "postlude_minimum_clears": 0,
+            "postlude_unlock": "",
+            "recruitment_chapter_ids": [
+              "story:18"
+            ],
+            "recruitment_requirement": "",
+            "support_partner_ids": [
+              "marcia",
+              "reyson",
+              "oscar"
+            ]
+          }
+        ],
+        "id": "tanith"
+      },
+      {
+        "characters": [
+          {
+            "affinity": "wind",
+            "draft_slot_id": "",
+            "free": false,
+            "id": "ranulf",
+            "is_lord": false,
+            "name": "Ranulf",
+            "postlude_minimum_clears": 0,
+            "postlude_unlock": "",
+            "recruitment_chapter_ids": [
+              "story:23"
+            ],
+            "recruitment_requirement": "",
+            "support_partner_ids": [
+              "lethe",
+              "mordecai",
+              "ike"
+            ]
+          }
+        ],
+        "id": "ranulf"
+      }
+    ],
+    "free": [],
+    "game_id": "fe9",
+    "include_lyn": false,
+    "include_postlude": false,
+    "innate_supports": [
+      {
+        "campaigns": [],
+        "character_ids": [
+          "oscar",
+          "boyd"
+        ],
+        "critical_avoid_bonus": 0,
+        "critical_bonus": 10,
+        "critical_immunity": false
+      },
+      {
+        "campaigns": [],
+        "character_ids": [
+          "ike",
+          "soren"
+        ],
+        "critical_avoid_bonus": 0,
+        "critical_bonus": 0,
+        "critical_immunity": true
+      }
+    ],
+    "postlude_unlocks": [],
+    "required_chapters": [],
+    "routes": [
+      {
+        "compatible_choices": [
+          {
+            "excluded_character_ids": [
+              "nasir"
+            ],
+            "id": "ena",
+            "name": "Ena",
+            "requirement": "Do not defeat the Black Knight"
+          },
+          {
+            "excluded_character_ids": [
+              "ena"
+            ],
+            "id": "nasir",
+            "name": "Nasir",
+            "requirement": "Defeat the Black Knight"
+          }
+        ],
+        "id": "black-knight",
+        "name": "Black Knight"
+      },
+      {
+        "compatible_choices": [
+          {
+            "excluded_character_ids": [
+              "naesala",
+              "giffca"
+            ],
+            "id": "tibarn",
+            "name": "Tibarn",
+            "requirement": "Choose Tibarn in Endgame"
+          },
+          {
+            "excluded_character_ids": [
+              "tibarn",
+              "giffca"
+            ],
+            "id": "naesala",
+            "name": "Naesala",
+            "requirement": "Choose Naesala in Endgame"
+          },
+          {
+            "excluded_character_ids": [
+              "tibarn",
+              "naesala"
+            ],
+            "id": "giffca",
+            "name": "Giffca",
+            "requirement": "Choose Giffca in Endgame"
+          }
+        ],
+        "id": "royal-laguz",
+        "name": "Royal laguz"
+      }
+    ],
+    "supports": [
+      {
+        "affinities": [
+          "light",
+          "fire"
+        ],
+        "bonuses": [
+          {
+            "attack": 0,
+            "avoid": 0,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 5
+          },
+          {
+            "attack": 1,
+            "avoid": 0,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 1,
+            "hit": 10
+          },
+          {
+            "attack": 1,
+            "avoid": 0,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 1,
+            "hit": 15
+          }
+        ],
+        "chapter_requirements": [
+          4,
+          8,
+          12
+        ],
+        "character_ids": [
+          "ilyana",
+          "mia"
+        ],
+        "starting_rank": ""
+      },
+      {
+        "affinities": [
+          "light",
+          "light"
+        ],
+        "bonuses": [
+          {
+            "attack": 0,
+            "avoid": 0,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 1,
+            "hit": 5
+          },
+          {
+            "attack": 0,
+            "avoid": 0,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 2,
+            "hit": 10
+          },
+          {
+            "attack": 0,
+            "avoid": 0,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 3,
+            "hit": 15
+          }
+        ],
+        "chapter_requirements": [
+          4,
+          8,
+          12
+        ],
+        "character_ids": [
+          "gatrie",
+          "ilyana"
+        ],
+        "starting_rank": ""
+      },
+      {
+        "affinities": [
+          "wind",
+          "earth"
+        ],
+        "bonuses": [
+          {
+            "attack": 0,
+            "avoid": 7,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 2
+          },
+          {
+            "attack": 0,
+            "avoid": 15,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 5
+          },
+          {
+            "attack": 0,
+            "avoid": 22,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 7
+          }
+        ],
+        "chapter_requirements": [
+          2,
+          5,
+          8
+        ],
+        "character_ids": [
+          "kieran",
+          "oscar"
+        ],
+        "starting_rank": ""
+      },
+      {
+        "affinities": [
+          "earth",
+          "earth"
+        ],
+        "bonuses": [
+          {
+            "attack": 0,
+            "avoid": 10,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 0
+          },
+          {
+            "attack": 0,
+            "avoid": 20,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 0
+          },
+          {
+            "attack": 0,
+            "avoid": 30,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 0
+          }
+        ],
+        "chapter_requirements": [
+          3,
+          6,
+          9
+        ],
+        "character_ids": [
+          "oscar",
+          "tanith"
+        ],
+        "starting_rank": ""
+      },
+      {
+        "affinities": [
+          "earth",
+          "wind"
+        ],
+        "bonuses": [
+          {
+            "attack": 0,
+            "avoid": 7,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 2
+          },
+          {
+            "attack": 0,
+            "avoid": 15,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 5
+          },
+          {
+            "attack": 0,
+            "avoid": 22,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 7
+          }
+        ],
+        "chapter_requirements": [
+          1,
+          2,
+          3
+        ],
+        "character_ids": [
+          "ike",
+          "ranulf"
+        ],
+        "starting_rank": ""
+      },
+      {
+        "affinities": [
+          "earth",
+          "earth"
+        ],
+        "bonuses": [
+          {
+            "attack": 0,
+            "avoid": 10,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 0
+          },
+          {
+            "attack": 0,
+            "avoid": 20,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 0
+          },
+          {
+            "attack": 0,
+            "avoid": 30,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 0
+          }
+        ],
+        "chapter_requirements": [
+          5,
+          8,
+          11
+        ],
+        "character_ids": [
+          "ike",
+          "oscar"
+        ],
+        "starting_rank": ""
+      },
+      {
+        "affinities": [
+          "earth",
+          "dark"
+        ],
+        "bonuses": [
+          {
+            "attack": 0,
+            "avoid": 7,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 0
+          },
+          {
+            "attack": 1,
+            "avoid": 15,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 0
+          },
+          {
+            "attack": 1,
+            "avoid": 22,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 0
+          }
+        ],
+        "chapter_requirements": [
+          5,
+          12,
+          19
+        ],
+        "character_ids": [
+          "ike",
+          "soren"
+        ],
+        "starting_rank": ""
+      }
+    ],
+    "tower": null
+  },
+  "summary": {
+    "character_ids": [
+      "ike",
+      "oscar",
+      "boyd",
+      "gatrie",
+      "soren",
+      "mia",
+      "ilyana",
+      "volke",
+      "kieran",
+      "nephenee",
+      "tanith",
+      "ranulf"
+    ],
+    "covered_chapter_ids": [
+      "story:p",
+      "story:1",
+      "story:2",
+      "story:3",
+      "story:4",
+      "story:5",
+      "story:6",
+      "story:7",
+      "story:8",
+      "story:9",
+      "story:10",
+      "story:11",
+      "story:12",
+      "story:13",
+      "story:14",
+      "story:15",
+      "story:16",
+      "story:17-1",
+      "story:17-2",
+      "story:17-3",
+      "story:17-4",
+      "story:18",
+      "story:19",
+      "story:20",
+      "story:21",
+      "story:22",
+      "story:23",
+      "story:24",
+      "story:25",
+      "story:26",
+      "story:27-1",
+      "story:27-2",
+      "story:28",
+      "story:endgame"
+    ],
+    "drafted_names": [
+      "Ike",
+      "Oscar",
+      "Boyd",
+      "Gatrie",
+      "Soren",
+      "Mia",
+      "Ilyana",
+      "Volke",
+      "Kieran",
+      "Nephenee",
+      "Tanith",
+      "Ranulf"
+    ],
+    "free_names": [],
+    "required_route_ids": [],
+    "team_size": 12,
+    "tower_size": null
+  }
+}

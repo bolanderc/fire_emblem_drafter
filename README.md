@@ -1,6 +1,6 @@
 # Fire Emblem Drafter
 
-A Python library for generating legal Fire Emblem teams, finding compatible support pairings, and reporting required routes and map coverage. Version 0.4.0 supports The Blazing Blade (FE7), The Sacred Stones (FE8), Path of Radiance (FE9), and Radiant Dawn (FE10).
+A Python library for generating legal Fire Emblem teams, finding compatible support pairings, and reporting required routes and map coverage. Version 0.4.1 supports The Blazing Blade (FE7), The Sacred Stones (FE8), Path of Radiance (FE9), and Radiant Dawn (FE10).
 
 ## Installation
 
@@ -234,6 +234,33 @@ Run the tests locally with:
 
 ```sh
 python -m unittest discover -s tests -v
+```
+
+### Regression fixtures and code coverage
+
+Install the development test extra and run the suite with combined line and branch coverage:
+
+```sh
+python -m pip install ".[test]"
+python -m coverage run -m unittest discover -s tests -v
+python -m coverage report
+python -m coverage xml
+```
+
+The coverage configuration measures the production `fire_emblem_drafter` package and requires at least 90% combined coverage. CI applies the same gate on Python 3.8 and 3.12 and uploads a coverage XML report for each version.
+
+The 17 fixed-seed JSON snapshots under `tests/fixtures/drafts/` capture all supported campaigns, optional game modes and representative special rules. Each contains its draft options, the complete structured result, and derived summary values. CI compares them using two different Python hash seeds.
+
+Run the snapshot checks alone with:
+
+```sh
+python -m unittest tests.test_snapshots -v
+```
+
+When a deliberate behavior change requires updating expected outputs, regenerate the fixtures explicitly and review their diff before committing:
+
+```sh
+python -m tests.test_snapshots --update-snapshots
 ```
 
 See [CHANGELOG.md](CHANGELOG.md) for release history.

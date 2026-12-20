@@ -2,6 +2,14 @@
 
 ## [Unreleased]
 
+## [0.4.1] - 2026-12-20
+
+### Added
+
+- Seventeen fixed-seed JSON snapshots across FE7–FE10 capturing complete representative draft results and checking them in CI with different Python hash seeds.
+- Combined line and branch coverage for the production package, with a 90% minimum enforced on both supported CI Python versions and downloadable XML reports.
+- Additional model and option validation tests, support-calculation error tests, and exhaustive reference checks for the bounded quota search and Radiant Dawn army matching.
+
 ## [0.4.0] - 2026-12-20
 
 ### Added

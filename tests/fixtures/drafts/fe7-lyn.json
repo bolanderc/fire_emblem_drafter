@@ -1,0 +1,697 @@
+{
+  "options": {
+    "campaign": "lyn",
+    "completed_story_clears": 1,
+    "difficulty": "normal",
+    "excluded_characters": [],
+    "include_lyn": false,
+    "include_postlude": false,
+    "include_tower": false,
+    "linked_gba_games": [],
+    "lord_scope": "commanders",
+    "lords_count_toward_size": true,
+    "new_game_plus": false,
+    "require_chapter_coverage": true,
+    "require_lords": true,
+    "required_characters": [],
+    "route_choices": {},
+    "seed": 42,
+    "team_size": 8,
+    "tower_size": null,
+    "transferred_a_supports": []
+  },
+  "result": {
+    "campaign": "lyn",
+    "chapter_coverage": [
+      {
+        "chapter": {
+          "available_character_ids": [
+            "lyn"
+          ],
+          "campaign": "lyn",
+          "free_guest_character_ids": [],
+          "id": "lyn:p",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "A Girl from the Plains",
+          "number": "P",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "lyn"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "lyn",
+            "sain",
+            "kent"
+          ],
+          "campaign": "lyn",
+          "free_guest_character_ids": [],
+          "id": "lyn:1",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "Footsteps of Fate",
+          "number": "1",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "lyn",
+          "sain"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "lyn",
+            "sain",
+            "kent"
+          ],
+          "campaign": "lyn",
+          "free_guest_character_ids": [],
+          "id": "lyn:2",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "Sword of Spirits",
+          "number": "2",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "lyn",
+          "sain"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "lyn",
+            "sain",
+            "kent",
+            "florina",
+            "wil"
+          ],
+          "campaign": "lyn",
+          "free_guest_character_ids": [],
+          "id": "lyn:3",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "Band of Mercenaries",
+          "number": "3",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "lyn",
+          "sain",
+          "florina",
+          "wil"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "lyn",
+            "sain",
+            "kent",
+            "florina",
+            "wil",
+            "dorcas"
+          ],
+          "campaign": "lyn",
+          "free_guest_character_ids": [],
+          "id": "lyn:4",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "In Occupation's Shadow",
+          "number": "4",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "lyn",
+          "sain",
+          "florina",
+          "wil",
+          "dorcas"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "lyn",
+            "sain",
+            "kent",
+            "florina",
+            "wil",
+            "dorcas",
+            "serra",
+            "erk"
+          ],
+          "campaign": "lyn",
+          "free_guest_character_ids": [],
+          "id": "lyn:5",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "Beyond the Borders",
+          "number": "5",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "lyn",
+          "sain",
+          "florina",
+          "wil",
+          "dorcas",
+          "serra"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "lyn",
+            "sain",
+            "kent",
+            "florina",
+            "wil",
+            "dorcas",
+            "serra",
+            "erk",
+            "rath",
+            "matthew"
+          ],
+          "campaign": "lyn",
+          "free_guest_character_ids": [],
+          "id": "lyn:6",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "Blood of Pride",
+          "number": "6",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "lyn",
+          "sain",
+          "florina",
+          "wil",
+          "dorcas",
+          "serra"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "lyn",
+            "sain",
+            "kent",
+            "florina",
+            "wil",
+            "dorcas",
+            "serra",
+            "erk",
+            "rath",
+            "matthew",
+            "nils",
+            "lucius"
+          ],
+          "campaign": "lyn",
+          "free_guest_character_ids": [],
+          "id": "lyn:7",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "Siblings Abroad",
+          "number": "7",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "lyn",
+          "sain",
+          "florina",
+          "wil",
+          "dorcas",
+          "serra",
+          "nils"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "lyn",
+            "sain",
+            "kent",
+            "florina",
+            "wil",
+            "dorcas",
+            "serra",
+            "erk",
+            "rath",
+            "matthew",
+            "nils",
+            "lucius"
+          ],
+          "campaign": "lyn",
+          "free_guest_character_ids": [],
+          "id": "lyn:7x",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "The Black Shadow",
+          "number": "7x",
+          "optional": true,
+          "requirement": "Finish Chapter 7 within 15 turns.",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "lyn",
+          "sain",
+          "florina",
+          "wil",
+          "dorcas",
+          "serra",
+          "nils"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "lyn",
+            "sain",
+            "kent",
+            "florina",
+            "wil",
+            "dorcas",
+            "serra",
+            "erk",
+            "rath",
+            "matthew",
+            "nils",
+            "lucius"
+          ],
+          "campaign": "lyn",
+          "free_guest_character_ids": [],
+          "id": "lyn:8",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "Vortex of Strategy",
+          "number": "8",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "lyn",
+          "sain",
+          "florina",
+          "wil",
+          "dorcas",
+          "serra",
+          "nils"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "lyn",
+            "sain",
+            "kent",
+            "florina",
+            "wil",
+            "dorcas",
+            "serra",
+            "erk",
+            "rath",
+            "matthew",
+            "nils",
+            "lucius",
+            "wallace"
+          ],
+          "campaign": "lyn",
+          "free_guest_character_ids": [],
+          "id": "lyn:9",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "A Grim Reunion",
+          "number": "9",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "lyn",
+          "sain",
+          "florina",
+          "wil",
+          "dorcas",
+          "serra",
+          "nils",
+          "wallace"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "lyn",
+            "sain",
+            "kent",
+            "florina",
+            "wil",
+            "dorcas",
+            "serra",
+            "erk",
+            "rath",
+            "matthew",
+            "nils",
+            "lucius",
+            "wallace"
+          ],
+          "campaign": "lyn",
+          "free_guest_character_ids": [],
+          "id": "lyn:10",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "The Distant Plains",
+          "number": "10",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "lyn",
+          "sain",
+          "florina",
+          "wil",
+          "dorcas",
+          "serra",
+          "nils",
+          "wallace"
+        ]
+      }
+    ],
+    "coverage_feasible": null,
+    "drafted": [
+      {
+        "characters": [
+          {
+            "affinity": "wind",
+            "draft_slot_id": "",
+            "free": false,
+            "id": "lyn",
+            "is_lord": true,
+            "name": "Lyn",
+            "postlude_minimum_clears": 0,
+            "postlude_unlock": "",
+            "recruitment_chapter_ids": [
+              "lyn:p",
+              "eliwood:15",
+              "hector:16"
+            ],
+            "recruitment_requirement": "",
+            "support_partner_ids": [
+              "eliwood",
+              "hector",
+              "florina",
+              "rath",
+              "kent",
+              "wil",
+              "wallace"
+            ]
+          }
+        ],
+        "id": "lyn"
+      },
+      {
+        "characters": [
+          {
+            "affinity": "wind",
+            "draft_slot_id": "",
+            "free": false,
+            "id": "sain",
+            "is_lord": false,
+            "name": "Sain",
+            "postlude_minimum_clears": 0,
+            "postlude_unlock": "",
+            "recruitment_chapter_ids": [
+              "lyn:1",
+              "eliwood:15",
+              "hector:16"
+            ],
+            "recruitment_requirement": "",
+            "support_partner_ids": [
+              "rebecca",
+              "serra",
+              "priscilla",
+              "kent",
+              "fiora",
+              "louise",
+              "isadora"
+            ]
+          }
+        ],
+        "id": "sain"
+      },
+      {
+        "characters": [
+          {
+            "affinity": "light",
+            "draft_slot_id": "",
+            "free": false,
+            "id": "florina",
+            "is_lord": false,
+            "name": "Florina",
+            "postlude_minimum_clears": 0,
+            "postlude_unlock": "",
+            "recruitment_chapter_ids": [
+              "lyn:3",
+              "eliwood:15",
+              "hector:16"
+            ],
+            "recruitment_requirement": "",
+            "support_partner_ids": [
+              "hector",
+              "serra",
+              "lyn",
+              "farina",
+              "fiora",
+              "ninian",
+              "nino"
+            ]
+          }
+        ],
+        "id": "florina"
+      },
+      {
+        "characters": [
+          {
+            "affinity": "wind",
+            "draft_slot_id": "",
+            "free": false,
+            "id": "wil",
+            "is_lord": false,
+            "name": "Wil",
+            "postlude_minimum_clears": 0,
+            "postlude_unlock": "",
+            "recruitment_chapter_ids": [
+              "lyn:3",
+              "eliwood:15",
+              "hector:16"
+            ],
+            "recruitment_requirement": "",
+            "support_partner_ids": [
+              "rebecca",
+              "lyn",
+              "rath",
+              "dart",
+              "wallace",
+              "raven"
+            ]
+          }
+        ],
+        "id": "wil"
+      },
+      {
+        "characters": [
+          {
+            "affinity": "fire",
+            "draft_slot_id": "",
+            "free": false,
+            "id": "dorcas",
+            "is_lord": false,
+            "name": "Dorcas",
+            "postlude_minimum_clears": 0,
+            "postlude_unlock": "",
+            "recruitment_chapter_ids": [
+              "lyn:4",
+              "eliwood:11",
+              "hector:12"
+            ],
+            "recruitment_requirement": "",
+            "support_partner_ids": [
+              "bartre",
+              "geitz",
+              "oswin",
+              "vaida",
+              "farina"
+            ]
+          }
+        ],
+        "id": "dorcas"
+      },
+      {
+        "characters": [
+          {
+            "affinity": "thunder",
+            "draft_slot_id": "",
+            "free": false,
+            "id": "serra",
+            "is_lord": false,
+            "name": "Serra",
+            "postlude_minimum_clears": 0,
+            "postlude_unlock": "",
+            "recruitment_chapter_ids": [
+              "lyn:5",
+              "eliwood:13",
+              "hector:12"
+            ],
+            "recruitment_requirement": "",
+            "support_partner_ids": [
+              "hector",
+              "oswin",
+              "matthew",
+              "florina",
+              "sain",
+              "lucius",
+              "erk"
+            ]
+          }
+        ],
+        "id": "serra"
+      },
+      {
+        "characters": [
+          {
+            "affinity": "ice",
+            "draft_slot_id": "ninian-nils",
+            "free": false,
+            "id": "nils",
+            "is_lord": false,
+            "name": "Nils",
+            "postlude_minimum_clears": 0,
+            "postlude_unlock": "",
+            "recruitment_chapter_ids": [
+              "lyn:7",
+              "eliwood:28",
+              "hector:30"
+            ],
+            "recruitment_requirement": "",
+            "support_partner_ids": []
+          }
+        ],
+        "id": "ninian-nils"
+      },
+      {
+        "characters": [
+          {
+            "affinity": "thunder",
+            "draft_slot_id": "",
+            "free": false,
+            "id": "wallace",
+            "is_lord": false,
+            "name": "Wallace",
+            "postlude_minimum_clears": 0,
+            "postlude_unlock": "",
+            "recruitment_chapter_ids": [
+              "lyn:9",
+              "eliwood:23:lloyd",
+              "hector:24:lloyd"
+            ],
+            "recruitment_requirement": "",
+            "support_partner_ids": [
+              "lyn",
+              "wil",
+              "kent",
+              "renault",
+              "vaida"
+            ]
+          }
+        ],
+        "id": "wallace"
+      }
+    ],
+    "free": [],
+    "game_id": "fe7",
+    "include_lyn": false,
+    "include_postlude": false,
+    "innate_supports": [],
+    "postlude_unlocks": [],
+    "required_chapters": [],
+    "routes": [],
+    "supports": [],
+    "tower": null
+  },
+  "summary": {
+    "character_ids": [
+      "lyn",
+      "sain",
+      "florina",
+      "wil",
+      "dorcas",
+      "serra",
+      "nils",
+      "wallace"
+    ],
+    "covered_chapter_ids": [
+      "lyn:p",
+      "lyn:1",
+      "lyn:2",
+      "lyn:3",
+      "lyn:4",
+      "lyn:5",
+      "lyn:6",
+      "lyn:7",
+      "lyn:7x",
+      "lyn:8",
+      "lyn:9",
+      "lyn:10"
+    ],
+    "drafted_names": [
+      "Lyn",
+      "Sain",
+      "Florina",
+      "Wil",
+      "Dorcas",
+      "Serra",
+      "Nils",
+      "Wallace"
+    ],
+    "free_names": [],
+    "required_route_ids": [],
+    "team_size": 8,
+    "tower_size": null
+  }
+}

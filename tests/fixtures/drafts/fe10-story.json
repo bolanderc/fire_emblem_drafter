@@ -1,0 +1,7646 @@
+{
+  "options": {
+    "campaign": "story",
+    "completed_story_clears": 1,
+    "difficulty": "normal",
+    "excluded_characters": [],
+    "include_lyn": false,
+    "include_postlude": false,
+    "include_tower": false,
+    "linked_gba_games": [],
+    "lord_scope": "commanders",
+    "lords_count_toward_size": true,
+    "new_game_plus": false,
+    "require_chapter_coverage": true,
+    "require_lords": false,
+    "required_characters": [],
+    "route_choices": {},
+    "seed": 42,
+    "team_size": 15,
+    "tower_size": null,
+    "transferred_a_supports": []
+  },
+  "result": {
+    "campaign": "story",
+    "chapter_coverage": [
+      {
+        "chapter": {
+          "available_character_ids": [
+            "micaiah",
+            "edward",
+            "leonardo"
+          ],
+          "campaign": "story",
+          "free_guest_character_ids": [],
+          "id": "story:1-p",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "Under Gray Skies",
+          "number": "1-p",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "micaiah",
+          "leonardo"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "micaiah",
+            "edward",
+            "leonardo",
+            "nolan"
+          ],
+          "campaign": "story",
+          "free_guest_character_ids": [],
+          "id": "story:1-1",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "Maiden of Miracles",
+          "number": "1-1",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "micaiah",
+          "leonardo"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "micaiah",
+            "edward",
+            "leonardo",
+            "nolan",
+            "laura",
+            "sothe"
+          ],
+          "campaign": "story",
+          "free_guest_character_ids": [],
+          "id": "story:1-2",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "The Dispossessed",
+          "number": "1-2",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "micaiah",
+          "leonardo"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "micaiah",
+            "edward",
+            "leonardo",
+            "nolan",
+            "laura",
+            "sothe",
+            "ilyana",
+            "aran"
+          ],
+          "campaign": "story",
+          "free_guest_character_ids": [],
+          "id": "story:1-3",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "A Faint Light",
+          "number": "1-3",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "micaiah",
+          "leonardo",
+          "ilyana"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "micaiah",
+            "edward",
+            "leonardo",
+            "nolan",
+            "laura",
+            "sothe",
+            "ilyana",
+            "aran",
+            "meg"
+          ],
+          "campaign": "story",
+          "free_guest_character_ids": [],
+          "id": "story:1-4",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "A Distant Voice",
+          "number": "1-4",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "micaiah",
+          "leonardo",
+          "ilyana"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "micaiah",
+            "edward",
+            "leonardo",
+            "nolan",
+            "laura",
+            "sothe",
+            "ilyana",
+            "aran",
+            "meg",
+            "volug"
+          ],
+          "campaign": "story",
+          "free_guest_character_ids": [],
+          "id": "story:1-5",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "The Lost Heir",
+          "number": "1-5",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "micaiah",
+          "leonardo",
+          "ilyana"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "micaiah",
+            "edward",
+            "leonardo",
+            "nolan",
+            "laura",
+            "sothe",
+            "ilyana",
+            "aran",
+            "meg",
+            "volug",
+            "tauroneo",
+            "jill",
+            "zihark"
+          ],
+          "campaign": "story",
+          "free_guest_character_ids": [],
+          "id": "story:1-6-1",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "Raise the Standard",
+          "number": "1-6-1",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "micaiah",
+          "leonardo",
+          "ilyana"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "micaiah",
+            "edward",
+            "leonardo",
+            "nolan",
+            "laura",
+            "sothe",
+            "ilyana",
+            "aran",
+            "meg",
+            "volug",
+            "tauroneo",
+            "jill",
+            "zihark"
+          ],
+          "campaign": "story",
+          "free_guest_character_ids": [],
+          "id": "story:1-6-2",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "Raise the Standard",
+          "number": "1-6-2",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "micaiah",
+          "leonardo",
+          "ilyana"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "micaiah",
+            "edward",
+            "leonardo",
+            "nolan",
+            "laura",
+            "sothe",
+            "ilyana",
+            "aran",
+            "meg",
+            "volug",
+            "jill",
+            "zihark",
+            "fiona",
+            "tormod",
+            "muarim",
+            "vika"
+          ],
+          "campaign": "story",
+          "free_guest_character_ids": [],
+          "id": "story:1-7",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "A Gathering Hope",
+          "number": "1-7",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "micaiah",
+          "leonardo",
+          "ilyana"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "micaiah",
+            "edward",
+            "leonardo",
+            "nolan",
+            "laura",
+            "sothe",
+            "ilyana",
+            "aran",
+            "meg",
+            "volug",
+            "zihark",
+            "tormod",
+            "muarim",
+            "vika",
+            "rafiel",
+            "nailah"
+          ],
+          "campaign": "story",
+          "free_guest_character_ids": [],
+          "id": "story:1-8",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "Glory Unwanted",
+          "number": "1-8",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "micaiah",
+          "leonardo",
+          "ilyana",
+          "rafiel"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "micaiah"
+          ],
+          "campaign": "story",
+          "free_guest_character_ids": [
+            "black-knight"
+          ],
+          "id": "story:1-9",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "One Survives",
+          "number": "1-9",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "micaiah"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "micaiah",
+            "edward",
+            "leonardo",
+            "nolan",
+            "laura",
+            "sothe",
+            "ilyana",
+            "aran",
+            "meg",
+            "volug",
+            "jill",
+            "zihark",
+            "fiona",
+            "tormod",
+            "muarim",
+            "vika",
+            "rafiel",
+            "nailah"
+          ],
+          "campaign": "story",
+          "free_guest_character_ids": [
+            "black-knight"
+          ],
+          "id": "story:1-e",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "Daein, Arise!",
+          "number": "1-e",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "micaiah",
+          "leonardo",
+          "ilyana",
+          "rafiel"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "elincia",
+            "marcia",
+            "nealuchi",
+            "leanne",
+            "haar"
+          ],
+          "campaign": "story",
+          "free_guest_character_ids": [],
+          "id": "story:2-p",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "On Drifting Clouds",
+          "number": "2-p",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "elincia",
+          "haar"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "brom",
+            "nephenee",
+            "heather"
+          ],
+          "campaign": "story",
+          "free_guest_character_ids": [],
+          "id": "story:2-1",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "Winds of Rebellion",
+          "number": "2-1",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "heather"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "nealuchi",
+            "leanne",
+            "brom",
+            "nephenee",
+            "heather",
+            "lucia",
+            "lethe",
+            "mordecai"
+          ],
+          "campaign": "story",
+          "free_guest_character_ids": [],
+          "id": "story:2-2",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "Tides of Intrigue",
+          "number": "2-2",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "heather"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "marcia",
+            "geoffrey",
+            "kieran",
+            "astrid",
+            "makalov",
+            "danved"
+          ],
+          "campaign": "story",
+          "free_guest_character_ids": [],
+          "id": "story:2-3",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "Geoffrey's Charge",
+          "number": "2-3",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "kieran"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "elincia",
+            "marcia",
+            "nealuchi",
+            "leanne",
+            "haar",
+            "brom",
+            "nephenee",
+            "heather",
+            "lethe",
+            "mordecai",
+            "geoffrey",
+            "kieran",
+            "astrid",
+            "makalov",
+            "danved",
+            "calill"
+          ],
+          "campaign": "story",
+          "free_guest_character_ids": [],
+          "id": "story:2-e",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "Elincia's Gambit",
+          "number": "2-e",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "elincia",
+          "haar",
+          "heather",
+          "kieran",
+          "calill"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "ike",
+            "titania",
+            "soren",
+            "mist",
+            "rolf",
+            "boyd",
+            "oscar",
+            "shinon",
+            "gatrie",
+            "rhys",
+            "mia"
+          ],
+          "campaign": "story",
+          "free_guest_character_ids": [],
+          "id": "story:3-p",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "The Great Advance",
+          "number": "3-p",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "rolf",
+          "gatrie"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "ike",
+            "titania",
+            "soren",
+            "mist",
+            "rolf",
+            "boyd",
+            "oscar",
+            "shinon",
+            "gatrie",
+            "rhys",
+            "mia"
+          ],
+          "campaign": "story",
+          "free_guest_character_ids": [],
+          "id": "story:3-1",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "Laguz and Beorc",
+          "number": "3-1",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "rolf",
+          "gatrie"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "ilyana",
+            "haar",
+            "brom",
+            "nephenee",
+            "heather",
+            "ike",
+            "titania",
+            "soren",
+            "mist",
+            "rolf",
+            "boyd",
+            "oscar",
+            "shinon",
+            "gatrie",
+            "rhys",
+            "mia"
+          ],
+          "campaign": "story",
+          "free_guest_character_ids": [],
+          "id": "story:3-2",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "Stormclouds",
+          "number": "3-2",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "ilyana",
+          "haar",
+          "heather",
+          "rolf",
+          "gatrie"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "ilyana",
+            "haar",
+            "brom",
+            "nephenee",
+            "heather",
+            "ike",
+            "titania",
+            "soren",
+            "mist",
+            "rolf",
+            "boyd",
+            "oscar",
+            "shinon",
+            "gatrie",
+            "rhys",
+            "mia"
+          ],
+          "campaign": "story",
+          "free_guest_character_ids": [],
+          "id": "story:3-3",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "River Crossing",
+          "number": "3-3",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "ilyana",
+          "haar",
+          "heather",
+          "rolf",
+          "gatrie"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "ilyana",
+            "haar",
+            "brom",
+            "nephenee",
+            "heather",
+            "lethe",
+            "mordecai",
+            "ike",
+            "titania",
+            "soren",
+            "mist",
+            "rolf",
+            "boyd",
+            "oscar",
+            "shinon",
+            "gatrie",
+            "rhys",
+            "mia",
+            "ranulf",
+            "kyza",
+            "lyre"
+          ],
+          "campaign": "story",
+          "free_guest_character_ids": [],
+          "id": "story:3-4",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "The General's Hand",
+          "number": "3-4",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "ilyana",
+          "haar",
+          "heather",
+          "rolf",
+          "gatrie",
+          "kyza"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "ilyana",
+            "haar",
+            "brom",
+            "nephenee",
+            "heather",
+            "ike",
+            "titania",
+            "soren",
+            "mist",
+            "rolf",
+            "boyd",
+            "oscar",
+            "shinon",
+            "gatrie",
+            "rhys",
+            "mia",
+            "reyson"
+          ],
+          "campaign": "story",
+          "free_guest_character_ids": [],
+          "id": "story:3-5",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "Retreat!",
+          "number": "3-5",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "ilyana",
+          "haar",
+          "heather",
+          "rolf",
+          "gatrie"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "micaiah",
+            "edward",
+            "leonardo",
+            "nolan",
+            "laura",
+            "sothe",
+            "aran",
+            "meg",
+            "volug",
+            "jill",
+            "zihark",
+            "fiona"
+          ],
+          "campaign": "story",
+          "free_guest_character_ids": [
+            "black-knight"
+          ],
+          "id": "story:3-6",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "A Reason to Fight",
+          "number": "3-6",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "micaiah",
+          "leonardo"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "ilyana",
+            "jill",
+            "zihark",
+            "haar",
+            "brom",
+            "nephenee",
+            "heather",
+            "lethe",
+            "mordecai",
+            "ike",
+            "titania",
+            "soren",
+            "mist",
+            "rolf",
+            "boyd",
+            "oscar",
+            "shinon",
+            "gatrie",
+            "rhys",
+            "mia",
+            "ranulf",
+            "kyza",
+            "lyre",
+            "reyson",
+            "janaff",
+            "ulki"
+          ],
+          "campaign": "story",
+          "free_guest_character_ids": [],
+          "id": "story:3-7",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "Rivals Collide",
+          "number": "3-7",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "ilyana",
+          "haar",
+          "heather",
+          "rolf",
+          "gatrie",
+          "kyza"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "ilyana",
+            "jill",
+            "zihark",
+            "haar",
+            "brom",
+            "nephenee",
+            "heather",
+            "lethe",
+            "mordecai",
+            "ike",
+            "titania",
+            "soren",
+            "mist",
+            "rolf",
+            "boyd",
+            "oscar",
+            "shinon",
+            "gatrie",
+            "rhys",
+            "mia",
+            "ranulf",
+            "kyza",
+            "lyre",
+            "reyson",
+            "janaff",
+            "ulki"
+          ],
+          "campaign": "story",
+          "free_guest_character_ids": [],
+          "id": "story:3-8",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "Incandescent Glow",
+          "number": "3-8",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "ilyana",
+          "haar",
+          "heather",
+          "rolf",
+          "gatrie",
+          "kyza"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "marcia",
+            "geoffrey",
+            "kieran",
+            "astrid",
+            "makalov",
+            "danved",
+            "calill"
+          ],
+          "campaign": "story",
+          "free_guest_character_ids": [],
+          "id": "story:3-9",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "Marauders",
+          "number": "3-9",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "kieran",
+          "calill"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "ilyana",
+            "jill",
+            "zihark",
+            "haar",
+            "brom",
+            "nephenee",
+            "heather",
+            "lethe",
+            "mordecai",
+            "ike",
+            "titania",
+            "soren",
+            "mist",
+            "rolf",
+            "boyd",
+            "oscar",
+            "shinon",
+            "gatrie",
+            "rhys",
+            "mia",
+            "ranulf",
+            "kyza",
+            "lyre",
+            "reyson",
+            "janaff",
+            "ulki"
+          ],
+          "campaign": "story",
+          "free_guest_character_ids": [],
+          "id": "story:3-10",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "The Heart of Crimea",
+          "number": "3-10",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "ilyana",
+          "haar",
+          "heather",
+          "rolf",
+          "gatrie",
+          "kyza"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "ilyana",
+            "jill",
+            "zihark",
+            "marcia",
+            "leanne",
+            "haar",
+            "brom",
+            "nephenee",
+            "heather",
+            "lethe",
+            "mordecai",
+            "kieran",
+            "astrid",
+            "makalov",
+            "danved",
+            "calill",
+            "ike",
+            "titania",
+            "soren",
+            "mist",
+            "rolf",
+            "boyd",
+            "oscar",
+            "shinon",
+            "gatrie",
+            "rhys",
+            "mia",
+            "ranulf",
+            "kyza",
+            "lyre",
+            "janaff",
+            "ulki",
+            "sigrun",
+            "tanith"
+          ],
+          "campaign": "story",
+          "free_guest_character_ids": [],
+          "id": "story:3-11",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "Just Cause",
+          "number": "3-11",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "ilyana",
+          "haar",
+          "heather",
+          "kieran",
+          "calill",
+          "rolf",
+          "gatrie",
+          "kyza"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "micaiah",
+            "edward",
+            "leonardo",
+            "nolan",
+            "laura",
+            "sothe",
+            "aran",
+            "meg",
+            "volug",
+            "tauroneo",
+            "jill",
+            "zihark",
+            "fiona"
+          ],
+          "campaign": "story",
+          "free_guest_character_ids": [],
+          "id": "story:3-12",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "The Price",
+          "number": "3-12",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "micaiah",
+          "leonardo"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "micaiah",
+            "edward",
+            "leonardo",
+            "nolan",
+            "laura",
+            "sothe",
+            "aran",
+            "meg",
+            "volug",
+            "tauroneo",
+            "jill",
+            "zihark",
+            "fiona"
+          ],
+          "campaign": "story",
+          "free_guest_character_ids": [],
+          "id": "story:3-13",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "Blood Contract",
+          "number": "3-13",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "micaiah",
+          "leonardo"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "ilyana",
+            "jill",
+            "zihark",
+            "marcia",
+            "haar",
+            "brom",
+            "nephenee",
+            "heather",
+            "lethe",
+            "mordecai",
+            "kieran",
+            "astrid",
+            "makalov",
+            "danved",
+            "calill",
+            "ike",
+            "titania",
+            "soren",
+            "mist",
+            "rolf",
+            "boyd",
+            "oscar",
+            "shinon",
+            "gatrie",
+            "rhys",
+            "mia",
+            "ranulf",
+            "kyza",
+            "lyre",
+            "reyson",
+            "janaff",
+            "ulki",
+            "sigrun",
+            "tanith"
+          ],
+          "campaign": "story",
+          "free_guest_character_ids": [],
+          "id": "story:3-e",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "From Pain, Awakening",
+          "number": "3-e",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "ilyana",
+          "haar",
+          "heather",
+          "kieran",
+          "calill",
+          "rolf",
+          "gatrie",
+          "kyza"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "micaiah",
+            "edward",
+            "leonardo",
+            "nolan",
+            "laura",
+            "sothe",
+            "ilyana",
+            "aran",
+            "meg",
+            "volug",
+            "jill",
+            "zihark",
+            "fiona",
+            "marcia",
+            "nealuchi",
+            "leanne",
+            "haar",
+            "brom",
+            "nephenee",
+            "heather",
+            "lethe",
+            "mordecai",
+            "kieran",
+            "astrid",
+            "makalov",
+            "danved",
+            "calill",
+            "rolf",
+            "boyd",
+            "oscar",
+            "shinon",
+            "gatrie",
+            "rhys",
+            "mia",
+            "kyza",
+            "lyre",
+            "janaff",
+            "ulki",
+            "sigrun",
+            "tanith",
+            "skrimir",
+            "sanaki",
+            "naesala"
+          ],
+          "campaign": "story",
+          "free_guest_character_ids": [],
+          "id": "story:4-p",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "Chaos Named",
+          "number": "4-p",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "micaiah",
+          "leonardo",
+          "ilyana",
+          "haar",
+          "heather",
+          "kieran",
+          "calill",
+          "rolf",
+          "gatrie",
+          "kyza",
+          "sanaki"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "edward",
+            "leonardo",
+            "nolan",
+            "laura",
+            "ilyana",
+            "aran",
+            "meg",
+            "volug",
+            "jill",
+            "zihark",
+            "fiona",
+            "rafiel",
+            "nailah",
+            "marcia",
+            "nealuchi",
+            "haar",
+            "brom",
+            "nephenee",
+            "heather",
+            "lethe",
+            "mordecai",
+            "kieran",
+            "astrid",
+            "makalov",
+            "danved",
+            "calill",
+            "ike",
+            "titania",
+            "soren",
+            "mist",
+            "rolf",
+            "boyd",
+            "oscar",
+            "shinon",
+            "gatrie",
+            "rhys",
+            "mia",
+            "kyza",
+            "lyre",
+            "janaff",
+            "ulki",
+            "tanith"
+          ],
+          "campaign": "story",
+          "free_guest_character_ids": [],
+          "id": "story:4-1",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "Road to the Empire",
+          "number": "4-1",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "leonardo",
+          "ilyana",
+          "rafiel",
+          "haar",
+          "heather",
+          "kieran",
+          "calill",
+          "rolf",
+          "gatrie",
+          "kyza"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "edward",
+            "leonardo",
+            "nolan",
+            "laura",
+            "ilyana",
+            "aran",
+            "meg",
+            "volug",
+            "tauroneo",
+            "jill",
+            "zihark",
+            "fiona",
+            "elincia",
+            "marcia",
+            "nealuchi",
+            "haar",
+            "brom",
+            "nephenee",
+            "heather",
+            "lucia",
+            "lethe",
+            "mordecai",
+            "kieran",
+            "astrid",
+            "makalov",
+            "danved",
+            "calill",
+            "rolf",
+            "boyd",
+            "oscar",
+            "shinon",
+            "gatrie",
+            "rhys",
+            "mia",
+            "ranulf",
+            "kyza",
+            "lyre",
+            "reyson",
+            "janaff",
+            "ulki",
+            "tanith",
+            "tibarn"
+          ],
+          "campaign": "story",
+          "free_guest_character_ids": [],
+          "id": "story:4-2",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "Silent World",
+          "number": "4-2",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "leonardo",
+          "ilyana",
+          "elincia",
+          "haar",
+          "heather",
+          "kieran",
+          "calill",
+          "rolf",
+          "gatrie",
+          "kyza"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "micaiah",
+            "edward",
+            "leonardo",
+            "nolan",
+            "laura",
+            "sothe",
+            "ilyana",
+            "aran",
+            "meg",
+            "volug",
+            "jill",
+            "zihark",
+            "fiona",
+            "marcia",
+            "nealuchi",
+            "leanne",
+            "haar",
+            "brom",
+            "nephenee",
+            "heather",
+            "lethe",
+            "mordecai",
+            "kieran",
+            "astrid",
+            "makalov",
+            "danved",
+            "calill",
+            "rolf",
+            "boyd",
+            "oscar",
+            "shinon",
+            "gatrie",
+            "rhys",
+            "mia",
+            "kyza",
+            "lyre",
+            "janaff",
+            "ulki",
+            "sigrun",
+            "tanith",
+            "skrimir",
+            "sanaki",
+            "naesala",
+            "stefan"
+          ],
+          "campaign": "story",
+          "free_guest_character_ids": [],
+          "id": "story:4-3",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "Distortions",
+          "number": "4-3",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "micaiah",
+          "leonardo",
+          "ilyana",
+          "haar",
+          "heather",
+          "kieran",
+          "calill",
+          "rolf",
+          "gatrie",
+          "kyza",
+          "sanaki",
+          "stefan"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "edward",
+            "leonardo",
+            "nolan",
+            "laura",
+            "ilyana",
+            "aran",
+            "meg",
+            "volug",
+            "jill",
+            "zihark",
+            "fiona",
+            "tormod",
+            "muarim",
+            "vika",
+            "rafiel",
+            "nailah",
+            "marcia",
+            "nealuchi",
+            "haar",
+            "brom",
+            "nephenee",
+            "heather",
+            "lethe",
+            "mordecai",
+            "kieran",
+            "astrid",
+            "makalov",
+            "danved",
+            "calill",
+            "ike",
+            "titania",
+            "soren",
+            "mist",
+            "rolf",
+            "boyd",
+            "oscar",
+            "shinon",
+            "gatrie",
+            "rhys",
+            "mia",
+            "kyza",
+            "lyre",
+            "janaff",
+            "ulki",
+            "tanith",
+            "oliver"
+          ],
+          "campaign": "story",
+          "free_guest_character_ids": [],
+          "id": "story:4-4",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "Revelations",
+          "number": "4-4",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "leonardo",
+          "ilyana",
+          "rafiel",
+          "haar",
+          "heather",
+          "kieran",
+          "calill",
+          "rolf",
+          "gatrie",
+          "kyza"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "edward",
+            "leonardo",
+            "nolan",
+            "laura",
+            "ilyana",
+            "aran",
+            "meg",
+            "volug",
+            "tauroneo",
+            "jill",
+            "zihark",
+            "fiona",
+            "elincia",
+            "marcia",
+            "nealuchi",
+            "haar",
+            "brom",
+            "nephenee",
+            "heather",
+            "lucia",
+            "lethe",
+            "mordecai",
+            "geoffrey",
+            "kieran",
+            "astrid",
+            "makalov",
+            "danved",
+            "calill",
+            "rolf",
+            "boyd",
+            "oscar",
+            "shinon",
+            "gatrie",
+            "rhys",
+            "mia",
+            "ranulf",
+            "kyza",
+            "lyre",
+            "reyson",
+            "janaff",
+            "ulki",
+            "tanith",
+            "tibarn",
+            "bastian",
+            "volke"
+          ],
+          "campaign": "story",
+          "free_guest_character_ids": [],
+          "id": "story:4-5",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "Unforgivable Sin",
+          "number": "4-5",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "leonardo",
+          "ilyana",
+          "elincia",
+          "haar",
+          "heather",
+          "kieran",
+          "calill",
+          "rolf",
+          "gatrie",
+          "kyza"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "micaiah",
+            "edward",
+            "leonardo",
+            "nolan",
+            "laura",
+            "sothe",
+            "ilyana",
+            "aran",
+            "meg",
+            "volug",
+            "tauroneo",
+            "jill",
+            "zihark",
+            "fiona",
+            "tormod",
+            "muarim",
+            "vika",
+            "rafiel",
+            "nailah",
+            "elincia",
+            "marcia",
+            "nealuchi",
+            "leanne",
+            "haar",
+            "brom",
+            "nephenee",
+            "heather",
+            "lucia",
+            "lethe",
+            "mordecai",
+            "geoffrey",
+            "kieran",
+            "astrid",
+            "makalov",
+            "danved",
+            "calill",
+            "ike",
+            "titania",
+            "soren",
+            "mist",
+            "rolf",
+            "boyd",
+            "oscar",
+            "shinon",
+            "gatrie",
+            "rhys",
+            "mia",
+            "ranulf",
+            "kyza",
+            "lyre",
+            "reyson",
+            "janaff",
+            "ulki",
+            "sigrun",
+            "tanith",
+            "skrimir",
+            "sanaki",
+            "naesala",
+            "tibarn",
+            "stefan",
+            "oliver",
+            "bastian",
+            "volke",
+            "caineghis",
+            "giffca",
+            "kurthnaga",
+            "ena",
+            "renning"
+          ],
+          "campaign": "story",
+          "free_guest_character_ids": [],
+          "id": "story:4-e-1",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "Rebirth (1)",
+          "number": "4-e-1",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "micaiah",
+          "leonardo",
+          "ilyana",
+          "rafiel",
+          "elincia",
+          "haar",
+          "heather",
+          "kieran",
+          "calill",
+          "rolf",
+          "gatrie",
+          "kyza",
+          "sanaki",
+          "stefan",
+          "caineghis"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "micaiah",
+            "edward",
+            "leonardo",
+            "nolan",
+            "laura",
+            "sothe",
+            "ilyana",
+            "aran",
+            "meg",
+            "volug",
+            "tauroneo",
+            "jill",
+            "zihark",
+            "fiona",
+            "tormod",
+            "muarim",
+            "vika",
+            "rafiel",
+            "nailah",
+            "elincia",
+            "marcia",
+            "nealuchi",
+            "leanne",
+            "haar",
+            "brom",
+            "nephenee",
+            "heather",
+            "lucia",
+            "lethe",
+            "mordecai",
+            "geoffrey",
+            "kieran",
+            "astrid",
+            "makalov",
+            "danved",
+            "calill",
+            "ike",
+            "titania",
+            "soren",
+            "mist",
+            "rolf",
+            "boyd",
+            "oscar",
+            "shinon",
+            "gatrie",
+            "rhys",
+            "mia",
+            "ranulf",
+            "kyza",
+            "lyre",
+            "reyson",
+            "janaff",
+            "ulki",
+            "sigrun",
+            "tanith",
+            "skrimir",
+            "sanaki",
+            "naesala",
+            "tibarn",
+            "stefan",
+            "oliver",
+            "bastian",
+            "volke",
+            "caineghis",
+            "giffca",
+            "kurthnaga",
+            "ena",
+            "renning"
+          ],
+          "campaign": "story",
+          "free_guest_character_ids": [],
+          "id": "story:4-e-2",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "Rebirth (2)",
+          "number": "4-e-2",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "micaiah",
+          "leonardo",
+          "ilyana",
+          "rafiel",
+          "elincia",
+          "haar",
+          "heather",
+          "kieran",
+          "calill",
+          "rolf",
+          "gatrie",
+          "kyza",
+          "sanaki",
+          "stefan",
+          "caineghis"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "micaiah",
+            "edward",
+            "leonardo",
+            "nolan",
+            "laura",
+            "sothe",
+            "ilyana",
+            "aran",
+            "meg",
+            "volug",
+            "tauroneo",
+            "jill",
+            "zihark",
+            "fiona",
+            "tormod",
+            "muarim",
+            "vika",
+            "rafiel",
+            "nailah",
+            "elincia",
+            "marcia",
+            "nealuchi",
+            "leanne",
+            "haar",
+            "brom",
+            "nephenee",
+            "heather",
+            "lucia",
+            "lethe",
+            "mordecai",
+            "geoffrey",
+            "kieran",
+            "astrid",
+            "makalov",
+            "danved",
+            "calill",
+            "ike",
+            "titania",
+            "soren",
+            "mist",
+            "rolf",
+            "boyd",
+            "oscar",
+            "shinon",
+            "gatrie",
+            "rhys",
+            "mia",
+            "ranulf",
+            "kyza",
+            "lyre",
+            "reyson",
+            "janaff",
+            "ulki",
+            "sigrun",
+            "tanith",
+            "skrimir",
+            "sanaki",
+            "naesala",
+            "tibarn",
+            "stefan",
+            "oliver",
+            "bastian",
+            "volke",
+            "caineghis",
+            "giffca",
+            "kurthnaga",
+            "ena",
+            "renning"
+          ],
+          "campaign": "story",
+          "free_guest_character_ids": [],
+          "id": "story:4-e-3",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "Rebirth (3)",
+          "number": "4-e-3",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "micaiah",
+          "leonardo",
+          "ilyana",
+          "rafiel",
+          "elincia",
+          "haar",
+          "heather",
+          "kieran",
+          "calill",
+          "rolf",
+          "gatrie",
+          "kyza",
+          "sanaki",
+          "stefan",
+          "caineghis"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "micaiah",
+            "edward",
+            "leonardo",
+            "nolan",
+            "laura",
+            "sothe",
+            "ilyana",
+            "aran",
+            "meg",
+            "volug",
+            "tauroneo",
+            "jill",
+            "zihark",
+            "fiona",
+            "tormod",
+            "muarim",
+            "vika",
+            "rafiel",
+            "nailah",
+            "elincia",
+            "marcia",
+            "nealuchi",
+            "leanne",
+            "haar",
+            "brom",
+            "nephenee",
+            "heather",
+            "lucia",
+            "lethe",
+            "mordecai",
+            "geoffrey",
+            "kieran",
+            "astrid",
+            "makalov",
+            "danved",
+            "calill",
+            "ike",
+            "titania",
+            "soren",
+            "mist",
+            "rolf",
+            "boyd",
+            "oscar",
+            "shinon",
+            "gatrie",
+            "rhys",
+            "mia",
+            "ranulf",
+            "kyza",
+            "lyre",
+            "reyson",
+            "janaff",
+            "ulki",
+            "sigrun",
+            "tanith",
+            "skrimir",
+            "sanaki",
+            "naesala",
+            "tibarn",
+            "stefan",
+            "oliver",
+            "bastian",
+            "volke",
+            "caineghis",
+            "giffca",
+            "kurthnaga",
+            "ena",
+            "renning",
+            "gareth",
+            "nasir"
+          ],
+          "campaign": "story",
+          "free_guest_character_ids": [],
+          "id": "story:4-e-4",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "Rebirth (4)",
+          "number": "4-e-4",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "micaiah",
+          "leonardo",
+          "ilyana",
+          "rafiel",
+          "elincia",
+          "haar",
+          "heather",
+          "kieran",
+          "calill",
+          "rolf",
+          "gatrie",
+          "kyza",
+          "sanaki",
+          "stefan",
+          "caineghis"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "micaiah",
+            "edward",
+            "leonardo",
+            "nolan",
+            "laura",
+            "sothe",
+            "ilyana",
+            "aran",
+            "meg",
+            "volug",
+            "tauroneo",
+            "jill",
+            "zihark",
+            "fiona",
+            "tormod",
+            "muarim",
+            "vika",
+            "rafiel",
+            "nailah",
+            "elincia",
+            "marcia",
+            "nealuchi",
+            "leanne",
+            "haar",
+            "brom",
+            "nephenee",
+            "heather",
+            "lucia",
+            "lethe",
+            "mordecai",
+            "geoffrey",
+            "kieran",
+            "astrid",
+            "makalov",
+            "danved",
+            "calill",
+            "ike",
+            "titania",
+            "soren",
+            "mist",
+            "rolf",
+            "boyd",
+            "oscar",
+            "shinon",
+            "gatrie",
+            "rhys",
+            "mia",
+            "ranulf",
+            "kyza",
+            "lyre",
+            "reyson",
+            "janaff",
+            "ulki",
+            "sigrun",
+            "tanith",
+            "skrimir",
+            "sanaki",
+            "naesala",
+            "tibarn",
+            "stefan",
+            "oliver",
+            "bastian",
+            "volke",
+            "caineghis",
+            "giffca",
+            "kurthnaga",
+            "ena",
+            "renning",
+            "gareth",
+            "nasir"
+          ],
+          "campaign": "story",
+          "free_guest_character_ids": [],
+          "id": "story:4-e-5",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "Rebirth (5)",
+          "number": "4-e-5",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "micaiah",
+          "leonardo",
+          "ilyana",
+          "rafiel",
+          "elincia",
+          "haar",
+          "heather",
+          "kieran",
+          "calill",
+          "rolf",
+          "gatrie",
+          "kyza",
+          "sanaki",
+          "stefan",
+          "caineghis"
+        ]
+      }
+    ],
+    "coverage_feasible": true,
+    "drafted": [
+      {
+        "characters": [
+          {
+            "affinity": "dark",
+            "draft_slot_id": "",
+            "free": false,
+            "id": "micaiah",
+            "is_lord": true,
+            "name": "Micaiah",
+            "postlude_minimum_clears": 0,
+            "postlude_unlock": "",
+            "recruitment_chapter_ids": [
+              "story:1-p"
+            ],
+            "recruitment_requirement": "",
+            "support_partner_ids": [
+              "edward",
+              "leonardo",
+              "nolan",
+              "laura",
+              "sothe",
+              "ilyana",
+              "aran",
+              "meg",
+              "volug",
+              "tauroneo",
+              "jill",
+              "zihark",
+              "fiona",
+              "tormod",
+              "muarim",
+              "vika",
+              "rafiel",
+              "nailah",
+              "elincia",
+              "marcia",
+              "nealuchi",
+              "leanne",
+              "haar",
+              "brom",
+              "nephenee",
+              "heather",
+              "lucia",
+              "lethe",
+              "mordecai",
+              "geoffrey",
+              "kieran",
+              "astrid",
+              "makalov",
+              "danved",
+              "calill",
+              "ike",
+              "titania",
+              "soren",
+              "mist",
+              "rolf",
+              "boyd",
+              "oscar",
+              "shinon",
+              "gatrie",
+              "rhys",
+              "mia",
+              "ranulf",
+              "kyza",
+              "lyre",
+              "reyson",
+              "janaff",
+              "ulki",
+              "sigrun",
+              "tanith",
+              "skrimir",
+              "sanaki",
+              "naesala",
+              "tibarn",
+              "pelleas",
+              "stefan",
+              "oliver",
+              "bastian",
+              "volke",
+              "caineghis",
+              "giffca",
+              "kurthnaga",
+              "ena",
+              "renning",
+              "gareth",
+              "nasir"
+            ]
+          }
+        ],
+        "id": "micaiah"
+      },
+      {
+        "characters": [
+          {
+            "affinity": "water",
+            "draft_slot_id": "",
+            "free": false,
+            "id": "leonardo",
+            "is_lord": false,
+            "name": "Leonardo",
+            "postlude_minimum_clears": 0,
+            "postlude_unlock": "",
+            "recruitment_chapter_ids": [
+              "story:1-p"
+            ],
+            "recruitment_requirement": "",
+            "support_partner_ids": [
+              "micaiah",
+              "edward",
+              "nolan",
+              "laura",
+              "sothe",
+              "ilyana",
+              "aran",
+              "meg",
+              "volug",
+              "tauroneo",
+              "jill",
+              "zihark",
+              "fiona",
+              "tormod",
+              "muarim",
+              "vika",
+              "rafiel",
+              "nailah",
+              "elincia",
+              "marcia",
+              "nealuchi",
+              "leanne",
+              "haar",
+              "brom",
+              "nephenee",
+              "heather",
+              "lucia",
+              "lethe",
+              "mordecai",
+              "geoffrey",
+              "kieran",
+              "astrid",
+              "makalov",
+              "danved",
+              "calill",
+              "ike",
+              "titania",
+              "soren",
+              "mist",
+              "rolf",
+              "boyd",
+              "oscar",
+              "shinon",
+              "gatrie",
+              "rhys",
+              "mia",
+              "ranulf",
+              "kyza",
+              "lyre",
+              "reyson",
+              "janaff",
+              "ulki",
+              "sigrun",
+              "tanith",
+              "skrimir",
+              "sanaki",
+              "naesala",
+              "tibarn",
+              "pelleas",
+              "stefan",
+              "oliver",
+              "bastian",
+              "volke",
+              "caineghis",
+              "giffca",
+              "kurthnaga",
+              "ena",
+              "renning",
+              "gareth",
+              "nasir"
+            ]
+          }
+        ],
+        "id": "leonardo"
+      },
+      {
+        "characters": [
+          {
+            "affinity": "light",
+            "draft_slot_id": "",
+            "free": false,
+            "id": "ilyana",
+            "is_lord": false,
+            "name": "Ilyana",
+            "postlude_minimum_clears": 0,
+            "postlude_unlock": "",
+            "recruitment_chapter_ids": [
+              "story:1-3"
+            ],
+            "recruitment_requirement": "",
+            "support_partner_ids": [
+              "micaiah",
+              "edward",
+              "leonardo",
+              "nolan",
+              "laura",
+              "sothe",
+              "aran",
+              "meg",
+              "volug",
+              "tauroneo",
+              "jill",
+              "zihark",
+              "fiona",
+              "tormod",
+              "muarim",
+              "vika",
+              "rafiel",
+              "nailah",
+              "elincia",
+              "marcia",
+              "nealuchi",
+              "leanne",
+              "haar",
+              "brom",
+              "nephenee",
+              "heather",
+              "lucia",
+              "lethe",
+              "mordecai",
+              "geoffrey",
+              "kieran",
+              "astrid",
+              "makalov",
+              "danved",
+              "calill",
+              "ike",
+              "titania",
+              "soren",
+              "mist",
+              "rolf",
+              "boyd",
+              "oscar",
+              "shinon",
+              "gatrie",
+              "rhys",
+              "mia",
+              "ranulf",
+              "kyza",
+              "lyre",
+              "reyson",
+              "janaff",
+              "ulki",
+              "sigrun",
+              "tanith",
+              "skrimir",
+              "sanaki",
+              "naesala",
+              "tibarn",
+              "pelleas",
+              "stefan",
+              "oliver",
+              "bastian",
+              "volke",
+              "caineghis",
+              "giffca",
+              "kurthnaga",
+              "ena",
+              "renning",
+              "gareth",
+              "nasir"
+            ]
+          }
+        ],
+        "id": "ilyana"
+      },
+      {
+        "characters": [
+          {
+            "affinity": "heaven",
+            "draft_slot_id": "",
+            "free": false,
+            "id": "rafiel",
+            "is_lord": false,
+            "name": "Rafiel",
+            "postlude_minimum_clears": 0,
+            "postlude_unlock": "",
+            "recruitment_chapter_ids": [
+              "story:1-8"
+            ],
+            "recruitment_requirement": "",
+            "support_partner_ids": [
+              "micaiah",
+              "edward",
+              "leonardo",
+              "nolan",
+              "laura",
+              "sothe",
+              "ilyana",
+              "aran",
+              "meg",
+              "volug",
+              "tauroneo",
+              "jill",
+              "zihark",
+              "fiona",
+              "tormod",
+              "muarim",
+              "vika",
+              "nailah",
+              "elincia",
+              "marcia",
+              "nealuchi",
+              "leanne",
+              "haar",
+              "brom",
+              "nephenee",
+              "heather",
+              "lucia",
+              "lethe",
+              "mordecai",
+              "geoffrey",
+              "kieran",
+              "astrid",
+              "makalov",
+              "danved",
+              "calill",
+              "ike",
+              "titania",
+              "soren",
+              "mist",
+              "rolf",
+              "boyd",
+              "oscar",
+              "shinon",
+              "gatrie",
+              "rhys",
+              "mia",
+              "ranulf",
+              "kyza",
+              "lyre",
+              "reyson",
+              "janaff",
+              "ulki",
+              "sigrun",
+              "tanith",
+              "skrimir",
+              "sanaki",
+              "naesala",
+              "tibarn",
+              "pelleas",
+              "stefan",
+              "oliver",
+              "bastian",
+              "volke",
+              "caineghis",
+              "giffca",
+              "kurthnaga",
+              "ena",
+              "renning",
+              "gareth",
+              "nasir"
+            ]
+          }
+        ],
+        "id": "rafiel"
+      },
+      {
+        "characters": [
+          {
+            "affinity": "heaven",
+            "draft_slot_id": "",
+            "free": false,
+            "id": "elincia",
+            "is_lord": true,
+            "name": "Elincia",
+            "postlude_minimum_clears": 0,
+            "postlude_unlock": "",
+            "recruitment_chapter_ids": [
+              "story:2-p"
+            ],
+            "recruitment_requirement": "",
+            "support_partner_ids": [
+              "micaiah",
+              "edward",
+              "leonardo",
+              "nolan",
+              "laura",
+              "sothe",
+              "ilyana",
+              "aran",
+              "meg",
+              "volug",
+              "tauroneo",
+              "jill",
+              "zihark",
+              "fiona",
+              "tormod",
+              "muarim",
+              "vika",
+              "rafiel",
+              "nailah",
+              "marcia",
+              "nealuchi",
+              "leanne",
+              "haar",
+              "brom",
+              "nephenee",
+              "heather",
+              "lucia",
+              "lethe",
+              "mordecai",
+              "geoffrey",
+              "kieran",
+              "astrid",
+              "makalov",
+              "danved",
+              "calill",
+              "ike",
+              "titania",
+              "soren",
+              "mist",
+              "rolf",
+              "boyd",
+              "oscar",
+              "shinon",
+              "gatrie",
+              "rhys",
+              "mia",
+              "ranulf",
+              "kyza",
+              "lyre",
+              "reyson",
+              "janaff",
+              "ulki",
+              "sigrun",
+              "tanith",
+              "skrimir",
+              "sanaki",
+              "naesala",
+              "tibarn",
+              "pelleas",
+              "stefan",
+              "oliver",
+              "bastian",
+              "volke",
+              "caineghis",
+              "giffca",
+              "kurthnaga",
+              "ena",
+              "renning",
+              "gareth",
+              "nasir"
+            ]
+          }
+        ],
+        "id": "elincia"
+      },
+      {
+        "characters": [
+          {
+            "affinity": "wind",
+            "draft_slot_id": "",
+            "free": false,
+            "id": "haar",
+            "is_lord": false,
+            "name": "Haar",
+            "postlude_minimum_clears": 0,
+            "postlude_unlock": "",
+            "recruitment_chapter_ids": [
+              "story:2-p"
+            ],
+            "recruitment_requirement": "",
+            "support_partner_ids": [
+              "micaiah",
+              "edward",
+              "leonardo",
+              "nolan",
+              "laura",
+              "sothe",
+              "ilyana",
+              "aran",
+              "meg",
+              "volug",
+              "tauroneo",
+              "jill",
+              "zihark",
+              "fiona",
+              "tormod",
+              "muarim",
+              "vika",
+              "rafiel",
+              "nailah",
+              "elincia",
+              "marcia",
+              "nealuchi",
+              "leanne",
+              "brom",
+              "nephenee",
+              "heather",
+              "lucia",
+              "lethe",
+              "mordecai",
+              "geoffrey",
+              "kieran",
+              "astrid",
+              "makalov",
+              "danved",
+              "calill",
+              "ike",
+              "titania",
+              "soren",
+              "mist",
+              "rolf",
+              "boyd",
+              "oscar",
+              "shinon",
+              "gatrie",
+              "rhys",
+              "mia",
+              "ranulf",
+              "kyza",
+              "lyre",
+              "reyson",
+              "janaff",
+              "ulki",
+              "sigrun",
+              "tanith",
+              "skrimir",
+              "sanaki",
+              "naesala",
+              "tibarn",
+              "pelleas",
+              "stefan",
+              "oliver",
+              "bastian",
+              "volke",
+              "caineghis",
+              "giffca",
+              "kurthnaga",
+              "ena",
+              "renning",
+              "gareth",
+              "nasir"
+            ]
+          }
+        ],
+        "id": "haar"
+      },
+      {
+        "characters": [
+          {
+            "affinity": "fire",
+            "draft_slot_id": "",
+            "free": false,
+            "id": "heather",
+            "is_lord": false,
+            "name": "Heather",
+            "postlude_minimum_clears": 0,
+            "postlude_unlock": "",
+            "recruitment_chapter_ids": [
+              "story:2-1"
+            ],
+            "recruitment_requirement": "",
+            "support_partner_ids": [
+              "micaiah",
+              "edward",
+              "leonardo",
+              "nolan",
+              "laura",
+              "sothe",
+              "ilyana",
+              "aran",
+              "meg",
+              "volug",
+              "tauroneo",
+              "jill",
+              "zihark",
+              "fiona",
+              "tormod",
+              "muarim",
+              "vika",
+              "rafiel",
+              "nailah",
+              "elincia",
+              "marcia",
+              "nealuchi",
+              "leanne",
+              "haar",
+              "brom",
+              "nephenee",
+              "lucia",
+              "lethe",
+              "mordecai",
+              "geoffrey",
+              "kieran",
+              "astrid",
+              "makalov",
+              "danved",
+              "calill",
+              "ike",
+              "titania",
+              "soren",
+              "mist",
+              "rolf",
+              "boyd",
+              "oscar",
+              "shinon",
+              "gatrie",
+              "rhys",
+              "mia",
+              "ranulf",
+              "kyza",
+              "lyre",
+              "reyson",
+              "janaff",
+              "ulki",
+              "sigrun",
+              "tanith",
+              "skrimir",
+              "sanaki",
+              "naesala",
+              "tibarn",
+              "pelleas",
+              "stefan",
+              "oliver",
+              "bastian",
+              "volke",
+              "caineghis",
+              "giffca",
+              "kurthnaga",
+              "ena",
+              "renning",
+              "gareth",
+              "nasir"
+            ]
+          }
+        ],
+        "id": "heather"
+      },
+      {
+        "characters": [
+          {
+            "affinity": "wind",
+            "draft_slot_id": "",
+            "free": false,
+            "id": "kieran",
+            "is_lord": false,
+            "name": "Kieran",
+            "postlude_minimum_clears": 0,
+            "postlude_unlock": "",
+            "recruitment_chapter_ids": [
+              "story:2-3"
+            ],
+            "recruitment_requirement": "",
+            "support_partner_ids": [
+              "micaiah",
+              "edward",
+              "leonardo",
+              "nolan",
+              "laura",
+              "sothe",
+              "ilyana",
+              "aran",
+              "meg",
+              "volug",
+              "tauroneo",
+              "jill",
+              "zihark",
+              "fiona",
+              "tormod",
+              "muarim",
+              "vika",
+              "rafiel",
+              "nailah",
+              "elincia",
+              "marcia",
+              "nealuchi",
+              "leanne",
+              "haar",
+              "brom",
+              "nephenee",
+              "heather",
+              "lucia",
+              "lethe",
+              "mordecai",
+              "geoffrey",
+              "astrid",
+              "makalov",
+              "danved",
+              "calill",
+              "ike",
+              "titania",
+              "soren",
+              "mist",
+              "rolf",
+              "boyd",
+              "oscar",
+              "shinon",
+              "gatrie",
+              "rhys",
+              "mia",
+              "ranulf",
+              "kyza",
+              "lyre",
+              "reyson",
+              "janaff",
+              "ulki",
+              "sigrun",
+              "tanith",
+              "skrimir",
+              "sanaki",
+              "naesala",
+              "tibarn",
+              "pelleas",
+              "stefan",
+              "oliver",
+              "bastian",
+              "volke",
+              "caineghis",
+              "giffca",
+              "kurthnaga",
+              "ena",
+              "renning",
+              "gareth",
+              "nasir"
+            ]
+          }
+        ],
+        "id": "kieran"
+      },
+      {
+        "characters": [
+          {
+            "affinity": "dark",
+            "draft_slot_id": "",
+            "free": false,
+            "id": "calill",
+            "is_lord": false,
+            "name": "Calill",
+            "postlude_minimum_clears": 0,
+            "postlude_unlock": "",
+            "recruitment_chapter_ids": [
+              "story:2-e"
+            ],
+            "recruitment_requirement": "",
+            "support_partner_ids": [
+              "micaiah",
+              "edward",
+              "leonardo",
+              "nolan",
+              "laura",
+              "sothe",
+              "ilyana",
+              "aran",
+              "meg",
+              "volug",
+              "tauroneo",
+              "jill",
+              "zihark",
+              "fiona",
+              "tormod",
+              "muarim",
+              "vika",
+              "rafiel",
+              "nailah",
+              "elincia",
+              "marcia",
+              "nealuchi",
+              "leanne",
+              "haar",
+              "brom",
+              "nephenee",
+              "heather",
+              "lucia",
+              "lethe",
+              "mordecai",
+              "geoffrey",
+              "kieran",
+              "astrid",
+              "makalov",
+              "danved",
+              "ike",
+              "titania",
+              "soren",
+              "mist",
+              "rolf",
+              "boyd",
+              "oscar",
+              "shinon",
+              "gatrie",
+              "rhys",
+              "mia",
+              "ranulf",
+              "kyza",
+              "lyre",
+              "reyson",
+              "janaff",
+              "ulki",
+              "sigrun",
+              "tanith",
+              "skrimir",
+              "sanaki",
+              "naesala",
+              "tibarn",
+              "pelleas",
+              "stefan",
+              "oliver",
+              "bastian",
+              "volke",
+              "caineghis",
+              "giffca",
+              "kurthnaga",
+              "ena",
+              "renning",
+              "gareth",
+              "nasir"
+            ]
+          }
+        ],
+        "id": "calill"
+      },
+      {
+        "characters": [
+          {
+            "affinity": "wind",
+            "draft_slot_id": "",
+            "free": false,
+            "id": "rolf",
+            "is_lord": false,
+            "name": "Rolf",
+            "postlude_minimum_clears": 0,
+            "postlude_unlock": "",
+            "recruitment_chapter_ids": [
+              "story:3-p"
+            ],
+            "recruitment_requirement": "",
+            "support_partner_ids": [
+              "micaiah",
+              "edward",
+              "leonardo",
+              "nolan",
+              "laura",
+              "sothe",
+              "ilyana",
+              "aran",
+              "meg",
+              "volug",
+              "tauroneo",
+              "jill",
+              "zihark",
+              "fiona",
+              "tormod",
+              "muarim",
+              "vika",
+              "rafiel",
+              "nailah",
+              "elincia",
+              "marcia",
+              "nealuchi",
+              "leanne",
+              "haar",
+              "brom",
+              "nephenee",
+              "heather",
+              "lucia",
+              "lethe",
+              "mordecai",
+              "geoffrey",
+              "kieran",
+              "astrid",
+              "makalov",
+              "danved",
+              "calill",
+              "ike",
+              "titania",
+              "soren",
+              "mist",
+              "boyd",
+              "oscar",
+              "shinon",
+              "gatrie",
+              "rhys",
+              "mia",
+              "ranulf",
+              "kyza",
+              "lyre",
+              "reyson",
+              "janaff",
+              "ulki",
+              "sigrun",
+              "tanith",
+              "skrimir",
+              "sanaki",
+              "naesala",
+              "tibarn",
+              "pelleas",
+              "stefan",
+              "oliver",
+              "bastian",
+              "volke",
+              "caineghis",
+              "giffca",
+              "kurthnaga",
+              "ena",
+              "renning",
+              "gareth",
+              "nasir"
+            ]
+          }
+        ],
+        "id": "rolf"
+      },
+      {
+        "characters": [
+          {
+            "affinity": "light",
+            "draft_slot_id": "",
+            "free": false,
+            "id": "gatrie",
+            "is_lord": false,
+            "name": "Gatrie",
+            "postlude_minimum_clears": 0,
+            "postlude_unlock": "",
+            "recruitment_chapter_ids": [
+              "story:3-p"
+            ],
+            "recruitment_requirement": "",
+            "support_partner_ids": [
+              "micaiah",
+              "edward",
+              "leonardo",
+              "nolan",
+              "laura",
+              "sothe",
+              "ilyana",
+              "aran",
+              "meg",
+              "volug",
+              "tauroneo",
+              "jill",
+              "zihark",
+              "fiona",
+              "tormod",
+              "muarim",
+              "vika",
+              "rafiel",
+              "nailah",
+              "elincia",
+              "marcia",
+              "nealuchi",
+              "leanne",
+              "haar",
+              "brom",
+              "nephenee",
+              "heather",
+              "lucia",
+              "lethe",
+              "mordecai",
+              "geoffrey",
+              "kieran",
+              "astrid",
+              "makalov",
+              "danved",
+              "calill",
+              "ike",
+              "titania",
+              "soren",
+              "mist",
+              "rolf",
+              "boyd",
+              "oscar",
+              "shinon",
+              "rhys",
+              "mia",
+              "ranulf",
+              "kyza",
+              "lyre",
+              "reyson",
+              "janaff",
+              "ulki",
+              "sigrun",
+              "tanith",
+              "skrimir",
+              "sanaki",
+              "naesala",
+              "tibarn",
+              "pelleas",
+              "stefan",
+              "oliver",
+              "bastian",
+              "volke",
+              "caineghis",
+              "giffca",
+              "kurthnaga",
+              "ena",
+              "renning",
+              "gareth",
+              "nasir"
+            ]
+          }
+        ],
+        "id": "gatrie"
+      },
+      {
+        "characters": [
+          {
+            "affinity": "light",
+            "draft_slot_id": "",
+            "free": false,
+            "id": "kyza",
+            "is_lord": false,
+            "name": "Kyza",
+            "postlude_minimum_clears": 0,
+            "postlude_unlock": "",
+            "recruitment_chapter_ids": [
+              "story:3-4"
+            ],
+            "recruitment_requirement": "",
+            "support_partner_ids": [
+              "micaiah",
+              "edward",
+              "leonardo",
+              "nolan",
+              "laura",
+              "sothe",
+              "ilyana",
+              "aran",
+              "meg",
+              "volug",
+              "tauroneo",
+              "jill",
+              "zihark",
+              "fiona",
+              "tormod",
+              "muarim",
+              "vika",
+              "rafiel",
+              "nailah",
+              "elincia",
+              "marcia",
+              "nealuchi",
+              "leanne",
+              "haar",
+              "brom",
+              "nephenee",
+              "heather",
+              "lucia",
+              "lethe",
+              "mordecai",
+              "geoffrey",
+              "kieran",
+              "astrid",
+              "makalov",
+              "danved",
+              "calill",
+              "ike",
+              "titania",
+              "soren",
+              "mist",
+              "rolf",
+              "boyd",
+              "oscar",
+              "shinon",
+              "gatrie",
+              "rhys",
+              "mia",
+              "ranulf",
+              "lyre",
+              "reyson",
+              "janaff",
+              "ulki",
+              "sigrun",
+              "tanith",
+              "skrimir",
+              "sanaki",
+              "naesala",
+              "tibarn",
+              "pelleas",
+              "stefan",
+              "oliver",
+              "bastian",
+              "volke",
+              "caineghis",
+              "giffca",
+              "kurthnaga",
+              "ena",
+              "renning",
+              "gareth",
+              "nasir"
+            ]
+          }
+        ],
+        "id": "kyza"
+      },
+      {
+        "characters": [
+          {
+            "affinity": "light",
+            "draft_slot_id": "",
+            "free": false,
+            "id": "sanaki",
+            "is_lord": false,
+            "name": "Sanaki",
+            "postlude_minimum_clears": 0,
+            "postlude_unlock": "",
+            "recruitment_chapter_ids": [
+              "story:4-p"
+            ],
+            "recruitment_requirement": "",
+            "support_partner_ids": [
+              "micaiah",
+              "edward",
+              "leonardo",
+              "nolan",
+              "laura",
+              "sothe",
+              "ilyana",
+              "aran",
+              "meg",
+              "volug",
+              "tauroneo",
+              "jill",
+              "zihark",
+              "fiona",
+              "tormod",
+              "muarim",
+              "vika",
+              "rafiel",
+              "nailah",
+              "elincia",
+              "marcia",
+              "nealuchi",
+              "leanne",
+              "haar",
+              "brom",
+              "nephenee",
+              "heather",
+              "lucia",
+              "lethe",
+              "mordecai",
+              "geoffrey",
+              "kieran",
+              "astrid",
+              "makalov",
+              "danved",
+              "calill",
+              "ike",
+              "titania",
+              "soren",
+              "mist",
+              "rolf",
+              "boyd",
+              "oscar",
+              "shinon",
+              "gatrie",
+              "rhys",
+              "mia",
+              "ranulf",
+              "kyza",
+              "lyre",
+              "reyson",
+              "janaff",
+              "ulki",
+              "sigrun",
+              "tanith",
+              "skrimir",
+              "naesala",
+              "tibarn",
+              "pelleas",
+              "stefan",
+              "oliver",
+              "bastian",
+              "volke",
+              "caineghis",
+              "giffca",
+              "kurthnaga",
+              "ena",
+              "renning",
+              "gareth",
+              "nasir"
+            ]
+          }
+        ],
+        "id": "sanaki"
+      },
+      {
+        "characters": [
+          {
+            "affinity": "heaven",
+            "draft_slot_id": "",
+            "free": false,
+            "id": "stefan",
+            "is_lord": false,
+            "name": "Stefan",
+            "postlude_minimum_clears": 0,
+            "postlude_unlock": "",
+            "recruitment_chapter_ids": [
+              "story:4-3"
+            ],
+            "recruitment_requirement": "",
+            "support_partner_ids": [
+              "micaiah",
+              "edward",
+              "leonardo",
+              "nolan",
+              "laura",
+              "sothe",
+              "ilyana",
+              "aran",
+              "meg",
+              "volug",
+              "tauroneo",
+              "jill",
+              "zihark",
+              "fiona",
+              "tormod",
+              "muarim",
+              "vika",
+              "rafiel",
+              "nailah",
+              "elincia",
+              "marcia",
+              "nealuchi",
+              "leanne",
+              "haar",
+              "brom",
+              "nephenee",
+              "heather",
+              "lucia",
+              "lethe",
+              "mordecai",
+              "geoffrey",
+              "kieran",
+              "astrid",
+              "makalov",
+              "danved",
+              "calill",
+              "ike",
+              "titania",
+              "soren",
+              "mist",
+              "rolf",
+              "boyd",
+              "oscar",
+              "shinon",
+              "gatrie",
+              "rhys",
+              "mia",
+              "ranulf",
+              "kyza",
+              "lyre",
+              "reyson",
+              "janaff",
+              "ulki",
+              "sigrun",
+              "tanith",
+              "skrimir",
+              "sanaki",
+              "naesala",
+              "tibarn",
+              "pelleas",
+              "oliver",
+              "bastian",
+              "volke",
+              "caineghis",
+              "giffca",
+              "kurthnaga",
+              "ena",
+              "renning",
+              "gareth",
+              "nasir"
+            ]
+          }
+        ],
+        "id": "stefan"
+      },
+      {
+        "characters": [
+          {
+            "affinity": "earth",
+            "draft_slot_id": "",
+            "free": false,
+            "id": "caineghis",
+            "is_lord": false,
+            "name": "Caineghis",
+            "postlude_minimum_clears": 0,
+            "postlude_unlock": "",
+            "recruitment_chapter_ids": [
+              "story:4-e-1"
+            ],
+            "recruitment_requirement": "",
+            "support_partner_ids": [
+              "micaiah",
+              "edward",
+              "leonardo",
+              "nolan",
+              "laura",
+              "sothe",
+              "ilyana",
+              "aran",
+              "meg",
+              "volug",
+              "tauroneo",
+              "jill",
+              "zihark",
+              "fiona",
+              "tormod",
+              "muarim",
+              "vika",
+              "rafiel",
+              "nailah",
+              "elincia",
+              "marcia",
+              "nealuchi",
+              "leanne",
+              "haar",
+              "brom",
+              "nephenee",
+              "heather",
+              "lucia",
+              "lethe",
+              "mordecai",
+              "geoffrey",
+              "kieran",
+              "astrid",
+              "makalov",
+              "danved",
+              "calill",
+              "ike",
+              "titania",
+              "soren",
+              "mist",
+              "rolf",
+              "boyd",
+              "oscar",
+              "shinon",
+              "gatrie",
+              "rhys",
+              "mia",
+              "ranulf",
+              "kyza",
+              "lyre",
+              "reyson",
+              "janaff",
+              "ulki",
+              "sigrun",
+              "tanith",
+              "skrimir",
+              "sanaki",
+              "naesala",
+              "tibarn",
+              "pelleas",
+              "stefan",
+              "oliver",
+              "bastian",
+              "volke",
+              "giffca",
+              "kurthnaga",
+              "ena",
+              "renning",
+              "gareth",
+              "nasir"
+            ]
+          }
+        ],
+        "id": "caineghis"
+      }
+    ],
+    "free": [],
+    "game_id": "fe10",
+    "include_lyn": false,
+    "include_postlude": false,
+    "innate_supports": [],
+    "postlude_unlocks": [],
+    "required_chapters": [],
+    "routes": [
+      {
+        "compatible_choices": [
+          {
+            "excluded_character_ids": [],
+            "id": "jill-stay",
+            "name": "Stay with Micaiah",
+            "requirement": "Keep the unit in Micaiah's army"
+          },
+          {
+            "excluded_character_ids": [],
+            "id": "jill-early",
+            "name": "Defect in 3-7",
+            "requirement": "Recruit the unit into Ike's army in 3-7"
+          },
+          {
+            "excluded_character_ids": [],
+            "id": "jill-late",
+            "name": "Defect in 3-E",
+            "requirement": "Recruit the unit into Ike's army in 3-E"
+          }
+        ],
+        "id": "jill-defection",
+        "name": "Jill's allegiance"
+      },
+      {
+        "compatible_choices": [
+          {
+            "excluded_character_ids": [],
+            "id": "zihark-stay",
+            "name": "Stay with Micaiah",
+            "requirement": "Keep the unit in Micaiah's army"
+          },
+          {
+            "excluded_character_ids": [],
+            "id": "zihark-early",
+            "name": "Defect in 3-7",
+            "requirement": "Recruit the unit into Ike's army in 3-7"
+          },
+          {
+            "excluded_character_ids": [],
+            "id": "zihark-late",
+            "name": "Defect in 3-E",
+            "requirement": "Recruit the unit into Ike's army in 3-E"
+          }
+        ],
+        "id": "zihark-defection",
+        "name": "Zihark's allegiance"
+      }
+    ],
+    "supports": [
+      {
+        "affinities": [
+          "dark",
+          "water"
+        ],
+        "bonuses": [
+          {
+            "attack": 1,
+            "avoid": 3,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 1,
+            "hit": 0
+          },
+          {
+            "attack": 2,
+            "avoid": 5,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 1,
+            "hit": 0
+          },
+          {
+            "attack": 3,
+            "avoid": 8,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 2,
+            "hit": 0
+          }
+        ],
+        "chapter_requirements": null,
+        "character_ids": [
+          "micaiah",
+          "leonardo"
+        ],
+        "starting_rank": ""
+      },
+      {
+        "affinities": [
+          "dark",
+          "light"
+        ],
+        "bonuses": [
+          {
+            "attack": 1,
+            "avoid": 3,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 1,
+            "hit": 3
+          },
+          {
+            "attack": 1,
+            "avoid": 5,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 1,
+            "hit": 5
+          },
+          {
+            "attack": 2,
+            "avoid": 8,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 2,
+            "hit": 8
+          }
+        ],
+        "chapter_requirements": null,
+        "character_ids": [
+          "micaiah",
+          "ilyana"
+        ],
+        "starting_rank": ""
+      },
+      {
+        "affinities": [
+          "dark",
+          "heaven"
+        ],
+        "bonuses": [
+          {
+            "attack": 1,
+            "avoid": 3,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 9
+          },
+          {
+            "attack": 1,
+            "avoid": 5,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 18
+          },
+          {
+            "attack": 2,
+            "avoid": 8,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 27
+          }
+        ],
+        "chapter_requirements": null,
+        "character_ids": [
+          "micaiah",
+          "rafiel"
+        ],
+        "starting_rank": ""
+      },
+      {
+        "affinities": [
+          "dark",
+          "heaven"
+        ],
+        "bonuses": [
+          {
+            "attack": 1,
+            "avoid": 3,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 9
+          },
+          {
+            "attack": 1,
+            "avoid": 5,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 18
+          },
+          {
+            "attack": 2,
+            "avoid": 8,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 27
+          }
+        ],
+        "chapter_requirements": null,
+        "character_ids": [
+          "micaiah",
+          "elincia"
+        ],
+        "starting_rank": ""
+      },
+      {
+        "affinities": [
+          "dark",
+          "wind"
+        ],
+        "bonuses": [
+          {
+            "attack": 1,
+            "avoid": 5,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 3
+          },
+          {
+            "attack": 1,
+            "avoid": 10,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 5
+          },
+          {
+            "attack": 2,
+            "avoid": 15,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 8
+          }
+        ],
+        "chapter_requirements": null,
+        "character_ids": [
+          "micaiah",
+          "haar"
+        ],
+        "starting_rank": ""
+      },
+      {
+        "affinities": [
+          "dark",
+          "fire"
+        ],
+        "bonuses": [
+          {
+            "attack": 1,
+            "avoid": 3,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 3
+          },
+          {
+            "attack": 2,
+            "avoid": 5,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 5
+          },
+          {
+            "attack": 3,
+            "avoid": 8,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 8
+          }
+        ],
+        "chapter_requirements": null,
+        "character_ids": [
+          "micaiah",
+          "heather"
+        ],
+        "starting_rank": ""
+      },
+      {
+        "affinities": [
+          "dark",
+          "wind"
+        ],
+        "bonuses": [
+          {
+            "attack": 1,
+            "avoid": 5,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 3
+          },
+          {
+            "attack": 1,
+            "avoid": 10,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 5
+          },
+          {
+            "attack": 2,
+            "avoid": 15,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 8
+          }
+        ],
+        "chapter_requirements": null,
+        "character_ids": [
+          "micaiah",
+          "kieran"
+        ],
+        "starting_rank": ""
+      },
+      {
+        "affinities": [
+          "dark",
+          "dark"
+        ],
+        "bonuses": [
+          {
+            "attack": 1,
+            "avoid": 5,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 0
+          },
+          {
+            "attack": 2,
+            "avoid": 10,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 0
+          },
+          {
+            "attack": 3,
+            "avoid": 15,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 0
+          }
+        ],
+        "chapter_requirements": null,
+        "character_ids": [
+          "micaiah",
+          "calill"
+        ],
+        "starting_rank": ""
+      },
+      {
+        "affinities": [
+          "dark",
+          "wind"
+        ],
+        "bonuses": [
+          {
+            "attack": 1,
+            "avoid": 5,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 3
+          },
+          {
+            "attack": 1,
+            "avoid": 10,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 5
+          },
+          {
+            "attack": 2,
+            "avoid": 15,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 8
+          }
+        ],
+        "chapter_requirements": null,
+        "character_ids": [
+          "micaiah",
+          "rolf"
+        ],
+        "starting_rank": ""
+      },
+      {
+        "affinities": [
+          "dark",
+          "light"
+        ],
+        "bonuses": [
+          {
+            "attack": 1,
+            "avoid": 3,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 1,
+            "hit": 3
+          },
+          {
+            "attack": 1,
+            "avoid": 5,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 1,
+            "hit": 5
+          },
+          {
+            "attack": 2,
+            "avoid": 8,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 2,
+            "hit": 8
+          }
+        ],
+        "chapter_requirements": null,
+        "character_ids": [
+          "micaiah",
+          "gatrie"
+        ],
+        "starting_rank": ""
+      },
+      {
+        "affinities": [
+          "dark",
+          "light"
+        ],
+        "bonuses": [
+          {
+            "attack": 1,
+            "avoid": 3,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 1,
+            "hit": 3
+          },
+          {
+            "attack": 1,
+            "avoid": 5,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 1,
+            "hit": 5
+          },
+          {
+            "attack": 2,
+            "avoid": 8,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 2,
+            "hit": 8
+          }
+        ],
+        "chapter_requirements": null,
+        "character_ids": [
+          "micaiah",
+          "kyza"
+        ],
+        "starting_rank": ""
+      },
+      {
+        "affinities": [
+          "dark",
+          "light"
+        ],
+        "bonuses": [
+          {
+            "attack": 1,
+            "avoid": 3,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 1,
+            "hit": 3
+          },
+          {
+            "attack": 1,
+            "avoid": 5,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 1,
+            "hit": 5
+          },
+          {
+            "attack": 2,
+            "avoid": 8,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 2,
+            "hit": 8
+          }
+        ],
+        "chapter_requirements": null,
+        "character_ids": [
+          "micaiah",
+          "sanaki"
+        ],
+        "starting_rank": ""
+      },
+      {
+        "affinities": [
+          "dark",
+          "heaven"
+        ],
+        "bonuses": [
+          {
+            "attack": 1,
+            "avoid": 3,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 9
+          },
+          {
+            "attack": 1,
+            "avoid": 5,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 18
+          },
+          {
+            "attack": 2,
+            "avoid": 8,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 27
+          }
+        ],
+        "chapter_requirements": null,
+        "character_ids": [
+          "micaiah",
+          "stefan"
+        ],
+        "starting_rank": ""
+      },
+      {
+        "affinities": [
+          "dark",
+          "earth"
+        ],
+        "bonuses": [
+          {
+            "attack": 1,
+            "avoid": 10,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 0
+          },
+          {
+            "attack": 1,
+            "avoid": 20,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 0
+          },
+          {
+            "attack": 2,
+            "avoid": 30,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 0
+          }
+        ],
+        "chapter_requirements": null,
+        "character_ids": [
+          "micaiah",
+          "caineghis"
+        ],
+        "starting_rank": ""
+      },
+      {
+        "affinities": [
+          "water",
+          "light"
+        ],
+        "bonuses": [
+          {
+            "attack": 1,
+            "avoid": 0,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 1,
+            "hit": 3
+          },
+          {
+            "attack": 1,
+            "avoid": 0,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 2,
+            "hit": 5
+          },
+          {
+            "attack": 2,
+            "avoid": 0,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 3,
+            "hit": 8
+          }
+        ],
+        "chapter_requirements": null,
+        "character_ids": [
+          "leonardo",
+          "ilyana"
+        ],
+        "starting_rank": ""
+      },
+      {
+        "affinities": [
+          "water",
+          "heaven"
+        ],
+        "bonuses": [
+          {
+            "attack": 1,
+            "avoid": 0,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 1,
+            "hit": 9
+          },
+          {
+            "attack": 1,
+            "avoid": 0,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 1,
+            "hit": 18
+          },
+          {
+            "attack": 2,
+            "avoid": 0,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 2,
+            "hit": 27
+          }
+        ],
+        "chapter_requirements": null,
+        "character_ids": [
+          "leonardo",
+          "rafiel"
+        ],
+        "starting_rank": ""
+      },
+      {
+        "affinities": [
+          "water",
+          "heaven"
+        ],
+        "bonuses": [
+          {
+            "attack": 1,
+            "avoid": 0,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 1,
+            "hit": 9
+          },
+          {
+            "attack": 1,
+            "avoid": 0,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 1,
+            "hit": 18
+          },
+          {
+            "attack": 2,
+            "avoid": 0,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 2,
+            "hit": 27
+          }
+        ],
+        "chapter_requirements": null,
+        "character_ids": [
+          "leonardo",
+          "elincia"
+        ],
+        "starting_rank": ""
+      },
+      {
+        "affinities": [
+          "water",
+          "wind"
+        ],
+        "bonuses": [
+          {
+            "attack": 1,
+            "avoid": 3,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 1,
+            "hit": 3
+          },
+          {
+            "attack": 1,
+            "avoid": 5,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 1,
+            "hit": 5
+          },
+          {
+            "attack": 2,
+            "avoid": 8,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 2,
+            "hit": 8
+          }
+        ],
+        "chapter_requirements": null,
+        "character_ids": [
+          "leonardo",
+          "haar"
+        ],
+        "starting_rank": ""
+      },
+      {
+        "affinities": [
+          "water",
+          "fire"
+        ],
+        "bonuses": [
+          {
+            "attack": 1,
+            "avoid": 0,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 1,
+            "hit": 3
+          },
+          {
+            "attack": 2,
+            "avoid": 0,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 1,
+            "hit": 5
+          },
+          {
+            "attack": 3,
+            "avoid": 0,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 2,
+            "hit": 8
+          }
+        ],
+        "chapter_requirements": null,
+        "character_ids": [
+          "leonardo",
+          "heather"
+        ],
+        "starting_rank": ""
+      },
+      {
+        "affinities": [
+          "water",
+          "wind"
+        ],
+        "bonuses": [
+          {
+            "attack": 1,
+            "avoid": 3,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 1,
+            "hit": 3
+          },
+          {
+            "attack": 1,
+            "avoid": 5,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 1,
+            "hit": 5
+          },
+          {
+            "attack": 2,
+            "avoid": 8,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 2,
+            "hit": 8
+          }
+        ],
+        "chapter_requirements": null,
+        "character_ids": [
+          "leonardo",
+          "kieran"
+        ],
+        "starting_rank": ""
+      },
+      {
+        "affinities": [
+          "water",
+          "dark"
+        ],
+        "bonuses": [
+          {
+            "attack": 1,
+            "avoid": 3,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 1,
+            "hit": 0
+          },
+          {
+            "attack": 2,
+            "avoid": 5,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 1,
+            "hit": 0
+          },
+          {
+            "attack": 3,
+            "avoid": 8,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 2,
+            "hit": 0
+          }
+        ],
+        "chapter_requirements": null,
+        "character_ids": [
+          "leonardo",
+          "calill"
+        ],
+        "starting_rank": ""
+      },
+      {
+        "affinities": [
+          "water",
+          "wind"
+        ],
+        "bonuses": [
+          {
+            "attack": 1,
+            "avoid": 3,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 1,
+            "hit": 3
+          },
+          {
+            "attack": 1,
+            "avoid": 5,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 1,
+            "hit": 5
+          },
+          {
+            "attack": 2,
+            "avoid": 8,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 2,
+            "hit": 8
+          }
+        ],
+        "chapter_requirements": null,
+        "character_ids": [
+          "leonardo",
+          "rolf"
+        ],
+        "starting_rank": ""
+      },
+      {
+        "affinities": [
+          "water",
+          "light"
+        ],
+        "bonuses": [
+          {
+            "attack": 1,
+            "avoid": 0,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 1,
+            "hit": 3
+          },
+          {
+            "attack": 1,
+            "avoid": 0,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 2,
+            "hit": 5
+          },
+          {
+            "attack": 2,
+            "avoid": 0,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 3,
+            "hit": 8
+          }
+        ],
+        "chapter_requirements": null,
+        "character_ids": [
+          "leonardo",
+          "gatrie"
+        ],
+        "starting_rank": ""
+      },
+      {
+        "affinities": [
+          "water",
+          "light"
+        ],
+        "bonuses": [
+          {
+            "attack": 1,
+            "avoid": 0,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 1,
+            "hit": 3
+          },
+          {
+            "attack": 1,
+            "avoid": 0,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 2,
+            "hit": 5
+          },
+          {
+            "attack": 2,
+            "avoid": 0,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 3,
+            "hit": 8
+          }
+        ],
+        "chapter_requirements": null,
+        "character_ids": [
+          "leonardo",
+          "kyza"
+        ],
+        "starting_rank": ""
+      },
+      {
+        "affinities": [
+          "water",
+          "light"
+        ],
+        "bonuses": [
+          {
+            "attack": 1,
+            "avoid": 0,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 1,
+            "hit": 3
+          },
+          {
+            "attack": 1,
+            "avoid": 0,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 2,
+            "hit": 5
+          },
+          {
+            "attack": 2,
+            "avoid": 0,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 3,
+            "hit": 8
+          }
+        ],
+        "chapter_requirements": null,
+        "character_ids": [
+          "leonardo",
+          "sanaki"
+        ],
+        "starting_rank": ""
+      },
+      {
+        "affinities": [
+          "water",
+          "heaven"
+        ],
+        "bonuses": [
+          {
+            "attack": 1,
+            "avoid": 0,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 1,
+            "hit": 9
+          },
+          {
+            "attack": 1,
+            "avoid": 0,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 1,
+            "hit": 18
+          },
+          {
+            "attack": 2,
+            "avoid": 0,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 2,
+            "hit": 27
+          }
+        ],
+        "chapter_requirements": null,
+        "character_ids": [
+          "leonardo",
+          "stefan"
+        ],
+        "starting_rank": ""
+      },
+      {
+        "affinities": [
+          "water",
+          "earth"
+        ],
+        "bonuses": [
+          {
+            "attack": 1,
+            "avoid": 8,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 1,
+            "hit": 0
+          },
+          {
+            "attack": 1,
+            "avoid": 15,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 1,
+            "hit": 0
+          },
+          {
+            "attack": 2,
+            "avoid": 23,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 2,
+            "hit": 0
+          }
+        ],
+        "chapter_requirements": null,
+        "character_ids": [
+          "leonardo",
+          "caineghis"
+        ],
+        "starting_rank": ""
+      },
+      {
+        "affinities": [
+          "light",
+          "heaven"
+        ],
+        "bonuses": [
+          {
+            "attack": 0,
+            "avoid": 0,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 1,
+            "hit": 12
+          },
+          {
+            "attack": 0,
+            "avoid": 0,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 1,
+            "hit": 23
+          },
+          {
+            "attack": 0,
+            "avoid": 0,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 2,
+            "hit": 35
+          }
+        ],
+        "chapter_requirements": null,
+        "character_ids": [
+          "ilyana",
+          "rafiel"
+        ],
+        "starting_rank": ""
+      },
+      {
+        "affinities": [
+          "light",
+          "heaven"
+        ],
+        "bonuses": [
+          {
+            "attack": 0,
+            "avoid": 0,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 1,
+            "hit": 12
+          },
+          {
+            "attack": 0,
+            "avoid": 0,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 1,
+            "hit": 23
+          },
+          {
+            "attack": 0,
+            "avoid": 0,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 2,
+            "hit": 35
+          }
+        ],
+        "chapter_requirements": null,
+        "character_ids": [
+          "ilyana",
+          "elincia"
+        ],
+        "starting_rank": ""
+      },
+      {
+        "affinities": [
+          "light",
+          "wind"
+        ],
+        "bonuses": [
+          {
+            "attack": 0,
+            "avoid": 3,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 1,
+            "hit": 5
+          },
+          {
+            "attack": 0,
+            "avoid": 5,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 1,
+            "hit": 10
+          },
+          {
+            "attack": 0,
+            "avoid": 8,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 2,
+            "hit": 15
+          }
+        ],
+        "chapter_requirements": null,
+        "character_ids": [
+          "ilyana",
+          "haar"
+        ],
+        "starting_rank": ""
+      },
+      {
+        "affinities": [
+          "light",
+          "fire"
+        ],
+        "bonuses": [
+          {
+            "attack": 1,
+            "avoid": 0,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 1,
+            "hit": 5
+          },
+          {
+            "attack": 1,
+            "avoid": 0,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 1,
+            "hit": 10
+          },
+          {
+            "attack": 2,
+            "avoid": 0,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 2,
+            "hit": 15
+          }
+        ],
+        "chapter_requirements": null,
+        "character_ids": [
+          "ilyana",
+          "heather"
+        ],
+        "starting_rank": ""
+      },
+      {
+        "affinities": [
+          "light",
+          "wind"
+        ],
+        "bonuses": [
+          {
+            "attack": 0,
+            "avoid": 3,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 1,
+            "hit": 5
+          },
+          {
+            "attack": 0,
+            "avoid": 5,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 1,
+            "hit": 10
+          },
+          {
+            "attack": 0,
+            "avoid": 8,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 2,
+            "hit": 15
+          }
+        ],
+        "chapter_requirements": null,
+        "character_ids": [
+          "ilyana",
+          "kieran"
+        ],
+        "starting_rank": ""
+      },
+      {
+        "affinities": [
+          "light",
+          "dark"
+        ],
+        "bonuses": [
+          {
+            "attack": 1,
+            "avoid": 3,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 1,
+            "hit": 3
+          },
+          {
+            "attack": 1,
+            "avoid": 5,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 1,
+            "hit": 5
+          },
+          {
+            "attack": 2,
+            "avoid": 8,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 2,
+            "hit": 8
+          }
+        ],
+        "chapter_requirements": null,
+        "character_ids": [
+          "ilyana",
+          "calill"
+        ],
+        "starting_rank": ""
+      },
+      {
+        "affinities": [
+          "light",
+          "wind"
+        ],
+        "bonuses": [
+          {
+            "attack": 0,
+            "avoid": 3,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 1,
+            "hit": 5
+          },
+          {
+            "attack": 0,
+            "avoid": 5,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 1,
+            "hit": 10
+          },
+          {
+            "attack": 0,
+            "avoid": 8,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 2,
+            "hit": 15
+          }
+        ],
+        "chapter_requirements": null,
+        "character_ids": [
+          "ilyana",
+          "rolf"
+        ],
+        "starting_rank": ""
+      },
+      {
+        "affinities": [
+          "light",
+          "light"
+        ],
+        "bonuses": [
+          {
+            "attack": 0,
+            "avoid": 0,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 1,
+            "hit": 5
+          },
+          {
+            "attack": 0,
+            "avoid": 0,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 2,
+            "hit": 10
+          },
+          {
+            "attack": 0,
+            "avoid": 0,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 3,
+            "hit": 15
+          }
+        ],
+        "chapter_requirements": null,
+        "character_ids": [
+          "ilyana",
+          "gatrie"
+        ],
+        "starting_rank": ""
+      },
+      {
+        "affinities": [
+          "light",
+          "light"
+        ],
+        "bonuses": [
+          {
+            "attack": 0,
+            "avoid": 0,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 1,
+            "hit": 5
+          },
+          {
+            "attack": 0,
+            "avoid": 0,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 2,
+            "hit": 10
+          },
+          {
+            "attack": 0,
+            "avoid": 0,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 3,
+            "hit": 15
+          }
+        ],
+        "chapter_requirements": null,
+        "character_ids": [
+          "ilyana",
+          "kyza"
+        ],
+        "starting_rank": ""
+      },
+      {
+        "affinities": [
+          "light",
+          "light"
+        ],
+        "bonuses": [
+          {
+            "attack": 0,
+            "avoid": 0,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 1,
+            "hit": 5
+          },
+          {
+            "attack": 0,
+            "avoid": 0,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 2,
+            "hit": 10
+          },
+          {
+            "attack": 0,
+            "avoid": 0,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 3,
+            "hit": 15
+          }
+        ],
+        "chapter_requirements": null,
+        "character_ids": [
+          "ilyana",
+          "sanaki"
+        ],
+        "starting_rank": ""
+      },
+      {
+        "affinities": [
+          "light",
+          "heaven"
+        ],
+        "bonuses": [
+          {
+            "attack": 0,
+            "avoid": 0,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 1,
+            "hit": 12
+          },
+          {
+            "attack": 0,
+            "avoid": 0,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 1,
+            "hit": 23
+          },
+          {
+            "attack": 0,
+            "avoid": 0,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 2,
+            "hit": 35
+          }
+        ],
+        "chapter_requirements": null,
+        "character_ids": [
+          "ilyana",
+          "stefan"
+        ],
+        "starting_rank": ""
+      },
+      {
+        "affinities": [
+          "light",
+          "earth"
+        ],
+        "bonuses": [
+          {
+            "attack": 0,
+            "avoid": 8,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 1,
+            "hit": 3
+          },
+          {
+            "attack": 0,
+            "avoid": 15,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 1,
+            "hit": 5
+          },
+          {
+            "attack": 0,
+            "avoid": 23,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 2,
+            "hit": 8
+          }
+        ],
+        "chapter_requirements": null,
+        "character_ids": [
+          "ilyana",
+          "caineghis"
+        ],
+        "starting_rank": ""
+      },
+      {
+        "affinities": [
+          "heaven",
+          "heaven"
+        ],
+        "bonuses": [
+          {
+            "attack": 0,
+            "avoid": 0,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 18
+          },
+          {
+            "attack": 0,
+            "avoid": 0,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 36
+          },
+          {
+            "attack": 0,
+            "avoid": 0,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 54
+          }
+        ],
+        "chapter_requirements": null,
+        "character_ids": [
+          "rafiel",
+          "elincia"
+        ],
+        "starting_rank": ""
+      },
+      {
+        "affinities": [
+          "heaven",
+          "wind"
+        ],
+        "bonuses": [
+          {
+            "attack": 0,
+            "avoid": 3,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 12
+          },
+          {
+            "attack": 0,
+            "avoid": 5,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 23
+          },
+          {
+            "attack": 0,
+            "avoid": 8,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 35
+          }
+        ],
+        "chapter_requirements": null,
+        "character_ids": [
+          "rafiel",
+          "haar"
+        ],
+        "starting_rank": ""
+      },
+      {
+        "affinities": [
+          "heaven",
+          "fire"
+        ],
+        "bonuses": [
+          {
+            "attack": 1,
+            "avoid": 0,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 12
+          },
+          {
+            "attack": 1,
+            "avoid": 0,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 23
+          },
+          {
+            "attack": 2,
+            "avoid": 0,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 35
+          }
+        ],
+        "chapter_requirements": null,
+        "character_ids": [
+          "rafiel",
+          "heather"
+        ],
+        "starting_rank": ""
+      },
+      {
+        "affinities": [
+          "heaven",
+          "wind"
+        ],
+        "bonuses": [
+          {
+            "attack": 0,
+            "avoid": 3,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 12
+          },
+          {
+            "attack": 0,
+            "avoid": 5,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 23
+          },
+          {
+            "attack": 0,
+            "avoid": 8,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 35
+          }
+        ],
+        "chapter_requirements": null,
+        "character_ids": [
+          "rafiel",
+          "kieran"
+        ],
+        "starting_rank": ""
+      },
+      {
+        "affinities": [
+          "heaven",
+          "dark"
+        ],
+        "bonuses": [
+          {
+            "attack": 1,
+            "avoid": 3,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 9
+          },
+          {
+            "attack": 1,
+            "avoid": 5,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 18
+          },
+          {
+            "attack": 2,
+            "avoid": 8,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 27
+          }
+        ],
+        "chapter_requirements": null,
+        "character_ids": [
+          "rafiel",
+          "calill"
+        ],
+        "starting_rank": ""
+      },
+      {
+        "affinities": [
+          "heaven",
+          "wind"
+        ],
+        "bonuses": [
+          {
+            "attack": 0,
+            "avoid": 3,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 12
+          },
+          {
+            "attack": 0,
+            "avoid": 5,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 23
+          },
+          {
+            "attack": 0,
+            "avoid": 8,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 35
+          }
+        ],
+        "chapter_requirements": null,
+        "character_ids": [
+          "rafiel",
+          "rolf"
+        ],
+        "starting_rank": ""
+      },
+      {
+        "affinities": [
+          "heaven",
+          "light"
+        ],
+        "bonuses": [
+          {
+            "attack": 0,
+            "avoid": 0,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 1,
+            "hit": 12
+          },
+          {
+            "attack": 0,
+            "avoid": 0,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 1,
+            "hit": 23
+          },
+          {
+            "attack": 0,
+            "avoid": 0,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 2,
+            "hit": 35
+          }
+        ],
+        "chapter_requirements": null,
+        "character_ids": [
+          "rafiel",
+          "gatrie"
+        ],
+        "starting_rank": ""
+      },
+      {
+        "affinities": [
+          "heaven",
+          "light"
+        ],
+        "bonuses": [
+          {
+            "attack": 0,
+            "avoid": 0,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 1,
+            "hit": 12
+          },
+          {
+            "attack": 0,
+            "avoid": 0,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 1,
+            "hit": 23
+          },
+          {
+            "attack": 0,
+            "avoid": 0,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 2,
+            "hit": 35
+          }
+        ],
+        "chapter_requirements": null,
+        "character_ids": [
+          "rafiel",
+          "kyza"
+        ],
+        "starting_rank": ""
+      },
+      {
+        "affinities": [
+          "heaven",
+          "light"
+        ],
+        "bonuses": [
+          {
+            "attack": 0,
+            "avoid": 0,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 1,
+            "hit": 12
+          },
+          {
+            "attack": 0,
+            "avoid": 0,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 1,
+            "hit": 23
+          },
+          {
+            "attack": 0,
+            "avoid": 0,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 2,
+            "hit": 35
+          }
+        ],
+        "chapter_requirements": null,
+        "character_ids": [
+          "rafiel",
+          "sanaki"
+        ],
+        "starting_rank": ""
+      },
+      {
+        "affinities": [
+          "heaven",
+          "heaven"
+        ],
+        "bonuses": [
+          {
+            "attack": 0,
+            "avoid": 0,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 18
+          },
+          {
+            "attack": 0,
+            "avoid": 0,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 36
+          },
+          {
+            "attack": 0,
+            "avoid": 0,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 54
+          }
+        ],
+        "chapter_requirements": null,
+        "character_ids": [
+          "rafiel",
+          "stefan"
+        ],
+        "starting_rank": ""
+      },
+      {
+        "affinities": [
+          "heaven",
+          "earth"
+        ],
+        "bonuses": [
+          {
+            "attack": 0,
+            "avoid": 8,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 9
+          },
+          {
+            "attack": 0,
+            "avoid": 15,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 18
+          },
+          {
+            "attack": 0,
+            "avoid": 23,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 27
+          }
+        ],
+        "chapter_requirements": null,
+        "character_ids": [
+          "rafiel",
+          "caineghis"
+        ],
+        "starting_rank": ""
+      },
+      {
+        "affinities": [
+          "heaven",
+          "wind"
+        ],
+        "bonuses": [
+          {
+            "attack": 0,
+            "avoid": 3,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 12
+          },
+          {
+            "attack": 0,
+            "avoid": 5,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 23
+          },
+          {
+            "attack": 0,
+            "avoid": 8,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 35
+          }
+        ],
+        "chapter_requirements": null,
+        "character_ids": [
+          "elincia",
+          "haar"
+        ],
+        "starting_rank": ""
+      },
+      {
+        "affinities": [
+          "heaven",
+          "fire"
+        ],
+        "bonuses": [
+          {
+            "attack": 1,
+            "avoid": 0,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 12
+          },
+          {
+            "attack": 1,
+            "avoid": 0,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 23
+          },
+          {
+            "attack": 2,
+            "avoid": 0,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 35
+          }
+        ],
+        "chapter_requirements": null,
+        "character_ids": [
+          "elincia",
+          "heather"
+        ],
+        "starting_rank": ""
+      },
+      {
+        "affinities": [
+          "heaven",
+          "wind"
+        ],
+        "bonuses": [
+          {
+            "attack": 0,
+            "avoid": 3,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 12
+          },
+          {
+            "attack": 0,
+            "avoid": 5,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 23
+          },
+          {
+            "attack": 0,
+            "avoid": 8,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 35
+          }
+        ],
+        "chapter_requirements": null,
+        "character_ids": [
+          "elincia",
+          "kieran"
+        ],
+        "starting_rank": ""
+      },
+      {
+        "affinities": [
+          "heaven",
+          "dark"
+        ],
+        "bonuses": [
+          {
+            "attack": 1,
+            "avoid": 3,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 9
+          },
+          {
+            "attack": 1,
+            "avoid": 5,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 18
+          },
+          {
+            "attack": 2,
+            "avoid": 8,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 27
+          }
+        ],
+        "chapter_requirements": null,
+        "character_ids": [
+          "elincia",
+          "calill"
+        ],
+        "starting_rank": ""
+      },
+      {
+        "affinities": [
+          "heaven",
+          "wind"
+        ],
+        "bonuses": [
+          {
+            "attack": 0,
+            "avoid": 3,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 12
+          },
+          {
+            "attack": 0,
+            "avoid": 5,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 23
+          },
+          {
+            "attack": 0,
+            "avoid": 8,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 35
+          }
+        ],
+        "chapter_requirements": null,
+        "character_ids": [
+          "elincia",
+          "rolf"
+        ],
+        "starting_rank": ""
+      },
+      {
+        "affinities": [
+          "heaven",
+          "light"
+        ],
+        "bonuses": [
+          {
+            "attack": 0,
+            "avoid": 0,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 1,
+            "hit": 12
+          },
+          {
+            "attack": 0,
+            "avoid": 0,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 1,
+            "hit": 23
+          },
+          {
+            "attack": 0,
+            "avoid": 0,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 2,
+            "hit": 35
+          }
+        ],
+        "chapter_requirements": null,
+        "character_ids": [
+          "elincia",
+          "gatrie"
+        ],
+        "starting_rank": ""
+      },
+      {
+        "affinities": [
+          "heaven",
+          "light"
+        ],
+        "bonuses": [
+          {
+            "attack": 0,
+            "avoid": 0,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 1,
+            "hit": 12
+          },
+          {
+            "attack": 0,
+            "avoid": 0,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 1,
+            "hit": 23
+          },
+          {
+            "attack": 0,
+            "avoid": 0,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 2,
+            "hit": 35
+          }
+        ],
+        "chapter_requirements": null,
+        "character_ids": [
+          "elincia",
+          "kyza"
+        ],
+        "starting_rank": ""
+      },
+      {
+        "affinities": [
+          "heaven",
+          "light"
+        ],
+        "bonuses": [
+          {
+            "attack": 0,
+            "avoid": 0,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 1,
+            "hit": 12
+          },
+          {
+            "attack": 0,
+            "avoid": 0,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 1,
+            "hit": 23
+          },
+          {
+            "attack": 0,
+            "avoid": 0,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 2,
+            "hit": 35
+          }
+        ],
+        "chapter_requirements": null,
+        "character_ids": [
+          "elincia",
+          "sanaki"
+        ],
+        "starting_rank": ""
+      },
+      {
+        "affinities": [
+          "heaven",
+          "heaven"
+        ],
+        "bonuses": [
+          {
+            "attack": 0,
+            "avoid": 0,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 18
+          },
+          {
+            "attack": 0,
+            "avoid": 0,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 36
+          },
+          {
+            "attack": 0,
+            "avoid": 0,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 54
+          }
+        ],
+        "chapter_requirements": null,
+        "character_ids": [
+          "elincia",
+          "stefan"
+        ],
+        "starting_rank": ""
+      },
+      {
+        "affinities": [
+          "heaven",
+          "earth"
+        ],
+        "bonuses": [
+          {
+            "attack": 0,
+            "avoid": 8,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 9
+          },
+          {
+            "attack": 0,
+            "avoid": 15,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 18
+          },
+          {
+            "attack": 0,
+            "avoid": 23,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 27
+          }
+        ],
+        "chapter_requirements": null,
+        "character_ids": [
+          "elincia",
+          "caineghis"
+        ],
+        "starting_rank": ""
+      },
+      {
+        "affinities": [
+          "wind",
+          "fire"
+        ],
+        "bonuses": [
+          {
+            "attack": 1,
+            "avoid": 3,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 5
+          },
+          {
+            "attack": 1,
+            "avoid": 5,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 10
+          },
+          {
+            "attack": 2,
+            "avoid": 8,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 15
+          }
+        ],
+        "chapter_requirements": null,
+        "character_ids": [
+          "haar",
+          "heather"
+        ],
+        "starting_rank": ""
+      },
+      {
+        "affinities": [
+          "wind",
+          "wind"
+        ],
+        "bonuses": [
+          {
+            "attack": 0,
+            "avoid": 5,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 5
+          },
+          {
+            "attack": 0,
+            "avoid": 10,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 10
+          },
+          {
+            "attack": 0,
+            "avoid": 15,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 15
+          }
+        ],
+        "chapter_requirements": null,
+        "character_ids": [
+          "haar",
+          "kieran"
+        ],
+        "starting_rank": ""
+      },
+      {
+        "affinities": [
+          "wind",
+          "dark"
+        ],
+        "bonuses": [
+          {
+            "attack": 1,
+            "avoid": 5,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 3
+          },
+          {
+            "attack": 1,
+            "avoid": 10,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 5
+          },
+          {
+            "attack": 2,
+            "avoid": 15,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 8
+          }
+        ],
+        "chapter_requirements": null,
+        "character_ids": [
+          "haar",
+          "calill"
+        ],
+        "starting_rank": ""
+      },
+      {
+        "affinities": [
+          "wind",
+          "wind"
+        ],
+        "bonuses": [
+          {
+            "attack": 0,
+            "avoid": 5,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 5
+          },
+          {
+            "attack": 0,
+            "avoid": 10,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 10
+          },
+          {
+            "attack": 0,
+            "avoid": 15,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 15
+          }
+        ],
+        "chapter_requirements": null,
+        "character_ids": [
+          "haar",
+          "rolf"
+        ],
+        "starting_rank": ""
+      },
+      {
+        "affinities": [
+          "wind",
+          "light"
+        ],
+        "bonuses": [
+          {
+            "attack": 0,
+            "avoid": 3,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 1,
+            "hit": 5
+          },
+          {
+            "attack": 0,
+            "avoid": 5,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 1,
+            "hit": 10
+          },
+          {
+            "attack": 0,
+            "avoid": 8,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 2,
+            "hit": 15
+          }
+        ],
+        "chapter_requirements": null,
+        "character_ids": [
+          "haar",
+          "gatrie"
+        ],
+        "starting_rank": ""
+      },
+      {
+        "affinities": [
+          "wind",
+          "light"
+        ],
+        "bonuses": [
+          {
+            "attack": 0,
+            "avoid": 3,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 1,
+            "hit": 5
+          },
+          {
+            "attack": 0,
+            "avoid": 5,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 1,
+            "hit": 10
+          },
+          {
+            "attack": 0,
+            "avoid": 8,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 2,
+            "hit": 15
+          }
+        ],
+        "chapter_requirements": null,
+        "character_ids": [
+          "haar",
+          "kyza"
+        ],
+        "starting_rank": ""
+      },
+      {
+        "affinities": [
+          "wind",
+          "light"
+        ],
+        "bonuses": [
+          {
+            "attack": 0,
+            "avoid": 3,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 1,
+            "hit": 5
+          },
+          {
+            "attack": 0,
+            "avoid": 5,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 1,
+            "hit": 10
+          },
+          {
+            "attack": 0,
+            "avoid": 8,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 2,
+            "hit": 15
+          }
+        ],
+        "chapter_requirements": null,
+        "character_ids": [
+          "haar",
+          "sanaki"
+        ],
+        "starting_rank": ""
+      },
+      {
+        "affinities": [
+          "wind",
+          "heaven"
+        ],
+        "bonuses": [
+          {
+            "attack": 0,
+            "avoid": 3,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 12
+          },
+          {
+            "attack": 0,
+            "avoid": 5,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 23
+          },
+          {
+            "attack": 0,
+            "avoid": 8,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 35
+          }
+        ],
+        "chapter_requirements": null,
+        "character_ids": [
+          "haar",
+          "stefan"
+        ],
+        "starting_rank": ""
+      },
+      {
+        "affinities": [
+          "wind",
+          "earth"
+        ],
+        "bonuses": [
+          {
+            "attack": 0,
+            "avoid": 10,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 3
+          },
+          {
+            "attack": 0,
+            "avoid": 20,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 5
+          },
+          {
+            "attack": 0,
+            "avoid": 30,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 8
+          }
+        ],
+        "chapter_requirements": null,
+        "character_ids": [
+          "haar",
+          "caineghis"
+        ],
+        "starting_rank": ""
+      },
+      {
+        "affinities": [
+          "fire",
+          "wind"
+        ],
+        "bonuses": [
+          {
+            "attack": 1,
+            "avoid": 3,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 5
+          },
+          {
+            "attack": 1,
+            "avoid": 5,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 10
+          },
+          {
+            "attack": 2,
+            "avoid": 8,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 15
+          }
+        ],
+        "chapter_requirements": null,
+        "character_ids": [
+          "heather",
+          "kieran"
+        ],
+        "starting_rank": ""
+      },
+      {
+        "affinities": [
+          "fire",
+          "dark"
+        ],
+        "bonuses": [
+          {
+            "attack": 1,
+            "avoid": 3,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 3
+          },
+          {
+            "attack": 2,
+            "avoid": 5,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 5
+          },
+          {
+            "attack": 3,
+            "avoid": 8,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 8
+          }
+        ],
+        "chapter_requirements": null,
+        "character_ids": [
+          "heather",
+          "calill"
+        ],
+        "starting_rank": ""
+      },
+      {
+        "affinities": [
+          "fire",
+          "wind"
+        ],
+        "bonuses": [
+          {
+            "attack": 1,
+            "avoid": 3,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 5
+          },
+          {
+            "attack": 1,
+            "avoid": 5,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 10
+          },
+          {
+            "attack": 2,
+            "avoid": 8,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 15
+          }
+        ],
+        "chapter_requirements": null,
+        "character_ids": [
+          "heather",
+          "rolf"
+        ],
+        "starting_rank": ""
+      },
+      {
+        "affinities": [
+          "fire",
+          "light"
+        ],
+        "bonuses": [
+          {
+            "attack": 1,
+            "avoid": 0,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 1,
+            "hit": 5
+          },
+          {
+            "attack": 1,
+            "avoid": 0,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 1,
+            "hit": 10
+          },
+          {
+            "attack": 2,
+            "avoid": 0,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 2,
+            "hit": 15
+          }
+        ],
+        "chapter_requirements": null,
+        "character_ids": [
+          "heather",
+          "gatrie"
+        ],
+        "starting_rank": ""
+      },
+      {
+        "affinities": [
+          "fire",
+          "light"
+        ],
+        "bonuses": [
+          {
+            "attack": 1,
+            "avoid": 0,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 1,
+            "hit": 5
+          },
+          {
+            "attack": 1,
+            "avoid": 0,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 1,
+            "hit": 10
+          },
+          {
+            "attack": 2,
+            "avoid": 0,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 2,
+            "hit": 15
+          }
+        ],
+        "chapter_requirements": null,
+        "character_ids": [
+          "heather",
+          "kyza"
+        ],
+        "starting_rank": ""
+      },
+      {
+        "affinities": [
+          "fire",
+          "light"
+        ],
+        "bonuses": [
+          {
+            "attack": 1,
+            "avoid": 0,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 1,
+            "hit": 5
+          },
+          {
+            "attack": 1,
+            "avoid": 0,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 1,
+            "hit": 10
+          },
+          {
+            "attack": 2,
+            "avoid": 0,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 2,
+            "hit": 15
+          }
+        ],
+        "chapter_requirements": null,
+        "character_ids": [
+          "heather",
+          "sanaki"
+        ],
+        "starting_rank": ""
+      },
+      {
+        "affinities": [
+          "fire",
+          "heaven"
+        ],
+        "bonuses": [
+          {
+            "attack": 1,
+            "avoid": 0,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 12
+          },
+          {
+            "attack": 1,
+            "avoid": 0,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 23
+          },
+          {
+            "attack": 2,
+            "avoid": 0,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 35
+          }
+        ],
+        "chapter_requirements": null,
+        "character_ids": [
+          "heather",
+          "stefan"
+        ],
+        "starting_rank": ""
+      },
+      {
+        "affinities": [
+          "fire",
+          "earth"
+        ],
+        "bonuses": [
+          {
+            "attack": 1,
+            "avoid": 8,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 3
+          },
+          {
+            "attack": 1,
+            "avoid": 15,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 5
+          },
+          {
+            "attack": 2,
+            "avoid": 23,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 8
+          }
+        ],
+        "chapter_requirements": null,
+        "character_ids": [
+          "heather",
+          "caineghis"
+        ],
+        "starting_rank": ""
+      },
+      {
+        "affinities": [
+          "wind",
+          "dark"
+        ],
+        "bonuses": [
+          {
+            "attack": 1,
+            "avoid": 5,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 3
+          },
+          {
+            "attack": 1,
+            "avoid": 10,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 5
+          },
+          {
+            "attack": 2,
+            "avoid": 15,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 8
+          }
+        ],
+        "chapter_requirements": null,
+        "character_ids": [
+          "kieran",
+          "calill"
+        ],
+        "starting_rank": ""
+      },
+      {
+        "affinities": [
+          "wind",
+          "wind"
+        ],
+        "bonuses": [
+          {
+            "attack": 0,
+            "avoid": 5,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 5
+          },
+          {
+            "attack": 0,
+            "avoid": 10,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 10
+          },
+          {
+            "attack": 0,
+            "avoid": 15,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 15
+          }
+        ],
+        "chapter_requirements": null,
+        "character_ids": [
+          "kieran",
+          "rolf"
+        ],
+        "starting_rank": ""
+      },
+      {
+        "affinities": [
+          "wind",
+          "light"
+        ],
+        "bonuses": [
+          {
+            "attack": 0,
+            "avoid": 3,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 1,
+            "hit": 5
+          },
+          {
+            "attack": 0,
+            "avoid": 5,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 1,
+            "hit": 10
+          },
+          {
+            "attack": 0,
+            "avoid": 8,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 2,
+            "hit": 15
+          }
+        ],
+        "chapter_requirements": null,
+        "character_ids": [
+          "kieran",
+          "gatrie"
+        ],
+        "starting_rank": ""
+      },
+      {
+        "affinities": [
+          "wind",
+          "light"
+        ],
+        "bonuses": [
+          {
+            "attack": 0,
+            "avoid": 3,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 1,
+            "hit": 5
+          },
+          {
+            "attack": 0,
+            "avoid": 5,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 1,
+            "hit": 10
+          },
+          {
+            "attack": 0,
+            "avoid": 8,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 2,
+            "hit": 15
+          }
+        ],
+        "chapter_requirements": null,
+        "character_ids": [
+          "kieran",
+          "kyza"
+        ],
+        "starting_rank": ""
+      },
+      {
+        "affinities": [
+          "wind",
+          "light"
+        ],
+        "bonuses": [
+          {
+            "attack": 0,
+            "avoid": 3,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 1,
+            "hit": 5
+          },
+          {
+            "attack": 0,
+            "avoid": 5,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 1,
+            "hit": 10
+          },
+          {
+            "attack": 0,
+            "avoid": 8,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 2,
+            "hit": 15
+          }
+        ],
+        "chapter_requirements": null,
+        "character_ids": [
+          "kieran",
+          "sanaki"
+        ],
+        "starting_rank": ""
+      },
+      {
+        "affinities": [
+          "wind",
+          "heaven"
+        ],
+        "bonuses": [
+          {
+            "attack": 0,
+            "avoid": 3,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 12
+          },
+          {
+            "attack": 0,
+            "avoid": 5,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 23
+          },
+          {
+            "attack": 0,
+            "avoid": 8,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 35
+          }
+        ],
+        "chapter_requirements": null,
+        "character_ids": [
+          "kieran",
+          "stefan"
+        ],
+        "starting_rank": ""
+      },
+      {
+        "affinities": [
+          "wind",
+          "earth"
+        ],
+        "bonuses": [
+          {
+            "attack": 0,
+            "avoid": 10,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 3
+          },
+          {
+            "attack": 0,
+            "avoid": 20,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 5
+          },
+          {
+            "attack": 0,
+            "avoid": 30,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 8
+          }
+        ],
+        "chapter_requirements": null,
+        "character_ids": [
+          "kieran",
+          "caineghis"
+        ],
+        "starting_rank": ""
+      },
+      {
+        "affinities": [
+          "dark",
+          "wind"
+        ],
+        "bonuses": [
+          {
+            "attack": 1,
+            "avoid": 5,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 3
+          },
+          {
+            "attack": 1,
+            "avoid": 10,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 5
+          },
+          {
+            "attack": 2,
+            "avoid": 15,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 8
+          }
+        ],
+        "chapter_requirements": null,
+        "character_ids": [
+          "calill",
+          "rolf"
+        ],
+        "starting_rank": ""
+      },
+      {
+        "affinities": [
+          "dark",
+          "light"
+        ],
+        "bonuses": [
+          {
+            "attack": 1,
+            "avoid": 3,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 1,
+            "hit": 3
+          },
+          {
+            "attack": 1,
+            "avoid": 5,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 1,
+            "hit": 5
+          },
+          {
+            "attack": 2,
+            "avoid": 8,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 2,
+            "hit": 8
+          }
+        ],
+        "chapter_requirements": null,
+        "character_ids": [
+          "calill",
+          "gatrie"
+        ],
+        "starting_rank": ""
+      },
+      {
+        "affinities": [
+          "dark",
+          "light"
+        ],
+        "bonuses": [
+          {
+            "attack": 1,
+            "avoid": 3,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 1,
+            "hit": 3
+          },
+          {
+            "attack": 1,
+            "avoid": 5,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 1,
+            "hit": 5
+          },
+          {
+            "attack": 2,
+            "avoid": 8,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 2,
+            "hit": 8
+          }
+        ],
+        "chapter_requirements": null,
+        "character_ids": [
+          "calill",
+          "kyza"
+        ],
+        "starting_rank": ""
+      },
+      {
+        "affinities": [
+          "dark",
+          "light"
+        ],
+        "bonuses": [
+          {
+            "attack": 1,
+            "avoid": 3,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 1,
+            "hit": 3
+          },
+          {
+            "attack": 1,
+            "avoid": 5,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 1,
+            "hit": 5
+          },
+          {
+            "attack": 2,
+            "avoid": 8,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 2,
+            "hit": 8
+          }
+        ],
+        "chapter_requirements": null,
+        "character_ids": [
+          "calill",
+          "sanaki"
+        ],
+        "starting_rank": ""
+      },
+      {
+        "affinities": [
+          "dark",
+          "heaven"
+        ],
+        "bonuses": [
+          {
+            "attack": 1,
+            "avoid": 3,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 9
+          },
+          {
+            "attack": 1,
+            "avoid": 5,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 18
+          },
+          {
+            "attack": 2,
+            "avoid": 8,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 27
+          }
+        ],
+        "chapter_requirements": null,
+        "character_ids": [
+          "calill",
+          "stefan"
+        ],
+        "starting_rank": ""
+      },
+      {
+        "affinities": [
+          "dark",
+          "earth"
+        ],
+        "bonuses": [
+          {
+            "attack": 1,
+            "avoid": 10,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 0
+          },
+          {
+            "attack": 1,
+            "avoid": 20,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 0
+          },
+          {
+            "attack": 2,
+            "avoid": 30,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 0
+          }
+        ],
+        "chapter_requirements": null,
+        "character_ids": [
+          "calill",
+          "caineghis"
+        ],
+        "starting_rank": ""
+      },
+      {
+        "affinities": [
+          "wind",
+          "light"
+        ],
+        "bonuses": [
+          {
+            "attack": 0,
+            "avoid": 3,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 1,
+            "hit": 5
+          },
+          {
+            "attack": 0,
+            "avoid": 5,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 1,
+            "hit": 10
+          },
+          {
+            "attack": 0,
+            "avoid": 8,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 2,
+            "hit": 15
+          }
+        ],
+        "chapter_requirements": null,
+        "character_ids": [
+          "rolf",
+          "gatrie"
+        ],
+        "starting_rank": ""
+      },
+      {
+        "affinities": [
+          "wind",
+          "light"
+        ],
+        "bonuses": [
+          {
+            "attack": 0,
+            "avoid": 3,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 1,
+            "hit": 5
+          },
+          {
+            "attack": 0,
+            "avoid": 5,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 1,
+            "hit": 10
+          },
+          {
+            "attack": 0,
+            "avoid": 8,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 2,
+            "hit": 15
+          }
+        ],
+        "chapter_requirements": null,
+        "character_ids": [
+          "rolf",
+          "kyza"
+        ],
+        "starting_rank": ""
+      },
+      {
+        "affinities": [
+          "wind",
+          "light"
+        ],
+        "bonuses": [
+          {
+            "attack": 0,
+            "avoid": 3,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 1,
+            "hit": 5
+          },
+          {
+            "attack": 0,
+            "avoid": 5,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 1,
+            "hit": 10
+          },
+          {
+            "attack": 0,
+            "avoid": 8,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 2,
+            "hit": 15
+          }
+        ],
+        "chapter_requirements": null,
+        "character_ids": [
+          "rolf",
+          "sanaki"
+        ],
+        "starting_rank": ""
+      },
+      {
+        "affinities": [
+          "wind",
+          "heaven"
+        ],
+        "bonuses": [
+          {
+            "attack": 0,
+            "avoid": 3,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 12
+          },
+          {
+            "attack": 0,
+            "avoid": 5,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 23
+          },
+          {
+            "attack": 0,
+            "avoid": 8,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 35
+          }
+        ],
+        "chapter_requirements": null,
+        "character_ids": [
+          "rolf",
+          "stefan"
+        ],
+        "starting_rank": ""
+      },
+      {
+        "affinities": [
+          "wind",
+          "earth"
+        ],
+        "bonuses": [
+          {
+            "attack": 0,
+            "avoid": 10,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 3
+          },
+          {
+            "attack": 0,
+            "avoid": 20,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 5
+          },
+          {
+            "attack": 0,
+            "avoid": 30,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 8
+          }
+        ],
+        "chapter_requirements": null,
+        "character_ids": [
+          "rolf",
+          "caineghis"
+        ],
+        "starting_rank": ""
+      },
+      {
+        "affinities": [
+          "light",
+          "light"
+        ],
+        "bonuses": [
+          {
+            "attack": 0,
+            "avoid": 0,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 1,
+            "hit": 5
+          },
+          {
+            "attack": 0,
+            "avoid": 0,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 2,
+            "hit": 10
+          },
+          {
+            "attack": 0,
+            "avoid": 0,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 3,
+            "hit": 15
+          }
+        ],
+        "chapter_requirements": null,
+        "character_ids": [
+          "gatrie",
+          "kyza"
+        ],
+        "starting_rank": ""
+      },
+      {
+        "affinities": [
+          "light",
+          "light"
+        ],
+        "bonuses": [
+          {
+            "attack": 0,
+            "avoid": 0,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 1,
+            "hit": 5
+          },
+          {
+            "attack": 0,
+            "avoid": 0,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 2,
+            "hit": 10
+          },
+          {
+            "attack": 0,
+            "avoid": 0,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 3,
+            "hit": 15
+          }
+        ],
+        "chapter_requirements": null,
+        "character_ids": [
+          "gatrie",
+          "sanaki"
+        ],
+        "starting_rank": ""
+      },
+      {
+        "affinities": [
+          "light",
+          "heaven"
+        ],
+        "bonuses": [
+          {
+            "attack": 0,
+            "avoid": 0,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 1,
+            "hit": 12
+          },
+          {
+            "attack": 0,
+            "avoid": 0,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 1,
+            "hit": 23
+          },
+          {
+            "attack": 0,
+            "avoid": 0,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 2,
+            "hit": 35
+          }
+        ],
+        "chapter_requirements": null,
+        "character_ids": [
+          "gatrie",
+          "stefan"
+        ],
+        "starting_rank": ""
+      },
+      {
+        "affinities": [
+          "light",
+          "earth"
+        ],
+        "bonuses": [
+          {
+            "attack": 0,
+            "avoid": 8,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 1,
+            "hit": 3
+          },
+          {
+            "attack": 0,
+            "avoid": 15,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 1,
+            "hit": 5
+          },
+          {
+            "attack": 0,
+            "avoid": 23,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 2,
+            "hit": 8
+          }
+        ],
+        "chapter_requirements": null,
+        "character_ids": [
+          "gatrie",
+          "caineghis"
+        ],
+        "starting_rank": ""
+      },
+      {
+        "affinities": [
+          "light",
+          "light"
+        ],
+        "bonuses": [
+          {
+            "attack": 0,
+            "avoid": 0,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 1,
+            "hit": 5
+          },
+          {
+            "attack": 0,
+            "avoid": 0,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 2,
+            "hit": 10
+          },
+          {
+            "attack": 0,
+            "avoid": 0,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 3,
+            "hit": 15
+          }
+        ],
+        "chapter_requirements": null,
+        "character_ids": [
+          "kyza",
+          "sanaki"
+        ],
+        "starting_rank": ""
+      },
+      {
+        "affinities": [
+          "light",
+          "heaven"
+        ],
+        "bonuses": [
+          {
+            "attack": 0,
+            "avoid": 0,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 1,
+            "hit": 12
+          },
+          {
+            "attack": 0,
+            "avoid": 0,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 1,
+            "hit": 23
+          },
+          {
+            "attack": 0,
+            "avoid": 0,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 2,
+            "hit": 35
+          }
+        ],
+        "chapter_requirements": null,
+        "character_ids": [
+          "kyza",
+          "stefan"
+        ],
+        "starting_rank": ""
+      },
+      {
+        "affinities": [
+          "light",
+          "earth"
+        ],
+        "bonuses": [
+          {
+            "attack": 0,
+            "avoid": 8,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 1,
+            "hit": 3
+          },
+          {
+            "attack": 0,
+            "avoid": 15,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 1,
+            "hit": 5
+          },
+          {
+            "attack": 0,
+            "avoid": 23,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 2,
+            "hit": 8
+          }
+        ],
+        "chapter_requirements": null,
+        "character_ids": [
+          "kyza",
+          "caineghis"
+        ],
+        "starting_rank": ""
+      },
+      {
+        "affinities": [
+          "light",
+          "heaven"
+        ],
+        "bonuses": [
+          {
+            "attack": 0,
+            "avoid": 0,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 1,
+            "hit": 12
+          },
+          {
+            "attack": 0,
+            "avoid": 0,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 1,
+            "hit": 23
+          },
+          {
+            "attack": 0,
+            "avoid": 0,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 2,
+            "hit": 35
+          }
+        ],
+        "chapter_requirements": null,
+        "character_ids": [
+          "sanaki",
+          "stefan"
+        ],
+        "starting_rank": ""
+      },
+      {
+        "affinities": [
+          "light",
+          "earth"
+        ],
+        "bonuses": [
+          {
+            "attack": 0,
+            "avoid": 8,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 1,
+            "hit": 3
+          },
+          {
+            "attack": 0,
+            "avoid": 15,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 1,
+            "hit": 5
+          },
+          {
+            "attack": 0,
+            "avoid": 23,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 2,
+            "hit": 8
+          }
+        ],
+        "chapter_requirements": null,
+        "character_ids": [
+          "sanaki",
+          "caineghis"
+        ],
+        "starting_rank": ""
+      },
+      {
+        "affinities": [
+          "heaven",
+          "earth"
+        ],
+        "bonuses": [
+          {
+            "attack": 0,
+            "avoid": 8,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 9
+          },
+          {
+            "attack": 0,
+            "avoid": 15,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 18
+          },
+          {
+            "attack": 0,
+            "avoid": 23,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 27
+          }
+        ],
+        "chapter_requirements": null,
+        "character_ids": [
+          "stefan",
+          "caineghis"
+        ],
+        "starting_rank": ""
+      }
+    ],
+    "tower": null
+  },
+  "summary": {
+    "character_ids": [
+      "micaiah",
+      "leonardo",
+      "ilyana",
+      "rafiel",
+      "elincia",
+      "haar",
+      "heather",
+      "kieran",
+      "calill",
+      "rolf",
+      "gatrie",
+      "kyza",
+      "sanaki",
+      "stefan",
+      "caineghis"
+    ],
+    "covered_chapter_ids": [
+      "story:1-p",
+      "story:1-1",
+      "story:1-2",
+      "story:1-3",
+      "story:1-4",
+      "story:1-5",
+      "story:1-6-1",
+      "story:1-6-2",
+      "story:1-7",
+      "story:1-8",
+      "story:1-9",
+      "story:1-e",
+      "story:2-p",
+      "story:2-1",
+      "story:2-2",
+      "story:2-3",
+      "story:2-e",
+      "story:3-p",
+      "story:3-1",
+      "story:3-2",
+      "story:3-3",
+      "story:3-4",
+      "story:3-5",
+      "story:3-6",
+      "story:3-7",
+      "story:3-8",
+      "story:3-9",
+      "story:3-10",
+      "story:3-11",
+      "story:3-12",
+      "story:3-13",
+      "story:3-e",
+      "story:4-p",
+      "story:4-1",
+      "story:4-2",
+      "story:4-3",
+      "story:4-4",
+      "story:4-5",
+      "story:4-e-1",
+      "story:4-e-2",
+      "story:4-e-3",
+      "story:4-e-4",
+      "story:4-e-5"
+    ],
+    "drafted_names": [
+      "Micaiah",
+      "Leonardo",
+      "Ilyana",
+      "Rafiel",
+      "Elincia",
+      "Haar",
+      "Heather",
+      "Kieran",
+      "Calill",
+      "Rolf",
+      "Gatrie",
+      "Kyza",
+      "Sanaki",
+      "Stefan",
+      "Caineghis"
+    ],
+    "free_names": [],
+    "required_route_ids": [],
+    "team_size": 15,
+    "tower_size": null
+  }
+}
