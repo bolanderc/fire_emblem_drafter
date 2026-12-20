@@ -2,6 +2,20 @@
 
 ## [Unreleased]
 
+## [0.4.0] - 2026-12-20
+
+### Added
+
+- Radiant Dawn's 73 playable character records and 43 maps, including temporary guests, re-recruitment, and optional New Game+ units.
+- Part III defection routes and simultaneous Part IV army coverage using a bounded distinct-unit matching search.
+- Configurable protagonist/commander lord scope and an optional legal Tower subset with late arrivals.
+- Radiant Dawn buddy affinity bonuses, the starting A support, 43 default playable-character bonds, and FE9 A-support transfers.
+- FE10 regression tests and installed-package CI smoke test.
+
+### Changed
+
+- Shared chapter coverage search supports minimum-count constraints as well as single-unit coverage.
+
 ## [0.3.0] - 2026-12-19
 
 ### Added
