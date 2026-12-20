@@ -2,6 +2,6 @@
 
 from .engine import draft
 from .options import DraftOptions
-from .result import DraftEntry, DraftResult, RouteResult
+from .result import ChapterCoverage, DraftEntry, DraftResult, PostludeUnlock, RouteResult
 
-__all__ = ["draft", "DraftOptions", "DraftEntry", "DraftResult", "RouteResult"]
+__all__ = ["draft", "DraftOptions", "DraftEntry", "DraftResult", "RouteResult", "ChapterCoverage", "PostludeUnlock"]

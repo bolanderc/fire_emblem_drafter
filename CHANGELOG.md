@@ -2,6 +2,22 @@
 
 ## [Unreleased]
 
+## [0.2.0] - 2026-12-19
+
+### Added
+
+- Sacred Stones support for all 33 permanent story characters, both routes, and 83 support pairings.
+- Optional Creature Campaign postlogue and standalone postgame drafting with all ten bonus characters and their unlock requirements.
+- Chapter-by-chapter coverage reports for FE7 and FE8, including temporary departures, returning characters and free guests.
+- Bounded chapter-coverage search and postgame starter validation.
+- Regression tests covering both games and CI smoke tests for the installed FE8 package.
+
+### Changed
+
+- Require one usable drafted character or required free lord per reachable story map by default. Set `require_chapter_coverage=False` for the previous unrestricted story drafting behavior.
+- Compatible routes now account for map coverage as well as recruitment restrictions.
+- Share the GBA support bonus calculation between FE7 and FE8.
+
 ## [0.1.0] - 2026-12-19
 
 ### Added

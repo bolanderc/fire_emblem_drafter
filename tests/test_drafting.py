@@ -75,14 +75,15 @@ class DraftTests(unittest.TestCase):
     def test_report_only_restricts_routes_when_needed(self):
         unrestricted = draft(FE7, DraftOptions("eliwood", 1, required_characters=("eliwood",), seed=2))
         self.assertTrue(all(len(route.compatible_choices) == 2 for route in unrestricted.routes))
-        restricted = draft(FE7, DraftOptions("hector", 2, required_characters=("geitz", "harken"), seed=2))
+        restricted = draft(FE7, DraftOptions("hector", 2, required_characters=("geitz", "harken"), seed=2,
+                                             require_chapter_coverage=False))
         self.assertEqual([[choice.id for choice in route.compatible_choices] for route in restricted.routes],
                          [["linus"], ["kenneth", "jerme"], ["harken"]])
 
     def test_support_pool_includes_all_selected_pairs(self):
         result = draft(FE7, DraftOptions("hector", 6, required_characters=(
             "ninian", "eliwood", "florina", "hawkeye", "marcus", "pent",
-        ), seed=1))
+        ), seed=1, require_chapter_coverage=False))
         ids = character_ids(result) - {"merlinus"}
         expected = {support.character_ids for support in FE7.supports if set(support.character_ids) <= ids}
         actual = {support.character_ids for support in result.supports}
@@ -91,7 +92,8 @@ class DraftTests(unittest.TestCase):
         self.assertFalse(any("nils" in pair or "merlinus" in pair for pair in actual))
 
     def test_required_gaiden_chapter(self):
-        result = draft(FE7, DraftOptions("eliwood", 1, required_characters=("canas",), seed=1))
+        result = draft(FE7, DraftOptions("eliwood", 1, required_characters=("canas",), seed=1,
+                                         require_chapter_coverage=False))
         self.assertEqual([chapter.id for chapter in result.required_chapters], ["eliwood:16x"])
 
     def test_reproducibility_and_random_variation(self):
@@ -104,7 +106,8 @@ class DraftTests(unittest.TestCase):
         self.assertGreater(len(teams), 1)
 
     def test_exclusions_and_linked_characters(self):
-        result = draft(FE7, DraftOptions("hector", 2, required_characters=("ninian", "nils", "karla"), seed=2))
+        result = draft(FE7, DraftOptions("hector", 2, required_characters=("ninian", "nils", "karla"), seed=2,
+                                         require_chapter_coverage=False))
         self.assertEqual({entry.id for entry in result.drafted}, {"ninian-nils", "karla"})
         result = draft(FE7, DraftOptions("eliwood", 10, excluded_characters=("nils", "marcus"), seed=2))
         self.assertFalse(character_ids(result) & {"ninian", "nils", "marcus"})

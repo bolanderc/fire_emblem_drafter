@@ -13,3 +13,5 @@ class DraftOptions:
     excluded_characters: Tuple[str, ...] = ()
     route_choices: Mapping[str, str] = field(default_factory=dict)
     seed: Optional[int] = None
+    require_chapter_coverage: bool = True
+    include_postlude: bool = False
