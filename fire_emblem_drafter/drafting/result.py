@@ -54,6 +54,21 @@ class TowerResult:
 
 
 @dataclass(frozen=True)
+class ClassAssignment:
+    character_id: str
+    canon_class_id: str
+    assigned_class_id: str
+    promotion_class_id: str = ""
+    earliest_reclass_chapter_id: str = ""
+
+
+@dataclass(frozen=True)
+class PrologueCasualties:
+    decoy_character_id: str
+    additional_loss_character_ids: Tuple[str, ...] = ()
+
+
+@dataclass(frozen=True)
 class DraftResult:
     game_id: str
     campaign: str
@@ -69,6 +84,8 @@ class DraftResult:
     innate_supports: Tuple[InnateSupport, ...] = ()
     tower: Optional[TowerResult] = None
     coverage_feasible: Optional[bool] = None
+    class_assignments: Tuple[ClassAssignment, ...] = ()
+    prologue_casualties: Optional[PrologueCasualties] = None
 
     @property
     def team_size(self) -> int:

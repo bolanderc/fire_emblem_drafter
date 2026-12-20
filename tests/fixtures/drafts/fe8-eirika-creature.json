@@ -4,6 +4,7 @@
     "completed_story_clears": 1,
     "difficulty": "normal",
     "excluded_characters": [],
+    "include_gaidens": false,
     "include_lyn": false,
     "include_postlude": true,
     "include_tower": false,
@@ -11,6 +12,7 @@
     "lord_scope": "commanders",
     "lords_count_toward_size": false,
     "new_game_plus": false,
+    "randomize_classes": false,
     "require_chapter_coverage": true,
     "require_lords": true,
     "required_characters": [
@@ -2353,6 +2355,7 @@
         ]
       }
     ],
+    "class_assignments": [],
     "coverage_feasible": null,
     "drafted": [
       {
@@ -2743,6 +2746,7 @@
         "requirement": "Clear floor 6 of the Tower of Valni."
       }
     ],
+    "prologue_casualties": null,
     "required_chapters": [],
     "routes": [],
     "supports": [
@@ -2782,6 +2786,9 @@
           "eirika",
           "ephraim"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -2820,6 +2827,9 @@
           "eirika",
           "innes"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -2858,6 +2868,9 @@
           "eirika",
           "seth"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -2896,6 +2909,9 @@
           "eirika",
           "tana"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -2934,6 +2950,9 @@
           "seth",
           "franz"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -2972,6 +2991,9 @@
           "seth",
           "garcia"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -3010,6 +3032,9 @@
           "franz",
           "gilliam"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -3048,6 +3073,9 @@
           "gilliam",
           "garcia"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -3086,6 +3114,9 @@
           "ross",
           "garcia"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -3124,6 +3155,9 @@
           "colm",
           "kyle"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -3162,6 +3196,9 @@
           "ephraim",
           "kyle"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -3200,6 +3237,9 @@
           "ephraim",
           "duessel"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -3238,6 +3278,9 @@
           "ephraim",
           "tana"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -3276,6 +3319,9 @@
           "tana",
           "innes"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       }
     ],

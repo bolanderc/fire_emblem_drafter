@@ -4,6 +4,7 @@
     "completed_story_clears": 1,
     "difficulty": "normal",
     "excluded_characters": [],
+    "include_gaidens": false,
     "include_lyn": false,
     "include_postlude": false,
     "include_tower": false,
@@ -11,6 +12,7 @@
     "lord_scope": "commanders",
     "lords_count_toward_size": true,
     "new_game_plus": false,
+    "randomize_classes": false,
     "require_chapter_coverage": true,
     "require_lords": false,
     "required_characters": [],
@@ -1685,6 +1687,7 @@
         ]
       }
     ],
+    "class_assignments": [],
     "coverage_feasible": null,
     "drafted": [
       {
@@ -2058,6 +2061,7 @@
     "include_postlude": false,
     "innate_supports": [],
     "postlude_unlocks": [],
+    "prologue_casualties": null,
     "required_chapters": [],
     "routes": [
       {
@@ -2160,6 +2164,9 @@
           "dorcas",
           "vaida"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -2198,6 +2205,9 @@
           "hector",
           "serra"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -2236,6 +2246,9 @@
           "serra",
           "sain"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -2274,6 +2287,9 @@
           "serra",
           "erk"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -2312,6 +2328,9 @@
           "erk",
           "nino"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -2350,6 +2369,9 @@
           "erk",
           "priscilla"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -2388,6 +2410,9 @@
           "priscilla",
           "sain"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -2426,6 +2451,9 @@
           "kent",
           "sain"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       }
     ],

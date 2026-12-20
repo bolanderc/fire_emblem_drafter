@@ -4,6 +4,7 @@
     "completed_story_clears": 1,
     "difficulty": "normal",
     "excluded_characters": [],
+    "include_gaidens": false,
     "include_lyn": false,
     "include_postlude": false,
     "include_tower": false,
@@ -11,6 +12,7 @@
     "lord_scope": "commanders",
     "lords_count_toward_size": true,
     "new_game_plus": false,
+    "randomize_classes": false,
     "require_chapter_coverage": true,
     "require_lords": true,
     "required_characters": [],
@@ -413,6 +415,7 @@
         ]
       }
     ],
+    "class_assignments": [],
     "coverage_feasible": null,
     "drafted": [
       {
@@ -649,6 +652,7 @@
     "include_postlude": false,
     "innate_supports": [],
     "postlude_unlocks": [],
+    "prologue_casualties": null,
     "required_chapters": [],
     "routes": [],
     "supports": [],

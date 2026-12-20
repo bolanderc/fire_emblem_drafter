@@ -4,6 +4,7 @@
     "completed_story_clears": 1,
     "difficulty": "normal",
     "excluded_characters": [],
+    "include_gaidens": false,
     "include_lyn": false,
     "include_postlude": false,
     "include_tower": false,
@@ -11,6 +12,7 @@
     "lord_scope": "commanders",
     "lords_count_toward_size": true,
     "new_game_plus": false,
+    "randomize_classes": false,
     "require_chapter_coverage": true,
     "require_lords": false,
     "required_characters": [
@@ -1124,6 +1126,7 @@
         ]
       }
     ],
+    "class_assignments": [],
     "coverage_feasible": null,
     "drafted": [
       {
@@ -1443,6 +1446,7 @@
         "requirement": "Complete Lagdou Ruins three times."
       }
     ],
+    "prologue_casualties": null,
     "required_chapters": [],
     "routes": [],
     "supports": [
@@ -1482,6 +1486,9 @@
           "moulder",
           "colm"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -1520,6 +1527,9 @@
           "colm",
           "marisa"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -1558,6 +1568,9 @@
           "joshua",
           "marisa"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -1596,6 +1609,9 @@
           "tana",
           "marisa"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -1634,6 +1650,9 @@
           "tethys",
           "marisa"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       }
     ],

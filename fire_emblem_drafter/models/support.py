@@ -19,6 +19,9 @@ class Support:
     bonuses: Tuple[SupportBonus, SupportBonus, SupportBonus]
     starting_rank: str = ""
     chapter_requirements: Optional[Tuple[int, int, int]] = None
+    directional: bool = False
+    starting_points: int = 0
+    maximum_rank: str = ""
 
     def bonus(self, rank: str) -> SupportBonus:
         rank = rank.upper()

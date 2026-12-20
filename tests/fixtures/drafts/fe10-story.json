@@ -4,6 +4,7 @@
     "completed_story_clears": 1,
     "difficulty": "normal",
     "excluded_characters": [],
+    "include_gaidens": false,
     "include_lyn": false,
     "include_postlude": false,
     "include_tower": false,
@@ -11,6 +12,7 @@
     "lord_scope": "commanders",
     "lords_count_toward_size": true,
     "new_game_plus": false,
+    "randomize_classes": false,
     "require_chapter_coverage": true,
     "require_lords": false,
     "required_characters": [],
@@ -2139,6 +2141,7 @@
         ]
       }
     ],
+    "class_assignments": [],
     "coverage_feasible": true,
     "drafted": [
       {
@@ -3513,6 +3516,7 @@
     "include_postlude": false,
     "innate_supports": [],
     "postlude_unlocks": [],
+    "prologue_casualties": null,
     "required_chapters": [],
     "routes": [
       {
@@ -3601,6 +3605,9 @@
           "micaiah",
           "leonardo"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -3639,6 +3646,9 @@
           "micaiah",
           "ilyana"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -3677,6 +3687,9 @@
           "micaiah",
           "rafiel"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -3715,6 +3728,9 @@
           "micaiah",
           "elincia"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -3753,6 +3769,9 @@
           "micaiah",
           "haar"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -3791,6 +3810,9 @@
           "micaiah",
           "heather"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -3829,6 +3851,9 @@
           "micaiah",
           "kieran"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -3867,6 +3892,9 @@
           "micaiah",
           "calill"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -3905,6 +3933,9 @@
           "micaiah",
           "rolf"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -3943,6 +3974,9 @@
           "micaiah",
           "gatrie"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -3981,6 +4015,9 @@
           "micaiah",
           "kyza"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -4019,6 +4056,9 @@
           "micaiah",
           "sanaki"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -4057,6 +4097,9 @@
           "micaiah",
           "stefan"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -4095,6 +4138,9 @@
           "micaiah",
           "caineghis"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -4133,6 +4179,9 @@
           "leonardo",
           "ilyana"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -4171,6 +4220,9 @@
           "leonardo",
           "rafiel"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -4209,6 +4261,9 @@
           "leonardo",
           "elincia"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -4247,6 +4302,9 @@
           "leonardo",
           "haar"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -4285,6 +4343,9 @@
           "leonardo",
           "heather"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -4323,6 +4384,9 @@
           "leonardo",
           "kieran"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -4361,6 +4425,9 @@
           "leonardo",
           "calill"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -4399,6 +4466,9 @@
           "leonardo",
           "rolf"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -4437,6 +4507,9 @@
           "leonardo",
           "gatrie"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -4475,6 +4548,9 @@
           "leonardo",
           "kyza"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -4513,6 +4589,9 @@
           "leonardo",
           "sanaki"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -4551,6 +4630,9 @@
           "leonardo",
           "stefan"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -4589,6 +4671,9 @@
           "leonardo",
           "caineghis"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -4627,6 +4712,9 @@
           "ilyana",
           "rafiel"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -4665,6 +4753,9 @@
           "ilyana",
           "elincia"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -4703,6 +4794,9 @@
           "ilyana",
           "haar"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -4741,6 +4835,9 @@
           "ilyana",
           "heather"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -4779,6 +4876,9 @@
           "ilyana",
           "kieran"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -4817,6 +4917,9 @@
           "ilyana",
           "calill"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -4855,6 +4958,9 @@
           "ilyana",
           "rolf"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -4893,6 +4999,9 @@
           "ilyana",
           "gatrie"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -4931,6 +5040,9 @@
           "ilyana",
           "kyza"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -4969,6 +5081,9 @@
           "ilyana",
           "sanaki"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -5007,6 +5122,9 @@
           "ilyana",
           "stefan"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -5045,6 +5163,9 @@
           "ilyana",
           "caineghis"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -5083,6 +5204,9 @@
           "rafiel",
           "elincia"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -5121,6 +5245,9 @@
           "rafiel",
           "haar"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -5159,6 +5286,9 @@
           "rafiel",
           "heather"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -5197,6 +5327,9 @@
           "rafiel",
           "kieran"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -5235,6 +5368,9 @@
           "rafiel",
           "calill"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -5273,6 +5409,9 @@
           "rafiel",
           "rolf"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -5311,6 +5450,9 @@
           "rafiel",
           "gatrie"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -5349,6 +5491,9 @@
           "rafiel",
           "kyza"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -5387,6 +5532,9 @@
           "rafiel",
           "sanaki"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -5425,6 +5573,9 @@
           "rafiel",
           "stefan"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -5463,6 +5614,9 @@
           "rafiel",
           "caineghis"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -5501,6 +5655,9 @@
           "elincia",
           "haar"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -5539,6 +5696,9 @@
           "elincia",
           "heather"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -5577,6 +5737,9 @@
           "elincia",
           "kieran"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -5615,6 +5778,9 @@
           "elincia",
           "calill"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -5653,6 +5819,9 @@
           "elincia",
           "rolf"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -5691,6 +5860,9 @@
           "elincia",
           "gatrie"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -5729,6 +5901,9 @@
           "elincia",
           "kyza"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -5767,6 +5942,9 @@
           "elincia",
           "sanaki"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -5805,6 +5983,9 @@
           "elincia",
           "stefan"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -5843,6 +6024,9 @@
           "elincia",
           "caineghis"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -5881,6 +6065,9 @@
           "haar",
           "heather"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -5919,6 +6106,9 @@
           "haar",
           "kieran"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -5957,6 +6147,9 @@
           "haar",
           "calill"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -5995,6 +6188,9 @@
           "haar",
           "rolf"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -6033,6 +6229,9 @@
           "haar",
           "gatrie"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -6071,6 +6270,9 @@
           "haar",
           "kyza"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -6109,6 +6311,9 @@
           "haar",
           "sanaki"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -6147,6 +6352,9 @@
           "haar",
           "stefan"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -6185,6 +6393,9 @@
           "haar",
           "caineghis"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -6223,6 +6434,9 @@
           "heather",
           "kieran"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -6261,6 +6475,9 @@
           "heather",
           "calill"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -6299,6 +6516,9 @@
           "heather",
           "rolf"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -6337,6 +6557,9 @@
           "heather",
           "gatrie"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -6375,6 +6598,9 @@
           "heather",
           "kyza"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -6413,6 +6639,9 @@
           "heather",
           "sanaki"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -6451,6 +6680,9 @@
           "heather",
           "stefan"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -6489,6 +6721,9 @@
           "heather",
           "caineghis"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -6527,6 +6762,9 @@
           "kieran",
           "calill"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -6565,6 +6803,9 @@
           "kieran",
           "rolf"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -6603,6 +6844,9 @@
           "kieran",
           "gatrie"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -6641,6 +6885,9 @@
           "kieran",
           "kyza"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -6679,6 +6926,9 @@
           "kieran",
           "sanaki"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -6717,6 +6967,9 @@
           "kieran",
           "stefan"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -6755,6 +7008,9 @@
           "kieran",
           "caineghis"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -6793,6 +7049,9 @@
           "calill",
           "rolf"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -6831,6 +7090,9 @@
           "calill",
           "gatrie"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -6869,6 +7131,9 @@
           "calill",
           "kyza"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -6907,6 +7172,9 @@
           "calill",
           "sanaki"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -6945,6 +7213,9 @@
           "calill",
           "stefan"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -6983,6 +7254,9 @@
           "calill",
           "caineghis"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -7021,6 +7295,9 @@
           "rolf",
           "gatrie"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -7059,6 +7336,9 @@
           "rolf",
           "kyza"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -7097,6 +7377,9 @@
           "rolf",
           "sanaki"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -7135,6 +7418,9 @@
           "rolf",
           "stefan"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -7173,6 +7459,9 @@
           "rolf",
           "caineghis"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -7211,6 +7500,9 @@
           "gatrie",
           "kyza"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -7249,6 +7541,9 @@
           "gatrie",
           "sanaki"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -7287,6 +7582,9 @@
           "gatrie",
           "stefan"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -7325,6 +7623,9 @@
           "gatrie",
           "caineghis"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -7363,6 +7664,9 @@
           "kyza",
           "sanaki"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -7401,6 +7705,9 @@
           "kyza",
           "stefan"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -7439,6 +7746,9 @@
           "kyza",
           "caineghis"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -7477,6 +7787,9 @@
           "sanaki",
           "stefan"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -7515,6 +7828,9 @@
           "sanaki",
           "caineghis"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       },
       {
@@ -7553,6 +7869,9 @@
           "stefan",
           "caineghis"
         ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
         "starting_rank": ""
       }
     ],
