@@ -1,7 +1,7 @@
 from dataclasses import dataclass
 from typing import Tuple
 
-from ..models import Chapter, Character, RouteChoice, Support
+from ..models import Chapter, Character, InnateSupport, RouteChoice, Support
 
 
 @dataclass(frozen=True)
@@ -56,6 +56,7 @@ class DraftResult:
     chapter_coverage: Tuple[ChapterCoverage, ...] = ()
     include_postlude: bool = False
     postlude_unlocks: Tuple[PostludeUnlock, ...] = ()
+    innate_supports: Tuple[InnateSupport, ...] = ()
 
     @property
     def team_size(self) -> int:
