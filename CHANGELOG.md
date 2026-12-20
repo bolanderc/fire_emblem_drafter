@@ -2,6 +2,16 @@
 
 ## [Unreleased]
 
+## [0.3.0] - 2026-12-19
+
+### Added
+
+- Path of Radiance support with 46 potential story recruits and 34 playable story maps.
+- Black Knight and royal laguz recruitment restrictions, including the two-character Black Knight map.
+- All 68 ranked supports with Tellius affinity bonuses and shared chapter thresholds, plus 30 innate support effects.
+- Combined and standalone Trial Map drafting with six maps, five bonus characters, and clear-count, difficulty and GBA-link requirements.
+- FE9 regression tests and installed-package CI smoke test.
+
 ## [0.2.0] - 2026-12-19
 
 ### Added

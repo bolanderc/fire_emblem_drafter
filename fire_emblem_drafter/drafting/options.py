@@ -15,3 +15,6 @@ class DraftOptions:
     seed: Optional[int] = None
     require_chapter_coverage: bool = True
     include_postlude: bool = False
+    completed_story_clears: int = 1
+    difficulty: str = "normal"
+    linked_gba_games: Tuple[str, ...] = ()
