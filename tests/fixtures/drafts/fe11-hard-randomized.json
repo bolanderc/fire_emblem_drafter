@@ -1,5 +1,6 @@
 {
   "options": {
+    "both_routes_cleared": false,
     "campaign": "hard",
     "completed_story_clears": 1,
     "difficulty": "normal",
@@ -1649,84 +1650,108 @@
         "canon_class_id": "knight",
         "character_id": "draug",
         "earliest_reclass_chapter_id": "hard:4",
-        "promotion_class_id": "general"
+        "intermediate_class_ids": [],
+        "promotion_class_id": "general",
+        "promotion_weapon_type": ""
       },
       {
         "assigned_class_id": "fighter",
         "canon_class_id": "pirate",
         "character_id": "darros",
         "earliest_reclass_chapter_id": "hard:4",
-        "promotion_class_id": "warrior"
+        "intermediate_class_ids": [],
+        "promotion_class_id": "warrior",
+        "promotion_weapon_type": ""
       },
       {
         "assigned_class_id": "archer",
         "canon_class_id": "myrmidon",
         "character_id": "navarre",
         "earliest_reclass_chapter_id": "hard:4",
-        "promotion_class_id": "sniper"
+        "intermediate_class_ids": [],
+        "promotion_class_id": "sniper",
+        "promotion_weapon_type": ""
       },
       {
         "assigned_class_id": "warrior",
         "canon_class_id": "horseman",
         "character_id": "wolf",
         "earliest_reclass_chapter_id": "hard:6",
-        "promotion_class_id": ""
+        "intermediate_class_ids": [],
+        "promotion_class_id": "",
+        "promotion_weapon_type": ""
       },
       {
         "assigned_class_id": "swordmaster",
         "canon_class_id": "sage",
         "character_id": "wendell",
         "earliest_reclass_chapter_id": "hard:6",
-        "promotion_class_id": ""
+        "intermediate_class_ids": [],
+        "promotion_class_id": "",
+        "promotion_weapon_type": ""
       },
       {
         "assigned_class_id": "manakete",
         "canon_class_id": "manakete",
         "character_id": "bantu",
         "earliest_reclass_chapter_id": "",
-        "promotion_class_id": ""
+        "intermediate_class_ids": [],
+        "promotion_class_id": "",
+        "promotion_weapon_type": ""
       },
       {
         "assigned_class_id": "cavalier",
         "canon_class_id": "myrmidon",
         "character_id": "radd",
         "earliest_reclass_chapter_id": "hard:9",
-        "promotion_class_id": "paladin"
+        "intermediate_class_ids": [],
+        "promotion_class_id": "paladin",
+        "promotion_weapon_type": ""
       },
       {
         "assigned_class_id": "knight",
         "canon_class_id": "knight",
         "character_id": "dolph",
         "earliest_reclass_chapter_id": "hard:13",
-        "promotion_class_id": "general"
+        "intermediate_class_ids": [],
+        "promotion_class_id": "general",
+        "promotion_weapon_type": ""
       },
       {
         "assigned_class_id": "knight",
         "canon_class_id": "knight",
         "character_id": "macellan",
         "earliest_reclass_chapter_id": "hard:13",
-        "promotion_class_id": "general"
+        "intermediate_class_ids": [],
+        "promotion_class_id": "general",
+        "promotion_weapon_type": ""
       },
       {
         "assigned_class_id": "bishop",
         "canon_class_id": "bishop",
         "character_id": "boah",
         "earliest_reclass_chapter_id": "hard:13",
-        "promotion_class_id": ""
+        "intermediate_class_ids": [],
+        "promotion_class_id": "",
+        "promotion_weapon_type": ""
       },
       {
         "assigned_class_id": "berserker",
         "canon_class_id": "hero",
         "character_id": "astram",
         "earliest_reclass_chapter_id": "hard:14",
-        "promotion_class_id": ""
+        "intermediate_class_ids": [],
+        "promotion_class_id": "",
+        "promotion_weapon_type": ""
       },
       {
         "assigned_class_id": "manakete",
         "canon_class_id": "manakete",
         "character_id": "tiki",
         "earliest_reclass_chapter_id": "",
-        "promotion_class_id": ""
+        "intermediate_class_ids": [],
+        "promotion_class_id": "",
+        "promotion_weapon_type": ""
       }
     ],
     "coverage_feasible": null,

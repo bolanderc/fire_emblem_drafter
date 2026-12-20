@@ -1,5 +1,6 @@
 {
   "options": {
+    "both_routes_cleared": false,
     "campaign": "story",
     "completed_story_clears": 1,
     "difficulty": "normal",
@@ -1724,7 +1725,116 @@
         ]
       }
     ],
-    "class_assignments": [],
+    "class_assignments": [
+      {
+        "assigned_class_id": "ranger",
+        "canon_class_id": "ranger",
+        "character_id": "ike",
+        "earliest_reclass_chapter_id": "",
+        "intermediate_class_ids": [],
+        "promotion_class_id": "lord",
+        "promotion_weapon_type": ""
+      },
+      {
+        "assigned_class_id": "lance-knight",
+        "canon_class_id": "lance-knight",
+        "character_id": "oscar",
+        "earliest_reclass_chapter_id": "",
+        "intermediate_class_ids": [],
+        "promotion_class_id": "paladin",
+        "promotion_weapon_type": ""
+      },
+      {
+        "assigned_class_id": "fighter",
+        "canon_class_id": "fighter",
+        "character_id": "boyd",
+        "earliest_reclass_chapter_id": "",
+        "intermediate_class_ids": [],
+        "promotion_class_id": "warrior",
+        "promotion_weapon_type": ""
+      },
+      {
+        "assigned_class_id": "knight",
+        "canon_class_id": "knight",
+        "character_id": "gatrie",
+        "earliest_reclass_chapter_id": "",
+        "intermediate_class_ids": [],
+        "promotion_class_id": "general",
+        "promotion_weapon_type": ""
+      },
+      {
+        "assigned_class_id": "mage",
+        "canon_class_id": "mage",
+        "character_id": "soren",
+        "earliest_reclass_chapter_id": "",
+        "intermediate_class_ids": [],
+        "promotion_class_id": "sage",
+        "promotion_weapon_type": ""
+      },
+      {
+        "assigned_class_id": "myrmidon",
+        "canon_class_id": "myrmidon",
+        "character_id": "mia",
+        "earliest_reclass_chapter_id": "",
+        "intermediate_class_ids": [],
+        "promotion_class_id": "swordmaster",
+        "promotion_weapon_type": ""
+      },
+      {
+        "assigned_class_id": "mage",
+        "canon_class_id": "mage",
+        "character_id": "ilyana",
+        "earliest_reclass_chapter_id": "",
+        "intermediate_class_ids": [],
+        "promotion_class_id": "sage",
+        "promotion_weapon_type": ""
+      },
+      {
+        "assigned_class_id": "thief",
+        "canon_class_id": "thief",
+        "character_id": "volke",
+        "earliest_reclass_chapter_id": "",
+        "intermediate_class_ids": [],
+        "promotion_class_id": "assassin",
+        "promotion_weapon_type": ""
+      },
+      {
+        "assigned_class_id": "axe-knight",
+        "canon_class_id": "axe-knight",
+        "character_id": "kieran",
+        "earliest_reclass_chapter_id": "",
+        "intermediate_class_ids": [],
+        "promotion_class_id": "paladin",
+        "promotion_weapon_type": ""
+      },
+      {
+        "assigned_class_id": "soldier",
+        "canon_class_id": "soldier",
+        "character_id": "nephenee",
+        "earliest_reclass_chapter_id": "",
+        "intermediate_class_ids": [],
+        "promotion_class_id": "halberdier",
+        "promotion_weapon_type": ""
+      },
+      {
+        "assigned_class_id": "falcon-knight",
+        "canon_class_id": "falcon-knight",
+        "character_id": "tanith",
+        "earliest_reclass_chapter_id": "",
+        "intermediate_class_ids": [],
+        "promotion_class_id": "",
+        "promotion_weapon_type": ""
+      },
+      {
+        "assigned_class_id": "cat",
+        "canon_class_id": "cat",
+        "character_id": "ranulf",
+        "earliest_reclass_chapter_id": "",
+        "intermediate_class_ids": [],
+        "promotion_class_id": "",
+        "promotion_weapon_type": ""
+      }
+    ],
     "coverage_feasible": null,
     "drafted": [
       {

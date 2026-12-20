@@ -1,5 +1,6 @@
 {
   "options": {
+    "both_routes_cleared": false,
     "campaign": "normal",
     "completed_story_clears": 1,
     "difficulty": "normal",
@@ -1771,84 +1772,108 @@
         "canon_class_id": "lord",
         "character_id": "marth",
         "earliest_reclass_chapter_id": "",
-        "promotion_class_id": ""
+        "intermediate_class_ids": [],
+        "promotion_class_id": "",
+        "promotion_weapon_type": ""
       },
       {
         "assigned_class_id": "cavalier",
         "canon_class_id": "cavalier",
         "character_id": "frey",
         "earliest_reclass_chapter_id": "normal:4",
-        "promotion_class_id": "paladin"
+        "intermediate_class_ids": [],
+        "promotion_class_id": "paladin",
+        "promotion_weapon_type": ""
       },
       {
         "assigned_class_id": "archer",
         "canon_class_id": "archer",
         "character_id": "norne",
         "earliest_reclass_chapter_id": "normal:4",
-        "promotion_class_id": "sniper"
+        "intermediate_class_ids": [],
+        "promotion_class_id": "sniper",
+        "promotion_weapon_type": ""
       },
       {
         "assigned_class_id": "fighter",
         "canon_class_id": "fighter",
         "character_id": "barst",
         "earliest_reclass_chapter_id": "normal:4",
-        "promotion_class_id": "warrior"
+        "intermediate_class_ids": [],
+        "promotion_class_id": "warrior",
+        "promotion_weapon_type": ""
       },
       {
         "assigned_class_id": "cleric",
         "canon_class_id": "cleric",
         "character_id": "lena",
         "earliest_reclass_chapter_id": "normal:4",
-        "promotion_class_id": "bishop"
+        "intermediate_class_ids": [],
+        "promotion_class_id": "bishop",
+        "promotion_weapon_type": ""
       },
       {
         "assigned_class_id": "horseman",
         "canon_class_id": "horseman",
         "character_id": "wolf",
         "earliest_reclass_chapter_id": "normal:6",
-        "promotion_class_id": ""
+        "intermediate_class_ids": [],
+        "promotion_class_id": "",
+        "promotion_weapon_type": ""
       },
       {
         "assigned_class_id": "cavalier",
         "canon_class_id": "cavalier",
         "character_id": "vyland",
         "earliest_reclass_chapter_id": "normal:6",
-        "promotion_class_id": "paladin"
+        "intermediate_class_ids": [],
+        "promotion_class_id": "paladin",
+        "promotion_weapon_type": ""
       },
       {
         "assigned_class_id": "dracoknight",
         "canon_class_id": "dracoknight",
         "character_id": "minerva",
         "earliest_reclass_chapter_id": "normal:11",
-        "promotion_class_id": ""
+        "intermediate_class_ids": [],
+        "promotion_class_id": "",
+        "promotion_weapon_type": ""
       },
       {
         "assigned_class_id": "mage",
         "canon_class_id": "mage",
         "character_id": "linde",
         "earliest_reclass_chapter_id": "normal:12",
-        "promotion_class_id": "sage"
+        "intermediate_class_ids": [],
+        "promotion_class_id": "sage",
+        "promotion_weapon_type": ""
       },
       {
         "assigned_class_id": "knight",
         "canon_class_id": "knight",
         "character_id": "dolph",
         "earliest_reclass_chapter_id": "normal:13",
-        "promotion_class_id": "general"
+        "intermediate_class_ids": [],
+        "promotion_class_id": "general",
+        "promotion_weapon_type": ""
       },
       {
         "assigned_class_id": "hero",
         "canon_class_id": "hero",
         "character_id": "astram",
         "earliest_reclass_chapter_id": "normal:14",
-        "promotion_class_id": ""
+        "intermediate_class_ids": [],
+        "promotion_class_id": "",
+        "promotion_weapon_type": ""
       },
       {
         "assigned_class_id": "pegasus-knight",
         "canon_class_id": "pegasus-knight",
         "character_id": "catria",
         "earliest_reclass_chapter_id": "normal:15",
-        "promotion_class_id": "dracoknight"
+        "intermediate_class_ids": [],
+        "promotion_class_id": "dracoknight",
+        "promotion_weapon_type": ""
       }
     ],
     "coverage_feasible": null,

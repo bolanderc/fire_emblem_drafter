@@ -60,6 +60,8 @@ class ClassAssignment:
     assigned_class_id: str
     promotion_class_id: str = ""
     earliest_reclass_chapter_id: str = ""
+    intermediate_class_ids: Tuple[str, ...] = ()
+    promotion_weapon_type: str = ""
 
 
 @dataclass(frozen=True)
