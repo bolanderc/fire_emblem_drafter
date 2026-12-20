@@ -130,6 +130,11 @@ def draft(game: Game, options: DraftOptions) -> DraftResult:
         raise ValueError(f"Unknown campaign: {options.campaign}")
     if isinstance(options.team_size, bool) or not isinstance(options.team_size, int) or options.team_size < 0:
         raise ValueError("Team size must be a nonnegative integer")
+    if game.id == "fe11":
+        from ..games.fe11.drafting import draft_shadow_dragon
+        return draft_shadow_dragon(game, options)
+    if options.randomize_classes or options.include_gaidens:
+        raise ValueError("Shadow Dragon options require FE11")
     if game.id == "fe10":
         from ..games.fe10.drafting import draft_radiant_dawn
         return draft_radiant_dawn(game, options)

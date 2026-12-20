@@ -23,3 +23,5 @@ class DraftOptions:
     tower_size: Optional[int] = None
     new_game_plus: bool = False
     transferred_a_supports: Tuple[Tuple[str, str], ...] = ()
+    randomize_classes: bool = False
+    include_gaidens: bool = False

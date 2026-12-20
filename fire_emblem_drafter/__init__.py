@@ -5,6 +5,9 @@ from .games.fe7 import FE7
 from .games.fe8 import FE8
 from .games.fe9 import FE9
 from .games.fe10 import FE10
+from .games.fe11 import FE11
+from .drafting import ClassAssignment, PrologueCasualties
+from .models import UnitClass, CharacterClassProfile
 from .models import InnateSupport
 
-__all__ = ["draft", "DraftEntry", "DraftOptions", "DraftResult", "RouteResult", "ChapterCoverage", "PostludeUnlock", "TowerResult", "InnateSupport", "FE7", "FE8", "FE9", "FE10"]
+__all__ = ["draft", "DraftEntry", "DraftOptions", "DraftResult", "RouteResult", "ChapterCoverage", "PostludeUnlock", "TowerResult", "InnateSupport", "FE7", "FE8", "FE9", "FE10", "FE11", "ClassAssignment", "PrologueCasualties", "UnitClass", "CharacterClassProfile"]
