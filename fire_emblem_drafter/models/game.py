@@ -112,7 +112,8 @@ class Game:
                 canon = classes.get(profile.canon_class_id)
                 if (canon is None or (profile.reclass_set and profile.reclass_set not in canon.reclass_sets)
                         or (profile.promotion_override is not None
-                            and not set(profile.promotion_override) <= set(canon.promotion_choices))):
+                            and not set(profile.promotion_override) <= set(canon.promotion_choices))
+                        or not set(profile.reclass_class_ids) <= classes.keys()):
                     raise ValueError(f"Invalid class profile: {profile.character_id}")
             tiers = {"trainee": 0, "base": 1, "advanced": 2}
             for unit_class in self.classes:

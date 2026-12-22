@@ -2,6 +2,16 @@
 
 ## [Unreleased]
 
+## [0.6.0] - 2026-12-21
+
+### Added
+
+- Awakening (FE13) with 43 base-game recruits, six optional native SpotPass recruits, map coverage, and independently optional DLC classes.
+- Configurable parent-drafting policies, marriage feasibility matching, conditional parent choices, and validation of complete or partial player marriage plans.
+- Gender-aware class sets, inherited class access, Morgan's conditional recruitment class, legal seeded reclass and promotion assignments, and DLC class unlock maps.
+- C/B/A/S support pools with conditional family relationships, Dual Support and Pair Up bonus calculations.
+- Five fixed-seed Awakening snapshots and marriage, class, coverage and validation regression tests.
+
 ## [0.5.2] - 2026-12-21
 
 ### Added

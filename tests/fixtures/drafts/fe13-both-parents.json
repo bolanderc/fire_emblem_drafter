@@ -1,0 +1,3625 @@
+{
+  "options": {
+    "avatar_gender": "random",
+    "campaign": "story",
+    "excluded_characters": [],
+    "include_children": true,
+    "include_dlc_classes": false,
+    "include_spotpass_paralogues": false,
+    "lords_count_toward_size": true,
+    "parent_draft_policy": "both",
+    "randomize_classes": false,
+    "require_chapter_coverage": true,
+    "require_lords": false,
+    "required_characters": [
+      "lucina",
+      "cynthia",
+      "severa"
+    ],
+    "required_marriages": [
+      [
+        "chrom",
+        "sumia"
+      ],
+      [
+        "cordelia",
+        "gregor"
+      ]
+    ],
+    "route_choices": {},
+    "seed": 42,
+    "team_size": 7
+  },
+  "result": {
+    "awakening": {
+      "avatar_gender": "female",
+      "chrom_marriage_deadline": "story:11",
+      "chrom_spouse_choices": [
+        "sumia"
+      ],
+      "include_dlc_classes": false,
+      "include_spotpass_paralogues": false,
+      "pair_up_bonuses": [
+        {
+          "class_id": "great-lord",
+          "stats": [
+            0,
+            0,
+            0,
+            4,
+            4,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "class_id": "lord",
+          "stats": [
+            0,
+            0,
+            0,
+            3,
+            3,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "class_id": "mercenary",
+          "stats": [
+            0,
+            0,
+            2,
+            3,
+            0,
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "class_id": "pegasus-knight",
+          "stats": [
+            0,
+            0,
+            0,
+            3,
+            0,
+            0,
+            3,
+            0
+          ]
+        }
+      ],
+      "parent_choices": [
+        {
+          "character_id": "lucina",
+          "choices": [
+            {
+              "class_ids": [
+                "archer",
+                "bow-knight",
+                "cavalier",
+                "cleric",
+                "dark-flier",
+                "falcon-knight",
+                "general",
+                "great-knight",
+                "great-lord",
+                "knight",
+                "lord",
+                "paladin",
+                "pegasus-knight",
+                "sage",
+                "sniper",
+                "war-cleric"
+              ],
+              "grandparent_choices": [],
+              "parent_ids": [
+                "chrom",
+                "sumia"
+              ],
+              "recruitment_class_id": "lord",
+              "required_chapter_ids": []
+            }
+          ]
+        },
+        {
+          "character_id": "cynthia",
+          "choices": [
+            {
+              "class_ids": [
+                "archer",
+                "bow-knight",
+                "cavalier",
+                "cleric",
+                "dark-flier",
+                "falcon-knight",
+                "general",
+                "great-knight",
+                "knight",
+                "paladin",
+                "pegasus-knight",
+                "sage",
+                "sniper",
+                "war-cleric"
+              ],
+              "grandparent_choices": [],
+              "parent_ids": [
+                "chrom",
+                "sumia"
+              ],
+              "recruitment_class_id": "pegasus-knight",
+              "required_chapter_ids": []
+            }
+          ]
+        },
+        {
+          "character_id": "severa",
+          "choices": [
+            {
+              "class_ids": [
+                "assassin",
+                "bow-knight",
+                "dark-flier",
+                "dark-knight",
+                "dark-mage",
+                "falcon-knight",
+                "hero",
+                "mercenary",
+                "myrmidon",
+                "pegasus-knight",
+                "sorcerer",
+                "swordmaster",
+                "troubadour",
+                "valkyrie",
+                "war-cleric"
+              ],
+              "grandparent_choices": [],
+              "parent_ids": [
+                "cordelia",
+                "gregor"
+              ],
+              "recruitment_class_id": "mercenary",
+              "required_chapter_ids": []
+            }
+          ]
+        }
+      ],
+      "parent_draft_policy": "both",
+      "randomize_classes": false,
+      "required_marriages": [
+        [
+          "chrom",
+          "sumia"
+        ],
+        [
+          "cordelia",
+          "gregor"
+        ]
+      ]
+    },
+    "campaign": "story",
+    "chapter_coverage": [
+      {
+        "chapter": {
+          "available_character_ids": [
+            "robin",
+            "chrom"
+          ],
+          "campaign": "story",
+          "free_guest_character_ids": [],
+          "id": "story:premonition",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "Invisible Ties",
+          "number": "premonition",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "chrom"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "robin",
+            "chrom",
+            "lissa",
+            "frederick"
+          ],
+          "campaign": "story",
+          "free_guest_character_ids": [],
+          "id": "story:p",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "The Verge of History",
+          "number": "p",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "chrom"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "robin",
+            "chrom",
+            "lissa",
+            "frederick",
+            "sully",
+            "virion"
+          ],
+          "campaign": "story",
+          "free_guest_character_ids": [],
+          "id": "story:1",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "Unwelcome Change",
+          "number": "1",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "chrom"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "robin",
+            "chrom",
+            "lissa",
+            "frederick",
+            "sully",
+            "virion",
+            "stahl",
+            "vaike",
+            "miriel"
+          ],
+          "campaign": "story",
+          "free_guest_character_ids": [],
+          "id": "story:2",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "Shepherds",
+          "number": "2",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "chrom"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "robin",
+            "chrom",
+            "lissa",
+            "frederick",
+            "sully",
+            "virion",
+            "stahl",
+            "vaike",
+            "miriel",
+            "sumia",
+            "kellam"
+          ],
+          "campaign": "story",
+          "free_guest_character_ids": [],
+          "id": "story:3",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "Warrior Realm",
+          "number": "3",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "chrom",
+          "sumia"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "robin",
+            "chrom",
+            "lissa",
+            "frederick",
+            "sully",
+            "virion",
+            "stahl",
+            "vaike",
+            "miriel",
+            "sumia",
+            "kellam",
+            "donnel"
+          ],
+          "campaign": "story",
+          "free_guest_character_ids": [],
+          "id": "story:4",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "Two Falchions",
+          "number": "4",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "chrom",
+          "sumia"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "robin",
+            "chrom",
+            "lissa",
+            "frederick",
+            "sully",
+            "virion",
+            "stahl",
+            "vaike",
+            "miriel",
+            "sumia",
+            "kellam",
+            "donnel",
+            "lonqu",
+            "ricken",
+            "maribelle"
+          ],
+          "campaign": "story",
+          "free_guest_character_ids": [],
+          "id": "story:5",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "The Exalt and the King",
+          "number": "5",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "chrom",
+          "sumia"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "robin",
+            "chrom",
+            "lissa",
+            "frederick",
+            "sully",
+            "virion",
+            "stahl",
+            "vaike",
+            "miriel",
+            "sumia",
+            "kellam",
+            "donnel",
+            "lonqu",
+            "ricken",
+            "maribelle",
+            "panne",
+            "gaius"
+          ],
+          "campaign": "story",
+          "free_guest_character_ids": [],
+          "id": "story:6",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "Foreseer",
+          "number": "6",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "chrom",
+          "sumia"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "robin",
+            "chrom",
+            "lissa",
+            "frederick",
+            "sully",
+            "virion",
+            "stahl",
+            "vaike",
+            "miriel",
+            "sumia",
+            "kellam",
+            "donnel",
+            "lonqu",
+            "ricken",
+            "maribelle",
+            "panne",
+            "gaius",
+            "cordelia"
+          ],
+          "campaign": "story",
+          "free_guest_character_ids": [],
+          "id": "story:7",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "Incursion",
+          "number": "7",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "chrom",
+          "sumia",
+          "cordelia"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "robin",
+            "chrom",
+            "lissa",
+            "frederick",
+            "sully",
+            "virion",
+            "stahl",
+            "vaike",
+            "miriel",
+            "sumia",
+            "kellam",
+            "donnel",
+            "lonqu",
+            "ricken",
+            "maribelle",
+            "panne",
+            "gaius",
+            "cordelia",
+            "gregor",
+            "nowi"
+          ],
+          "campaign": "story",
+          "free_guest_character_ids": [],
+          "id": "story:8",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "The Grimleal",
+          "number": "8",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "chrom",
+          "sumia",
+          "cordelia",
+          "gregor"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "robin",
+            "chrom",
+            "lissa",
+            "frederick",
+            "sully",
+            "virion",
+            "stahl",
+            "vaike",
+            "miriel",
+            "sumia",
+            "kellam",
+            "donnel",
+            "lonqu",
+            "ricken",
+            "maribelle",
+            "panne",
+            "gaius",
+            "cordelia",
+            "gregor",
+            "nowi",
+            "libra",
+            "tharja"
+          ],
+          "campaign": "story",
+          "free_guest_character_ids": [],
+          "id": "story:9",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "Emmeryn",
+          "number": "9",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "chrom",
+          "sumia",
+          "cordelia",
+          "gregor"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "robin",
+            "chrom",
+            "lissa",
+            "frederick",
+            "sully",
+            "virion",
+            "stahl",
+            "vaike",
+            "miriel",
+            "sumia",
+            "kellam",
+            "donnel",
+            "lonqu",
+            "ricken",
+            "maribelle",
+            "panne",
+            "gaius",
+            "cordelia",
+            "gregor",
+            "nowi",
+            "libra",
+            "tharja",
+            "anna"
+          ],
+          "campaign": "story",
+          "free_guest_character_ids": [],
+          "id": "story:10",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "Renewal",
+          "number": "10",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "chrom",
+          "sumia",
+          "cordelia",
+          "gregor"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "robin",
+            "chrom",
+            "lissa",
+            "frederick",
+            "sully",
+            "virion",
+            "stahl",
+            "vaike",
+            "miriel",
+            "sumia",
+            "kellam",
+            "donnel",
+            "lonqu",
+            "ricken",
+            "maribelle",
+            "panne",
+            "gaius",
+            "cordelia",
+            "gregor",
+            "nowi",
+            "libra",
+            "tharja",
+            "anna",
+            "olivia"
+          ],
+          "campaign": "story",
+          "free_guest_character_ids": [],
+          "id": "story:11",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "Mad King Gangrel",
+          "number": "11",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "chrom",
+          "sumia",
+          "cordelia",
+          "gregor"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "robin",
+            "chrom",
+            "lissa",
+            "frederick",
+            "sully",
+            "virion",
+            "stahl",
+            "vaike",
+            "miriel",
+            "sumia",
+            "kellam",
+            "donnel",
+            "lonqu",
+            "ricken",
+            "maribelle",
+            "panne",
+            "gaius",
+            "cordelia",
+            "gregor",
+            "nowi",
+            "libra",
+            "tharja",
+            "anna",
+            "olivia",
+            "cherche"
+          ],
+          "campaign": "story",
+          "free_guest_character_ids": [],
+          "id": "story:12",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "The Seacomers",
+          "number": "12",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "chrom",
+          "sumia",
+          "cordelia",
+          "gregor"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "robin",
+            "chrom",
+            "lissa",
+            "frederick",
+            "sully",
+            "virion",
+            "stahl",
+            "vaike",
+            "miriel",
+            "sumia",
+            "kellam",
+            "donnel",
+            "lonqu",
+            "ricken",
+            "maribelle",
+            "panne",
+            "gaius",
+            "cordelia",
+            "gregor",
+            "nowi",
+            "libra",
+            "tharja",
+            "anna",
+            "olivia",
+            "cherche",
+            "henry"
+          ],
+          "campaign": "story",
+          "free_guest_character_ids": [],
+          "id": "story:13",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "Of Sacred Blood",
+          "number": "13",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "chrom",
+          "sumia",
+          "cordelia",
+          "gregor"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "robin",
+            "chrom",
+            "lissa",
+            "frederick",
+            "sully",
+            "virion",
+            "stahl",
+            "vaike",
+            "miriel",
+            "sumia",
+            "kellam",
+            "donnel",
+            "lonqu",
+            "ricken",
+            "maribelle",
+            "panne",
+            "gaius",
+            "cordelia",
+            "gregor",
+            "nowi",
+            "libra",
+            "tharja",
+            "anna",
+            "olivia",
+            "cherche",
+            "henry",
+            "lucina",
+            "owain",
+            "kjelle",
+            "cynthia",
+            "severa",
+            "yarne",
+            "laurent",
+            "noire",
+            "nah"
+          ],
+          "campaign": "story",
+          "free_guest_character_ids": [],
+          "id": "story:14",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "Flames on the Blue",
+          "number": "14",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "chrom",
+          "sumia",
+          "cordelia",
+          "gregor",
+          "lucina",
+          "cynthia",
+          "severa"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "robin",
+            "chrom",
+            "lissa",
+            "frederick",
+            "sully",
+            "virion",
+            "stahl",
+            "vaike",
+            "miriel",
+            "sumia",
+            "kellam",
+            "donnel",
+            "lonqu",
+            "ricken",
+            "maribelle",
+            "panne",
+            "gaius",
+            "cordelia",
+            "gregor",
+            "nowi",
+            "libra",
+            "tharja",
+            "anna",
+            "olivia",
+            "cherche",
+            "henry",
+            "lucina",
+            "sayri",
+            "owain",
+            "inigo",
+            "kjelle",
+            "cynthia",
+            "severa",
+            "yarne",
+            "laurent",
+            "noire",
+            "nah"
+          ],
+          "campaign": "story",
+          "free_guest_character_ids": [],
+          "id": "story:15",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "Smoldering Resistance",
+          "number": "15",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "chrom",
+          "sumia",
+          "cordelia",
+          "gregor",
+          "lucina",
+          "cynthia",
+          "severa"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "robin",
+            "chrom",
+            "lissa",
+            "frederick",
+            "sully",
+            "virion",
+            "stahl",
+            "vaike",
+            "miriel",
+            "sumia",
+            "kellam",
+            "donnel",
+            "lonqu",
+            "ricken",
+            "maribelle",
+            "panne",
+            "gaius",
+            "cordelia",
+            "gregor",
+            "nowi",
+            "libra",
+            "tharja",
+            "anna",
+            "olivia",
+            "cherche",
+            "henry",
+            "lucina",
+            "sayri",
+            "owain",
+            "inigo",
+            "brady",
+            "kjelle",
+            "cynthia",
+            "severa",
+            "yarne",
+            "laurent",
+            "noire",
+            "nah"
+          ],
+          "campaign": "story",
+          "free_guest_character_ids": [],
+          "id": "story:16",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "Naga's Voice",
+          "number": "16",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "chrom",
+          "sumia",
+          "cordelia",
+          "gregor",
+          "lucina",
+          "cynthia",
+          "severa"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "robin",
+            "chrom",
+            "lissa",
+            "frederick",
+            "sully",
+            "virion",
+            "stahl",
+            "vaike",
+            "miriel",
+            "sumia",
+            "kellam",
+            "donnel",
+            "lonqu",
+            "ricken",
+            "maribelle",
+            "panne",
+            "gaius",
+            "cordelia",
+            "gregor",
+            "nowi",
+            "libra",
+            "tharja",
+            "anna",
+            "olivia",
+            "cherche",
+            "henry",
+            "lucina",
+            "sayri",
+            "owain",
+            "inigo",
+            "brady",
+            "kjelle",
+            "cynthia",
+            "severa",
+            "gerome",
+            "yarne",
+            "laurent",
+            "noire",
+            "nah"
+          ],
+          "campaign": "story",
+          "free_guest_character_ids": [],
+          "id": "story:17",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "Inexorable Death",
+          "number": "17",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "chrom",
+          "sumia",
+          "cordelia",
+          "gregor",
+          "lucina",
+          "cynthia",
+          "severa"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "robin",
+            "chrom",
+            "lissa",
+            "frederick",
+            "sully",
+            "virion",
+            "stahl",
+            "vaike",
+            "miriel",
+            "sumia",
+            "kellam",
+            "donnel",
+            "lonqu",
+            "ricken",
+            "maribelle",
+            "panne",
+            "gaius",
+            "cordelia",
+            "gregor",
+            "nowi",
+            "libra",
+            "tharja",
+            "anna",
+            "olivia",
+            "cherche",
+            "henry",
+            "lucina",
+            "sayri",
+            "owain",
+            "inigo",
+            "brady",
+            "kjelle",
+            "cynthia",
+            "severa",
+            "gerome",
+            "yarne",
+            "laurent",
+            "noire",
+            "nah"
+          ],
+          "campaign": "story",
+          "free_guest_character_ids": [],
+          "id": "story:18",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "Sibling Blades",
+          "number": "18",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "chrom",
+          "sumia",
+          "cordelia",
+          "gregor",
+          "lucina",
+          "cynthia",
+          "severa"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "robin",
+            "chrom",
+            "lissa",
+            "frederick",
+            "sully",
+            "virion",
+            "stahl",
+            "vaike",
+            "miriel",
+            "sumia",
+            "kellam",
+            "donnel",
+            "lonqu",
+            "ricken",
+            "maribelle",
+            "panne",
+            "gaius",
+            "cordelia",
+            "gregor",
+            "nowi",
+            "libra",
+            "tharja",
+            "anna",
+            "olivia",
+            "cherche",
+            "henry",
+            "lucina",
+            "sayri",
+            "tiki",
+            "owain",
+            "inigo",
+            "brady",
+            "kjelle",
+            "cynthia",
+            "severa",
+            "gerome",
+            "yarne",
+            "laurent",
+            "noire",
+            "nah"
+          ],
+          "campaign": "story",
+          "free_guest_character_ids": [],
+          "id": "story:19",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "The Conqueror",
+          "number": "19",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "chrom",
+          "sumia",
+          "cordelia",
+          "gregor",
+          "lucina",
+          "cynthia",
+          "severa"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "robin",
+            "chrom",
+            "lissa",
+            "frederick",
+            "sully",
+            "virion",
+            "stahl",
+            "vaike",
+            "miriel",
+            "sumia",
+            "kellam",
+            "donnel",
+            "lonqu",
+            "ricken",
+            "maribelle",
+            "panne",
+            "gaius",
+            "cordelia",
+            "gregor",
+            "nowi",
+            "libra",
+            "tharja",
+            "anna",
+            "olivia",
+            "cherche",
+            "henry",
+            "lucina",
+            "sayri",
+            "tiki",
+            "owain",
+            "inigo",
+            "brady",
+            "kjelle",
+            "cynthia",
+            "severa",
+            "gerome",
+            "yarne",
+            "laurent",
+            "noire",
+            "nah"
+          ],
+          "campaign": "story",
+          "free_guest_character_ids": [],
+          "id": "story:20",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "The Sword or the Knee",
+          "number": "20",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "chrom",
+          "sumia",
+          "cordelia",
+          "gregor",
+          "lucina",
+          "cynthia",
+          "severa"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "robin",
+            "chrom",
+            "lissa",
+            "frederick",
+            "sully",
+            "virion",
+            "stahl",
+            "vaike",
+            "miriel",
+            "sumia",
+            "kellam",
+            "donnel",
+            "lonqu",
+            "ricken",
+            "maribelle",
+            "panne",
+            "gaius",
+            "cordelia",
+            "gregor",
+            "nowi",
+            "libra",
+            "tharja",
+            "anna",
+            "olivia",
+            "cherche",
+            "henry",
+            "lucina",
+            "sayri",
+            "tiki",
+            "owain",
+            "inigo",
+            "brady",
+            "kjelle",
+            "cynthia",
+            "severa",
+            "gerome",
+            "yarne",
+            "laurent",
+            "noire",
+            "nah"
+          ],
+          "campaign": "story",
+          "free_guest_character_ids": [],
+          "id": "story:21",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "Five Gemstones",
+          "number": "21",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "chrom",
+          "sumia",
+          "cordelia",
+          "gregor",
+          "lucina",
+          "cynthia",
+          "severa"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "robin",
+            "chrom",
+            "lissa",
+            "frederick",
+            "sully",
+            "virion",
+            "stahl",
+            "vaike",
+            "miriel",
+            "sumia",
+            "kellam",
+            "donnel",
+            "lonqu",
+            "ricken",
+            "maribelle",
+            "panne",
+            "gaius",
+            "cordelia",
+            "gregor",
+            "nowi",
+            "libra",
+            "tharja",
+            "anna",
+            "olivia",
+            "cherche",
+            "henry",
+            "lucina",
+            "sayri",
+            "tiki",
+            "owain",
+            "inigo",
+            "brady",
+            "kjelle",
+            "cynthia",
+            "severa",
+            "gerome",
+            "yarne",
+            "laurent",
+            "noire",
+            "nah"
+          ],
+          "campaign": "story",
+          "free_guest_character_ids": [],
+          "id": "story:22",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "An Ill Presage",
+          "number": "22",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "chrom",
+          "sumia",
+          "cordelia",
+          "gregor",
+          "lucina",
+          "cynthia",
+          "severa"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "robin",
+            "chrom",
+            "lissa",
+            "frederick",
+            "sully",
+            "virion",
+            "stahl",
+            "vaike",
+            "miriel",
+            "sumia",
+            "kellam",
+            "donnel",
+            "lonqu",
+            "ricken",
+            "maribelle",
+            "panne",
+            "gaius",
+            "cordelia",
+            "gregor",
+            "nowi",
+            "libra",
+            "tharja",
+            "anna",
+            "olivia",
+            "cherche",
+            "henry",
+            "lucina",
+            "sayri",
+            "tiki",
+            "basilio",
+            "flavia",
+            "owain",
+            "inigo",
+            "brady",
+            "kjelle",
+            "cynthia",
+            "severa",
+            "gerome",
+            "yarne",
+            "laurent",
+            "noire",
+            "nah"
+          ],
+          "campaign": "story",
+          "free_guest_character_ids": [],
+          "id": "story:23",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "Invisible Ties",
+          "number": "23",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "chrom",
+          "sumia",
+          "cordelia",
+          "gregor",
+          "lucina",
+          "cynthia",
+          "severa"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "robin",
+            "chrom",
+            "lissa",
+            "frederick",
+            "sully",
+            "virion",
+            "stahl",
+            "vaike",
+            "miriel",
+            "sumia",
+            "kellam",
+            "donnel",
+            "lonqu",
+            "ricken",
+            "maribelle",
+            "panne",
+            "gaius",
+            "cordelia",
+            "gregor",
+            "nowi",
+            "libra",
+            "tharja",
+            "anna",
+            "olivia",
+            "cherche",
+            "henry",
+            "lucina",
+            "sayri",
+            "tiki",
+            "basilio",
+            "flavia",
+            "owain",
+            "inigo",
+            "brady",
+            "kjelle",
+            "cynthia",
+            "severa",
+            "gerome",
+            "morgan",
+            "yarne",
+            "laurent",
+            "noire",
+            "nah"
+          ],
+          "campaign": "story",
+          "free_guest_character_ids": [],
+          "id": "story:24",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "Awakening",
+          "number": "24",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "chrom",
+          "sumia",
+          "cordelia",
+          "gregor",
+          "lucina",
+          "cynthia",
+          "severa"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "robin",
+            "chrom",
+            "lissa",
+            "frederick",
+            "sully",
+            "virion",
+            "stahl",
+            "vaike",
+            "miriel",
+            "sumia",
+            "kellam",
+            "donnel",
+            "lonqu",
+            "ricken",
+            "maribelle",
+            "panne",
+            "gaius",
+            "cordelia",
+            "gregor",
+            "nowi",
+            "libra",
+            "tharja",
+            "anna",
+            "olivia",
+            "cherche",
+            "henry",
+            "lucina",
+            "sayri",
+            "tiki",
+            "basilio",
+            "flavia",
+            "owain",
+            "inigo",
+            "brady",
+            "kjelle",
+            "cynthia",
+            "severa",
+            "gerome",
+            "morgan",
+            "yarne",
+            "laurent",
+            "noire",
+            "nah"
+          ],
+          "campaign": "story",
+          "free_guest_character_ids": [],
+          "id": "story:25",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "To Slay a God",
+          "number": "25",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "chrom",
+          "sumia",
+          "cordelia",
+          "gregor",
+          "lucina",
+          "cynthia",
+          "severa"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "robin",
+            "chrom",
+            "lissa",
+            "frederick",
+            "sully",
+            "virion",
+            "stahl",
+            "vaike",
+            "miriel",
+            "sumia",
+            "kellam",
+            "donnel",
+            "lonqu",
+            "ricken",
+            "maribelle",
+            "panne",
+            "gaius",
+            "cordelia",
+            "gregor",
+            "nowi",
+            "libra",
+            "tharja",
+            "anna",
+            "olivia",
+            "cherche",
+            "henry",
+            "lucina",
+            "sayri",
+            "tiki",
+            "basilio",
+            "flavia",
+            "owain",
+            "inigo",
+            "brady",
+            "kjelle",
+            "cynthia",
+            "severa",
+            "gerome",
+            "morgan",
+            "yarne",
+            "laurent",
+            "noire",
+            "nah"
+          ],
+          "campaign": "story",
+          "free_guest_character_ids": [],
+          "id": "story:endgame",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "Grima",
+          "number": "endgame",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "chrom",
+          "sumia",
+          "cordelia",
+          "gregor",
+          "lucina",
+          "cynthia",
+          "severa"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "robin",
+            "chrom",
+            "lissa",
+            "frederick",
+            "sully",
+            "virion",
+            "stahl",
+            "vaike",
+            "miriel",
+            "sumia",
+            "kellam",
+            "donnel"
+          ],
+          "campaign": "story",
+          "free_guest_character_ids": [],
+          "id": "story:p1",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "Sickle to Sword",
+          "number": "p1",
+          "optional": true,
+          "requirement": "Complete Chapter 3",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "chrom",
+          "sumia"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "robin",
+            "chrom",
+            "lissa",
+            "frederick",
+            "sully",
+            "virion",
+            "stahl",
+            "vaike",
+            "miriel",
+            "sumia",
+            "kellam",
+            "donnel",
+            "lonqu",
+            "ricken",
+            "maribelle"
+          ],
+          "campaign": "story",
+          "free_guest_character_ids": [],
+          "id": "story:p2",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "The Secret Seller",
+          "number": "p2",
+          "optional": true,
+          "requirement": "Complete Chapter 5",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "chrom",
+          "sumia"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "robin",
+            "chrom",
+            "lissa",
+            "frederick",
+            "sully",
+            "virion",
+            "stahl",
+            "vaike",
+            "miriel",
+            "sumia",
+            "kellam",
+            "donnel",
+            "lonqu",
+            "ricken",
+            "maribelle",
+            "panne",
+            "gaius",
+            "cordelia"
+          ],
+          "campaign": "story",
+          "free_guest_character_ids": [],
+          "id": "story:p3",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "A Strangled Peace",
+          "number": "p3",
+          "optional": true,
+          "requirement": "Complete Chapter 7",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "chrom",
+          "sumia",
+          "cordelia"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "robin",
+            "chrom",
+            "lissa",
+            "frederick",
+            "sully",
+            "virion",
+            "stahl",
+            "vaike",
+            "miriel",
+            "sumia",
+            "kellam",
+            "donnel",
+            "lonqu",
+            "ricken",
+            "maribelle",
+            "panne",
+            "gaius",
+            "cordelia",
+            "gregor",
+            "nowi",
+            "libra",
+            "tharja",
+            "anna"
+          ],
+          "campaign": "story",
+          "free_guest_character_ids": [],
+          "id": "story:p4",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "Anna the Merchant",
+          "number": "p4",
+          "optional": true,
+          "requirement": "Complete Chapter 9",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "chrom",
+          "sumia",
+          "cordelia",
+          "gregor"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "robin",
+            "chrom",
+            "lissa",
+            "frederick",
+            "sully",
+            "virion",
+            "stahl",
+            "vaike",
+            "miriel",
+            "sumia",
+            "kellam",
+            "donnel",
+            "lonqu",
+            "ricken",
+            "maribelle",
+            "panne",
+            "gaius",
+            "cordelia",
+            "gregor",
+            "nowi",
+            "libra",
+            "tharja",
+            "anna",
+            "olivia",
+            "cherche",
+            "henry",
+            "lucina",
+            "owain",
+            "cynthia",
+            "severa"
+          ],
+          "campaign": "story",
+          "free_guest_character_ids": [],
+          "id": "story:p5",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "Scion of Legend",
+          "number": "p5",
+          "optional": true,
+          "requirement": "After Chapter 13, Lissa is married and the world-map path is open",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "chrom",
+          "sumia",
+          "cordelia",
+          "gregor",
+          "lucina",
+          "cynthia",
+          "severa"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "robin",
+            "chrom",
+            "lissa",
+            "frederick",
+            "sully",
+            "virion",
+            "stahl",
+            "vaike",
+            "miriel",
+            "sumia",
+            "kellam",
+            "donnel",
+            "lonqu",
+            "ricken",
+            "maribelle",
+            "panne",
+            "gaius",
+            "cordelia",
+            "gregor",
+            "nowi",
+            "libra",
+            "tharja",
+            "anna",
+            "olivia",
+            "cherche",
+            "henry",
+            "lucina",
+            "inigo",
+            "cynthia",
+            "severa"
+          ],
+          "campaign": "story",
+          "free_guest_character_ids": [],
+          "id": "story:p6",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "A Man for Flowers",
+          "number": "p6",
+          "optional": true,
+          "requirement": "After Chapter 13, Olivia is married and the world-map path is open",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "chrom",
+          "sumia",
+          "cordelia",
+          "gregor",
+          "lucina",
+          "cynthia",
+          "severa"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "robin",
+            "chrom",
+            "lissa",
+            "frederick",
+            "sully",
+            "virion",
+            "stahl",
+            "vaike",
+            "miriel",
+            "sumia",
+            "kellam",
+            "donnel",
+            "lonqu",
+            "ricken",
+            "maribelle",
+            "panne",
+            "gaius",
+            "cordelia",
+            "gregor",
+            "nowi",
+            "libra",
+            "tharja",
+            "anna",
+            "olivia",
+            "cherche",
+            "henry",
+            "lucina",
+            "sayri",
+            "brady",
+            "cynthia",
+            "severa"
+          ],
+          "campaign": "story",
+          "free_guest_character_ids": [],
+          "id": "story:p7",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "Noble Lineage",
+          "number": "p7",
+          "optional": true,
+          "requirement": "After Chapter 13, Maribelle is married and the world-map path is open",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "chrom",
+          "sumia",
+          "cordelia",
+          "gregor",
+          "lucina",
+          "cynthia",
+          "severa"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "robin",
+            "chrom",
+            "lissa",
+            "frederick",
+            "sully",
+            "virion",
+            "stahl",
+            "vaike",
+            "miriel",
+            "sumia",
+            "kellam",
+            "donnel",
+            "lonqu",
+            "ricken",
+            "maribelle",
+            "panne",
+            "gaius",
+            "cordelia",
+            "gregor",
+            "nowi",
+            "libra",
+            "tharja",
+            "anna",
+            "olivia",
+            "cherche",
+            "henry",
+            "lucina",
+            "kjelle"
+          ],
+          "campaign": "story",
+          "free_guest_character_ids": [],
+          "id": "story:p8",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "A Duel Disgraced",
+          "number": "p8",
+          "optional": true,
+          "requirement": "After Chapter 13, Sully is married and the world-map path is open",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "chrom",
+          "sumia",
+          "cordelia",
+          "gregor",
+          "lucina"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "robin",
+            "chrom",
+            "lissa",
+            "frederick",
+            "sully",
+            "virion",
+            "stahl",
+            "vaike",
+            "miriel",
+            "sumia",
+            "kellam",
+            "donnel",
+            "lonqu",
+            "ricken",
+            "maribelle",
+            "panne",
+            "gaius",
+            "cordelia",
+            "gregor",
+            "nowi",
+            "libra",
+            "tharja",
+            "anna",
+            "olivia",
+            "cherche",
+            "henry",
+            "lucina",
+            "kjelle",
+            "cynthia",
+            "severa",
+            "yarne",
+            "laurent",
+            "noire",
+            "nah"
+          ],
+          "campaign": "story",
+          "free_guest_character_ids": [],
+          "id": "story:p9",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "Wings of Justice",
+          "number": "p9",
+          "optional": true,
+          "requirement": "After Chapter 13, Sumia is married and the world-map path is open",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "chrom",
+          "sumia",
+          "cordelia",
+          "gregor",
+          "lucina",
+          "cynthia",
+          "severa"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "robin",
+            "chrom",
+            "lissa",
+            "frederick",
+            "sully",
+            "virion",
+            "stahl",
+            "vaike",
+            "miriel",
+            "sumia",
+            "kellam",
+            "donnel",
+            "lonqu",
+            "ricken",
+            "maribelle",
+            "panne",
+            "gaius",
+            "cordelia",
+            "gregor",
+            "nowi",
+            "libra",
+            "tharja",
+            "anna",
+            "olivia",
+            "cherche",
+            "henry",
+            "lucina",
+            "kjelle",
+            "severa"
+          ],
+          "campaign": "story",
+          "free_guest_character_ids": [],
+          "id": "story:p10",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "Ambivalence",
+          "number": "p10",
+          "optional": true,
+          "requirement": "After Chapter 13, Cordelia is married and the world-map path is open",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "chrom",
+          "sumia",
+          "cordelia",
+          "gregor",
+          "lucina",
+          "severa"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "robin",
+            "chrom",
+            "lissa",
+            "frederick",
+            "sully",
+            "virion",
+            "stahl",
+            "vaike",
+            "miriel",
+            "sumia",
+            "kellam",
+            "donnel",
+            "lonqu",
+            "ricken",
+            "maribelle",
+            "panne",
+            "gaius",
+            "cordelia",
+            "gregor",
+            "nowi",
+            "libra",
+            "tharja",
+            "anna",
+            "olivia",
+            "cherche",
+            "henry",
+            "lucina",
+            "sayri",
+            "cynthia",
+            "severa",
+            "gerome"
+          ],
+          "campaign": "story",
+          "free_guest_character_ids": [],
+          "id": "story:p11",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "Twin Wyverns",
+          "number": "p11",
+          "optional": true,
+          "requirement": "After Chapter 13, Cherche is married and the world-map path is open",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "chrom",
+          "sumia",
+          "cordelia",
+          "gregor",
+          "lucina",
+          "cynthia",
+          "severa"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "robin",
+            "chrom",
+            "lissa",
+            "frederick",
+            "sully",
+            "virion",
+            "stahl",
+            "vaike",
+            "miriel",
+            "sumia",
+            "kellam",
+            "donnel",
+            "lonqu",
+            "ricken",
+            "maribelle",
+            "panne",
+            "gaius",
+            "cordelia",
+            "gregor",
+            "nowi",
+            "libra",
+            "tharja",
+            "anna",
+            "olivia",
+            "cherche",
+            "henry",
+            "lucina",
+            "sayri",
+            "tiki",
+            "basilio",
+            "flavia",
+            "cynthia",
+            "severa",
+            "morgan"
+          ],
+          "campaign": "story",
+          "free_guest_character_ids": [],
+          "id": "story:p12",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "Disowned by Time",
+          "number": "p12",
+          "optional": true,
+          "requirement": "After Chapter 13, Robin is married and the world-map path is open",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "chrom",
+          "sumia",
+          "cordelia",
+          "gregor",
+          "lucina",
+          "cynthia",
+          "severa"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "robin",
+            "chrom",
+            "lissa",
+            "frederick",
+            "sully",
+            "virion",
+            "stahl",
+            "vaike",
+            "miriel",
+            "sumia",
+            "kellam",
+            "donnel",
+            "lonqu",
+            "ricken",
+            "maribelle",
+            "panne",
+            "gaius",
+            "cordelia",
+            "gregor",
+            "nowi",
+            "libra",
+            "tharja",
+            "anna",
+            "olivia",
+            "cherche",
+            "henry",
+            "lucina",
+            "severa",
+            "yarne"
+          ],
+          "campaign": "story",
+          "free_guest_character_ids": [],
+          "id": "story:p13",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "Rival Bands",
+          "number": "p13",
+          "optional": true,
+          "requirement": "After Chapter 13, Panne is married and the world-map path is open",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "chrom",
+          "sumia",
+          "cordelia",
+          "gregor",
+          "lucina",
+          "severa"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "robin",
+            "chrom",
+            "lissa",
+            "frederick",
+            "sully",
+            "virion",
+            "stahl",
+            "vaike",
+            "miriel",
+            "sumia",
+            "kellam",
+            "donnel",
+            "lonqu",
+            "ricken",
+            "maribelle",
+            "panne",
+            "gaius",
+            "cordelia",
+            "gregor",
+            "nowi",
+            "libra",
+            "tharja",
+            "anna",
+            "olivia",
+            "cherche",
+            "henry",
+            "lucina",
+            "severa",
+            "laurent"
+          ],
+          "campaign": "story",
+          "free_guest_character_ids": [],
+          "id": "story:p14",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "Shadow in the Sands",
+          "number": "p14",
+          "optional": true,
+          "requirement": "After Chapter 13, Miriel is married and the world-map path is open",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "chrom",
+          "sumia",
+          "cordelia",
+          "gregor",
+          "lucina",
+          "severa"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "robin",
+            "chrom",
+            "lissa",
+            "frederick",
+            "sully",
+            "virion",
+            "stahl",
+            "vaike",
+            "miriel",
+            "sumia",
+            "kellam",
+            "donnel",
+            "lonqu",
+            "ricken",
+            "maribelle",
+            "panne",
+            "gaius",
+            "cordelia",
+            "gregor",
+            "nowi",
+            "libra",
+            "tharja",
+            "anna",
+            "olivia",
+            "cherche",
+            "henry",
+            "lucina",
+            "severa",
+            "noire"
+          ],
+          "campaign": "story",
+          "free_guest_character_ids": [],
+          "id": "story:p15",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "A Shot from the Dark",
+          "number": "p15",
+          "optional": true,
+          "requirement": "After Chapter 13, Tharja is married and the world-map path is open",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "chrom",
+          "sumia",
+          "cordelia",
+          "gregor",
+          "lucina",
+          "severa"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "robin",
+            "chrom",
+            "lissa",
+            "frederick",
+            "sully",
+            "virion",
+            "stahl",
+            "vaike",
+            "miriel",
+            "sumia",
+            "kellam",
+            "donnel",
+            "lonqu",
+            "ricken",
+            "maribelle",
+            "panne",
+            "gaius",
+            "cordelia",
+            "gregor",
+            "nowi",
+            "libra",
+            "tharja",
+            "anna",
+            "olivia",
+            "cherche",
+            "henry",
+            "lucina",
+            "severa",
+            "nah"
+          ],
+          "campaign": "story",
+          "free_guest_character_ids": [],
+          "id": "story:p16",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "Daughter to Dragons",
+          "number": "p16",
+          "optional": true,
+          "requirement": "After Chapter 13, Nowi is married and the world-map path is open",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "chrom",
+          "sumia",
+          "cordelia",
+          "gregor",
+          "lucina",
+          "severa"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "robin",
+            "chrom",
+            "lissa",
+            "frederick",
+            "sully",
+            "virion",
+            "stahl",
+            "vaike",
+            "miriel",
+            "sumia",
+            "kellam",
+            "donnel",
+            "lonqu",
+            "ricken",
+            "maribelle",
+            "panne",
+            "gaius",
+            "cordelia",
+            "gregor",
+            "nowi",
+            "libra",
+            "tharja",
+            "anna",
+            "olivia",
+            "cherche",
+            "henry",
+            "lucina",
+            "sayri",
+            "owain",
+            "inigo",
+            "brady",
+            "kjelle",
+            "cynthia",
+            "severa",
+            "gerome",
+            "yarne",
+            "laurent",
+            "noire",
+            "nah"
+          ],
+          "campaign": "story",
+          "free_guest_character_ids": [],
+          "id": "story:p17",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "The Threat of Silence",
+          "number": "p17",
+          "optional": true,
+          "requirement": "Complete Chapter 18",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "chrom",
+          "sumia",
+          "cordelia",
+          "gregor",
+          "lucina",
+          "cynthia",
+          "severa"
+        ]
+      }
+    ],
+    "class_assignments": [
+      {
+        "assigned_class_id": "lord",
+        "canon_class_id": "lord",
+        "character_id": "chrom",
+        "earliest_reclass_chapter_id": "",
+        "intermediate_class_ids": [],
+        "promotion_class_id": "great-lord",
+        "promotion_weapon_type": ""
+      },
+      {
+        "assigned_class_id": "pegasus-knight",
+        "canon_class_id": "pegasus-knight",
+        "character_id": "sumia",
+        "earliest_reclass_chapter_id": "",
+        "intermediate_class_ids": [],
+        "promotion_class_id": "",
+        "promotion_weapon_type": ""
+      },
+      {
+        "assigned_class_id": "pegasus-knight",
+        "canon_class_id": "pegasus-knight",
+        "character_id": "cordelia",
+        "earliest_reclass_chapter_id": "",
+        "intermediate_class_ids": [],
+        "promotion_class_id": "",
+        "promotion_weapon_type": ""
+      },
+      {
+        "assigned_class_id": "mercenary",
+        "canon_class_id": "mercenary",
+        "character_id": "gregor",
+        "earliest_reclass_chapter_id": "",
+        "intermediate_class_ids": [],
+        "promotion_class_id": "",
+        "promotion_weapon_type": ""
+      },
+      {
+        "assigned_class_id": "lord",
+        "canon_class_id": "lord",
+        "character_id": "lucina",
+        "earliest_reclass_chapter_id": "",
+        "intermediate_class_ids": [],
+        "promotion_class_id": "great-lord",
+        "promotion_weapon_type": ""
+      },
+      {
+        "assigned_class_id": "pegasus-knight",
+        "canon_class_id": "pegasus-knight",
+        "character_id": "cynthia",
+        "earliest_reclass_chapter_id": "",
+        "intermediate_class_ids": [],
+        "promotion_class_id": "",
+        "promotion_weapon_type": ""
+      },
+      {
+        "assigned_class_id": "mercenary",
+        "canon_class_id": "mercenary",
+        "character_id": "severa",
+        "earliest_reclass_chapter_id": "",
+        "intermediate_class_ids": [],
+        "promotion_class_id": "",
+        "promotion_weapon_type": ""
+      }
+    ],
+    "coverage_feasible": true,
+    "drafted": [
+      {
+        "characters": [
+          {
+            "affinity": "",
+            "draft_slot_id": "",
+            "free": false,
+            "id": "chrom",
+            "is_lord": true,
+            "name": "Chrom",
+            "postlude_minimum_clears": 0,
+            "postlude_unlock": "",
+            "recruitment_chapter_ids": [
+              "story:premonition"
+            ],
+            "recruitment_requirement": "",
+            "support_partner_ids": [
+              "frederick",
+              "gaius",
+              "lissa",
+              "maribelle",
+              "olivia",
+              "robin",
+              "sully",
+              "sumia",
+              "vaike"
+            ]
+          }
+        ],
+        "id": "chrom"
+      },
+      {
+        "characters": [
+          {
+            "affinity": "",
+            "draft_slot_id": "",
+            "free": false,
+            "id": "sumia",
+            "is_lord": false,
+            "name": "Sumia",
+            "postlude_minimum_clears": 0,
+            "postlude_unlock": "",
+            "recruitment_chapter_ids": [
+              "story:3"
+            ],
+            "recruitment_requirement": "",
+            "support_partner_ids": [
+              "chrom",
+              "cordelia",
+              "frederick",
+              "gaius",
+              "henry",
+              "robin",
+              "sully"
+            ]
+          }
+        ],
+        "id": "sumia"
+      },
+      {
+        "characters": [
+          {
+            "affinity": "",
+            "draft_slot_id": "",
+            "free": false,
+            "id": "cordelia",
+            "is_lord": false,
+            "name": "Cordelia",
+            "postlude_minimum_clears": 0,
+            "postlude_unlock": "",
+            "recruitment_chapter_ids": [
+              "story:7"
+            ],
+            "recruitment_requirement": "",
+            "support_partner_ids": [
+              "donnel",
+              "frederick",
+              "gaius",
+              "gregor",
+              "henry",
+              "kellam",
+              "libra",
+              "lonqu",
+              "panne",
+              "ricken",
+              "robin",
+              "stahl",
+              "sumia",
+              "vaike",
+              "virion"
+            ]
+          }
+        ],
+        "id": "cordelia"
+      },
+      {
+        "characters": [
+          {
+            "affinity": "",
+            "draft_slot_id": "",
+            "free": false,
+            "id": "gregor",
+            "is_lord": false,
+            "name": "Gregor",
+            "postlude_minimum_clears": 0,
+            "postlude_unlock": "",
+            "recruitment_chapter_ids": [
+              "story:8"
+            ],
+            "recruitment_requirement": "",
+            "support_partner_ids": [
+              "cherche",
+              "cordelia",
+              "lissa",
+              "lonqu",
+              "maribelle",
+              "miriel",
+              "nowi",
+              "olivia",
+              "panne",
+              "ricken",
+              "robin",
+              "sully",
+              "tharja"
+            ]
+          }
+        ],
+        "id": "gregor"
+      },
+      {
+        "characters": [
+          {
+            "affinity": "",
+            "draft_slot_id": "",
+            "free": false,
+            "id": "lucina",
+            "is_lord": false,
+            "name": "Lucina",
+            "postlude_minimum_clears": 0,
+            "postlude_unlock": "",
+            "recruitment_chapter_ids": [
+              "story:13"
+            ],
+            "recruitment_requirement": "",
+            "support_partner_ids": [
+              "brady",
+              "cynthia",
+              "gerome",
+              "inigo",
+              "kjelle",
+              "laurent",
+              "morgan",
+              "owain",
+              "robin",
+              "tiki",
+              "yarne"
+            ]
+          }
+        ],
+        "id": "lucina"
+      },
+      {
+        "characters": [
+          {
+            "affinity": "",
+            "draft_slot_id": "",
+            "free": false,
+            "id": "cynthia",
+            "is_lord": false,
+            "name": "Cynthia",
+            "postlude_minimum_clears": 0,
+            "postlude_unlock": "",
+            "recruitment_chapter_ids": [
+              "story:p9"
+            ],
+            "recruitment_requirement": "Chrom or Sumia recruits Cynthia",
+            "support_partner_ids": [
+              "brady",
+              "gerome",
+              "inigo",
+              "laurent",
+              "lucina",
+              "morgan",
+              "nah",
+              "owain",
+              "robin",
+              "severa",
+              "yarne"
+            ]
+          }
+        ],
+        "id": "cynthia"
+      },
+      {
+        "characters": [
+          {
+            "affinity": "",
+            "draft_slot_id": "",
+            "free": false,
+            "id": "severa",
+            "is_lord": false,
+            "name": "Severa",
+            "postlude_minimum_clears": 0,
+            "postlude_unlock": "",
+            "recruitment_chapter_ids": [
+              "story:p10"
+            ],
+            "recruitment_requirement": "Severa reaches Holland",
+            "support_partner_ids": [
+              "brady",
+              "cynthia",
+              "gerome",
+              "inigo",
+              "kjelle",
+              "laurent",
+              "morgan",
+              "noire",
+              "owain",
+              "robin",
+              "yarne"
+            ]
+          }
+        ],
+        "id": "severa"
+      }
+    ],
+    "free": [],
+    "game_id": "fe13",
+    "include_lyn": false,
+    "include_postlude": false,
+    "innate_supports": [],
+    "postlude_unlocks": [],
+    "prologue_casualties": null,
+    "required_chapters": [
+      {
+        "available_character_ids": [
+          "robin",
+          "chrom",
+          "lissa",
+          "frederick",
+          "sully",
+          "virion",
+          "stahl",
+          "vaike",
+          "miriel",
+          "sumia",
+          "kellam",
+          "donnel",
+          "lonqu",
+          "ricken",
+          "maribelle",
+          "panne",
+          "gaius",
+          "cordelia",
+          "gregor",
+          "nowi",
+          "libra",
+          "tharja",
+          "anna",
+          "olivia",
+          "cherche",
+          "henry",
+          "lucina",
+          "kjelle",
+          "cynthia",
+          "severa",
+          "yarne",
+          "laurent",
+          "noire",
+          "nah"
+        ],
+        "campaign": "story",
+        "free_guest_character_ids": [],
+        "id": "story:p9",
+        "linked_game_ids": [],
+        "minimum_clear_difficulty": "",
+        "name": "Wings of Justice",
+        "number": "p9",
+        "optional": true,
+        "requirement": "After Chapter 13, Sumia is married and the world-map path is open",
+        "requires_prelude": false,
+        "route_choice_id": null
+      },
+      {
+        "available_character_ids": [
+          "robin",
+          "chrom",
+          "lissa",
+          "frederick",
+          "sully",
+          "virion",
+          "stahl",
+          "vaike",
+          "miriel",
+          "sumia",
+          "kellam",
+          "donnel",
+          "lonqu",
+          "ricken",
+          "maribelle",
+          "panne",
+          "gaius",
+          "cordelia",
+          "gregor",
+          "nowi",
+          "libra",
+          "tharja",
+          "anna",
+          "olivia",
+          "cherche",
+          "henry",
+          "lucina",
+          "kjelle",
+          "severa"
+        ],
+        "campaign": "story",
+        "free_guest_character_ids": [],
+        "id": "story:p10",
+        "linked_game_ids": [],
+        "minimum_clear_difficulty": "",
+        "name": "Ambivalence",
+        "number": "p10",
+        "optional": true,
+        "requirement": "After Chapter 13, Cordelia is married and the world-map path is open",
+        "requires_prelude": false,
+        "route_choice_id": null
+      }
+    ],
+    "routes": [],
+    "supports": [
+      {
+        "affinities": [
+          "",
+          ""
+        ],
+        "bonuses": [
+          {
+            "attack": 0,
+            "avoid": 10,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 10
+          },
+          {
+            "attack": 0,
+            "avoid": 10,
+            "critical": 0,
+            "critical_avoid": 10,
+            "defense": 0,
+            "hit": 10
+          },
+          {
+            "attack": 0,
+            "avoid": 10,
+            "critical": 10,
+            "critical_avoid": 10,
+            "defense": 0,
+            "hit": 10
+          }
+        ],
+        "chapter_requirements": null,
+        "character_ids": [
+          "chrom",
+          "cynthia"
+        ],
+        "directional": false,
+        "family_conditions": [
+          [
+            [
+              "chrom",
+              "sumia"
+            ]
+          ]
+        ],
+        "family_point_requirements": [
+          0,
+          4,
+          11
+        ],
+        "family_starting_rank": "C",
+        "maximum_rank": "A",
+        "ordinary_support": false,
+        "point_requirements": [
+          0,
+          4,
+          11
+        ],
+        "starting_points": 0,
+        "starting_rank": ""
+      },
+      {
+        "affinities": [
+          "",
+          ""
+        ],
+        "bonuses": [
+          {
+            "attack": 0,
+            "avoid": 10,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 10
+          },
+          {
+            "attack": 0,
+            "avoid": 10,
+            "critical": 0,
+            "critical_avoid": 10,
+            "defense": 0,
+            "hit": 10
+          },
+          {
+            "attack": 0,
+            "avoid": 10,
+            "critical": 10,
+            "critical_avoid": 10,
+            "defense": 0,
+            "hit": 10
+          }
+        ],
+        "chapter_requirements": null,
+        "character_ids": [
+          "chrom",
+          "lucina"
+        ],
+        "directional": false,
+        "family_conditions": [
+          [
+            [
+              "chrom",
+              "sumia"
+            ]
+          ]
+        ],
+        "family_point_requirements": [
+          0,
+          4,
+          11
+        ],
+        "family_starting_rank": "C",
+        "maximum_rank": "A",
+        "ordinary_support": false,
+        "point_requirements": [
+          0,
+          4,
+          11
+        ],
+        "starting_points": 0,
+        "starting_rank": ""
+      },
+      {
+        "affinities": [
+          "",
+          ""
+        ],
+        "bonuses": [
+          {
+            "attack": 0,
+            "avoid": 10,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 10
+          },
+          {
+            "attack": 0,
+            "avoid": 10,
+            "critical": 0,
+            "critical_avoid": 10,
+            "defense": 0,
+            "hit": 10
+          },
+          {
+            "attack": 0,
+            "avoid": 10,
+            "critical": 10,
+            "critical_avoid": 10,
+            "defense": 0,
+            "hit": 10
+          },
+          {
+            "attack": 0,
+            "avoid": 10,
+            "critical": 10,
+            "critical_avoid": 10,
+            "defense": 0,
+            "hit": 15
+          }
+        ],
+        "chapter_requirements": null,
+        "character_ids": [
+          "chrom",
+          "sumia"
+        ],
+        "directional": false,
+        "family_conditions": [],
+        "family_point_requirements": [],
+        "family_starting_rank": "",
+        "maximum_rank": "S",
+        "ordinary_support": true,
+        "point_requirements": [
+          2,
+          6,
+          10,
+          14
+        ],
+        "starting_points": 0,
+        "starting_rank": ""
+      },
+      {
+        "affinities": [
+          "",
+          ""
+        ],
+        "bonuses": [
+          {
+            "attack": 0,
+            "avoid": 10,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 10
+          },
+          {
+            "attack": 0,
+            "avoid": 10,
+            "critical": 0,
+            "critical_avoid": 10,
+            "defense": 0,
+            "hit": 10
+          },
+          {
+            "attack": 0,
+            "avoid": 10,
+            "critical": 10,
+            "critical_avoid": 10,
+            "defense": 0,
+            "hit": 10
+          },
+          {
+            "attack": 0,
+            "avoid": 10,
+            "critical": 10,
+            "critical_avoid": 10,
+            "defense": 0,
+            "hit": 15
+          }
+        ],
+        "chapter_requirements": null,
+        "character_ids": [
+          "cordelia",
+          "gregor"
+        ],
+        "directional": false,
+        "family_conditions": [],
+        "family_point_requirements": [],
+        "family_starting_rank": "",
+        "maximum_rank": "S",
+        "ordinary_support": true,
+        "point_requirements": [
+          4,
+          8,
+          13,
+          18
+        ],
+        "starting_points": 0,
+        "starting_rank": ""
+      },
+      {
+        "affinities": [
+          "",
+          ""
+        ],
+        "bonuses": [
+          {
+            "attack": 0,
+            "avoid": 10,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 10
+          },
+          {
+            "attack": 0,
+            "avoid": 10,
+            "critical": 0,
+            "critical_avoid": 10,
+            "defense": 0,
+            "hit": 10
+          },
+          {
+            "attack": 0,
+            "avoid": 10,
+            "critical": 10,
+            "critical_avoid": 10,
+            "defense": 0,
+            "hit": 10
+          }
+        ],
+        "chapter_requirements": null,
+        "character_ids": [
+          "cordelia",
+          "severa"
+        ],
+        "directional": false,
+        "family_conditions": [
+          [
+            [
+              "cordelia",
+              "gregor"
+            ]
+          ]
+        ],
+        "family_point_requirements": [
+          0,
+          4,
+          11
+        ],
+        "family_starting_rank": "C",
+        "maximum_rank": "A",
+        "ordinary_support": false,
+        "point_requirements": [
+          0,
+          4,
+          11
+        ],
+        "starting_points": 0,
+        "starting_rank": ""
+      },
+      {
+        "affinities": [
+          "",
+          ""
+        ],
+        "bonuses": [
+          {
+            "attack": 0,
+            "avoid": 10,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 10
+          },
+          {
+            "attack": 0,
+            "avoid": 10,
+            "critical": 0,
+            "critical_avoid": 10,
+            "defense": 0,
+            "hit": 10
+          },
+          {
+            "attack": 0,
+            "avoid": 10,
+            "critical": 10,
+            "critical_avoid": 10,
+            "defense": 0,
+            "hit": 10
+          }
+        ],
+        "chapter_requirements": null,
+        "character_ids": [
+          "cordelia",
+          "sumia"
+        ],
+        "directional": false,
+        "family_conditions": [],
+        "family_point_requirements": [],
+        "family_starting_rank": "",
+        "maximum_rank": "A",
+        "ordinary_support": true,
+        "point_requirements": [
+          3,
+          8,
+          15
+        ],
+        "starting_points": 0,
+        "starting_rank": ""
+      },
+      {
+        "affinities": [
+          "",
+          ""
+        ],
+        "bonuses": [
+          {
+            "attack": 0,
+            "avoid": 10,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 10
+          },
+          {
+            "attack": 0,
+            "avoid": 10,
+            "critical": 0,
+            "critical_avoid": 10,
+            "defense": 0,
+            "hit": 10
+          },
+          {
+            "attack": 0,
+            "avoid": 10,
+            "critical": 10,
+            "critical_avoid": 10,
+            "defense": 0,
+            "hit": 10
+          }
+        ],
+        "chapter_requirements": null,
+        "character_ids": [
+          "cynthia",
+          "lucina"
+        ],
+        "directional": false,
+        "family_conditions": [
+          [
+            [
+              "chrom",
+              "sumia"
+            ]
+          ]
+        ],
+        "family_point_requirements": [
+          0,
+          4,
+          11
+        ],
+        "family_starting_rank": "C",
+        "maximum_rank": "A",
+        "ordinary_support": false,
+        "point_requirements": [
+          0,
+          4,
+          11
+        ],
+        "starting_points": 0,
+        "starting_rank": ""
+      },
+      {
+        "affinities": [
+          "",
+          ""
+        ],
+        "bonuses": [
+          {
+            "attack": 0,
+            "avoid": 10,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 10
+          },
+          {
+            "attack": 0,
+            "avoid": 10,
+            "critical": 0,
+            "critical_avoid": 10,
+            "defense": 0,
+            "hit": 10
+          },
+          {
+            "attack": 0,
+            "avoid": 10,
+            "critical": 10,
+            "critical_avoid": 10,
+            "defense": 0,
+            "hit": 10
+          }
+        ],
+        "chapter_requirements": null,
+        "character_ids": [
+          "cynthia",
+          "severa"
+        ],
+        "directional": false,
+        "family_conditions": [],
+        "family_point_requirements": [],
+        "family_starting_rank": "",
+        "maximum_rank": "A",
+        "ordinary_support": true,
+        "point_requirements": [
+          3,
+          8,
+          15
+        ],
+        "starting_points": 0,
+        "starting_rank": ""
+      },
+      {
+        "affinities": [
+          "",
+          ""
+        ],
+        "bonuses": [
+          {
+            "attack": 0,
+            "avoid": 10,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 10
+          },
+          {
+            "attack": 0,
+            "avoid": 10,
+            "critical": 0,
+            "critical_avoid": 10,
+            "defense": 0,
+            "hit": 10
+          },
+          {
+            "attack": 0,
+            "avoid": 10,
+            "critical": 10,
+            "critical_avoid": 10,
+            "defense": 0,
+            "hit": 10
+          }
+        ],
+        "chapter_requirements": null,
+        "character_ids": [
+          "cynthia",
+          "sumia"
+        ],
+        "directional": false,
+        "family_conditions": [
+          [
+            [
+              "chrom",
+              "sumia"
+            ]
+          ]
+        ],
+        "family_point_requirements": [
+          0,
+          4,
+          11
+        ],
+        "family_starting_rank": "C",
+        "maximum_rank": "A",
+        "ordinary_support": false,
+        "point_requirements": [
+          0,
+          4,
+          11
+        ],
+        "starting_points": 0,
+        "starting_rank": ""
+      },
+      {
+        "affinities": [
+          "",
+          ""
+        ],
+        "bonuses": [
+          {
+            "attack": 0,
+            "avoid": 10,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 10
+          },
+          {
+            "attack": 0,
+            "avoid": 10,
+            "critical": 0,
+            "critical_avoid": 10,
+            "defense": 0,
+            "hit": 10
+          },
+          {
+            "attack": 0,
+            "avoid": 10,
+            "critical": 10,
+            "critical_avoid": 10,
+            "defense": 0,
+            "hit": 10
+          }
+        ],
+        "chapter_requirements": null,
+        "character_ids": [
+          "gregor",
+          "severa"
+        ],
+        "directional": false,
+        "family_conditions": [
+          [
+            [
+              "cordelia",
+              "gregor"
+            ]
+          ]
+        ],
+        "family_point_requirements": [
+          0,
+          4,
+          11
+        ],
+        "family_starting_rank": "C",
+        "maximum_rank": "A",
+        "ordinary_support": false,
+        "point_requirements": [
+          0,
+          4,
+          11
+        ],
+        "starting_points": 0,
+        "starting_rank": ""
+      },
+      {
+        "affinities": [
+          "",
+          ""
+        ],
+        "bonuses": [
+          {
+            "attack": 0,
+            "avoid": 10,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 10
+          },
+          {
+            "attack": 0,
+            "avoid": 10,
+            "critical": 0,
+            "critical_avoid": 10,
+            "defense": 0,
+            "hit": 10
+          },
+          {
+            "attack": 0,
+            "avoid": 10,
+            "critical": 10,
+            "critical_avoid": 10,
+            "defense": 0,
+            "hit": 10
+          }
+        ],
+        "chapter_requirements": null,
+        "character_ids": [
+          "lucina",
+          "sumia"
+        ],
+        "directional": false,
+        "family_conditions": [
+          [
+            [
+              "chrom",
+              "sumia"
+            ]
+          ]
+        ],
+        "family_point_requirements": [
+          0,
+          4,
+          11
+        ],
+        "family_starting_rank": "C",
+        "maximum_rank": "A",
+        "ordinary_support": false,
+        "point_requirements": [
+          0,
+          4,
+          11
+        ],
+        "starting_points": 0,
+        "starting_rank": ""
+      }
+    ],
+    "tower": null
+  },
+  "summary": {
+    "character_ids": [
+      "chrom",
+      "sumia",
+      "cordelia",
+      "gregor",
+      "lucina",
+      "cynthia",
+      "severa"
+    ],
+    "covered_chapter_ids": [
+      "story:premonition",
+      "story:p",
+      "story:1",
+      "story:2",
+      "story:3",
+      "story:4",
+      "story:5",
+      "story:6",
+      "story:7",
+      "story:8",
+      "story:9",
+      "story:10",
+      "story:11",
+      "story:12",
+      "story:13",
+      "story:14",
+      "story:15",
+      "story:16",
+      "story:17",
+      "story:18",
+      "story:19",
+      "story:20",
+      "story:21",
+      "story:22",
+      "story:23",
+      "story:24",
+      "story:25",
+      "story:endgame",
+      "story:p1",
+      "story:p2",
+      "story:p3",
+      "story:p4",
+      "story:p5",
+      "story:p6",
+      "story:p7",
+      "story:p8",
+      "story:p9",
+      "story:p10",
+      "story:p11",
+      "story:p12",
+      "story:p13",
+      "story:p14",
+      "story:p15",
+      "story:p16",
+      "story:p17"
+    ],
+    "drafted_names": [
+      "Chrom",
+      "Sumia",
+      "Cordelia",
+      "Gregor",
+      "Lucina",
+      "Cynthia",
+      "Severa"
+    ],
+    "free_names": [],
+    "required_route_ids": [],
+    "team_size": 7,
+    "tower_size": null
+  }
+}

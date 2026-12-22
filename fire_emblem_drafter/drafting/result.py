@@ -71,6 +71,52 @@ class PrologueCasualties:
 
 
 @dataclass(frozen=True)
+class ParentChoice:
+    parent_ids: Tuple[str, str]
+    recruitment_class_id: str
+    # Every listed class is available with this parent choice in a legal plan.
+    class_ids: Tuple[str, ...]
+    required_chapter_ids: Tuple[str, ...] = ()
+    grandparent_choices: Tuple[Tuple[str, str], ...] = ()
+
+
+@dataclass(frozen=True)
+class ChildParentChoices:
+    character_id: str
+    choices: Tuple[ParentChoice, ...]
+
+
+@dataclass(frozen=True)
+class PairUpClassBonus:
+    class_id: str
+    # Strength, Magic, Skill, Speed, Luck, Defense, Resistance, Movement.
+    stats: Tuple[int, ...]
+
+
+@dataclass(frozen=True)
+class AwakeningDetails:
+    avatar_gender: str
+    parent_draft_policy: str
+    required_marriages: Tuple[Tuple[str, str], ...]
+    parent_choices: Tuple[ChildParentChoices, ...]
+    chrom_spouse_choices: Tuple[str, ...]
+    pair_up_bonuses: Tuple[PairUpClassBonus, ...]
+    include_spotpass_paralogues: bool = False
+    include_dlc_classes: bool = False
+    randomize_classes: bool = False
+    chrom_marriage_deadline: str = "story:11"
+
+
+@dataclass(frozen=True)
+class MarriageValidation:
+    valid: bool
+    reason: str = ""
+
+    def __bool__(self) -> bool:
+        return self.valid
+
+
+@dataclass(frozen=True)
 class DraftResult:
     game_id: str
     campaign: str
@@ -88,6 +134,7 @@ class DraftResult:
     coverage_feasible: Optional[bool] = None
     class_assignments: Tuple[ClassAssignment, ...] = ()
     prologue_casualties: Optional[PrologueCasualties] = None
+    awakening: Optional[AwakeningDetails] = None
 
     @property
     def team_size(self) -> int:

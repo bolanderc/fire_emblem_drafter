@@ -28,3 +28,4 @@ class CharacterClassProfile:
     canon_class_id: str
     reclass_set: str = ""
     promotion_override: Optional[Tuple[str, ...]] = None
+    reclass_class_ids: Tuple[str, ...] = ()
