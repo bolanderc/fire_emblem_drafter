@@ -7,7 +7,8 @@ from .games.fe9 import FE9
 from .games.fe10 import FE10
 from .games.fe11 import FE11
 from .drafting import ClassAssignment, PrologueCasualties
+from .drafting import BaseDraftOptions, FE7Options, FE8Options, FE9Options, FE10Options, FE11Options
 from .models import UnitClass, CharacterClassProfile
 from .models import InnateSupport
 
-__all__ = ["draft", "DraftEntry", "DraftOptions", "DraftResult", "RouteResult", "ChapterCoverage", "PostludeUnlock", "TowerResult", "InnateSupport", "FE7", "FE8", "FE9", "FE10", "FE11", "ClassAssignment", "PrologueCasualties", "UnitClass", "CharacterClassProfile"]
+__all__ = ["draft", "DraftEntry", "DraftOptions", "DraftResult", "RouteResult", "ChapterCoverage", "PostludeUnlock", "TowerResult", "InnateSupport", "FE7", "FE8", "FE9", "FE10", "FE11", "ClassAssignment", "PrologueCasualties", "UnitClass", "CharacterClassProfile", "BaseDraftOptions", "FE7Options", "FE8Options", "FE9Options", "FE10Options", "FE11Options"]

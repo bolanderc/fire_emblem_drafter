@@ -17,6 +17,7 @@ def assign_promotions(game, options, entries):
         locked_classes = SUPER_TRAINEE_CLASS_IDS
 
     rng = random.Random(options.seed)
+    randomize_classes = getattr(options, "randomize_classes", False)
     assignments = []
     for profile in game.class_profiles:
         if profile.character_id not in selected_ids:
@@ -27,10 +28,10 @@ def assign_promotions(game, options, entries):
         weapon = ""
         while choices:
             choices = tuple(choice for choice in choices if choice not in locked_classes)
-            if not choices or (len(choices) > 1 and not options.randomize_classes):
+            if not choices or (len(choices) > 1 and not randomize_classes):
                 break
             next_class = choices[0] if len(choices) == 1 else rng.choice(choices)
-            if options.randomize_classes and current.promotion_weapon_choices:
+            if randomize_classes and current.promotion_weapon_choices:
                 weapon = rng.choice(current.promotion_weapon_choices)
             path.append(next_class)
             current = catalog[next_class]

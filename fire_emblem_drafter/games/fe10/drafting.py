@@ -6,6 +6,7 @@ from dataclasses import replace
 
 from ...drafting.coverage import covering_quota_slots
 from ...drafting.engine import _slot_ids
+from ...drafting.options import FE10Options
 from ...drafting.result import ChapterCoverage, DraftEntry, DraftResult, RouteResult, TowerResult
 from ..fe9 import FE9
 from .data import (
@@ -136,9 +137,7 @@ def _can_share_map(pair, scenarios, selected, tower, require_coverage, ranked):
     return False
 
 
-def draft_radiant_dawn(game, options):
-    if options.include_lyn or options.include_postlude:
-        raise ValueError("Radiant Dawn has one story campaign and no prelude or postlude")
+def draft_radiant_dawn(game, options: FE10Options):
     if options.lord_scope not in ("protagonists", "commanders"):
         raise ValueError("Lord scope must be protagonists or commanders")
     tower_enabled = options.include_tower or options.tower_size is not None
