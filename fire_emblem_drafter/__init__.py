@@ -6,9 +6,16 @@ from .games.fe8 import FE8
 from .games.fe9 import FE9
 from .games.fe10 import FE10
 from .games.fe11 import FE11
+from .games.fe13 import FE13
+from .games.fe13.drafting import validate_awakening_marriages
+from .games.fe13.classes import pair_up_bonus
+from .games.fe13.supports import dual_support_bonus
 from .drafting import ClassAssignment, PrologueCasualties
 from .drafting import BaseDraftOptions, FE7Options, FE8Options, FE9Options, FE10Options, FE11Options
+from .drafting import FE13Options, AwakeningDetails, ChildParentChoices, ParentChoice, PairUpClassBonus, MarriageValidation
 from .models import UnitClass, CharacterClassProfile
-from .models import InnateSupport
+from .models import AwakeningSupport, InnateSupport
 
 __all__ = ["draft", "DraftEntry", "DraftOptions", "DraftResult", "RouteResult", "ChapterCoverage", "PostludeUnlock", "TowerResult", "InnateSupport", "FE7", "FE8", "FE9", "FE10", "FE11", "ClassAssignment", "PrologueCasualties", "UnitClass", "CharacterClassProfile", "BaseDraftOptions", "FE7Options", "FE8Options", "FE9Options", "FE10Options", "FE11Options"]
+__all__ += ["FE13", "FE13Options", "AwakeningDetails", "ChildParentChoices", "ParentChoice", "PairUpClassBonus",
+            "MarriageValidation", "AwakeningSupport", "validate_awakening_marriages", "pair_up_bonus", "dual_support_bonus"]

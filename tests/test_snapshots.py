@@ -6,7 +6,7 @@ import unittest
 from dataclasses import asdict
 from pathlib import Path
 
-from fire_emblem_drafter import FE7, FE8, FE9, FE10, FE11, DraftOptions, draft
+from fire_emblem_drafter import FE7, FE8, FE9, FE10, FE11, FE13, DraftOptions, FE13Options, draft
 
 
 FIXTURE_DIR = Path(__file__).parent / "fixtures" / "drafts"
@@ -81,6 +81,21 @@ CASES = (
         "hard", 15, include_gaidens=True, randomize_classes=True,
         required_characters=("nagi", "athena", "horace", "etzel", "ymir"),
         route_choices={"finale": "nagi"}, seed=42,
+    )),
+    ("fe13-story", FE13, FE13Options("story", 12, seed=42)),
+    ("fe13-no-children", FE13, FE13Options(
+        "story", 12, include_children=False, require_lords=True, lords_count_toward_size=False, seed=42,
+    )),
+    ("fe13-both-parents", FE13, FE13Options(
+        "story", 7, required_characters=("lucina", "cynthia", "severa"), parent_draft_policy="both",
+        required_marriages=(("chrom", "sumia"), ("cordelia", "gregor")), seed=42,
+    )),
+    ("fe13-random-children", FE13, FE13Options(
+        "story", 12, required_characters=("morgan", "severa"), avatar_gender="male", randomize_classes=True, seed=42,
+    )),
+    ("fe13-spotpass-dlc", FE13, FE13Options(
+        "story", 15, required_characters=("priam", "morgan"), include_spotpass_paralogues=True,
+        include_dlc_classes=True, randomize_classes=True, seed=42,
     )),
 )
 

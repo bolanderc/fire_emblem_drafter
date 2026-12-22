@@ -3,7 +3,7 @@ from dataclasses import fields, replace
 
 from fire_emblem_drafter import (
     BaseDraftOptions, DraftOptions, FE7, FE7Options, FE8, FE8Options,
-    FE9, FE9Options, FE10, FE10Options, FE11, FE11Options, draft,
+    FE9, FE9Options, FE10, FE10Options, FE11, FE11Options, FE13, FE13Options, draft,
 )
 from fire_emblem_drafter.models import Game
 from tests.test_snapshots import CASES
@@ -11,7 +11,7 @@ from tests.test_snapshots import CASES
 
 GAME_OPTIONS = {
     FE7.id: FE7Options, FE8.id: FE8Options, FE9.id: FE9Options,
-    FE10.id: FE10Options, FE11.id: FE11Options,
+    FE10.id: FE10Options, FE11.id: FE11Options, FE13.id: FE13Options,
 }
 
 
@@ -30,6 +30,8 @@ class GameOptionsTests(unittest.TestCase):
                          "randomize_classes"},
             FE10Options: {"lord_scope", "include_tower", "tower_size", "new_game_plus", "transferred_a_supports"},
             FE11Options: {"randomize_classes", "include_gaidens"},
+            FE13Options: {"include_children", "avatar_gender", "parent_draft_policy", "required_marriages",
+                          "randomize_classes", "include_spotpass_paralogues", "include_dlc_classes"},
         }
         for option_type, extra_fields in expected.items():
             with self.subTest(option_type=option_type.__name__):
@@ -42,6 +44,8 @@ class GameOptionsTests(unittest.TestCase):
 
     def test_every_snapshot_matches_legacy_and_typed_options(self):
         for name, game, legacy in CASES:
+            if not isinstance(legacy, DraftOptions):
+                continue
             with self.subTest(case=name):
                 option_type = GAME_OPTIONS[game.id]
                 typed = option_type(**{item.name: getattr(legacy, item.name) for item in fields(option_type)})
@@ -49,11 +53,13 @@ class GameOptionsTests(unittest.TestCase):
 
     def test_base_options_use_game_defaults(self):
         for game, campaign in ((FE7, "hector"), (FE8, "eirika"), (FE9, "story"),
-                               (FE10, "story"), (FE11, "hard")):
+                               (FE10, "story"), (FE11, "hard"), (FE13, "story")):
             with self.subTest(game=game.id):
                 common = BaseDraftOptions(campaign, 12, seed=42)
                 default = GAME_OPTIONS[game.id](campaign, 12, seed=42)
                 self.assertEqual(draft(game, common), draft(game, default))
+        self.assertEqual(draft(FE13, DraftOptions("story", 12, seed=42)),
+                         draft(FE13, FE13Options("story", 12, seed=42)))
 
     def test_wrong_game_type_rejected_even_with_shared_campaign(self):
         for game, option_type in ((FE9, FE10Options), (FE10, FE9Options)):
