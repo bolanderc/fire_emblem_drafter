@@ -2,6 +2,17 @@
 
 ## [Unreleased]
 
+## [0.5.2] - 2026-12-21
+
+### Added
+
+- `BaseDraftOptions` and game-specific `FE7Options`, `FE8Options`, `FE9Options`, `FE10Options`, and `FE11Options` dataclasses with only the applicable settings.
+- Validation of matching game/options types, installed-package checks using the new options, and equivalence tests against all 25 existing fixed-seed snapshots.
+
+### Changed
+
+- The draft entry point normalizes legacy `DraftOptions` to the applicable game options. The legacy constructor, serialized inputs, and existing draft results remain compatible.
+
 ## [0.5.1] - 2026-12-20
 
 ### Added

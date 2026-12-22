@@ -5,7 +5,7 @@ from typing import Dict, Iterable, List, Tuple
 
 from ..models import Chapter, Character, Game, RouteChoice
 from .coverage import covering_slots
-from .options import DraftOptions
+from .options import DraftOptionsInput, normalize_options
 from .result import ChapterCoverage, DraftEntry, DraftResult, PostludeUnlock, RouteResult
 
 
@@ -43,7 +43,11 @@ def _entries(characters: Iterable[Character]) -> Dict[str, DraftEntry]:
     }
 
 
-def _eligible_scenarios(game: Game, options: DraftOptions, campaigns: set) -> List[_Scenario]:
+def _eligible_scenarios(game: Game, options: DraftOptionsInput, campaigns: set) -> List[_Scenario]:
+    include_lyn = getattr(options, "include_lyn", False)
+    difficulty = getattr(options, "difficulty", "normal")
+    linked_gba_games = getattr(options, "linked_gba_games", ())
+    completed_story_clears = getattr(options, "completed_story_clears", 1)
     restrictions = tuple(
         restriction for restriction in game.route_restrictions
         if options.campaign in restriction.campaigns
@@ -70,12 +74,12 @@ def _eligible_scenarios(game: Game, options: DraftOptions, campaigns: set) -> Li
             chapter for chapter in game.chapters
             if chapter.campaign in campaigns
             and (chapter.route_choice_id is None or chapter.route_choice_id in chosen)
-            and (not chapter.requires_prelude or options.include_lyn)
+            and (not chapter.requires_prelude or include_lyn)
             and (not chapter.minimum_clear_difficulty or
-                 _DIFFICULTIES.index(options.difficulty) >=
+                 _DIFFICULTIES.index(difficulty) >=
                  _DIFFICULTIES.index(chapter.minimum_clear_difficulty))
             and (not chapter.linked_game_ids or
-                 set(chapter.linked_game_ids).intersection(options.linked_gba_games))
+                 set(chapter.linked_game_ids).intersection(linked_gba_games))
         )
         chapter_ids = {chapter.id for chapter in chapters}
         postlude_active = bool(game.postlude_campaign and game.postlude_campaign in campaigns)
@@ -87,7 +91,7 @@ def _eligible_scenarios(game: Game, options: DraftOptions, campaigns: set) -> Li
             character for character in game.characters
             if character.id not in excluded
             and (not character.postlude_minimum_clears or (
-                postlude_active and options.completed_story_clears >= character.postlude_minimum_clears
+                postlude_active and completed_story_clears >= character.postlude_minimum_clears
             ))
             and (chapter_ids.intersection(character.recruitment_chapter_ids)
                  or character.id in postlude_starters
@@ -124,45 +128,32 @@ def _slot_ids(game: Game, character_ids: Iterable[str]) -> set:
     return result
 
 
-def draft(game: Game, options: DraftOptions) -> DraftResult:
+def draft(game: Game, options: DraftOptionsInput) -> DraftResult:
     """Generate a legal roster and report every compatible route choice."""
-    if options.campaign not in game.campaigns:
-        raise ValueError(f"Unknown campaign: {options.campaign}")
-    if isinstance(options.team_size, bool) or not isinstance(options.team_size, int) or options.team_size < 0:
-        raise ValueError("Team size must be a nonnegative integer")
-    if options.both_routes_cleared and game.id != "fe8":
-        raise ValueError("Both-routes-cleared options require FE8")
+    options = normalize_options(game, options)
     if game.id == "fe11":
         from ..games.fe11.drafting import draft_shadow_dragon
         return draft_shadow_dragon(game, options)
-    if options.include_gaidens:
-        raise ValueError("Shadow Dragon options require FE11")
-    if options.randomize_classes and game.id not in ("fe8", "fe9"):
-        raise ValueError("Class randomization requires FE8, FE9 or FE11")
     if game.id == "fe10":
         from ..games.fe10.drafting import draft_radiant_dawn
         return draft_radiant_dawn(game, options)
-    if (options.include_tower or options.tower_size is not None or options.new_game_plus
-            or options.transferred_a_supports or options.lord_scope != "commanders"):
-        raise ValueError("Radiant Dawn options require FE10")
-    if options.include_lyn and (not game.prelude_campaign or options.campaign == game.prelude_campaign):
-        raise ValueError("A prelude requires a supported main campaign")
-    if options.include_postlude and not game.postlude_campaign:
-        raise ValueError("This game has no supported postlude")
+    include_lyn = getattr(options, "include_lyn", False)
+    include_postlude = getattr(options, "include_postlude", False)
     campaigns = {options.campaign}
-    if options.include_lyn:
+    if include_lyn:
         campaigns.add(game.prelude_campaign)
-    if options.include_postlude:
+    if include_postlude:
         campaigns.add(game.postlude_campaign)
     postlude_active = bool(game.postlude_campaign and game.postlude_campaign in campaigns)
     if postlude_active and game.postlude_uses_clears:
-        if (isinstance(options.completed_story_clears, bool)
-                or not isinstance(options.completed_story_clears, int)
-                or options.completed_story_clears < 1):
+        completed_story_clears = getattr(options, "completed_story_clears", 1)
+        if (isinstance(completed_story_clears, bool)
+                or not isinstance(completed_story_clears, int)
+                or completed_story_clears < 1):
             raise ValueError("Trial Maps require at least one completed story clear")
-        if options.difficulty not in _DIFFICULTIES:
+        if getattr(options, "difficulty", "normal") not in _DIFFICULTIES:
             raise ValueError("Clear difficulty must be easy, normal or hard")
-        if not set(options.linked_gba_games) <= {"fe7", "fe8"}:
+        if not set(getattr(options, "linked_gba_games", ())) <= {"fe7", "fe8"}:
             raise ValueError("Linked GBA games must be fe7 or fe8")
     locked_postlude = "" if game.postlude_uses_clears else game.postlude_campaign
     scenarios = _eligible_scenarios(game, options, campaigns)
@@ -300,7 +291,7 @@ def draft(game: Game, options: DraftOptions) -> DraftResult:
     from .promotions import assign_promotions
     class_assignments = assign_promotions(game, options, drafted + free)
     return DraftResult(
-        game.id, options.campaign, options.include_lyn, drafted, free, supports, routes,
+        game.id, options.campaign, include_lyn, drafted, free, supports, routes,
         required_chapters, chapter_coverage, postlude_active, postlude_unlocks, innate_supports,
         class_assignments=class_assignments,
     )
