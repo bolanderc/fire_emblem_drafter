@@ -1,6 +1,6 @@
 # Fire Emblem Drafter
 
-A Python library for generating legal Fire Emblem teams, finding compatible support pairings, and reporting required routes and map coverage. Version 0.5.2 supports The Blazing Blade (FE7), The Sacred Stones (FE8), Path of Radiance (FE9), Radiant Dawn (FE10), and Shadow Dragon (FE11).
+A Python library for generating legal Fire Emblem teams, finding compatible support pairings, and reporting required routes and map coverage. Version 0.6.0 supports The Blazing Blade (FE7), The Sacred Stones (FE8), Path of Radiance (FE9), Radiant Dawn (FE10), Shadow Dragon (FE11), and Awakening (FE13).
 
 ## Installation
 
@@ -55,12 +55,13 @@ Each game has a frozen options dataclass inheriting `BaseDraftOptions`, which co
 | `FE9Options` | `include_postlude`, `completed_story_clears`, `difficulty`, `linked_gba_games`, `randomize_classes` |
 | `FE10Options` | `lord_scope`, `include_tower`, `tower_size`, `new_game_plus`, `transferred_a_supports` |
 | `FE11Options` | `randomize_classes`, `include_gaidens` |
+| `FE13Options` | `include_children`, `avatar_gender`, `parent_draft_policy`, `required_marriages`, `randomize_classes`, `include_spotpass_paralogues`, `include_dlc_classes` |
 
 Import the matching options type from `fire_emblem_drafter` and pass it to `draft(game, options)`. The constructor accepts only its applicable settings, and `draft` validates that the options type matches the game. Use `BaseDraftOptions` directly for the game's defaults. Existing `DraftOptions` calls, including the original positional parameter order and `DraftOptions(**saved_options)`, remain supported. The entry point adapts them to the matching game-specific options.
 
 | Option | Behavior |
 | --- | --- |
-| `campaign` | FE7: `lyn`, `eliwood`, `hector`. FE8: `eirika`, `ephraim`, `creature-campaign`. FE9: `story`, `trial-maps`. FE10: `story`. FE11: `normal`, `hard` |
+| `campaign` | FE7: `lyn`, `eliwood`, `hector`. FE8: `eirika`, `ephraim`, `creature-campaign`. FE9: `story`, `trial-maps`. FE10: `story`. FE11: `normal`, `hard`. FE13: `story` |
 | `team_size` | Number of counted draft slots |
 | `include_lyn` | Include Lyn's story before a main campaign |
 | `include_postlude` | Include Creature Campaign after either FE8 story route or Trial Maps after FE9's story |
@@ -79,7 +80,13 @@ Import the matching options type from `fire_emblem_drafter` and pass it to `draf
 | `new_game_plus` | FE10: permit Pelleas and Lehran after loading Clear Data (default `False`) |
 | `transferred_a_supports` | FE10: tuple of FE9 A-support character ID pairs (default empty) |
 | `include_gaidens` | FE11: permit feasible gaiden recruits (default `False`) |
-| `randomize_classes` | FE8: choose legal promotion paths. FE9: choose promotion weapon types. FE11: assign legal reclasses and their standard promotions (default `False`) |
+| `randomize_classes` | FE8: choose legal promotion paths. FE9: choose promotion weapon types. FE11: assign tier-legal reclasses. FE13: choose legal base/special classes and promotions (default `False`) |
+| `include_children` | FE13: permit optional child recruits; Lucina remains available (default `True`) |
+| `avatar_gender` | FE13: `male`, `female`, or `random` (default) |
+| `parent_draft_policy` | FE13: `any` (default), `fixed`, or `both` |
+| `required_marriages` | FE13: tuple of pairs of character IDs (default empty) |
+| `include_spotpass_paralogues` | FE13: six additional native story characters (default `False`) |
+| `include_dlc_classes` | FE13: permit Bride and Dread Fighter (default `False`) |
 | `both_routes_cleared` | FE8: permit extra trainee branches after completing both Eirika's and Ephraim's routes (default `False`) |
 
 ### Chapter coverage
@@ -291,6 +298,41 @@ Each character has a class profile and a canon recruitment class. The shared cla
 
 FE11's 126 directional relationships report the receiving character first and the supporting character second in `character_ids`. Each returned support includes starting points, cumulative C/B/A chapter thresholds, rank bonuses and `maximum_rank`, which is the highest theoretically attainable rank across compatible maps. Actual support points depend on which characters the player deploys together.
 
+### Awakening
+
+Use `FE13` and `FE13Options` with `campaign="story"`. The base pool comprises 43 native characters, including Lucina and the 12 optional child recruits. Enable `include_spotpass_paralogues` to permit Gangrel, Walhart, Emmeryn, Yen'fay, Aversa and Priam after Chapter 25. Legacy guest characters are outside the draft pool. The SpotPass option assumes access to previously obtained content; official SpotPass distribution ended in April 2024.
+
+Chrom and Robin are the required lords. Map coverage includes the Premonition, which requires at least one of them even when the lord requirement is disabled. The chapter catalog includes all 28 main maps and 23 paralogues, plus the two optional DLC class-item maps. The result reports feasible reachable paralogues, considering marriages and world-map access. Optional recruitment can be delayed; coverage uses feasible earliest recruitment schedules. Recruits who can act during their recruitment map count toward coverage. The optional DLC maps are required only when a selected class requires their items.
+
+#### Marriages and children
+
+```python
+from fire_emblem_drafter import FE13, FE13Options, draft, validate_awakening_marriages
+
+result = draft(FE13, FE13Options(
+    "story", 7,
+    required_characters=("lucina", "cynthia", "severa"),
+    parent_draft_policy="both",
+    required_marriages=(("chrom", "sumia"), ("cordelia", "gregor")),
+    seed=42,
+))
+
+for child in result.awakening.parent_choices:
+    print(child.character_id, [choice.parent_ids for choice in child.choices])
+
+assert validate_awakening_marriages(result, (("chrom", "sumia"), ("cordelia", "gregor")))
+```
+
+With `parent_draft_policy="any"`, undrafted characters may be recruited for marriages. `fixed` requires the child's fixed parent; `both` requires both playable parents. A required free lord counts as drafted for these policies. Use `include_children=False` to exclude optional children from the draft pool while retaining Lucina. Undrafted characters can still fulfill recruitment prerequisites. Chrom must marry by the end of Chapter 11; `village-maiden` is a special non-draftable spouse ID. For Olivia's forced marriage, gain at least two support points with Chrom in Chapter 11 and avoid a C support with another candidate.
+
+The solver reports independently extendable parent choices and possible Chrom spouses in `result.awakening`. Players choose the actual marriages. Use `validate_awakening_marriages(result, marriages)` to check a completed plan or pass `complete=False` to check a partial plan. The validator incorporates marriages already required by the draft and returns a `MarriageValidation` with `valid` and `reason` fields. Support grinding is assumed available.
+
+#### Classes and supports
+
+`randomize_classes=True` selects a base or special class and legal promotion for each drafted unit. Each child's class must be supported by a jointly feasible marriage plan. Its `ParentChoice` entries expose the compatible parent pairs, recruitment class, available class IDs and any optional parent recruitment maps. Morgan's recruitment class can depend on the other parent; if multiple classes remain possible, the canon class is reported in the parent choices. Third-generation Morgan also reports compatible grandparent marriages when the other parent is a child. The `include_dlc_classes` option also allows male Dread Fighters and female Brides. Assigned DLC classes require Lost Bloodlines 2 or Smash Brethren 2, respectively. These options assume the DLC episodes are available.
+
+FE13 support records include cumulative support point thresholds and C/B/A/S Dual Support bonuses. S support is available only when that marriage extends to a globally legal plan. `family_conditions` describes alternative parent/sibling marriage conditions, which start at C. Nonempty conditions contain marriage pairs that must hold together. Ordinary and family versions are distinguished by `ordinary_support` and `family_point_requirements`. Use `dual_support_bonus(("S", "A"))` to calculate the combined bonus from allied support levels, and `pair_up_bonus("grandmaster", "A", (25, 31, 27, 32, 33, 10, 12))` for the class, support and optional raw-stat Pair Up contribution. The result also includes the relevant class bonus vectors. The engine assumes successful recruitment, survival, training and access to the stated content. Combat and inherited skill choices are left to the player.
+
 ## Project structure
 
 - `fire_emblem_drafter/models/` contains the shared character, chapter, game, support and route objects.
@@ -299,6 +341,7 @@ FE11's 126 directional relationships report the receiving character first and th
 - `fire_emblem_drafter/games/fe9/` contains FE9 story, Trial Maps and Tellius support mechanics.
 - `fire_emblem_drafter/games/fe10/` contains FE10 story, army and Tower constraints, and buddy/bond support mechanics.
 - `fire_emblem_drafter/games/fe11/` contains FE11 recruitment, survivor constraints, class capacity matching and directional supports.
+- `fire_emblem_drafter/games/fe13/` contains FE13 native recruitment, marriage matching, inherited class sets, world-map access and conditional supports.
 - `fire_emblem_drafter/drafting/` contains draft options, results and the shared engine.
 - `legacy/fireemblemrandomizer.py` preserves the original script and its existing data for future game implementations.
 
@@ -321,7 +364,7 @@ python -m coverage xml
 
 The coverage configuration measures the production `fire_emblem_drafter` package and requires at least 90% combined coverage. CI applies the same gate on Python 3.8 and 3.12 and uploads a coverage XML report for each version.
 
-The 25 fixed-seed JSON snapshots under `tests/fixtures/drafts/` capture all supported campaigns, optional game modes and representative special rules. Each contains its draft options, the complete structured result, and derived summary values. CI compares them using two different Python hash seeds and verifies that the matching game-specific options produce identical draft results.
+The 30 fixed-seed JSON snapshots under `tests/fixtures/drafts/` capture all supported campaigns, optional game modes and representative special rules. Each contains its draft options, the complete structured result, and derived summary values. CI compares them using two different Python hash seeds and verifies that legacy options produce identical results to matching game-specific options.
 
 Run the snapshot checks alone with:
 
@@ -392,3 +435,20 @@ See [CHANGELOG.md](CHANGELOG.md) for release history.
 - [Fire Emblem Wiki — Reclass family capacities](https://fireemblemwiki.org/wiki/Reclass)
 - [Fire Emblem Wiki — Prologue II](https://fireemblemwiki.org/wiki/Prologue_II)
 - [Fire Emblem Wiki — Prologue IV](https://fireemblemwiki.org/wiki/Prologue_IV)
+
+## FE13 sources
+
+- [Serenes Forest — Recruitment](https://serenesforest.net/awakening/characters/recruitment/main-story/)
+- [Serenes Forest — Children](https://serenesforest.net/awakening/characters/children/)
+- [Serenes Forest — Class sets](https://serenesforest.net/awakening/characters/class-sets/)
+- [Fire Emblem Wiki — Inheritance and class substitutions](https://fireemblemwiki.org/wiki/Inheritance)
+- [Serenes Forest — Support growth](https://serenesforest.net/awakening/characters/supports/support-growth/)
+- [Serenes Forest — Support basics and Chrom's marriage deadline](https://serenesforest.net/awakening/characters/supports/support-basics/)
+- [Fire Emblem Wiki — Parent and sibling supports](https://fireemblemwiki.org/wiki/List_of_supports_in_Fire_Emblem_Awakening)
+- [GameFAQs — Family support point increments](https://gamefaqs.gamespot.com/boards/643003-fire-emblem-awakening/68507956)
+- [Serenes Forest — Dual System](https://serenesforest.net/awakening/miscellaneous/dual-system/)
+- [Serenes Forest — Pair Up](https://serenesforest.net/awakening/miscellaneous/pair-up/)
+- [Serenes Forest — Paralogue unlocks and world-map access](https://serenesforest.net/awakening/miscellaneous/gaiden-chapters/)
+- [Fire Emblem Wiki — Chapter list](https://fireemblemwiki.org/wiki/List_of_chapters_in_Fire_Emblem_Awakening)
+- [Serenes Forest — DLC class-change items](https://serenesforest.net/awakening/miscellaneous/item-locations/items/)
+- [Nintendo — SpotPass discontinued](https://en-americas-support.nintendo.com/app/answers/detail/a_id/403/p/172/c/120)

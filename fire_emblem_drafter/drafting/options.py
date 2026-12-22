@@ -56,6 +56,17 @@ class FE11Options(BaseDraftOptions):
 
 
 @dataclass(frozen=True)
+class FE13Options(BaseDraftOptions):
+    include_children: bool = True
+    avatar_gender: str = "random"
+    parent_draft_policy: str = "any"
+    required_marriages: Tuple[Tuple[str, str], ...] = ()
+    randomize_classes: bool = False
+    include_spotpass_paralogues: bool = False
+    include_dlc_classes: bool = False
+
+
+@dataclass(frozen=True)
 class DraftOptions:
     """Compatibility options accepted by all games, with the original field order."""
 
@@ -89,6 +100,7 @@ _GAME_OPTIONS = {
     "fe9": FE9Options,
     "fe10": FE10Options,
     "fe11": FE11Options,
+    "fe13": FE13Options,
 }
 
 DraftOptionsInput = Union[BaseDraftOptions, DraftOptions]
@@ -122,7 +134,8 @@ def normalize_options(game: Game, options: DraftOptionsInput) -> DraftOptionsInp
         if game.id not in _GAME_OPTIONS:
             # Custom games may use the legacy campaign and clear settings.
             return options
-        return target(**{item.name: getattr(options, item.name) for item in fields(target)})
+        return target(**{item.name: getattr(options, item.name) for item in fields(target)
+                         if hasattr(options, item.name)})
     if type(options) is BaseDraftOptions:
         return target(**{item.name: getattr(options, item.name) for item in fields(BaseDraftOptions)})
     return options
@@ -141,8 +154,8 @@ def _validate_legacy_options(game: Game, options: DraftOptions) -> None:
         return
     if options.include_gaidens:
         raise ValueError("Shadow Dragon options require FE11")
-    if options.randomize_classes and game.id not in ("fe8", "fe9"):
-        raise ValueError("Class randomization requires FE8, FE9 or FE11")
+    if options.randomize_classes and game.id not in ("fe8", "fe9", "fe13"):
+        raise ValueError("Class randomization requires FE8, FE9, FE11 or FE13")
     if game.id == "fe10":
         if options.include_lyn or options.include_postlude:
             raise ValueError("Radiant Dawn has one story campaign and no prelude or postlude")
