@@ -1,9 +1,64 @@
-from dataclasses import dataclass, field
-from typing import Mapping, Optional, Tuple
+from dataclasses import dataclass, field, fields
+from typing import Mapping, Optional, Tuple, Union
+
+from ..models import Game
+
+
+@dataclass(frozen=True)
+class BaseDraftOptions:
+    """Settings shared by every game."""
+
+    campaign: str
+    team_size: int
+    require_lords: bool = False
+    lords_count_toward_size: bool = True
+    required_characters: Tuple[str, ...] = ()
+    excluded_characters: Tuple[str, ...] = ()
+    route_choices: Mapping[str, str] = field(default_factory=dict)
+    seed: Optional[int] = None
+    require_chapter_coverage: bool = True
+
+
+@dataclass(frozen=True)
+class FE7Options(BaseDraftOptions):
+    include_lyn: bool = False
+
+
+@dataclass(frozen=True)
+class FE8Options(BaseDraftOptions):
+    include_postlude: bool = False
+    randomize_classes: bool = False
+    both_routes_cleared: bool = False
+
+
+@dataclass(frozen=True)
+class FE9Options(BaseDraftOptions):
+    include_postlude: bool = False
+    completed_story_clears: int = 1
+    difficulty: str = "normal"
+    linked_gba_games: Tuple[str, ...] = ()
+    randomize_classes: bool = False
+
+
+@dataclass(frozen=True)
+class FE10Options(BaseDraftOptions):
+    lord_scope: str = "commanders"
+    include_tower: bool = False
+    tower_size: Optional[int] = None
+    new_game_plus: bool = False
+    transferred_a_supports: Tuple[Tuple[str, str], ...] = ()
+
+
+@dataclass(frozen=True)
+class FE11Options(BaseDraftOptions):
+    randomize_classes: bool = False
+    include_gaidens: bool = False
 
 
 @dataclass(frozen=True)
 class DraftOptions:
+    """Compatibility options accepted by all games, with the original field order."""
+
     campaign: str
     team_size: int
     include_lyn: bool = False
@@ -26,3 +81,71 @@ class DraftOptions:
     randomize_classes: bool = False
     include_gaidens: bool = False
     both_routes_cleared: bool = False
+
+
+_GAME_OPTIONS = {
+    "fe7": FE7Options,
+    "fe8": FE8Options,
+    "fe9": FE9Options,
+    "fe10": FE10Options,
+    "fe11": FE11Options,
+}
+
+DraftOptionsInput = Union[BaseDraftOptions, DraftOptions]
+
+
+def normalize_options(game: Game, options: DraftOptionsInput) -> DraftOptionsInput:
+    """Validate the shared input and adapt legacy calls at the API boundary."""
+    if options.campaign not in game.campaigns:
+        raise ValueError(f"Unknown campaign: {options.campaign}")
+    if isinstance(options.team_size, bool) or not isinstance(options.team_size, int) or options.team_size < 0:
+        raise ValueError("Team size must be a nonnegative integer")
+
+    target = _GAME_OPTIONS.get(game.id, BaseDraftOptions)
+    legacy = isinstance(options, DraftOptions)
+    if legacy:
+        _validate_legacy_options(game, options)
+    elif type(options) is not BaseDraftOptions and (
+        not isinstance(options, target)
+        or (game.id not in _GAME_OPTIONS and isinstance(options, tuple(_GAME_OPTIONS.values())))
+    ):
+        raise ValueError(f"{type(options).__name__} cannot be used with {game.name}; expected {target.__name__}")
+
+    if getattr(options, "include_lyn", False) and (
+        not game.prelude_campaign or options.campaign == game.prelude_campaign
+    ):
+        raise ValueError("A prelude requires a supported main campaign")
+    if getattr(options, "include_postlude", False) and not game.postlude_campaign:
+        raise ValueError("This game has no supported postlude")
+
+    if legacy:
+        if game.id not in _GAME_OPTIONS:
+            # Custom games may use the legacy campaign and clear settings.
+            return options
+        return target(**{item.name: getattr(options, item.name) for item in fields(target)})
+    if type(options) is BaseDraftOptions:
+        return target(**{item.name: getattr(options, item.name) for item in fields(BaseDraftOptions)})
+    return options
+
+
+def _validate_legacy_options(game: Game, options: DraftOptions) -> None:
+    """Preserve the previous API's game-specific validation before conversion."""
+    if options.both_routes_cleared and game.id != "fe8":
+        raise ValueError("Both-routes-cleared options require FE8")
+    radiant_dawn_options = (options.include_tower or options.tower_size is not None
+                            or options.new_game_plus or options.transferred_a_supports
+                            or options.lord_scope != "commanders")
+    if game.id == "fe11":
+        if options.include_lyn or options.include_postlude or radiant_dawn_options:
+            raise ValueError("These campaign options are unavailable in Shadow Dragon")
+        return
+    if options.include_gaidens:
+        raise ValueError("Shadow Dragon options require FE11")
+    if options.randomize_classes and game.id not in ("fe8", "fe9"):
+        raise ValueError("Class randomization requires FE8, FE9 or FE11")
+    if game.id == "fe10":
+        if options.include_lyn or options.include_postlude:
+            raise ValueError("Radiant Dawn has one story campaign and no prelude or postlude")
+        return
+    if radiant_dawn_options:
+        raise ValueError("Radiant Dawn options require FE10")

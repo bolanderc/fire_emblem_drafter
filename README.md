@@ -1,6 +1,6 @@
 # Fire Emblem Drafter
 
-A Python library for generating legal Fire Emblem teams, finding compatible support pairings, and reporting required routes and map coverage. Version 0.5.1 supports The Blazing Blade (FE7), The Sacred Stones (FE8), Path of Radiance (FE9), Radiant Dawn (FE10), and Shadow Dragon (FE11).
+A Python library for generating legal Fire Emblem teams, finding compatible support pairings, and reporting required routes and map coverage. Version 0.5.2 supports The Blazing Blade (FE7), The Sacred Stones (FE8), Path of Radiance (FE9), Radiant Dawn (FE10), and Shadow Dragon (FE11).
 
 ## Installation
 
@@ -13,9 +13,9 @@ python -m pip install .
 ## Generate a draft
 
 ```python
-from fire_emblem_drafter import FE7, DraftOptions, draft
+from fire_emblem_drafter import FE7, FE7Options, draft
 
-result = draft(FE7, DraftOptions(
+result = draft(FE7, FE7Options(
     campaign="hector",
     team_size=12,
     include_lyn=True,
@@ -45,6 +45,18 @@ for coverage in result.chapter_coverage:
 The same seed and options reproduce a draft. A missing seed produces a new random draft. `team_size` is the number of counted draft slots. When required lords are free, they appear in addition to that number.
 
 ### Options
+
+Each game has a frozen options dataclass inheriting `BaseDraftOptions`, which contains the shared campaign, team size, lord policy, character constraints, route choices, seed and chapter coverage settings.
+
+| Options type | Additional settings |
+| --- | --- |
+| `FE7Options` | `include_lyn` |
+| `FE8Options` | `include_postlude`, `randomize_classes`, `both_routes_cleared` |
+| `FE9Options` | `include_postlude`, `completed_story_clears`, `difficulty`, `linked_gba_games`, `randomize_classes` |
+| `FE10Options` | `lord_scope`, `include_tower`, `tower_size`, `new_game_plus`, `transferred_a_supports` |
+| `FE11Options` | `randomize_classes`, `include_gaidens` |
+
+Import the matching options type from `fire_emblem_drafter` and pass it to `draft(game, options)`. The constructor accepts only its applicable settings, and `draft` validates that the options type matches the game. Use `BaseDraftOptions` directly for the game's defaults. Existing `DraftOptions` calls, including the original positional parameter order and `DraftOptions(**saved_options)`, remain supported. The entry point adapts them to the matching game-specific options.
 
 | Option | Behavior |
 | --- | --- |
@@ -101,9 +113,9 @@ Use `FE8` with `campaign="eirika"` or `campaign="ephraim"`. Both routes have the
 The optional Creature Campaign postlogue adds ten recruitable characters to a combined draft. You can also draft separately for the postgame using `campaign="creature-campaign"`.
 
 ```python
-from fire_emblem_drafter import FE8, DraftOptions, draft
+from fire_emblem_drafter import FE8, FE8Options, draft
 
-result = draft(FE8, DraftOptions(
+result = draft(FE8, FE8Options(
     campaign="eirika",
     team_size=12,
     include_postlude=True,
@@ -122,7 +134,9 @@ Postgame bonus characters start locked. The draft must contain an immediately us
 Every FE8 draft includes the canon recruitment class of each selected character and any fixed promotion. Set `randomize_classes=True` to choose a legal promotion for classes with multiple options. Ross, Amelia and Ewan receive a two-stage path reported in `intermediate_class_ids` and `promotion_class_id`. Fixed promotions, prepromotes and special classes retain their normal behavior. Players who have cleared both story routes can set `both_routes_cleared=True` to include the extra trainee paths, including in Creature Campaign.
 
 ```python
-result = draft(FE8, DraftOptions(
+from fire_emblem_drafter import FE8, FE8Options, draft
+
+result = draft(FE8, FE8Options(
     "eirika", 12, required_characters=("ross", "amelia", "ewan"),
     randomize_classes=True, both_routes_cleared=True, seed=42,
 ))
@@ -163,9 +177,9 @@ The five Trial Map bonus units become available according to the number of full 
 | Ashnard | 15 |
 
 ```python
-from fire_emblem_drafter import FE9, DraftOptions, draft
+from fire_emblem_drafter import FE9, FE9Options, draft
 
-result = draft(FE9, DraftOptions(
+result = draft(FE9, FE9Options(
     campaign="story",
     team_size=12,
     include_postlude=True,
@@ -212,9 +226,9 @@ The bounded search uses distinct-unit matching constraints for the three armies.
 #### Tower of Guidance
 
 ```python
-from fire_emblem_drafter import FE10, DraftOptions, draft
+from fire_emblem_drafter import FE10, FE10Options, draft
 
-result = draft(FE10, DraftOptions(
+result = draft(FE10, FE10Options(
     campaign="story",
     team_size=20,
     include_tower=True,
@@ -248,9 +262,9 @@ The 43 default playable-character bond pairs provide equal critical and critical
 Use `FE11` with `campaign="normal"` or `campaign="hard"`. The 59 named characters and 34 possible maps include Normal's four prologue maps and five optional gaidens. All five Hard difficulties share the same recruitment and chapter structure. Marth is the lord and can be counted or free using the common lord options.
 
 ```python
-from fire_emblem_drafter import FE11, DraftOptions, draft
+from fire_emblem_drafter import FE11, FE11Options, draft
 
-result = draft(FE11, DraftOptions(
+result = draft(FE11, FE11Options(
     campaign="normal",
     team_size=12,
     include_gaidens=True,
@@ -307,7 +321,7 @@ python -m coverage xml
 
 The coverage configuration measures the production `fire_emblem_drafter` package and requires at least 90% combined coverage. CI applies the same gate on Python 3.8 and 3.12 and uploads a coverage XML report for each version.
 
-The 25 fixed-seed JSON snapshots under `tests/fixtures/drafts/` capture all supported campaigns, optional game modes and representative special rules. Each contains its draft options, the complete structured result, and derived summary values. CI compares them using two different Python hash seeds.
+The 25 fixed-seed JSON snapshots under `tests/fixtures/drafts/` capture all supported campaigns, optional game modes and representative special rules. Each contains its draft options, the complete structured result, and derived summary values. CI compares them using two different Python hash seeds and verifies that the matching game-specific options produce identical draft results.
 
 Run the snapshot checks alone with:
 

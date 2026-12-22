@@ -6,6 +6,7 @@ from dataclasses import replace
 
 from ...drafting.coverage import covering_quota_slots
 from ...drafting.engine import _slot_ids
+from ...drafting.options import FE11Options
 from ...drafting.result import ChapterCoverage, DraftEntry, DraftResult, PrologueCasualties, RouteResult
 from .classes import assign_classes
 from .data import CHAPTER_ORDER, GAIDEN_RECRUITS, PROLOGUE_COMPANIONS, RECRUITMENT, SURVIVOR_GAIDENS
@@ -114,11 +115,7 @@ def _prologue_casualties(selected, rng):
     return PrologueCasualties(decoy, other_losses)
 
 
-def draft_shadow_dragon(game, options):
-    if (options.include_lyn or options.include_postlude or options.include_tower
-            or options.tower_size is not None or options.new_game_plus
-            or options.transferred_a_supports or options.lord_scope != "commanders"):
-        raise ValueError("These campaign options are unavailable in Shadow Dragon")
+def draft_shadow_dragon(game, options: FE11Options):
     roster = {character.id: character for character in game.characters
               if character.id in RECRUITMENT[options.campaign]}
     required = _slot_ids(game, options.required_characters)
