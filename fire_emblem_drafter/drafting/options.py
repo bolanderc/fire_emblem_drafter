@@ -25,3 +25,4 @@ class DraftOptions:
     transferred_a_supports: Tuple[Tuple[str, str], ...] = ()
     randomize_classes: bool = False
     include_gaidens: bool = False
+    both_routes_cleared: bool = False

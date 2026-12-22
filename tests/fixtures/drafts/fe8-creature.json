@@ -1,5 +1,6 @@
 {
   "options": {
+    "both_routes_cleared": false,
     "campaign": "creature-campaign",
     "completed_story_clears": 1,
     "difficulty": "normal",
@@ -1126,7 +1127,116 @@
         ]
       }
     ],
-    "class_assignments": [],
+    "class_assignments": [
+      {
+        "assigned_class_id": "priest",
+        "canon_class_id": "priest",
+        "character_id": "moulder",
+        "earliest_reclass_chapter_id": "",
+        "intermediate_class_ids": [],
+        "promotion_class_id": "",
+        "promotion_weapon_type": ""
+      },
+      {
+        "assigned_class_id": "journeyman",
+        "canon_class_id": "journeyman",
+        "character_id": "ross",
+        "earliest_reclass_chapter_id": "",
+        "intermediate_class_ids": [],
+        "promotion_class_id": "",
+        "promotion_weapon_type": ""
+      },
+      {
+        "assigned_class_id": "thief",
+        "canon_class_id": "thief",
+        "character_id": "colm",
+        "earliest_reclass_chapter_id": "",
+        "intermediate_class_ids": [],
+        "promotion_class_id": "",
+        "promotion_weapon_type": ""
+      },
+      {
+        "assigned_class_id": "myrmidon",
+        "canon_class_id": "myrmidon",
+        "character_id": "joshua",
+        "earliest_reclass_chapter_id": "",
+        "intermediate_class_ids": [],
+        "promotion_class_id": "",
+        "promotion_weapon_type": ""
+      },
+      {
+        "assigned_class_id": "pegasus-knight",
+        "canon_class_id": "pegasus-knight",
+        "character_id": "tana",
+        "earliest_reclass_chapter_id": "",
+        "intermediate_class_ids": [],
+        "promotion_class_id": "",
+        "promotion_weapon_type": ""
+      },
+      {
+        "assigned_class_id": "dancer",
+        "canon_class_id": "dancer",
+        "character_id": "tethys",
+        "earliest_reclass_chapter_id": "",
+        "intermediate_class_ids": [],
+        "promotion_class_id": "",
+        "promotion_weapon_type": ""
+      },
+      {
+        "assigned_class_id": "myrmidon",
+        "canon_class_id": "myrmidon",
+        "character_id": "marisa",
+        "earliest_reclass_chapter_id": "",
+        "intermediate_class_ids": [],
+        "promotion_class_id": "",
+        "promotion_weapon_type": ""
+      },
+      {
+        "assigned_class_id": "berserker",
+        "canon_class_id": "berserker",
+        "character_id": "dozla",
+        "earliest_reclass_chapter_id": "",
+        "intermediate_class_ids": [],
+        "promotion_class_id": "",
+        "promotion_weapon_type": ""
+      },
+      {
+        "assigned_class_id": "great-knight",
+        "canon_class_id": "great-knight",
+        "character_id": "duessel",
+        "earliest_reclass_chapter_id": "",
+        "intermediate_class_ids": [],
+        "promotion_class_id": "",
+        "promotion_weapon_type": ""
+      },
+      {
+        "assigned_class_id": "swordmaster",
+        "canon_class_id": "swordmaster",
+        "character_id": "ismaire",
+        "earliest_reclass_chapter_id": "",
+        "intermediate_class_ids": [],
+        "promotion_class_id": "",
+        "promotion_weapon_type": ""
+      },
+      {
+        "assigned_class_id": "general",
+        "canon_class_id": "general",
+        "character_id": "fado",
+        "earliest_reclass_chapter_id": "",
+        "intermediate_class_ids": [],
+        "promotion_class_id": "",
+        "promotion_weapon_type": ""
+      },
+      {
+        "assigned_class_id": "necromancer",
+        "canon_class_id": "necromancer",
+        "character_id": "lyon",
+        "earliest_reclass_chapter_id": "",
+        "intermediate_class_ids": [],
+        "promotion_class_id": "",
+        "promotion_weapon_type": ""
+      }
+    ],
     "coverage_feasible": null,
     "drafted": [
       {

@@ -1,6 +1,7 @@
 from ...models import Game
 from .chapters import CHAPTERS, POSTLUDE_CAMPAIGN
 from .characters import CHARACTERS
+from .classes import CLASSES, CLASS_PROFILES
 from .supports import build_supports
 
 
@@ -13,4 +14,6 @@ FE8 = Game(
     supports=build_supports(CHARACTERS),
     support_campaigns=("eirika", "ephraim", POSTLUDE_CAMPAIGN),
     postlude_campaign=POSTLUDE_CAMPAIGN,
+    classes=CLASSES,
+    class_profiles=CLASS_PROFILES,
 )

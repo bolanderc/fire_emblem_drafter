@@ -1,5 +1,6 @@
 {
   "options": {
+    "both_routes_cleared": false,
     "campaign": "hector",
     "completed_story_clears": 1,
     "difficulty": "normal",

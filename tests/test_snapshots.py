@@ -34,7 +34,18 @@ CASES = (
         require_lords=True, lords_count_toward_size=False, seed=42,
     )),
     ("fe8-ephraim-creature", FE8, DraftOptions("ephraim", 12, include_postlude=True, seed=42)),
+    ("fe8-randomized", FE8, DraftOptions(
+        "eirika", 12, required_characters=("ross", "amelia", "ewan"), randomize_classes=True, seed=42,
+    )),
+    ("fe8-super-trainees", FE8, DraftOptions(
+        "ephraim", 12, required_characters=("ross", "amelia", "ewan"), randomize_classes=True,
+        both_routes_cleared=True, seed=42,
+    )),
     ("fe9-story", FE9, DraftOptions("story", 12, seed=42)),
+    ("fe9-randomized", FE9, DraftOptions(
+        "story", 12, required_characters=("oscar", "kieran", "astrid", "makalov", "soren", "ilyana", "tormod"),
+        randomize_classes=True, seed=42,
+    )),
     ("fe9-trials", FE9, DraftOptions(
         "trial-maps", 12, completed_story_clears=15, difficulty="hard",
         linked_gba_games=("fe7", "fe8"), required_characters=("ashnard", "petrine"),
