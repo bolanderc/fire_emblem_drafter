@@ -81,6 +81,8 @@ class FE14Options(BaseDraftOptions):
     owned_campaign_count: int = 1
     include_dlc_classes: bool = False
     include_dlc_anna: bool = False
+    avatar_boon: str = "random"
+    avatar_bane: str = "random"
 
 
 @dataclass(frozen=True)

@@ -35,7 +35,8 @@ class GameOptionsTests(unittest.TestCase):
             FE14Options: {"include_children", "avatar_gender", "avatar_talent", "lord_scope",
                           "parent_draft_policy", "required_marriages", "required_friendships",
                           "randomize_classes", "include_partner_seals", "include_friendship_seals",
-                          "owned_campaign_count", "include_dlc_classes", "include_dlc_anna"},
+                          "owned_campaign_count", "include_dlc_classes", "include_dlc_anna",
+                          "avatar_boon", "avatar_bane"},
         }
         for option_type, extra_fields in expected.items():
             with self.subTest(option_type=option_type.__name__):

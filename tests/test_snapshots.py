@@ -105,7 +105,8 @@ CASES = (
     )),
     ("fe14-conquest-no-children", FE14, FE14Options(
         "conquest", 12, include_children=False, randomize_classes=True, require_lords=True,
-        lords_count_toward_size=False, required_characters=("shura",), seed=42,
+        lords_count_toward_size=False, required_characters=("shura",),
+        avatar_boon="magic", avatar_bane="luck", seed=42,
     )),
     ("fe14-revelation-relationships", FE14, FE14Options(
         "revelation", 20, randomize_classes=True, include_partner_seals=True,

@@ -1,5 +1,7 @@
 {
   "options": {
+    "avatar_bane": "random",
+    "avatar_boon": "random",
     "avatar_gender": "random",
     "avatar_talent": "random",
     "campaign": "revelation",
@@ -4913,7 +4915,7 @@
     ],
     "fates": {
       "avatar_bane": "luck",
-      "avatar_boon": "hp",
+      "avatar_boon": "speed",
       "avatar_gender": "female",
       "avatar_talent": "spear-fighter",
       "class_requirements": [
@@ -5913,19 +5915,19 @@
               },
               {
                 "attack": 0,
-                "avoid": 5,
+                "avoid": 10,
                 "critical": 0,
                 "critical_avoid": 0,
                 "defense": 0,
-                "hit": 20
+                "hit": 15
               },
               {
                 "attack": 0,
-                "avoid": 5,
+                "avoid": 10,
                 "critical": 0,
                 "critical_avoid": 5,
                 "defense": 0,
-                "hit": 25
+                "hit": 20
               }
             ],
             "guard_bonuses": [
@@ -5963,9 +5965,9 @@
                 0,
                 0,
                 0,
+                1,
                 0,
-                0,
-                4,
+                3,
                 1,
                 0
               ]
@@ -5997,19 +5999,19 @@
           },
           {
             "attack": 0,
-            "avoid": 5,
+            "avoid": 10,
             "critical": 0,
             "critical_avoid": 0,
             "defense": 0,
-            "hit": 20
+            "hit": 15
           },
           {
             "attack": 0,
-            "avoid": 5,
+            "avoid": 10,
             "critical": 0,
             "critical_avoid": 5,
             "defense": 0,
-            "hit": 25
+            "hit": 20
           }
         ],
         "chapter_requirements": null,
@@ -6496,19 +6498,19 @@
               },
               {
                 "attack": 0,
-                "avoid": 5,
+                "avoid": 10,
                 "critical": 3,
                 "critical_avoid": 0,
                 "defense": 0,
-                "hit": 15
+                "hit": 10
               },
               {
                 "attack": 0,
-                "avoid": 5,
+                "avoid": 10,
                 "critical": 6,
                 "critical_avoid": 0,
                 "defense": 0,
-                "hit": 20
+                "hit": 15
               }
             ],
             "guard_bonuses": [
@@ -6517,9 +6519,9 @@
                 0,
                 0,
                 0,
-                0,
-                0,
                 1,
+                0,
+                0,
                 0
               ],
               [
@@ -6527,9 +6529,9 @@
                 0,
                 0,
                 0,
+                1,
+                1,
                 0,
-                1,
-                1,
                 0
               ],
               [
@@ -6537,19 +6539,19 @@
                 0,
                 0,
                 1,
+                1,
+                1,
                 0,
-                1,
-                1,
                 0
               ],
               [
                 0,
                 0,
-                0,
-                1,
                 0,
                 2,
-                2,
+                1,
+                1,
+                1,
                 0
               ]
             ],
@@ -6575,11 +6577,11 @@
           },
           {
             "attack": 0,
-            "avoid": 5,
+            "avoid": 10,
             "critical": 3,
             "critical_avoid": 0,
             "defense": 0,
-            "hit": 15
+            "hit": 10
           }
         ],
         "chapter_requirements": null,
@@ -7594,19 +7596,19 @@
               },
               {
                 "attack": 0,
-                "avoid": 5,
+                "avoid": 10,
                 "critical": 3,
                 "critical_avoid": 0,
                 "defense": 0,
-                "hit": 15
+                "hit": 10
               },
               {
                 "attack": 0,
-                "avoid": 5,
+                "avoid": 10,
                 "critical": 6,
                 "critical_avoid": 0,
                 "defense": 0,
-                "hit": 20
+                "hit": 15
               }
             ],
             "guard_bonuses": [
@@ -7615,9 +7617,9 @@
                 0,
                 0,
                 0,
-                0,
-                0,
                 1,
+                0,
+                0,
                 0
               ],
               [
@@ -7625,9 +7627,9 @@
                 0,
                 0,
                 0,
+                1,
+                1,
                 0,
-                1,
-                1,
                 0
               ],
               [
@@ -7635,19 +7637,19 @@
                 0,
                 0,
                 1,
+                1,
+                1,
                 0,
-                1,
-                1,
                 0
               ],
               [
                 0,
                 0,
-                0,
-                1,
                 0,
                 2,
-                2,
+                1,
+                1,
+                1,
                 0
               ]
             ],
@@ -7673,11 +7675,11 @@
           },
           {
             "attack": 0,
-            "avoid": 5,
+            "avoid": 10,
             "critical": 3,
             "critical_avoid": 0,
             "defense": 0,
-            "hit": 15
+            "hit": 10
           }
         ],
         "chapter_requirements": null,
@@ -10807,19 +10809,19 @@
               },
               {
                 "attack": 0,
-                "avoid": 5,
+                "avoid": 10,
                 "critical": 3,
                 "critical_avoid": 0,
                 "defense": 0,
-                "hit": 15
+                "hit": 10
               },
               {
                 "attack": 0,
-                "avoid": 5,
+                "avoid": 10,
                 "critical": 6,
                 "critical_avoid": 0,
                 "defense": 0,
-                "hit": 20
+                "hit": 15
               }
             ],
             "guard_bonuses": [
@@ -10828,9 +10830,9 @@
                 0,
                 0,
                 0,
-                0,
-                0,
                 1,
+                0,
+                0,
                 0
               ],
               [
@@ -10838,9 +10840,9 @@
                 0,
                 0,
                 0,
+                1,
+                1,
                 0,
-                1,
-                1,
                 0
               ],
               [
@@ -10848,19 +10850,19 @@
                 0,
                 0,
                 1,
+                1,
+                1,
                 0,
-                1,
-                1,
                 0
               ],
               [
                 0,
                 0,
-                0,
-                1,
                 0,
                 2,
-                2,
+                1,
+                1,
+                1,
                 0
               ]
             ],
@@ -10886,11 +10888,11 @@
           },
           {
             "attack": 0,
-            "avoid": 5,
+            "avoid": 10,
             "critical": 3,
             "critical_avoid": 0,
             "defense": 0,
-            "hit": 15
+            "hit": 10
           }
         ],
         "chapter_requirements": null,
@@ -12145,19 +12147,19 @@
               },
               {
                 "attack": 0,
-                "avoid": 5,
+                "avoid": 10,
                 "critical": 3,
                 "critical_avoid": 0,
                 "defense": 0,
-                "hit": 15
+                "hit": 10
               },
               {
                 "attack": 0,
-                "avoid": 5,
+                "avoid": 10,
                 "critical": 6,
                 "critical_avoid": 0,
                 "defense": 0,
-                "hit": 20
+                "hit": 15
               }
             ],
             "guard_bonuses": [
@@ -12166,9 +12168,9 @@
                 0,
                 0,
                 0,
-                0,
-                0,
                 1,
+                0,
+                0,
                 0
               ],
               [
@@ -12176,9 +12178,9 @@
                 0,
                 0,
                 0,
+                1,
+                1,
                 0,
-                1,
-                1,
                 0
               ],
               [
@@ -12186,19 +12188,19 @@
                 0,
                 0,
                 1,
+                1,
+                1,
                 0,
-                1,
-                1,
                 0
               ],
               [
                 0,
                 0,
-                0,
-                1,
                 0,
                 2,
-                2,
+                1,
+                1,
+                1,
                 0
               ]
             ],
@@ -12224,11 +12226,11 @@
           },
           {
             "attack": 0,
-            "avoid": 5,
+            "avoid": 10,
             "critical": 3,
             "critical_avoid": 0,
             "defense": 0,
-            "hit": 15
+            "hit": 10
           }
         ],
         "chapter_requirements": null,
@@ -14302,19 +14304,19 @@
               },
               {
                 "attack": 0,
-                "avoid": 5,
+                "avoid": 10,
                 "critical": 3,
                 "critical_avoid": 0,
                 "defense": 0,
-                "hit": 15
+                "hit": 10
               },
               {
                 "attack": 0,
-                "avoid": 5,
+                "avoid": 10,
                 "critical": 6,
                 "critical_avoid": 0,
                 "defense": 0,
-                "hit": 20
+                "hit": 15
               }
             ],
             "guard_bonuses": [
@@ -14323,9 +14325,9 @@
                 0,
                 0,
                 0,
-                0,
-                0,
                 1,
+                0,
+                0,
                 0
               ],
               [
@@ -14333,9 +14335,9 @@
                 0,
                 0,
                 0,
+                1,
+                1,
                 0,
-                1,
-                1,
                 0
               ],
               [
@@ -14343,19 +14345,19 @@
                 0,
                 0,
                 1,
+                1,
+                1,
                 0,
-                1,
-                1,
                 0
               ],
               [
                 0,
                 0,
-                0,
-                1,
                 0,
                 2,
-                2,
+                1,
+                1,
+                1,
                 0
               ]
             ],
@@ -14381,11 +14383,11 @@
           },
           {
             "attack": 0,
-            "avoid": 5,
+            "avoid": 10,
             "critical": 3,
             "critical_avoid": 0,
             "defense": 0,
-            "hit": 15
+            "hit": 10
           }
         ],
         "chapter_requirements": null,
@@ -14445,19 +14447,19 @@
               },
               {
                 "attack": 0,
-                "avoid": 5,
+                "avoid": 10,
                 "critical": 0,
                 "critical_avoid": 0,
                 "defense": 0,
-                "hit": 20
+                "hit": 15
               },
               {
                 "attack": 0,
-                "avoid": 5,
+                "avoid": 10,
                 "critical": 0,
                 "critical_avoid": 5,
                 "defense": 0,
-                "hit": 25
+                "hit": 20
               }
             ],
             "guard_bonuses": [
@@ -14495,9 +14497,9 @@
                 0,
                 0,
                 0,
+                1,
                 0,
-                0,
-                4,
+                3,
                 1,
                 0
               ]
@@ -14529,11 +14531,11 @@
           },
           {
             "attack": 0,
-            "avoid": 5,
+            "avoid": 10,
             "critical": 0,
             "critical_avoid": 0,
             "defense": 0,
-            "hit": 20
+            "hit": 15
           }
         ],
         "chapter_requirements": null,
@@ -14730,19 +14732,19 @@
               },
               {
                 "attack": 0,
-                "avoid": 5,
+                "avoid": 10,
                 "critical": 0,
                 "critical_avoid": 0,
                 "defense": 0,
-                "hit": 20
+                "hit": 15
               },
               {
                 "attack": 0,
-                "avoid": 5,
+                "avoid": 10,
                 "critical": 0,
                 "critical_avoid": 5,
                 "defense": 0,
-                "hit": 25
+                "hit": 20
               }
             ],
             "guard_bonuses": [
@@ -14780,9 +14782,9 @@
                 0,
                 0,
                 0,
+                1,
                 0,
-                0,
-                4,
+                3,
                 1,
                 0
               ]
@@ -14814,11 +14816,11 @@
           },
           {
             "attack": 0,
-            "avoid": 5,
+            "avoid": 10,
             "critical": 0,
             "critical_avoid": 0,
             "defense": 0,
-            "hit": 20
+            "hit": 15
           }
         ],
         "chapter_requirements": null,
@@ -15010,19 +15012,19 @@
               },
               {
                 "attack": 0,
-                "avoid": 5,
+                "avoid": 10,
                 "critical": 0,
                 "critical_avoid": 0,
                 "defense": 0,
-                "hit": 20
+                "hit": 15
               },
               {
                 "attack": 0,
-                "avoid": 5,
+                "avoid": 10,
                 "critical": 0,
                 "critical_avoid": 5,
                 "defense": 0,
-                "hit": 25
+                "hit": 20
               }
             ],
             "guard_bonuses": [
@@ -15060,9 +15062,9 @@
                 0,
                 0,
                 0,
+                1,
                 0,
-                0,
-                4,
+                3,
                 1,
                 0
               ]
@@ -15094,11 +15096,11 @@
           },
           {
             "attack": 0,
-            "avoid": 5,
+            "avoid": 10,
             "critical": 0,
             "critical_avoid": 0,
             "defense": 0,
-            "hit": 20
+            "hit": 15
           }
         ],
         "chapter_requirements": null,
@@ -15158,19 +15160,19 @@
               },
               {
                 "attack": 0,
-                "avoid": 5,
+                "avoid": 10,
                 "critical": 3,
                 "critical_avoid": 0,
                 "defense": 0,
-                "hit": 15
+                "hit": 10
               },
               {
                 "attack": 0,
-                "avoid": 5,
+                "avoid": 10,
                 "critical": 6,
                 "critical_avoid": 0,
                 "defense": 0,
-                "hit": 20
+                "hit": 15
               }
             ],
             "guard_bonuses": [
@@ -15179,9 +15181,9 @@
                 0,
                 0,
                 0,
-                0,
-                0,
                 1,
+                0,
+                0,
                 0
               ],
               [
@@ -15189,9 +15191,9 @@
                 0,
                 0,
                 0,
+                1,
+                1,
                 0,
-                1,
-                1,
                 0
               ],
               [
@@ -15199,19 +15201,19 @@
                 0,
                 0,
                 1,
+                1,
+                1,
                 0,
-                1,
-                1,
                 0
               ],
               [
                 0,
                 0,
-                0,
-                1,
                 0,
                 2,
-                2,
+                1,
+                1,
+                1,
                 0
               ]
             ],
@@ -15237,11 +15239,11 @@
           },
           {
             "attack": 0,
-            "avoid": 5,
+            "avoid": 10,
             "critical": 3,
             "critical_avoid": 0,
             "defense": 0,
-            "hit": 15
+            "hit": 10
           }
         ],
         "chapter_requirements": null,
@@ -17051,19 +17053,19 @@
               },
               {
                 "attack": 0,
-                "avoid": 5,
+                "avoid": 10,
                 "critical": 3,
                 "critical_avoid": 0,
                 "defense": 0,
-                "hit": 15
+                "hit": 10
               },
               {
                 "attack": 0,
-                "avoid": 5,
+                "avoid": 10,
                 "critical": 6,
                 "critical_avoid": 0,
                 "defense": 0,
-                "hit": 20
+                "hit": 15
               }
             ],
             "guard_bonuses": [
@@ -17072,9 +17074,9 @@
                 0,
                 0,
                 0,
-                0,
-                0,
                 1,
+                0,
+                0,
                 0
               ],
               [
@@ -17082,9 +17084,9 @@
                 0,
                 0,
                 0,
+                1,
+                1,
                 0,
-                1,
-                1,
                 0
               ],
               [
@@ -17092,19 +17094,19 @@
                 0,
                 0,
                 1,
+                1,
+                1,
                 0,
-                1,
-                1,
                 0
               ],
               [
                 0,
                 0,
-                0,
-                1,
                 0,
                 2,
-                2,
+                1,
+                1,
+                1,
                 0
               ]
             ],
@@ -17130,11 +17132,11 @@
           },
           {
             "attack": 0,
-            "avoid": 5,
+            "avoid": 10,
             "critical": 3,
             "critical_avoid": 0,
             "defense": 0,
-            "hit": 15
+            "hit": 10
           }
         ],
         "chapter_requirements": null,
@@ -19313,19 +19315,19 @@
               },
               {
                 "attack": 0,
-                "avoid": 5,
+                "avoid": 10,
                 "critical": 3,
                 "critical_avoid": 0,
                 "defense": 0,
-                "hit": 15
+                "hit": 10
               },
               {
                 "attack": 0,
-                "avoid": 5,
+                "avoid": 10,
                 "critical": 6,
                 "critical_avoid": 0,
                 "defense": 0,
-                "hit": 20
+                "hit": 15
               }
             ],
             "guard_bonuses": [
@@ -19334,9 +19336,9 @@
                 0,
                 0,
                 0,
-                0,
-                0,
                 1,
+                0,
+                0,
                 0
               ],
               [
@@ -19344,9 +19346,9 @@
                 0,
                 0,
                 0,
+                1,
+                1,
                 0,
-                1,
-                1,
                 0
               ],
               [
@@ -19354,19 +19356,19 @@
                 0,
                 0,
                 1,
+                1,
+                1,
                 0,
-                1,
-                1,
                 0
               ],
               [
                 0,
                 0,
-                0,
-                1,
                 0,
                 2,
-                2,
+                1,
+                1,
+                1,
                 0
               ]
             ],
@@ -19392,11 +19394,11 @@
           },
           {
             "attack": 0,
-            "avoid": 5,
+            "avoid": 10,
             "critical": 3,
             "critical_avoid": 0,
             "defense": 0,
-            "hit": 15
+            "hit": 10
           }
         ],
         "chapter_requirements": null,
@@ -19582,19 +19584,19 @@
               },
               {
                 "attack": 0,
-                "avoid": 5,
+                "avoid": 10,
                 "critical": 3,
                 "critical_avoid": 0,
                 "defense": 0,
-                "hit": 15
+                "hit": 10
               },
               {
                 "attack": 0,
-                "avoid": 5,
+                "avoid": 10,
                 "critical": 6,
                 "critical_avoid": 0,
                 "defense": 0,
-                "hit": 20
+                "hit": 15
               }
             ],
             "guard_bonuses": [
@@ -19603,9 +19605,9 @@
                 0,
                 0,
                 0,
-                0,
-                0,
                 1,
+                0,
+                0,
                 0
               ],
               [
@@ -19613,9 +19615,9 @@
                 0,
                 0,
                 0,
+                1,
+                1,
                 0,
-                1,
-                1,
                 0
               ],
               [
@@ -19623,19 +19625,19 @@
                 0,
                 0,
                 1,
+                1,
+                1,
                 0,
-                1,
-                1,
                 0
               ],
               [
                 0,
                 0,
-                0,
-                1,
                 0,
                 2,
-                2,
+                1,
+                1,
+                1,
                 0
               ]
             ],
@@ -19661,11 +19663,11 @@
           },
           {
             "attack": 0,
-            "avoid": 5,
+            "avoid": 10,
             "critical": 3,
             "critical_avoid": 0,
             "defense": 0,
-            "hit": 15
+            "hit": 10
           }
         ],
         "chapter_requirements": null,
@@ -19846,19 +19848,19 @@
               },
               {
                 "attack": 0,
-                "avoid": 5,
+                "avoid": 10,
                 "critical": 3,
                 "critical_avoid": 0,
                 "defense": 0,
-                "hit": 15
+                "hit": 10
               },
               {
                 "attack": 0,
-                "avoid": 5,
+                "avoid": 10,
                 "critical": 6,
                 "critical_avoid": 0,
                 "defense": 0,
-                "hit": 20
+                "hit": 15
               }
             ],
             "guard_bonuses": [
@@ -19867,9 +19869,9 @@
                 0,
                 0,
                 0,
-                0,
-                0,
                 1,
+                0,
+                0,
                 0
               ],
               [
@@ -19877,9 +19879,9 @@
                 0,
                 0,
                 0,
+                1,
+                1,
                 0,
-                1,
-                1,
                 0
               ],
               [
@@ -19887,19 +19889,19 @@
                 0,
                 0,
                 1,
+                1,
+                1,
                 0,
-                1,
-                1,
                 0
               ],
               [
                 0,
                 0,
-                0,
-                1,
                 0,
                 2,
-                2,
+                1,
+                1,
+                1,
                 0
               ]
             ],
@@ -19925,11 +19927,11 @@
           },
           {
             "attack": 0,
-            "avoid": 5,
+            "avoid": 10,
             "critical": 3,
             "critical_avoid": 0,
             "defense": 0,
-            "hit": 15
+            "hit": 10
           }
         ],
         "chapter_requirements": null,
@@ -20110,19 +20112,19 @@
               },
               {
                 "attack": 0,
-                "avoid": 5,
+                "avoid": 10,
                 "critical": 3,
                 "critical_avoid": 0,
                 "defense": 0,
-                "hit": 15
+                "hit": 10
               },
               {
                 "attack": 0,
-                "avoid": 5,
+                "avoid": 10,
                 "critical": 6,
                 "critical_avoid": 0,
                 "defense": 0,
-                "hit": 20
+                "hit": 15
               }
             ],
             "guard_bonuses": [
@@ -20131,9 +20133,9 @@
                 0,
                 0,
                 0,
-                0,
-                0,
                 1,
+                0,
+                0,
                 0
               ],
               [
@@ -20141,9 +20143,9 @@
                 0,
                 0,
                 0,
+                1,
+                1,
                 0,
-                1,
-                1,
                 0
               ],
               [
@@ -20151,19 +20153,19 @@
                 0,
                 0,
                 1,
+                1,
+                1,
                 0,
-                1,
-                1,
                 0
               ],
               [
                 0,
                 0,
-                0,
-                1,
                 0,
                 2,
-                2,
+                1,
+                1,
+                1,
                 0
               ]
             ],
@@ -20189,11 +20191,11 @@
           },
           {
             "attack": 0,
-            "avoid": 5,
+            "avoid": 10,
             "critical": 3,
             "critical_avoid": 0,
             "defense": 0,
-            "hit": 15
+            "hit": 10
           }
         ],
         "chapter_requirements": null,
@@ -20374,19 +20376,19 @@
               },
               {
                 "attack": 0,
-                "avoid": 5,
+                "avoid": 10,
                 "critical": 3,
                 "critical_avoid": 0,
                 "defense": 0,
-                "hit": 15
+                "hit": 10
               },
               {
                 "attack": 0,
-                "avoid": 5,
+                "avoid": 10,
                 "critical": 6,
                 "critical_avoid": 0,
                 "defense": 0,
-                "hit": 20
+                "hit": 15
               }
             ],
             "guard_bonuses": [
@@ -20395,9 +20397,9 @@
                 0,
                 0,
                 0,
-                0,
-                0,
                 1,
+                0,
+                0,
                 0
               ],
               [
@@ -20405,9 +20407,9 @@
                 0,
                 0,
                 0,
+                1,
+                1,
                 0,
-                1,
-                1,
                 0
               ],
               [
@@ -20415,19 +20417,19 @@
                 0,
                 0,
                 1,
+                1,
+                1,
                 0,
-                1,
-                1,
                 0
               ],
               [
                 0,
                 0,
-                0,
-                1,
                 0,
                 2,
-                2,
+                1,
+                1,
+                1,
                 0
               ]
             ],
@@ -20453,11 +20455,11 @@
           },
           {
             "attack": 0,
-            "avoid": 5,
+            "avoid": 10,
             "critical": 3,
             "critical_avoid": 0,
             "defense": 0,
-            "hit": 15
+            "hit": 10
           }
         ],
         "chapter_requirements": null,
@@ -20638,19 +20640,19 @@
               },
               {
                 "attack": 0,
-                "avoid": 5,
+                "avoid": 10,
                 "critical": 3,
                 "critical_avoid": 0,
                 "defense": 0,
-                "hit": 15
+                "hit": 10
               },
               {
                 "attack": 0,
-                "avoid": 5,
+                "avoid": 10,
                 "critical": 6,
                 "critical_avoid": 0,
                 "defense": 0,
-                "hit": 20
+                "hit": 15
               }
             ],
             "guard_bonuses": [
@@ -20659,9 +20661,9 @@
                 0,
                 0,
                 0,
-                0,
-                0,
                 1,
+                0,
+                0,
                 0
               ],
               [
@@ -20669,9 +20671,9 @@
                 0,
                 0,
                 0,
+                1,
+                1,
                 0,
-                1,
-                1,
                 0
               ],
               [
@@ -20679,19 +20681,19 @@
                 0,
                 0,
                 1,
+                1,
+                1,
                 0,
-                1,
-                1,
                 0
               ],
               [
                 0,
                 0,
-                0,
-                1,
                 0,
                 2,
-                2,
+                1,
+                1,
+                1,
                 0
               ]
             ],
@@ -20717,11 +20719,11 @@
           },
           {
             "attack": 0,
-            "avoid": 5,
+            "avoid": 10,
             "critical": 3,
             "critical_avoid": 0,
             "defense": 0,
-            "hit": 15
+            "hit": 10
           }
         ],
         "chapter_requirements": null,
@@ -20902,19 +20904,19 @@
               },
               {
                 "attack": 0,
-                "avoid": 5,
+                "avoid": 10,
                 "critical": 3,
                 "critical_avoid": 0,
                 "defense": 0,
-                "hit": 15
+                "hit": 10
               },
               {
                 "attack": 0,
-                "avoid": 5,
+                "avoid": 10,
                 "critical": 6,
                 "critical_avoid": 0,
                 "defense": 0,
-                "hit": 20
+                "hit": 15
               }
             ],
             "guard_bonuses": [
@@ -20923,9 +20925,9 @@
                 0,
                 0,
                 0,
-                0,
-                0,
                 1,
+                0,
+                0,
                 0
               ],
               [
@@ -20933,9 +20935,9 @@
                 0,
                 0,
                 0,
+                1,
+                1,
                 0,
-                1,
-                1,
                 0
               ],
               [
@@ -20943,19 +20945,19 @@
                 0,
                 0,
                 1,
+                1,
+                1,
                 0,
-                1,
-                1,
                 0
               ],
               [
                 0,
                 0,
-                0,
-                1,
                 0,
                 2,
-                2,
+                1,
+                1,
+                1,
                 0
               ]
             ],
@@ -20981,11 +20983,11 @@
           },
           {
             "attack": 0,
-            "avoid": 5,
+            "avoid": 10,
             "critical": 3,
             "critical_avoid": 0,
             "defense": 0,
-            "hit": 15
+            "hit": 10
           }
         ],
         "chapter_requirements": null,
@@ -21166,19 +21168,19 @@
               },
               {
                 "attack": 0,
-                "avoid": 5,
+                "avoid": 10,
                 "critical": 3,
                 "critical_avoid": 0,
                 "defense": 0,
-                "hit": 15
+                "hit": 10
               },
               {
                 "attack": 0,
-                "avoid": 5,
+                "avoid": 10,
                 "critical": 6,
                 "critical_avoid": 0,
                 "defense": 0,
-                "hit": 20
+                "hit": 15
               }
             ],
             "guard_bonuses": [
@@ -21187,9 +21189,9 @@
                 0,
                 0,
                 0,
-                0,
-                0,
                 1,
+                0,
+                0,
                 0
               ],
               [
@@ -21197,9 +21199,9 @@
                 0,
                 0,
                 0,
+                1,
+                1,
                 0,
-                1,
-                1,
                 0
               ],
               [
@@ -21207,19 +21209,19 @@
                 0,
                 0,
                 1,
+                1,
+                1,
                 0,
-                1,
-                1,
                 0
               ],
               [
                 0,
                 0,
-                0,
-                1,
                 0,
                 2,
-                2,
+                1,
+                1,
+                1,
                 0
               ]
             ],
@@ -21245,11 +21247,11 @@
           },
           {
             "attack": 0,
-            "avoid": 5,
+            "avoid": 10,
             "critical": 3,
             "critical_avoid": 0,
             "defense": 0,
-            "hit": 15
+            "hit": 10
           }
         ],
         "chapter_requirements": null,
@@ -21430,19 +21432,19 @@
               },
               {
                 "attack": 0,
-                "avoid": 5,
+                "avoid": 10,
                 "critical": 3,
                 "critical_avoid": 0,
                 "defense": 0,
-                "hit": 15
+                "hit": 10
               },
               {
                 "attack": 0,
-                "avoid": 5,
+                "avoid": 10,
                 "critical": 6,
                 "critical_avoid": 0,
                 "defense": 0,
-                "hit": 20
+                "hit": 15
               }
             ],
             "guard_bonuses": [
@@ -21451,9 +21453,9 @@
                 0,
                 0,
                 0,
-                0,
-                0,
                 1,
+                0,
+                0,
                 0
               ],
               [
@@ -21461,9 +21463,9 @@
                 0,
                 0,
                 0,
+                1,
+                1,
                 0,
-                1,
-                1,
                 0
               ],
               [
@@ -21471,19 +21473,19 @@
                 0,
                 0,
                 1,
+                1,
+                1,
                 0,
-                1,
-                1,
                 0
               ],
               [
                 0,
                 0,
-                0,
-                1,
                 0,
                 2,
-                2,
+                1,
+                1,
+                1,
                 0
               ]
             ],
@@ -21509,11 +21511,11 @@
           },
           {
             "attack": 0,
-            "avoid": 5,
+            "avoid": 10,
             "critical": 3,
             "critical_avoid": 0,
             "defense": 0,
-            "hit": 15
+            "hit": 10
           }
         ],
         "chapter_requirements": null,
@@ -21699,19 +21701,19 @@
               },
               {
                 "attack": 0,
-                "avoid": 5,
+                "avoid": 10,
                 "critical": 3,
                 "critical_avoid": 0,
                 "defense": 0,
-                "hit": 15
+                "hit": 10
               },
               {
                 "attack": 0,
-                "avoid": 5,
+                "avoid": 10,
                 "critical": 6,
                 "critical_avoid": 0,
                 "defense": 0,
-                "hit": 20
+                "hit": 15
               }
             ],
             "guard_bonuses": [
@@ -21720,9 +21722,9 @@
                 0,
                 0,
                 0,
-                0,
-                0,
                 1,
+                0,
+                0,
                 0
               ],
               [
@@ -21730,9 +21732,9 @@
                 0,
                 0,
                 0,
+                1,
+                1,
                 0,
-                1,
-                1,
                 0
               ],
               [
@@ -21740,19 +21742,19 @@
                 0,
                 0,
                 1,
+                1,
+                1,
                 0,
-                1,
-                1,
                 0
               ],
               [
                 0,
                 0,
-                0,
-                1,
                 0,
                 2,
-                2,
+                1,
+                1,
+                1,
                 0
               ]
             ],
@@ -21778,11 +21780,11 @@
           },
           {
             "attack": 0,
-            "avoid": 5,
+            "avoid": 10,
             "critical": 3,
             "critical_avoid": 0,
             "defense": 0,
-            "hit": 15
+            "hit": 10
           }
         ],
         "chapter_requirements": null,
@@ -21972,19 +21974,19 @@
               },
               {
                 "attack": 0,
-                "avoid": 5,
+                "avoid": 10,
                 "critical": 3,
                 "critical_avoid": 0,
                 "defense": 0,
-                "hit": 15
+                "hit": 10
               },
               {
                 "attack": 0,
-                "avoid": 5,
+                "avoid": 10,
                 "critical": 6,
                 "critical_avoid": 0,
                 "defense": 0,
-                "hit": 20
+                "hit": 15
               }
             ],
             "guard_bonuses": [
@@ -21993,9 +21995,9 @@
                 0,
                 0,
                 0,
-                0,
-                0,
                 1,
+                0,
+                0,
                 0
               ],
               [
@@ -22003,9 +22005,9 @@
                 0,
                 0,
                 0,
+                1,
+                1,
                 0,
-                1,
-                1,
                 0
               ],
               [
@@ -22013,19 +22015,19 @@
                 0,
                 0,
                 1,
+                1,
+                1,
                 0,
-                1,
-                1,
                 0
               ],
               [
                 0,
                 0,
-                0,
-                1,
                 0,
                 2,
-                2,
+                1,
+                1,
+                1,
                 0
               ]
             ],
@@ -22051,19 +22053,19 @@
           },
           {
             "attack": 0,
-            "avoid": 5,
+            "avoid": 10,
             "critical": 3,
             "critical_avoid": 0,
             "defense": 0,
-            "hit": 15
+            "hit": 10
           },
           {
             "attack": 0,
-            "avoid": 5,
+            "avoid": 10,
             "critical": 6,
             "critical_avoid": 0,
             "defense": 0,
-            "hit": 20
+            "hit": 15
           }
         ],
         "chapter_requirements": null,
@@ -22250,19 +22252,19 @@
               },
               {
                 "attack": 0,
-                "avoid": 5,
+                "avoid": 10,
                 "critical": 3,
                 "critical_avoid": 0,
                 "defense": 0,
-                "hit": 15
+                "hit": 10
               },
               {
                 "attack": 0,
-                "avoid": 5,
+                "avoid": 10,
                 "critical": 6,
                 "critical_avoid": 0,
                 "defense": 0,
-                "hit": 20
+                "hit": 15
               }
             ],
             "guard_bonuses": [
@@ -22271,9 +22273,9 @@
                 0,
                 0,
                 0,
-                0,
-                0,
                 1,
+                0,
+                0,
                 0
               ],
               [
@@ -22281,9 +22283,9 @@
                 0,
                 0,
                 0,
+                1,
+                1,
                 0,
-                1,
-                1,
                 0
               ],
               [
@@ -22291,19 +22293,19 @@
                 0,
                 0,
                 1,
+                1,
+                1,
                 0,
-                1,
-                1,
                 0
               ],
               [
                 0,
                 0,
-                0,
-                1,
                 0,
                 2,
-                2,
+                1,
+                1,
+                1,
                 0
               ]
             ],
@@ -22329,11 +22331,11 @@
           },
           {
             "attack": 0,
-            "avoid": 5,
+            "avoid": 10,
             "critical": 3,
             "critical_avoid": 0,
             "defense": 0,
-            "hit": 15
+            "hit": 10
           }
         ],
         "chapter_requirements": null,
