@@ -2,6 +2,16 @@
 
 ## [Unreleased]
 
+## [0.7.0] - 2026-12-22
+
+### Added
+
+- Fates (FE14) supports Birthright, Conquest and Revelation, including route-specific recruitment, temporary guests, Castle Invasions, child paralogues and optional DLC Anna.
+- Globally feasible marriage and directional friendship choices, configurable parent and lord policies, and public relationship validation.
+- Seeded Corrin talent and class paths, inherited and borrowed class access, route-specific noble promotions, ownership bonuses and limited DLC class items.
+- Directional Attack Stance and Guard Stance bonuses, with conditional child and family support data.
+- Seven Fates fixed-seed snapshots and regression tests for recruitment, family matching and class constraints.
+
 ## [0.6.0] - 2026-12-21
 
 ### Added
