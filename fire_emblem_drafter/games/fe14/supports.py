@@ -10,11 +10,6 @@ from .relationships import FamilySolver, female, friendship_allowed, marriage_al
 from .support_data import ATTACK_INCREMENTS, CLASS_GUARD, GUARD_INCREMENTS
 
 
-# The default avatar bonus profile uses Robust (HP) and Unlucky (Luck).
-ATTACK_INCREMENTS["corrin"] = ((10, 0, 0, 0), (0, 5, 0, 0), (0, 0, 3, 0),
-                              (5, 0, 0, 0), (5, 0, 3, 0))
-GUARD_INCREMENTS["corrin"] = ((0, 0, 0, 0, 0, 0, 1, 0), (0, 0, 0, 0, 0, 1, 0, 0),
-                             (0, 0, 0, 1, 0, 0, 0, 0), (0, 0, 0, 0, 0, 1, 1, 0))
 CLASS_GUARD.update({
     "dread-fighter": (2, 0, 0, 2, 0, 0, 4, 0),
     "dark-falcon": (0, 3, 0, 3, 0, 0, 0, 1),
@@ -70,10 +65,12 @@ class FatesSupport(Support):
         return self.bonus_choices[choice_index].attack_bonuses[index]
 
 
-def bonus_options(unit, gender, access, query):
+def bonus_options(unit, gender, access, query, avatar):
+    def adult_increments(adult):
+        return avatar if adult == "corrin" else (ATTACK_INCREMENTS[adult], GUARD_INCREMENTS[adult])
+
     if unit not in CHILDREN:
-        attack = ATTACK_INCREMENTS[unit]
-        guard = GUARD_INCREMENTS[unit]
+        attack, guard = adult_increments(unit)
         return (((), attack, guard),)
     result = set()
     for _, marriages in access.variants(unit):
@@ -84,11 +81,12 @@ def bonus_options(unit, gender, access, query):
         father, mother = sorted(parents, key=lambda parent: female(parent, gender))
         def increments(parent):
             if parent not in CHILDREN:
-                return ATTACK_INCREMENTS[parent], GUARD_INCREMENTS[parent]
+                return adult_increments(parent)
             grandparents = next(marriage for marriage in marriages if FIXED_PARENT[parent] in marriage)
             granddad, grandma = sorted(grandparents, key=lambda member: female(member, gender))
-            return inherited(ATTACK_INCREMENTS[granddad], ATTACK_INCREMENTS[grandma],
-                             GUARD_INCREMENTS[granddad], GUARD_INCREMENTS[grandma])
+            granddad_attack, granddad_guard = adult_increments(granddad)
+            grandma_attack, grandma_guard = adult_increments(grandma)
+            return inherited(granddad_attack, grandma_attack, granddad_guard, grandma_guard)
         paternal_attack, paternal_guard = increments(father)
         maternal_attack, maternal_guard = increments(mother)
         attack, guard = inherited(paternal_attack, maternal_attack, paternal_guard, maternal_guard)
@@ -102,9 +100,9 @@ def inherited(paternal_attack, maternal_attack, paternal_guard, maternal_guard):
             (paternal_guard[0], maternal_guard[1], paternal_guard[2], maternal_guard[3]))
 
 
-def support_pool(campaign, gender, selected, choices, access, query):
+def support_pool(campaign, gender, selected, choices, access, query, avatar):
     result = []
-    bonuses = {unit: bonus_options(unit, gender, access, query) for unit in sorted(selected)}
+    bonuses = {unit: bonus_options(unit, gender, access, query, avatar) for unit in sorted(selected)}
     for first, second in combinations(sorted(selected), 2):
         ordinary = ordinary_support(campaign, gender, first, second)
         family = set()

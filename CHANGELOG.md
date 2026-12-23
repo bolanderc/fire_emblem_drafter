@@ -2,6 +2,17 @@
 
 ## [Unreleased]
 
+## [0.7.1] - 2026-12-22
+
+### Added
+
+- Seeded random Corrin boon and bane selection with individually configurable traits, preserving roster and class selection.
+- All 56 legal boon/bane combinations for Fates Attack and Guard Stance bonuses, including conditional bonuses inherited by children.
+
+### Changed
+
+- Fates results report the selected traits and their actual support bonuses. Updated fixed-seed Fates snapshots and added regression tests.
+
 ## [0.7.0] - 2026-12-22
 
 ### Added
