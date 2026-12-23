@@ -1,6 +1,6 @@
 # Fire Emblem Drafter
 
-A Python library for generating legal Fire Emblem teams, finding compatible support pairings, and reporting required routes and map coverage. Version 0.7.0 supports The Blazing Blade (FE7), The Sacred Stones (FE8), Path of Radiance (FE9), Radiant Dawn (FE10), Shadow Dragon (FE11), Awakening (FE13), and Fates (FE14).
+A Python library for generating legal Fire Emblem teams, finding compatible support pairings, and reporting required routes and map coverage. Version 0.7.1 supports The Blazing Blade (FE7), The Sacred Stones (FE8), Path of Radiance (FE9), Radiant Dawn (FE10), Shadow Dragon (FE11), Awakening (FE13), and Fates (FE14).
 
 ## Installation
 
@@ -56,7 +56,7 @@ Each game has a frozen options dataclass inheriting `BaseDraftOptions`, which co
 | `FE10Options` | `lord_scope`, `include_tower`, `tower_size`, `new_game_plus`, `transferred_a_supports` |
 | `FE11Options` | `randomize_classes`, `include_gaidens` |
 | `FE13Options` | `include_children`, `avatar_gender`, `parent_draft_policy`, `required_marriages`, `randomize_classes`, `include_spotpass_paralogues`, `include_dlc_classes` |
-| `FE14Options` | `include_children`, `avatar_gender`, `avatar_talent`, `lord_scope`, `parent_draft_policy`, `required_marriages`, `required_friendships`, `randomize_classes`, `include_partner_seals`, `include_friendship_seals`, `owned_campaign_count`, `include_dlc_classes`, `include_dlc_anna` |
+| `FE14Options` | `include_children`, `avatar_gender`, `avatar_talent`, `avatar_boon`, `avatar_bane`, `lord_scope`, `parent_draft_policy`, `required_marriages`, `required_friendships`, `randomize_classes`, `include_partner_seals`, `include_friendship_seals`, `owned_campaign_count`, `include_dlc_classes`, `include_dlc_anna` |
 
 Import the matching options type from `fire_emblem_drafter` and pass it to `draft(game, options)`. The constructor accepts only its applicable settings, and `draft` validates that the options type matches the game. Use `BaseDraftOptions` directly for the game's defaults. Existing `DraftOptions` calls, including the original positional parameter order and `DraftOptions(**saved_options)`, remain supported. The entry point adapts them to the matching game-specific options.
 
@@ -346,6 +346,8 @@ result = draft(FE14, FE14Options(
     require_lords=True,
     avatar_gender="female",
     avatar_talent="samurai",
+    avatar_boon="speed",
+    avatar_bane="random",
     parent_draft_policy="both",
     randomize_classes=True,
     include_partner_seals=True,
@@ -364,7 +366,9 @@ Children are optional draft candidates. The `any`, `fixed` and `both` parent pol
 
 By default, classes remain canon and Corrin's talent is chosen using the seed. A specific talent can be supplied using its base-family ID, such as `"samurai"`. With `randomize_classes=True`, innate and inherited class families are randomized with legal route-specific promotion branches. Promoted recruits receive promoted options, and gender-specific class variants are enforced. Partner and Friendship Seal options allow class borrowing only from drafted characters or required free lords. Owned-campaign bonuses grant up to two Dread Fighters with two owned campaigns and two additional Dark Falcons with three. With DLC classes enabled, repeatable class items and the limited Lodestar and Great Lord items are tracked independently of ownership bonuses. The required DLC maps are reported as unlocks; separate-army DLC maps do not need drafted-unit coverage.
 
-Support records are directional (receiver first). Each gives possible C/B/A/S ranks, eligible A+ or Corrin A-rank friendships, cumulative point thresholds, conditional family relationships and parent-dependent bonus choices. Use `support.bonus("A", choice_index=0)` for Attack Stance or `support.guard_bonus("sky-knight", "A", choice_index=0)` for the class and support contributions to Guard Stance. The Guard Stance combat dodge bonus is a standard +5. Corrin-dependent bonus calculations use a Robust (HP) boon and Unlucky (Luck) bane profile. The engine assumes support grinding, training, survival and access to enabled content; it validates recruitment order and deadlines.
+Support records are directional (receiver first). Each gives possible C/B/A/S ranks, eligible A+ or Corrin A-rank friendships, cumulative point thresholds, conditional family relationships and parent-dependent bonus choices. Use `support.bonus("A", choice_index=0)` for Attack Stance or `support.guard_bonus("sky-knight", "A", choice_index=0)` for the class and support contributions to Guard Stance. The Guard Stance combat dodge bonus is a standard +5.
+
+Corrin's boon and bane are independently configurable with `avatar_boon` and `avatar_bane`. Both default to `"random"` and are selected reproducibly from the 56 legal distinct-stat combinations using the draft seed. Choose one or both explicitly from `hp`, `strength`, `magic`, `skill`, `speed`, `luck`, `defense` and `resistance`. Stat abbreviations and the in-game trait names (such as `"quick"` and `"unlucky"`) are also accepted. The resolved stats appear in `result.fates.avatar_boon` and `result.fates.avatar_bane`. They determine Corrin's Attack and Guard Stance support bonuses and the relevant inherited child bonuses without affecting roster or class selection. The engine assumes support grinding, training, survival and access to enabled content; it validates recruitment order and deadlines.
 
 ## Project structure
 
@@ -507,5 +511,6 @@ See [CHANGELOG.md](CHANGELOG.md) for release history.
 - [Serenes Forest — Support growth](https://serenesforest.net/fire-emblem-fates/hoshidan-characters/supports/support-growth/)
 - [Serenes Forest — Support bonuses](https://serenesforest.net/fire-emblem-fates/revelation/supports/support-bonus/)
 - [Serenes Forest — Pair Up bonuses](https://serenesforest.net/fire-emblem-fates/hoshidan-characters/pair-up-stats/)
+- [Fire Emblem Wiki — Corrin boon/bane Pair Up bonuses](https://fireemblemwiki.org/wiki/Corrin/Stats#Pair_Up_bonuses)
 - [Serenes Forest — DLC ownership rewards](https://serenesforest.net/fire-emblem-fates/miscellaneous/downloadable-content/)
 - [Serenes Forest — DLC maps and class item limits](https://serenesforest.net/fire-emblem-fates/miscellaneous/downloadable-content/maps/)

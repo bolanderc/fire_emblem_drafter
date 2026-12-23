@@ -12,6 +12,7 @@ from ...drafting.result import (
     PairUpClassBonus, ParentChoice, RouteResult,
 )
 from .chapters import CASTLE_RECRUITS, DLC_CLASS_MAP, available_maps, chapter_id, guests
+from .avatar import avatar_increments, select_traits
 from .class_access import ClassAccess
 from .classes import PROMOTIONS, TALENTS, canon_class, extra_classes
 from .data import CHILDREN, RECRUITMENT, ROYALS
@@ -157,6 +158,7 @@ def _validate_options(options):
 
 def draft_fates(game, options):
     options = _validate_options(options)
+    boon, bane = select_traits(options.avatar_boon, options.avatar_bane, options.seed)
     campaign = options.campaign
     shura = options.route_choices.get("shura", "")
     available = _available(campaign, options.include_dlc_anna, shura)
@@ -270,7 +272,7 @@ def draft_fates(game, options):
                                    if (not shura or shura == choice.id)
                                    and (choice.id != "kill" or "shura" not in requirements))
         routes = (RouteResult(SHURA.id, SHURA.name, compatible_choices),)
-    supports = support_pool(campaign, gender, selected, choices, access, query)
+    supports = support_pool(campaign, gender, selected, choices, access, query, avatar_increments(boon, bane))
     details = FatesDetails(
         gender, talent, options.parent_draft_policy, options.required_marriages, options.required_friendships,
         tuple(ChildParentChoices(child, choices[child]) for child in sorted(choices)),
@@ -279,6 +281,7 @@ def draft_fates(game, options):
         tuple(sorted(requirements.items())), options.include_dlc_anna, tuple(sorted(excluded)),
         options.include_children, options.owned_campaign_count, options.include_dlc_classes,
         options.include_partner_seals, options.include_friendship_seals, shura,
+        avatar_boon=boon, avatar_bane=bane,
     )
     entries = tuple(DraftEntry(character.id, (character,)) for character in game.characters if character.id in selected)
     chapter_reports = {report.chapter.id: report.chapter for report in reports}
