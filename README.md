@@ -1,6 +1,6 @@
 # Fire Emblem Drafter
 
-A Python library for generating legal Fire Emblem teams, finding compatible support pairings, and reporting required routes and map coverage. Version 0.6.0 supports The Blazing Blade (FE7), The Sacred Stones (FE8), Path of Radiance (FE9), Radiant Dawn (FE10), Shadow Dragon (FE11), and Awakening (FE13).
+A Python library for generating legal Fire Emblem teams, finding compatible support pairings, and reporting required routes and map coverage. Version 0.7.0 supports The Blazing Blade (FE7), The Sacred Stones (FE8), Path of Radiance (FE9), Radiant Dawn (FE10), Shadow Dragon (FE11), Awakening (FE13), and Fates (FE14).
 
 ## Installation
 
@@ -56,6 +56,7 @@ Each game has a frozen options dataclass inheriting `BaseDraftOptions`, which co
 | `FE10Options` | `lord_scope`, `include_tower`, `tower_size`, `new_game_plus`, `transferred_a_supports` |
 | `FE11Options` | `randomize_classes`, `include_gaidens` |
 | `FE13Options` | `include_children`, `avatar_gender`, `parent_draft_policy`, `required_marriages`, `randomize_classes`, `include_spotpass_paralogues`, `include_dlc_classes` |
+| `FE14Options` | `include_children`, `avatar_gender`, `avatar_talent`, `lord_scope`, `parent_draft_policy`, `required_marriages`, `required_friendships`, `randomize_classes`, `include_partner_seals`, `include_friendship_seals`, `owned_campaign_count`, `include_dlc_classes`, `include_dlc_anna` |
 
 Import the matching options type from `fire_emblem_drafter` and pass it to `draft(game, options)`. The constructor accepts only its applicable settings, and `draft` validates that the options type matches the game. Use `BaseDraftOptions` directly for the game's defaults. Existing `DraftOptions` calls, including the original positional parameter order and `DraftOptions(**saved_options)`, remain supported. The entry point adapts them to the matching game-specific options.
 
@@ -333,6 +334,38 @@ The solver reports independently extendable parent choices and possible Chrom sp
 
 FE13 support records include cumulative support point thresholds and C/B/A/S Dual Support bonuses. S support is available only when that marriage extends to a globally legal plan. `family_conditions` describes alternative parent/sibling marriage conditions, which start at C. Nonempty conditions contain marriage pairs that must hold together. Ordinary and family versions are distinguished by `ordinary_support` and `family_point_requirements`. Use `dual_support_bonus(("S", "A"))` to calculate the combined bonus from allied support levels, and `pair_up_bonus("grandmaster", "A", (25, 31, 27, 32, 33, 10, 12))` for the class, support and optional raw-stat Pair Up contribution. The result also includes the relevant class bonus vectors. The engine assumes successful recruitment, survival, training and access to the stated content. Combat and inherited skill choices are left to the player.
 
+## Fates (FE14)
+
+Use `FE14Options` with `campaign="birthright"`, `"conquest"` or `"revelation"`. Each route includes the opening six maps, the route-specific story and reachable paralogues and Castle Invasions. Optional DLC Anna is enabled separately from DLC classes; captured enemies and legacy guests are outside the draft pool.
+
+```python
+from fire_emblem_drafter import FE14, FE14Options, draft, validate_fates_relationships
+
+result = draft(FE14, FE14Options(
+    "revelation", 20,
+    require_lords=True,
+    avatar_gender="female",
+    avatar_talent="samurai",
+    parent_draft_policy="both",
+    randomize_classes=True,
+    include_partner_seals=True,
+    include_friendship_seals=True,
+    owned_campaign_count=3,
+    seed=42,
+))
+assert validate_fates_relationships(result, complete=False)
+```
+
+The default `lord_scope="corrin"` requires Corrin when `require_lords=True`. Use `"protagonists"` for Corrin and Azura, or `"royals"` for both and every permanent royal sibling available on the route. Chapter 1 is a solo Corrin map, so coverage itself requires Corrin even if lords are optional. Felicia and Jakob have gender-dependent availability. Revelation Scarlet is a temporary guest, while Gunter remains eligible until his departure. Conquest Chapter 15 restricts deployment to Corrin, Azura and Gunter. Conquest's `route_choices={"shura": "spare"}` or `"kill"` constrains the recruitment decision. Birthright reports the A-rank Corrin/Kaze deadline when necessary for the draft.
+
+Children are optional draft candidates. The `any`, `fixed` and `both` parent policies have the same meaning as in Awakening. The family solver enforces route eligibility, one spouse per character, the special same-sex S supports, sibling restrictions, and legal recruitment prerequisites. A player's chosen relationships can be supplied through `required_marriages` and directional `required_friendships`. These are pairs of character IDs, with the Friendship Seal user first.
+
+`result.fates.parent_choices` lists globally extendable parent alternatives. `class_requirements` reports the alternative marriage and friendship conditions for each randomized class. `validate_fates_relationships(result, marriages, friendships)` checks a complete plan, including relationships initially required by the options. Use `complete=False` to check whether a partial plan can be extended.
+
+By default, classes remain canon and Corrin's talent is chosen using the seed. A specific talent can be supplied using its base-family ID, such as `"samurai"`. With `randomize_classes=True`, innate and inherited class families are randomized with legal route-specific promotion branches. Promoted recruits receive promoted options, and gender-specific class variants are enforced. Partner and Friendship Seal options allow class borrowing only from drafted characters or required free lords. Owned-campaign bonuses grant up to two Dread Fighters with two owned campaigns and two additional Dark Falcons with three. With DLC classes enabled, repeatable class items and the limited Lodestar and Great Lord items are tracked independently of ownership bonuses. The required DLC maps are reported as unlocks; separate-army DLC maps do not need drafted-unit coverage.
+
+Support records are directional (receiver first). Each gives possible C/B/A/S ranks, eligible A+ or Corrin A-rank friendships, cumulative point thresholds, conditional family relationships and parent-dependent bonus choices. Use `support.bonus("A", choice_index=0)` for Attack Stance or `support.guard_bonus("sky-knight", "A", choice_index=0)` for the class and support contributions to Guard Stance. The Guard Stance combat dodge bonus is a standard +5. Corrin-dependent bonus calculations use a Robust (HP) boon and Unlucky (Luck) bane profile. The engine assumes support grinding, training, survival and access to enabled content; it validates recruitment order and deadlines.
+
 ## Project structure
 
 - `fire_emblem_drafter/models/` contains the shared character, chapter, game, support and route objects.
@@ -342,6 +375,7 @@ FE13 support records include cumulative support point thresholds and C/B/A/S Dua
 - `fire_emblem_drafter/games/fe10/` contains FE10 story, army and Tower constraints, and buddy/bond support mechanics.
 - `fire_emblem_drafter/games/fe11/` contains FE11 recruitment, survivor constraints, class capacity matching and directional supports.
 - `fire_emblem_drafter/games/fe13/` contains FE13 native recruitment, marriage matching, inherited class sets, world-map access and conditional supports.
+- `fire_emblem_drafter/games/fe14/` contains Fates routes, recruitment windows, global marriage/friendship feasibility, class inheritance and directional stance bonuses.
 - `fire_emblem_drafter/drafting/` contains draft options, results and the shared engine.
 - `legacy/fireemblemrandomizer.py` preserves the original script and its existing data for future game implementations.
 
@@ -364,7 +398,7 @@ python -m coverage xml
 
 The coverage configuration measures the production `fire_emblem_drafter` package and requires at least 90% combined coverage. CI applies the same gate on Python 3.8 and 3.12 and uploads a coverage XML report for each version.
 
-The 30 fixed-seed JSON snapshots under `tests/fixtures/drafts/` capture all supported campaigns, optional game modes and representative special rules. Each contains its draft options, the complete structured result, and derived summary values. CI compares them using two different Python hash seeds and verifies that legacy options produce identical results to matching game-specific options.
+The 37 fixed-seed JSON snapshots under `tests/fixtures/drafts/` capture all supported campaigns, optional game modes and representative special rules. Each contains its draft options, the complete structured result, and derived summary values. CI compares them using two different Python hash seeds and verifies that legacy options produce identical results to matching game-specific options.
 
 Run the snapshot checks alone with:
 
@@ -452,3 +486,26 @@ See [CHANGELOG.md](CHANGELOG.md) for release history.
 - [Fire Emblem Wiki — Chapter list](https://fireemblemwiki.org/wiki/List_of_chapters_in_Fire_Emblem_Awakening)
 - [Serenes Forest — DLC class-change items](https://serenesforest.net/awakening/miscellaneous/item-locations/items/)
 - [Nintendo — SpotPass discontinued](https://en-americas-support.nintendo.com/app/answers/detail/a_id/403/p/172/c/120)
+
+## FE14 sources
+
+- [Serenes Forest — Birthright recruitment](https://serenesforest.net/fire-emblem-fates/hoshidan-characters/recruitment/)
+- [Serenes Forest — Conquest recruitment](https://serenesforest.net/fire-emblem-fates/nohrian-characters/recruitment/)
+- [Serenes Forest — Revelation recruitment](https://serenesforest.net/fire-emblem-fates/revelation/character-recruitment/)
+- [Fire Emblem Wiki — Chapter list](https://fireemblemwiki.org/wiki/List_of_chapters_in_Fire_Emblem_Fates)
+- [Fire Emblem Wiki — My Castle Invasions](https://fireemblemwiki.org/wiki/My_Castle#Invasions)
+- [Fire Emblem Wiki — Kaze's survival](https://fireemblemwiki.org/wiki/Kaze)
+- [Serenes Forest — Class-changing and borrowing](https://serenesforest.net/fire-emblem-fates/hoshidan-classes/class-changing/)
+- [Serenes Forest — Hoshidan class sets](https://serenesforest.net/fire-emblem-fates/hoshidan-characters/class-sets/)
+- [Serenes Forest — Nohrian class sets](https://serenesforest.net/fire-emblem-fates/nohrian-characters/class-sets/)
+- [Serenes Forest — Parallel classes](https://serenesforest.net/fire-emblem-fates/classes/parallel-classes/)
+- [Fire Emblem Wiki — Inheritance](https://fireemblemwiki.org/wiki/Inheritance#Fates)
+- [Fire Emblem Wiki — Shigure's inherited class sets](https://fireemblemwiki.org/wiki/Shigure/Stats)
+- [Serenes Forest — Birthright supports](https://serenesforest.net/fire-emblem-fates/hoshidan-characters/supports/)
+- [Serenes Forest — Conquest supports](https://serenesforest.net/fire-emblem-fates/nohrian-characters/supports/)
+- [Serenes Forest — Revelation supports](https://serenesforest.net/fire-emblem-fates/revelation/supports/)
+- [Serenes Forest — Support growth](https://serenesforest.net/fire-emblem-fates/hoshidan-characters/supports/support-growth/)
+- [Serenes Forest — Support bonuses](https://serenesforest.net/fire-emblem-fates/revelation/supports/support-bonus/)
+- [Serenes Forest — Pair Up bonuses](https://serenesforest.net/fire-emblem-fates/hoshidan-characters/pair-up-stats/)
+- [Serenes Forest — DLC ownership rewards](https://serenesforest.net/fire-emblem-fates/miscellaneous/downloadable-content/)
+- [Serenes Forest — DLC maps and class item limits](https://serenesforest.net/fire-emblem-fates/miscellaneous/downloadable-content/maps/)

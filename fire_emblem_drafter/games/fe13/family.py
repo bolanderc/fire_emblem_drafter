@@ -3,6 +3,7 @@
 from dataclasses import dataclass
 from functools import lru_cache
 
+from ...drafting.matching import distinct_partners_possible
 from .classes import base_classes
 from .data import CHILDREN, FIXED_PARENT, MAIDEN, gender_of
 from .supports import marriage_candidates, ordinary_points, pair
@@ -70,23 +71,9 @@ def _family_compatible(partners, children):
 
 def _can_match(unresolved, gender):
     """Every set of same-gender fixed parents needs distinct spouses."""
-    for group_gender in ("male", "female"):
-        owners = {}
-
-        def augment(unit, visited):
-            for other in unresolved[unit]:
-                if other in visited:
-                    continue
-                visited.add(other)
-                if other not in owners or augment(owners[other], visited):
-                    owners[other] = unit
-                    return True
-            return False
-
-        for unit in unresolved:
-            if gender_of(unit, gender) == group_gender and not augment(unit, set()):
-                return False
-    return True
+    return all(distinct_partners_possible({unit: options for unit, options in unresolved.items()
+                                           if gender_of(unit, gender) == group_gender})
+               for group_gender in ("male", "female"))
 
 
 @lru_cache(maxsize=16)
