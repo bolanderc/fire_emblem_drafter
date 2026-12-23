@@ -1,7 +1,7 @@
 """Class families, inheritance and recruitment-tier class paths."""
 
 from ...models import CharacterClassProfile, UnitClass
-from .data import CANON, CLASS_SETS, FEMALE, FIXED_PARENT
+from .data import CANON, CLASS_SETS, FEMALE
 
 
 PROMOTIONS = {
@@ -55,20 +55,20 @@ def innate_sets(unit, talent):
 
 
 def child_sets(child, parents, talent, parent_sets):
-    """Resolve fixed inheritance first, then the variable parent's class."""
-    fixed = FIXED_PARENT[child]
-    variable = next(parent for parent in parents if parent != fixed)
-    result = list(innate_sets(child, talent))
-    source = parent_sets(variable)
-    primary = source[0]
-    if primary in result or primary in ("nohr-prince", "songstress"):
-        candidate = source[1] if len(source) > 1 else ""
-        if candidate in result:
-            candidate = PARALLEL.get(candidate if primary == "nohr-prince" else primary, "")
-    else:
-        candidate = primary
-    if candidate and candidate not in result:
-        result.append(candidate)
+    """Inherit from the father first, using each parent's parallel classes as required."""
+    result = [CLASS_SETS[child][0]]
+    for parent in parents:
+        source = parent_sets(parent)[:2]
+        candidates = source + tuple(PARALLEL.get(family, "") for family in source)
+        candidate = next((family for family in candidates
+                          if family and family != "songstress" and family not in result), "")
+        if candidate:
+            result.append(candidate)
+    # Kana's talent and Shigure's Troubadour family always occupy their second set.
+    second = talent if child == "kana" else "troubadour" if child == "shigure" else ""
+    if second in result[1:]:
+        result.remove(second)
+        result.insert(1, second)
     return tuple(result)
 
 

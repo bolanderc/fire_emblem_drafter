@@ -31,7 +31,9 @@ class ClassAccess:
             for sets, ancestors in self.variants(variable):
                 if parents in ancestors or any("corrin" in marriage for marriage in ancestors):
                     continue
-                families = child_sets(unit, parents, self.talent, lambda _: sets)
+                ordered_parents = tuple(sorted(parents, key=lambda parent: female(parent, self.solver.gender)))
+                families = child_sets(unit, ordered_parents, self.talent,
+                                      lambda parent: sets if parent == variable else innate_sets(parent, self.talent))
                 variants.add((families, tuple(sorted(set(ancestors + (parents,))))))
         return tuple(sorted(variants))
 

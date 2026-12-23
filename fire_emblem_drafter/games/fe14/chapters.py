@@ -1,7 +1,7 @@
 """Recruitment windows and optional chapter reachability."""
 
 from ...models import Chapter
-from .data import AFTER_MAP, CAMPAIGNS, CHAPTER_NAMES, CHILD_MAP, CHILDREN, NAMES, RECRUITMENT, TEMPORARY
+from .data import AFTER_MAP, CAMPAIGNS, CHAPTER_NAMES, CHILDREN, RECRUITMENT, TEMPORARY
 
 
 DLC_MAPS = {

@@ -406,7 +406,6 @@
       {
         "chapter": {
           "available_character_ids": [
-            "asugi",
             "azura",
             "beruka",
             "caeldori",
@@ -446,7 +445,6 @@
           "route_choice_id": null
         },
         "usable_character_ids": [
-          "asugi",
           "azura",
           "beruka",
           "caeldori",
@@ -462,7 +460,6 @@
         "chapter": {
           "available_character_ids": [
             "arthur",
-            "asugi",
             "azura",
             "benny",
             "beruka",
@@ -507,7 +504,6 @@
           "route_choice_id": null
         },
         "usable_character_ids": [
-          "asugi",
           "azura",
           "benny",
           "beruka",
@@ -2403,20 +2399,27 @@
       {
         "chapter": {
           "available_character_ids": [
+            "arthur",
             "asugi",
             "azura",
+            "benny",
             "beruka",
             "caeldori",
             "camilla",
+            "charlotte",
             "corrin",
+            "effie",
+            "elise",
             "gunter",
             "hana",
             "hayato",
             "hinata",
             "jakob",
+            "kaden",
             "kagero",
             "kana",
             "kaze",
+            "keaton",
             "mozu",
             "oboro",
             "orochi",
@@ -2425,8 +2428,10 @@
             "saizo",
             "sakura",
             "selena",
+            "silas",
             "subaki",
-            "takumi"
+            "takumi",
+            "velouria"
           ],
           "campaign": "revelation",
           "free_guest_character_ids": [],
@@ -2443,13 +2448,18 @@
         "usable_character_ids": [
           "asugi",
           "azura",
+          "benny",
           "beruka",
           "caeldori",
           "camilla",
+          "charlotte",
           "corrin",
           "kaze",
+          "keaton",
           "saizo",
-          "subaki"
+          "silas",
+          "subaki",
+          "velouria"
         ]
       },
       {
@@ -3077,7 +3087,6 @@
       {
         "chapter": {
           "available_character_ids": [
-            "asugi",
             "azura",
             "beruka",
             "caeldori",
@@ -3118,7 +3127,6 @@
           "route_choice_id": null
         },
         "usable_character_ids": [
-          "asugi",
           "azura",
           "beruka",
           "caeldori",
@@ -3712,12 +3720,12 @@
     ],
     "class_assignments": [
       {
-        "assigned_class_id": "samurai",
+        "assigned_class_id": "fighter",
         "canon_class_id": "ninja",
         "character_id": "asugi",
         "earliest_reclass_chapter_id": "",
         "intermediate_class_ids": [],
-        "promotion_class_id": "swordmaster",
+        "promotion_class_id": "berserker",
         "promotion_weapon_type": ""
       },
       {
@@ -3739,25 +3747,25 @@
         "promotion_weapon_type": ""
       },
       {
-        "assigned_class_id": "ninja",
+        "assigned_class_id": "fighter",
         "canon_class_id": "wyvern-rider",
         "character_id": "beruka",
         "earliest_reclass_chapter_id": "",
         "intermediate_class_ids": [],
-        "promotion_class_id": "mechanist",
+        "promotion_class_id": "berserker",
         "promotion_weapon_type": ""
       },
       {
-        "assigned_class_id": "ninja",
+        "assigned_class_id": "nohr-prince",
         "canon_class_id": "sky-knight",
         "character_id": "caeldori",
         "earliest_reclass_chapter_id": "",
         "intermediate_class_ids": [],
-        "promotion_class_id": "master-ninja",
+        "promotion_class_id": "hoshido-noble",
         "promotion_weapon_type": ""
       },
       {
-        "assigned_class_id": "wyvern-lord",
+        "assigned_class_id": "malig-knight",
         "canon_class_id": "malig-knight",
         "character_id": "camilla",
         "earliest_reclass_chapter_id": "",
@@ -3766,21 +3774,21 @@
         "promotion_weapon_type": ""
       },
       {
-        "assigned_class_id": "fighter",
+        "assigned_class_id": "troubadour",
         "canon_class_id": "fighter",
         "character_id": "charlotte",
         "earliest_reclass_chapter_id": "",
         "intermediate_class_ids": [],
-        "promotion_class_id": "hero",
+        "promotion_class_id": "strategist",
         "promotion_weapon_type": ""
       },
       {
-        "assigned_class_id": "wyvern-rider",
+        "assigned_class_id": "sky-knight",
         "canon_class_id": "nohr-prince",
         "character_id": "corrin",
         "earliest_reclass_chapter_id": "",
         "intermediate_class_ids": [],
-        "promotion_class_id": "wyvern-lord",
+        "promotion_class_id": "falcon-knight",
         "promotion_weapon_type": ""
       },
       {
@@ -3793,34 +3801,34 @@
         "promotion_weapon_type": ""
       },
       {
-        "assigned_class_id": "troubadour",
+        "assigned_class_id": "dark-mage",
         "canon_class_id": "troubadour",
         "character_id": "forrest",
         "earliest_reclass_chapter_id": "",
         "intermediate_class_ids": [],
-        "promotion_class_id": "strategist",
+        "promotion_class_id": "dark-knight",
         "promotion_weapon_type": ""
       },
       {
-        "assigned_class_id": "samurai",
+        "assigned_class_id": "cavalier",
         "canon_class_id": "ninja",
         "character_id": "kaze",
         "earliest_reclass_chapter_id": "",
         "intermediate_class_ids": [],
-        "promotion_class_id": "master-of-arms",
+        "promotion_class_id": "great-knight",
         "promotion_weapon_type": ""
       },
       {
-        "assigned_class_id": "wyvern-rider",
+        "assigned_class_id": "wolfskin",
         "canon_class_id": "wolfskin",
         "character_id": "keaton",
         "earliest_reclass_chapter_id": "",
         "intermediate_class_ids": [],
-        "promotion_class_id": "wyvern-lord",
+        "promotion_class_id": "wolfssegner",
         "promotion_weapon_type": ""
       },
       {
-        "assigned_class_id": "sorcerer",
+        "assigned_class_id": "butler",
         "canon_class_id": "dark-knight",
         "character_id": "leo",
         "earliest_reclass_chapter_id": "",
@@ -3829,48 +3837,48 @@
         "promotion_weapon_type": ""
       },
       {
-        "assigned_class_id": "dark-mage",
+        "assigned_class_id": "troubadour",
         "canon_class_id": "dark-mage",
         "character_id": "odin",
         "earliest_reclass_chapter_id": "",
         "intermediate_class_ids": [],
-        "promotion_class_id": "dark-knight",
+        "promotion_class_id": "strategist",
         "promotion_weapon_type": ""
       },
       {
-        "assigned_class_id": "fighter",
+        "assigned_class_id": "dark-mage",
         "canon_class_id": "cavalier",
         "character_id": "peri",
         "earliest_reclass_chapter_id": "",
         "intermediate_class_ids": [],
-        "promotion_class_id": "berserker",
+        "promotion_class_id": "sorcerer",
         "promotion_weapon_type": ""
       },
       {
-        "assigned_class_id": "ninja",
+        "assigned_class_id": "samurai",
         "canon_class_id": "ninja",
         "character_id": "saizo",
         "earliest_reclass_chapter_id": "",
         "intermediate_class_ids": [],
-        "promotion_class_id": "master-ninja",
+        "promotion_class_id": "swordmaster",
         "promotion_weapon_type": ""
       },
       {
-        "assigned_class_id": "cavalier",
+        "assigned_class_id": "ninja",
         "canon_class_id": "cavalier",
         "character_id": "silas",
         "earliest_reclass_chapter_id": "",
         "intermediate_class_ids": [],
-        "promotion_class_id": "great-knight",
+        "promotion_class_id": "mechanist",
         "promotion_weapon_type": ""
       },
       {
-        "assigned_class_id": "fighter",
+        "assigned_class_id": "troubadour",
         "canon_class_id": "cavalier",
         "character_id": "sophie",
         "earliest_reclass_chapter_id": "",
         "intermediate_class_ids": [],
-        "promotion_class_id": "berserker",
+        "promotion_class_id": "strategist",
         "promotion_weapon_type": ""
       },
       {
@@ -3883,12 +3891,12 @@
         "promotion_weapon_type": ""
       },
       {
-        "assigned_class_id": "troubadour",
+        "assigned_class_id": "fighter",
         "canon_class_id": "wolfskin",
         "character_id": "velouria",
         "earliest_reclass_chapter_id": "",
         "intermediate_class_ids": [],
-        "promotion_class_id": "strategist",
+        "promotion_class_id": "hero",
         "promotion_weapon_type": ""
       }
     ],
@@ -4914,7 +4922,12 @@
           "choices": [
             {
               "friendships": [],
-              "marriages": []
+              "marriages": [
+                [
+                  "charlotte",
+                  "saizo"
+                ]
+              ]
             }
           ]
         },
@@ -4951,12 +4964,7 @@
           "choices": [
             {
               "friendships": [],
-              "marriages": [
-                [
-                  "beruka",
-                  "saizo"
-                ]
-              ]
+              "marriages": []
             }
           ]
         },
@@ -4966,14 +4974,6 @@
             {
               "friendships": [],
               "marriages": [
-                [
-                  "asugi",
-                  "caeldori"
-                ],
-                [
-                  "beruka",
-                  "saizo"
-                ],
                 [
                   "corrin",
                   "subaki"
@@ -5007,19 +5007,33 @@
               "friendships": [
                 [
                   "corrin",
-                  "beruka"
+                  "azura"
                 ]
               ],
               "marriages": []
             },
             {
+              "friendships": [],
+              "marriages": [
+                [
+                  "corrin",
+                  "subaki"
+                ]
+              ]
+            },
+            {
               "friendships": [
                 [
                   "corrin",
-                  "camilla"
+                  "caeldori"
                 ]
               ],
-              "marriages": []
+              "marriages": [
+                [
+                  "corrin",
+                  "subaki"
+                ]
+              ]
             }
           ]
         },
@@ -5045,7 +5059,12 @@
           "character_id": "kaze",
           "choices": [
             {
-              "friendships": [],
+              "friendships": [
+                [
+                  "kaze",
+                  "silas"
+                ]
+              ],
               "marriages": []
             }
           ]
@@ -5055,12 +5074,7 @@
           "choices": [
             {
               "friendships": [],
-              "marriages": [
-                [
-                  "camilla",
-                  "keaton"
-                ]
-              ]
+              "marriages": []
             }
           ]
         },
@@ -5077,7 +5091,12 @@
           "character_id": "odin",
           "choices": [
             {
-              "friendships": [],
+              "friendships": [
+                [
+                  "odin",
+                  "leo"
+                ]
+              ],
               "marriages": []
             }
           ]
@@ -5086,12 +5105,7 @@
           "character_id": "peri",
           "choices": [
             {
-              "friendships": [
-                [
-                  "peri",
-                  "charlotte"
-                ]
-              ],
+              "friendships": [],
               "marriages": []
             }
           ]
@@ -5109,7 +5123,12 @@
           "character_id": "silas",
           "choices": [
             {
-              "friendships": [],
+              "friendships": [
+                [
+                  "silas",
+                  "kaze"
+                ]
+              ],
               "marriages": []
             }
           ]
@@ -5118,20 +5137,19 @@
           "character_id": "sophie",
           "choices": [
             {
-              "friendships": [
-                [
-                  "sophie",
-                  "velouria"
-                ]
-              ],
+              "friendships": [],
               "marriages": [
                 [
                   "azura",
                   "silas"
                 ],
                 [
-                  "camilla",
-                  "keaton"
+                  "beruka",
+                  "leo"
+                ],
+                [
+                  "forrest",
+                  "sophie"
                 ]
               ]
             }
@@ -5156,20 +5174,7 @@
           "choices": [
             {
               "friendships": [],
-              "marriages": [
-                [
-                  "camilla",
-                  "keaton"
-                ],
-                [
-                  "charlotte",
-                  "leo"
-                ],
-                [
-                  "forrest",
-                  "velouria"
-                ]
-              ]
+              "marriages": []
             }
           ]
         }
@@ -5190,6 +5195,19 @@
             0,
             3,
             0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "class_id": "butler",
+          "stats": [
+            0,
+            2,
+            0,
+            3,
+            3,
             0,
             0,
             0
@@ -5235,6 +5253,19 @@
           ]
         },
         {
+          "class_id": "falcon-knight",
+          "stats": [
+            0,
+            0,
+            0,
+            3,
+            0,
+            0,
+            3,
+            1
+          ]
+        },
+        {
           "class_id": "fighter",
           "stats": [
             4,
@@ -5268,6 +5299,19 @@
             3,
             3,
             0,
+            2,
+            0,
+            0
+          ]
+        },
+        {
+          "class_id": "hoshido-noble",
+          "stats": [
+            2,
+            0,
+            1,
+            1,
+            2,
             2,
             0,
             0
@@ -5310,32 +5354,6 @@
             2,
             2,
             1
-          ]
-        },
-        {
-          "class_id": "master-ninja",
-          "stats": [
-            0,
-            0,
-            2,
-            4,
-            0,
-            0,
-            0,
-            1
-          ]
-        },
-        {
-          "class_id": "master-of-arms",
-          "stats": [
-            2,
-            0,
-            2,
-            2,
-            0,
-            2,
-            0,
-            0
           ]
         },
         {
@@ -5482,16 +5500,16 @@
           ]
         },
         {
-          "class_id": "wyvern-lord",
+          "class_id": "wolfssegner",
           "stats": [
-            3,
+            4,
+            0,
+            0,
+            4,
             0,
             0,
             0,
-            0,
-            3,
-            0,
-            1
+            0
           ]
         },
         {
@@ -5514,13 +5532,13 @@
           "choices": [
             {
               "class_ids": [
+                "fighter",
                 "ninja",
-                "samurai",
-                "wyvern-rider"
+                "samurai"
               ],
               "grandparent_choices": [],
               "parent_ids": [
-                "beruka",
+                "charlotte",
                 "saizo"
               ],
               "recruitment_class_id": "ninja",
@@ -5533,9 +5551,9 @@
           "choices": [
             {
               "class_ids": [
+                "nohr-prince",
                 "samurai",
-                "sky-knight",
-                "spear-fighter"
+                "sky-knight"
               ],
               "grandparent_choices": [],
               "parent_ids": [
@@ -5553,12 +5571,12 @@
             {
               "class_ids": [
                 "dark-mage",
-                "fighter",
-                "troubadour"
+                "troubadour",
+                "wyvern-rider"
               ],
               "grandparent_choices": [],
               "parent_ids": [
-                "charlotte",
+                "beruka",
                 "leo"
               ],
               "recruitment_class_id": "troubadour",
@@ -5681,20 +5699,27 @@
       },
       {
         "available_character_ids": [
+          "arthur",
           "asugi",
           "azura",
+          "benny",
           "beruka",
           "caeldori",
           "camilla",
+          "charlotte",
           "corrin",
+          "effie",
+          "elise",
           "gunter",
           "hana",
           "hayato",
           "hinata",
           "jakob",
+          "kaden",
           "kagero",
           "kana",
           "kaze",
+          "keaton",
           "mozu",
           "oboro",
           "orochi",
@@ -5703,8 +5728,10 @@
           "saizo",
           "sakura",
           "selena",
+          "silas",
           "subaki",
-          "takumi"
+          "takumi",
+          "velouria"
         ],
         "campaign": "revelation",
         "free_guest_character_ids": [],
@@ -5818,7 +5845,6 @@
       },
       {
         "available_character_ids": [
-          "asugi",
           "azura",
           "beruka",
           "caeldori",
@@ -5861,297 +5887,6 @@
     ],
     "routes": [],
     "supports": [
-      {
-        "affinities": [
-          "",
-          ""
-        ],
-        "bonus_choices": [
-          {
-            "attack_bonuses": [
-              {
-                "attack": 0,
-                "avoid": 0,
-                "critical": 3,
-                "critical_avoid": 0,
-                "defense": 0,
-                "hit": 10
-              },
-              {
-                "attack": 0,
-                "avoid": 0,
-                "critical": 3,
-                "critical_avoid": 0,
-                "defense": 0,
-                "hit": 15
-              },
-              {
-                "attack": 0,
-                "avoid": 0,
-                "critical": 6,
-                "critical_avoid": 0,
-                "defense": 0,
-                "hit": 15
-              },
-              {
-                "attack": 0,
-                "avoid": 0,
-                "critical": 9,
-                "critical_avoid": 0,
-                "defense": 0,
-                "hit": 20
-              }
-            ],
-            "guard_bonuses": [
-              [
-                0,
-                0,
-                1,
-                0,
-                0,
-                0,
-                0,
-                0
-              ],
-              [
-                0,
-                0,
-                1,
-                0,
-                0,
-                1,
-                0,
-                0
-              ],
-              [
-                0,
-                0,
-                2,
-                0,
-                0,
-                1,
-                0,
-                0
-              ],
-              [
-                0,
-                0,
-                2,
-                0,
-                1,
-                2,
-                0,
-                0
-              ]
-            ],
-            "marriages": []
-          }
-        ],
-        "bonuses": [
-          {
-            "attack": 0,
-            "avoid": 0,
-            "critical": 3,
-            "critical_avoid": 0,
-            "defense": 0,
-            "hit": 10
-          },
-          {
-            "attack": 0,
-            "avoid": 0,
-            "critical": 3,
-            "critical_avoid": 0,
-            "defense": 0,
-            "hit": 15
-          },
-          {
-            "attack": 0,
-            "avoid": 0,
-            "critical": 6,
-            "critical_avoid": 0,
-            "defense": 0,
-            "hit": 15
-          }
-        ],
-        "chapter_requirements": null,
-        "character_ids": [
-          "asugi",
-          "beruka"
-        ],
-        "directional": true,
-        "family_conditions": [
-          [
-            [
-              "beruka",
-              "saizo"
-            ]
-          ]
-        ],
-        "family_point_requirements": [
-          0,
-          4,
-          8
-        ],
-        "family_starting_rank": "C",
-        "friendship_rank": "",
-        "maximum_rank": "A",
-        "ordinary_support": false,
-        "point_requirements": [
-          0,
-          4,
-          8
-        ],
-        "starting_points": 0,
-        "starting_rank": "C"
-      },
-      {
-        "affinities": [
-          "",
-          ""
-        ],
-        "bonus_choices": [
-          {
-            "attack_bonuses": [
-              {
-                "attack": 0,
-                "avoid": 0,
-                "critical": 3,
-                "critical_avoid": 0,
-                "defense": 0,
-                "hit": 10
-              },
-              {
-                "attack": 0,
-                "avoid": 0,
-                "critical": 3,
-                "critical_avoid": 5,
-                "defense": 0,
-                "hit": 10
-              },
-              {
-                "attack": 0,
-                "avoid": 0,
-                "critical": 6,
-                "critical_avoid": 5,
-                "defense": 0,
-                "hit": 10
-              },
-              {
-                "attack": 0,
-                "avoid": 0,
-                "critical": 12,
-                "critical_avoid": 5,
-                "defense": 0,
-                "hit": 10
-              }
-            ],
-            "guard_bonuses": [
-              [
-                0,
-                0,
-                0,
-                0,
-                1,
-                0,
-                0,
-                0
-              ],
-              [
-                0,
-                0,
-                0,
-                0,
-                1,
-                1,
-                0,
-                0
-              ],
-              [
-                0,
-                0,
-                1,
-                0,
-                1,
-                1,
-                0,
-                0
-              ],
-              [
-                0,
-                0,
-                1,
-                0,
-                2,
-                2,
-                0,
-                0
-              ]
-            ],
-            "marriages": [
-              [
-                "beruka",
-                "saizo"
-              ]
-            ]
-          }
-        ],
-        "bonuses": [
-          {
-            "attack": 0,
-            "avoid": 0,
-            "critical": 3,
-            "critical_avoid": 0,
-            "defense": 0,
-            "hit": 10
-          },
-          {
-            "attack": 0,
-            "avoid": 0,
-            "critical": 3,
-            "critical_avoid": 5,
-            "defense": 0,
-            "hit": 10
-          },
-          {
-            "attack": 0,
-            "avoid": 0,
-            "critical": 6,
-            "critical_avoid": 5,
-            "defense": 0,
-            "hit": 10
-          }
-        ],
-        "chapter_requirements": null,
-        "character_ids": [
-          "beruka",
-          "asugi"
-        ],
-        "directional": true,
-        "family_conditions": [
-          [
-            [
-              "beruka",
-              "saizo"
-            ]
-          ]
-        ],
-        "family_point_requirements": [
-          0,
-          4,
-          8
-        ],
-        "family_starting_rank": "C",
-        "friendship_rank": "",
-        "maximum_rank": "A",
-        "ordinary_support": false,
-        "point_requirements": [
-          0,
-          4,
-          8
-        ],
-        "starting_points": 0,
-        "starting_rank": "C"
-      },
       {
         "affinities": [
           "",
@@ -6351,39 +6086,39 @@
                 0
               ],
               [
-                0,
+                1,
                 0,
                 0,
                 0,
                 1,
-                1,
+                0,
                 0,
                 0
               ],
               [
-                0,
-                0,
                 1,
                 0,
                 1,
+                0,
                 1,
+                0,
                 0,
                 0
               ],
               [
-                0,
+                2,
                 0,
                 1,
+                1,
+                1,
                 0,
-                2,
-                2,
                 0,
                 0
               ]
             ],
             "marriages": [
               [
-                "beruka",
+                "charlotte",
                 "saizo"
               ]
             ]
@@ -6443,6 +6178,297 @@
         ],
         "starting_points": 0,
         "starting_rank": ""
+      },
+      {
+        "affinities": [
+          "",
+          ""
+        ],
+        "bonus_choices": [
+          {
+            "attack_bonuses": [
+              {
+                "attack": 0,
+                "avoid": 0,
+                "critical": 3,
+                "critical_avoid": 0,
+                "defense": 0,
+                "hit": 10
+              },
+              {
+                "attack": 0,
+                "avoid": 0,
+                "critical": 3,
+                "critical_avoid": 0,
+                "defense": 0,
+                "hit": 15
+              },
+              {
+                "attack": 0,
+                "avoid": 0,
+                "critical": 6,
+                "critical_avoid": 0,
+                "defense": 0,
+                "hit": 15
+              },
+              {
+                "attack": 0,
+                "avoid": 0,
+                "critical": 9,
+                "critical_avoid": 0,
+                "defense": 0,
+                "hit": 20
+              }
+            ],
+            "guard_bonuses": [
+              [
+                1,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                2,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                2,
+                0,
+                0,
+                1,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                3,
+                0,
+                0,
+                2,
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "marriages": []
+          }
+        ],
+        "bonuses": [
+          {
+            "attack": 0,
+            "avoid": 0,
+            "critical": 3,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 10
+          },
+          {
+            "attack": 0,
+            "avoid": 0,
+            "critical": 3,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 15
+          },
+          {
+            "attack": 0,
+            "avoid": 0,
+            "critical": 6,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 15
+          }
+        ],
+        "chapter_requirements": null,
+        "character_ids": [
+          "asugi",
+          "charlotte"
+        ],
+        "directional": true,
+        "family_conditions": [
+          [
+            [
+              "charlotte",
+              "saizo"
+            ]
+          ]
+        ],
+        "family_point_requirements": [
+          0,
+          4,
+          8
+        ],
+        "family_starting_rank": "C",
+        "friendship_rank": "",
+        "maximum_rank": "A",
+        "ordinary_support": false,
+        "point_requirements": [
+          0,
+          4,
+          8
+        ],
+        "starting_points": 0,
+        "starting_rank": "C"
+      },
+      {
+        "affinities": [
+          "",
+          ""
+        ],
+        "bonus_choices": [
+          {
+            "attack_bonuses": [
+              {
+                "attack": 0,
+                "avoid": 0,
+                "critical": 3,
+                "critical_avoid": 0,
+                "defense": 0,
+                "hit": 10
+              },
+              {
+                "attack": 0,
+                "avoid": 0,
+                "critical": 3,
+                "critical_avoid": 5,
+                "defense": 0,
+                "hit": 10
+              },
+              {
+                "attack": 0,
+                "avoid": 0,
+                "critical": 6,
+                "critical_avoid": 5,
+                "defense": 0,
+                "hit": 10
+              },
+              {
+                "attack": 0,
+                "avoid": 0,
+                "critical": 12,
+                "critical_avoid": 5,
+                "defense": 0,
+                "hit": 10
+              }
+            ],
+            "guard_bonuses": [
+              [
+                0,
+                0,
+                0,
+                0,
+                1,
+                0,
+                0,
+                0
+              ],
+              [
+                1,
+                0,
+                0,
+                0,
+                1,
+                0,
+                0,
+                0
+              ],
+              [
+                1,
+                0,
+                1,
+                0,
+                1,
+                0,
+                0,
+                0
+              ],
+              [
+                2,
+                0,
+                1,
+                1,
+                1,
+                0,
+                0,
+                0
+              ]
+            ],
+            "marriages": [
+              [
+                "charlotte",
+                "saizo"
+              ]
+            ]
+          }
+        ],
+        "bonuses": [
+          {
+            "attack": 0,
+            "avoid": 0,
+            "critical": 3,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 10
+          },
+          {
+            "attack": 0,
+            "avoid": 0,
+            "critical": 3,
+            "critical_avoid": 5,
+            "defense": 0,
+            "hit": 10
+          },
+          {
+            "attack": 0,
+            "avoid": 0,
+            "critical": 6,
+            "critical_avoid": 5,
+            "defense": 0,
+            "hit": 10
+          }
+        ],
+        "chapter_requirements": null,
+        "character_ids": [
+          "charlotte",
+          "asugi"
+        ],
+        "directional": true,
+        "family_conditions": [
+          [
+            [
+              "charlotte",
+              "saizo"
+            ]
+          ]
+        ],
+        "family_point_requirements": [
+          0,
+          4,
+          8
+        ],
+        "family_starting_rank": "C",
+        "friendship_rank": "",
+        "maximum_rank": "A",
+        "ordinary_support": false,
+        "point_requirements": [
+          0,
+          4,
+          8
+        ],
+        "starting_points": 0,
+        "starting_rank": "C"
       },
       {
         "affinities": [
@@ -6629,39 +6655,39 @@
                 0
               ],
               [
-                0,
+                1,
                 0,
                 0,
                 0,
                 1,
-                1,
+                0,
                 0,
                 0
               ],
               [
-                0,
-                0,
                 1,
                 0,
                 1,
+                0,
                 1,
+                0,
                 0,
                 0
               ],
               [
-                0,
+                2,
                 0,
                 1,
+                1,
+                1,
                 0,
-                2,
-                2,
                 0,
                 0
               ]
             ],
             "marriages": [
               [
-                "beruka",
+                "charlotte",
                 "saizo"
               ]
             ]
@@ -6834,7 +6860,7 @@
         "family_conditions": [
           [
             [
-              "beruka",
+              "charlotte",
               "saizo"
             ]
           ]
@@ -6909,39 +6935,39 @@
                 0
               ],
               [
-                0,
+                1,
                 0,
                 0,
                 0,
                 1,
-                1,
+                0,
                 0,
                 0
               ],
               [
-                0,
-                0,
                 1,
                 0,
                 1,
+                0,
                 1,
+                0,
                 0,
                 0
               ],
               [
-                0,
+                2,
                 0,
                 1,
+                1,
+                1,
                 0,
-                2,
-                2,
                 0,
                 0
               ]
             ],
             "marriages": [
               [
-                "beruka",
+                "charlotte",
                 "saizo"
               ]
             ]
@@ -6982,7 +7008,7 @@
         "family_conditions": [
           [
             [
-              "beruka",
+              "charlotte",
               "saizo"
             ]
           ]
@@ -7194,39 +7220,39 @@
                 0
               ],
               [
-                0,
+                1,
                 0,
                 0,
                 0,
                 1,
-                1,
+                0,
                 0,
                 0
               ],
               [
-                0,
-                0,
                 1,
                 0,
                 1,
+                0,
                 1,
+                0,
                 0,
                 0
               ],
               [
-                0,
+                2,
                 0,
                 1,
+                1,
+                1,
                 0,
-                2,
-                2,
                 0,
                 0
               ]
             ],
             "marriages": [
               [
-                "beruka",
+                "charlotte",
                 "saizo"
               ]
             ]
@@ -12367,6 +12393,297 @@
             "attack_bonuses": [
               {
                 "attack": 0,
+                "avoid": 0,
+                "critical": 3,
+                "critical_avoid": 0,
+                "defense": 0,
+                "hit": 10
+              },
+              {
+                "attack": 0,
+                "avoid": 0,
+                "critical": 3,
+                "critical_avoid": 5,
+                "defense": 0,
+                "hit": 10
+              },
+              {
+                "attack": 0,
+                "avoid": 0,
+                "critical": 6,
+                "critical_avoid": 5,
+                "defense": 0,
+                "hit": 10
+              },
+              {
+                "attack": 0,
+                "avoid": 0,
+                "critical": 12,
+                "critical_avoid": 5,
+                "defense": 0,
+                "hit": 10
+              }
+            ],
+            "guard_bonuses": [
+              [
+                0,
+                1,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                1,
+                0,
+                0,
+                0,
+                1,
+                0,
+                0
+              ],
+              [
+                0,
+                1,
+                0,
+                1,
+                0,
+                1,
+                0,
+                0
+              ],
+              [
+                0,
+                1,
+                0,
+                1,
+                1,
+                2,
+                0,
+                0
+              ]
+            ],
+            "marriages": [
+              [
+                "beruka",
+                "leo"
+              ]
+            ]
+          }
+        ],
+        "bonuses": [
+          {
+            "attack": 0,
+            "avoid": 0,
+            "critical": 3,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 10
+          },
+          {
+            "attack": 0,
+            "avoid": 0,
+            "critical": 3,
+            "critical_avoid": 5,
+            "defense": 0,
+            "hit": 10
+          },
+          {
+            "attack": 0,
+            "avoid": 0,
+            "critical": 6,
+            "critical_avoid": 5,
+            "defense": 0,
+            "hit": 10
+          }
+        ],
+        "chapter_requirements": null,
+        "character_ids": [
+          "beruka",
+          "forrest"
+        ],
+        "directional": true,
+        "family_conditions": [
+          [
+            [
+              "beruka",
+              "leo"
+            ]
+          ]
+        ],
+        "family_point_requirements": [
+          0,
+          4,
+          8
+        ],
+        "family_starting_rank": "C",
+        "friendship_rank": "",
+        "maximum_rank": "A",
+        "ordinary_support": false,
+        "point_requirements": [
+          0,
+          4,
+          8
+        ],
+        "starting_points": 0,
+        "starting_rank": "C"
+      },
+      {
+        "affinities": [
+          "",
+          ""
+        ],
+        "bonus_choices": [
+          {
+            "attack_bonuses": [
+              {
+                "attack": 0,
+                "avoid": 0,
+                "critical": 3,
+                "critical_avoid": 0,
+                "defense": 0,
+                "hit": 10
+              },
+              {
+                "attack": 0,
+                "avoid": 0,
+                "critical": 3,
+                "critical_avoid": 0,
+                "defense": 0,
+                "hit": 15
+              },
+              {
+                "attack": 0,
+                "avoid": 0,
+                "critical": 6,
+                "critical_avoid": 0,
+                "defense": 0,
+                "hit": 15
+              },
+              {
+                "attack": 0,
+                "avoid": 0,
+                "critical": 9,
+                "critical_avoid": 0,
+                "defense": 0,
+                "hit": 20
+              }
+            ],
+            "guard_bonuses": [
+              [
+                0,
+                0,
+                1,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                1,
+                0,
+                0,
+                1,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                2,
+                0,
+                0,
+                1,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                2,
+                0,
+                1,
+                2,
+                0,
+                0
+              ]
+            ],
+            "marriages": []
+          }
+        ],
+        "bonuses": [
+          {
+            "attack": 0,
+            "avoid": 0,
+            "critical": 3,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 10
+          },
+          {
+            "attack": 0,
+            "avoid": 0,
+            "critical": 3,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 15
+          },
+          {
+            "attack": 0,
+            "avoid": 0,
+            "critical": 6,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 15
+          }
+        ],
+        "chapter_requirements": null,
+        "character_ids": [
+          "forrest",
+          "beruka"
+        ],
+        "directional": true,
+        "family_conditions": [
+          [
+            [
+              "beruka",
+              "leo"
+            ]
+          ]
+        ],
+        "family_point_requirements": [
+          0,
+          4,
+          8
+        ],
+        "family_starting_rank": "C",
+        "friendship_rank": "",
+        "maximum_rank": "A",
+        "ordinary_support": false,
+        "point_requirements": [
+          0,
+          4,
+          8
+        ],
+        "starting_points": 0,
+        "starting_rank": "C"
+      },
+      {
+        "affinities": [
+          "",
+          ""
+        ],
+        "bonus_choices": [
+          {
+            "attack_bonuses": [
+              {
+                "attack": 0,
                 "avoid": 5,
                 "critical": 0,
                 "critical_avoid": 0,
@@ -12995,6 +13312,14 @@
             "critical_avoid": 5,
             "defense": 0,
             "hit": 10
+          },
+          {
+            "attack": 0,
+            "avoid": 0,
+            "critical": 12,
+            "critical_avoid": 5,
+            "defense": 0,
+            "hit": 10
           }
         ],
         "chapter_requirements": null,
@@ -13007,12 +13332,13 @@
         "family_point_requirements": [],
         "family_starting_rank": "C",
         "friendship_rank": "",
-        "maximum_rank": "A",
+        "maximum_rank": "S",
         "ordinary_support": true,
         "point_requirements": [
           3,
           7,
-          11
+          11,
+          16
         ],
         "starting_points": 0,
         "starting_rank": ""
@@ -13127,6 +13453,14 @@
             "critical_avoid": 0,
             "defense": 0,
             "hit": 15
+          },
+          {
+            "attack": 0,
+            "avoid": 0,
+            "critical": 9,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 20
           }
         ],
         "chapter_requirements": null,
@@ -13139,12 +13473,13 @@
         "family_point_requirements": [],
         "family_starting_rank": "C",
         "friendship_rank": "",
-        "maximum_rank": "A",
+        "maximum_rank": "S",
         "ordinary_support": true,
         "point_requirements": [
           3,
           7,
-          11
+          11,
+          16
         ],
         "starting_points": 0,
         "starting_rank": ""
@@ -13523,14 +13858,6 @@
             "critical_avoid": 5,
             "defense": 0,
             "hit": 10
-          },
-          {
-            "attack": 0,
-            "avoid": 0,
-            "critical": 12,
-            "critical_avoid": 5,
-            "defense": 0,
-            "hit": 10
           }
         ],
         "chapter_requirements": null,
@@ -13543,13 +13870,12 @@
         "family_point_requirements": [],
         "family_starting_rank": "C",
         "friendship_rank": "",
-        "maximum_rank": "S",
+        "maximum_rank": "A",
         "ordinary_support": true,
         "point_requirements": [
           3,
           7,
-          11,
-          16
+          11
         ],
         "starting_points": 0,
         "starting_rank": ""
@@ -13664,14 +13990,6 @@
             "critical_avoid": 0,
             "defense": 0,
             "hit": 15
-          },
-          {
-            "attack": 0,
-            "avoid": 0,
-            "critical": 9,
-            "critical_avoid": 0,
-            "defense": 0,
-            "hit": 20
           }
         ],
         "chapter_requirements": null,
@@ -13684,13 +14002,12 @@
         "family_point_requirements": [],
         "family_starting_rank": "C",
         "friendship_rank": "",
-        "maximum_rank": "S",
+        "maximum_rank": "A",
         "ordinary_support": true,
         "point_requirements": [
           3,
           7,
-          11,
-          16
+          11
         ],
         "starting_points": 0,
         "starting_rank": ""
@@ -14513,8 +14830,8 @@
         "family_conditions": [],
         "family_point_requirements": [],
         "family_starting_rank": "C",
-        "friendship_rank": "",
-        "maximum_rank": "A",
+        "friendship_rank": "A+",
+        "maximum_rank": "A+",
         "ordinary_support": true,
         "point_requirements": [
           3,
@@ -16982,297 +17299,6 @@
             "attack_bonuses": [
               {
                 "attack": 0,
-                "avoid": 0,
-                "critical": 3,
-                "critical_avoid": 0,
-                "defense": 0,
-                "hit": 10
-              },
-              {
-                "attack": 0,
-                "avoid": 0,
-                "critical": 3,
-                "critical_avoid": 5,
-                "defense": 0,
-                "hit": 10
-              },
-              {
-                "attack": 0,
-                "avoid": 0,
-                "critical": 6,
-                "critical_avoid": 5,
-                "defense": 0,
-                "hit": 10
-              },
-              {
-                "attack": 0,
-                "avoid": 0,
-                "critical": 12,
-                "critical_avoid": 5,
-                "defense": 0,
-                "hit": 10
-              }
-            ],
-            "guard_bonuses": [
-              [
-                0,
-                1,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0
-              ],
-              [
-                1,
-                1,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0
-              ],
-              [
-                1,
-                1,
-                0,
-                1,
-                0,
-                0,
-                0,
-                0
-              ],
-              [
-                2,
-                1,
-                0,
-                2,
-                0,
-                0,
-                0,
-                0
-              ]
-            ],
-            "marriages": [
-              [
-                "charlotte",
-                "leo"
-              ]
-            ]
-          }
-        ],
-        "bonuses": [
-          {
-            "attack": 0,
-            "avoid": 0,
-            "critical": 3,
-            "critical_avoid": 0,
-            "defense": 0,
-            "hit": 10
-          },
-          {
-            "attack": 0,
-            "avoid": 0,
-            "critical": 3,
-            "critical_avoid": 5,
-            "defense": 0,
-            "hit": 10
-          },
-          {
-            "attack": 0,
-            "avoid": 0,
-            "critical": 6,
-            "critical_avoid": 5,
-            "defense": 0,
-            "hit": 10
-          }
-        ],
-        "chapter_requirements": null,
-        "character_ids": [
-          "charlotte",
-          "forrest"
-        ],
-        "directional": true,
-        "family_conditions": [
-          [
-            [
-              "charlotte",
-              "leo"
-            ]
-          ]
-        ],
-        "family_point_requirements": [
-          0,
-          4,
-          8
-        ],
-        "family_starting_rank": "C",
-        "friendship_rank": "",
-        "maximum_rank": "A",
-        "ordinary_support": false,
-        "point_requirements": [
-          0,
-          4,
-          8
-        ],
-        "starting_points": 0,
-        "starting_rank": "C"
-      },
-      {
-        "affinities": [
-          "",
-          ""
-        ],
-        "bonus_choices": [
-          {
-            "attack_bonuses": [
-              {
-                "attack": 0,
-                "avoid": 0,
-                "critical": 3,
-                "critical_avoid": 0,
-                "defense": 0,
-                "hit": 10
-              },
-              {
-                "attack": 0,
-                "avoid": 0,
-                "critical": 3,
-                "critical_avoid": 0,
-                "defense": 0,
-                "hit": 15
-              },
-              {
-                "attack": 0,
-                "avoid": 0,
-                "critical": 6,
-                "critical_avoid": 0,
-                "defense": 0,
-                "hit": 15
-              },
-              {
-                "attack": 0,
-                "avoid": 0,
-                "critical": 9,
-                "critical_avoid": 0,
-                "defense": 0,
-                "hit": 20
-              }
-            ],
-            "guard_bonuses": [
-              [
-                1,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0
-              ],
-              [
-                2,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0
-              ],
-              [
-                2,
-                0,
-                0,
-                1,
-                0,
-                0,
-                0,
-                0
-              ],
-              [
-                3,
-                0,
-                0,
-                2,
-                0,
-                0,
-                0,
-                0
-              ]
-            ],
-            "marriages": []
-          }
-        ],
-        "bonuses": [
-          {
-            "attack": 0,
-            "avoid": 0,
-            "critical": 3,
-            "critical_avoid": 0,
-            "defense": 0,
-            "hit": 10
-          },
-          {
-            "attack": 0,
-            "avoid": 0,
-            "critical": 3,
-            "critical_avoid": 0,
-            "defense": 0,
-            "hit": 15
-          },
-          {
-            "attack": 0,
-            "avoid": 0,
-            "critical": 6,
-            "critical_avoid": 0,
-            "defense": 0,
-            "hit": 15
-          }
-        ],
-        "chapter_requirements": null,
-        "character_ids": [
-          "forrest",
-          "charlotte"
-        ],
-        "directional": true,
-        "family_conditions": [
-          [
-            [
-              "charlotte",
-              "leo"
-            ]
-          ]
-        ],
-        "family_point_requirements": [
-          0,
-          4,
-          8
-        ],
-        "family_starting_rank": "C",
-        "friendship_rank": "",
-        "maximum_rank": "A",
-        "ordinary_support": false,
-        "point_requirements": [
-          0,
-          4,
-          8
-        ],
-        "starting_points": 0,
-        "starting_rank": "C"
-      },
-      {
-        "affinities": [
-          "",
-          ""
-        ],
-        "bonus_choices": [
-          {
-            "attack_bonuses": [
-              {
-                "attack": 0,
                 "avoid": 5,
                 "critical": 0,
                 "critical_avoid": 0,
@@ -17901,14 +17927,6 @@
             "critical_avoid": 5,
             "defense": 0,
             "hit": 10
-          },
-          {
-            "attack": 0,
-            "avoid": 0,
-            "critical": 12,
-            "critical_avoid": 5,
-            "defense": 0,
-            "hit": 10
           }
         ],
         "chapter_requirements": null,
@@ -17921,13 +17939,12 @@
         "family_point_requirements": [],
         "family_starting_rank": "C",
         "friendship_rank": "",
-        "maximum_rank": "S",
+        "maximum_rank": "A",
         "ordinary_support": true,
         "point_requirements": [
           3,
           7,
-          11,
-          16
+          11
         ],
         "starting_points": 0,
         "starting_rank": ""
@@ -18042,14 +18059,6 @@
             "critical_avoid": 0,
             "defense": 0,
             "hit": 15
-          },
-          {
-            "attack": 0,
-            "avoid": 0,
-            "critical": 9,
-            "critical_avoid": 0,
-            "defense": 0,
-            "hit": 20
           }
         ],
         "chapter_requirements": null,
@@ -18062,13 +18071,12 @@
         "family_point_requirements": [],
         "family_starting_rank": "C",
         "friendship_rank": "",
-        "maximum_rank": "S",
+        "maximum_rank": "A",
         "ordinary_support": true,
         "point_requirements": [
           3,
           7,
-          11,
-          16
+          11
         ],
         "starting_points": 0,
         "starting_rank": ""
@@ -18711,6 +18719,14 @@
             "critical_avoid": 5,
             "defense": 0,
             "hit": 10
+          },
+          {
+            "attack": 0,
+            "avoid": 0,
+            "critical": 12,
+            "critical_avoid": 5,
+            "defense": 0,
+            "hit": 10
           }
         ],
         "chapter_requirements": null,
@@ -18723,12 +18739,13 @@
         "family_point_requirements": [],
         "family_starting_rank": "C",
         "friendship_rank": "",
-        "maximum_rank": "A",
+        "maximum_rank": "S",
         "ordinary_support": true,
         "point_requirements": [
           3,
           7,
-          11
+          11,
+          16
         ],
         "starting_points": 0,
         "starting_rank": ""
@@ -18843,6 +18860,14 @@
             "critical_avoid": 0,
             "defense": 0,
             "hit": 15
+          },
+          {
+            "attack": 0,
+            "avoid": 0,
+            "critical": 9,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 20
           }
         ],
         "chapter_requirements": null,
@@ -18855,12 +18880,13 @@
         "family_point_requirements": [],
         "family_starting_rank": "C",
         "friendship_rank": "",
-        "maximum_rank": "A",
+        "maximum_rank": "S",
         "ordinary_support": true,
         "point_requirements": [
           3,
           7,
-          11
+          11,
+          16
         ],
         "starting_points": 0,
         "starting_rank": ""
@@ -19446,39 +19472,39 @@
                 0
               ],
               [
+                0,
                 1,
+                0,
+                0,
+                0,
                 1,
-                0,
-                0,
-                0,
-                0,
                 0,
                 0
               ],
               [
-                1,
-                1,
                 0,
                 1,
                 0,
+                1,
                 0,
+                1,
                 0,
                 0
               ],
               [
-                2,
+                0,
                 1,
                 0,
+                1,
+                1,
                 2,
-                0,
-                0,
                 0,
                 0
               ]
             ],
             "marriages": [
               [
-                "charlotte",
+                "beruka",
                 "leo"
               ]
             ]
@@ -22451,7 +22477,7 @@
         "family_conditions": [
           [
             [
-              "charlotte",
+              "beruka",
               "leo"
             ]
           ]
@@ -22526,39 +22552,39 @@
                 0
               ],
               [
+                0,
                 1,
+                0,
+                0,
+                0,
                 1,
-                0,
-                0,
-                0,
-                0,
                 0,
                 0
               ],
               [
-                1,
-                1,
                 0,
                 1,
                 0,
+                1,
                 0,
+                1,
                 0,
                 0
               ],
               [
-                2,
+                0,
                 1,
                 0,
+                1,
+                1,
                 2,
-                0,
-                0,
                 0,
                 0
               ]
             ],
             "marriages": [
               [
-                "charlotte",
+                "beruka",
                 "leo"
               ]
             ]
@@ -22599,7 +22625,7 @@
         "family_conditions": [
           [
             [
-              "charlotte",
+              "beruka",
               "leo"
             ]
           ]
@@ -22736,6 +22762,14 @@
             "critical_avoid": 0,
             "defense": 0,
             "hit": 10
+          },
+          {
+            "attack": 0,
+            "avoid": 10,
+            "critical": 6,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 15
           }
         ],
         "chapter_requirements": null,
@@ -22748,12 +22782,13 @@
         "family_point_requirements": [],
         "family_starting_rank": "C",
         "friendship_rank": "",
-        "maximum_rank": "A",
+        "maximum_rank": "S",
         "ordinary_support": true,
         "point_requirements": [
           3,
           7,
-          11
+          11,
+          16
         ],
         "starting_points": 0,
         "starting_rank": ""
@@ -22811,39 +22846,39 @@
                 0
               ],
               [
+                0,
                 1,
+                0,
+                0,
+                0,
                 1,
-                0,
-                0,
-                0,
-                0,
                 0,
                 0
               ],
               [
-                1,
-                1,
                 0,
                 1,
                 0,
+                1,
                 0,
+                1,
                 0,
                 0
               ],
               [
-                2,
+                0,
                 1,
                 0,
+                1,
+                1,
                 2,
-                0,
-                0,
                 0,
                 0
               ]
             ],
             "marriages": [
               [
-                "charlotte",
+                "beruka",
                 "leo"
               ]
             ]
@@ -22873,6 +22908,14 @@
             "critical_avoid": 5,
             "defense": 0,
             "hit": 10
+          },
+          {
+            "attack": 0,
+            "avoid": 0,
+            "critical": 12,
+            "critical_avoid": 5,
+            "defense": 0,
+            "hit": 10
           }
         ],
         "chapter_requirements": null,
@@ -22885,12 +22928,13 @@
         "family_point_requirements": [],
         "family_starting_rank": "C",
         "friendship_rank": "",
-        "maximum_rank": "A",
+        "maximum_rank": "S",
         "ordinary_support": true,
         "point_requirements": [
           3,
           7,
-          11
+          11,
+          16
         ],
         "starting_points": 0,
         "starting_rank": ""
@@ -23010,14 +23054,6 @@
             "critical_avoid": 5,
             "defense": 0,
             "hit": 15
-          },
-          {
-            "attack": 0,
-            "avoid": 5,
-            "critical": 0,
-            "critical_avoid": 10,
-            "defense": 0,
-            "hit": 20
           }
         ],
         "chapter_requirements": null,
@@ -23030,13 +23066,12 @@
         "family_point_requirements": [],
         "family_starting_rank": "C",
         "friendship_rank": "",
-        "maximum_rank": "S",
+        "maximum_rank": "A",
         "ordinary_support": true,
         "point_requirements": [
           3,
           7,
-          11,
-          16
+          11
         ],
         "starting_points": 0,
         "starting_rank": ""
@@ -23094,39 +23129,39 @@
                 0
               ],
               [
+                0,
                 1,
+                0,
+                0,
+                0,
                 1,
-                0,
-                0,
-                0,
-                0,
                 0,
                 0
               ],
               [
-                1,
-                1,
                 0,
                 1,
                 0,
+                1,
                 0,
+                1,
                 0,
                 0
               ],
               [
-                2,
+                0,
                 1,
                 0,
+                1,
+                1,
                 2,
-                0,
-                0,
                 0,
                 0
               ]
             ],
             "marriages": [
               [
-                "charlotte",
+                "beruka",
                 "leo"
               ]
             ]
@@ -23156,14 +23191,6 @@
             "critical_avoid": 5,
             "defense": 0,
             "hit": 10
-          },
-          {
-            "attack": 0,
-            "avoid": 0,
-            "critical": 12,
-            "critical_avoid": 5,
-            "defense": 0,
-            "hit": 10
           }
         ],
         "chapter_requirements": null,
@@ -23176,13 +23203,12 @@
         "family_point_requirements": [],
         "family_starting_rank": "C",
         "friendship_rank": "",
-        "maximum_rank": "S",
+        "maximum_rank": "A",
         "ordinary_support": true,
         "point_requirements": [
           3,
           7,
-          11,
-          16
+          11
         ],
         "starting_points": 0,
         "starting_rank": ""
@@ -23572,8 +23598,8 @@
         "family_conditions": [],
         "family_point_requirements": [],
         "family_starting_rank": "C",
-        "friendship_rank": "A+",
-        "maximum_rank": "A+",
+        "friendship_rank": "",
+        "maximum_rank": "A",
         "ordinary_support": true,
         "point_requirements": [
           2,

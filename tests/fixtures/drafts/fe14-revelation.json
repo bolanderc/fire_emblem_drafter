@@ -4501,7 +4501,7 @@
             },
             {
               "class_ids": [
-                "mercenary",
+                "nohr-prince",
                 "samurai",
                 "sky-knight"
               ],
@@ -4733,7 +4733,7 @@
             {
               "class_ids": [
                 "dark-mage",
-                "samurai",
+                "nohr-prince",
                 "troubadour"
               ],
               "grandparent_choices": [],
@@ -4922,7 +4922,7 @@
             {
               "class_ids": [
                 "fighter",
-                "samurai",
+                "nohr-prince",
                 "wolfskin"
               ],
               "grandparent_choices": [],

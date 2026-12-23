@@ -4,7 +4,7 @@ from dataclasses import dataclass
 from functools import lru_cache
 
 from ...drafting.matching import distinct_partners_possible
-from .data import CHILDREN, FEMALE, FIXED_PARENT, RECRUITMENT
+from .data import CHILDREN, FEMALE, FIXED_PARENT
 from .support_data import EXTRA_SUPPORTS, FAST_SUPPORTS
 
 

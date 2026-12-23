@@ -3536,8 +3536,8 @@
             },
             {
               "class_ids": [
-                "diviner",
                 "ninja",
+                "nohr-prince",
                 "samurai"
               ],
               "grandparent_choices": [],
@@ -3833,9 +3833,9 @@
             },
             {
               "class_ids": [
+                "dark-mage",
                 "diviner",
-                "nohr-prince",
-                "oni-savage"
+                "nohr-prince"
               ],
               "grandparent_choices": [],
               "parent_ids": [
@@ -4263,7 +4263,7 @@
             {
               "class_ids": [
                 "archer",
-                "diviner",
+                "nohr-prince",
                 "spear-fighter"
               ],
               "grandparent_choices": [],

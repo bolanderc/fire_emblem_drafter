@@ -4,7 +4,7 @@ from dataclasses import replace
 
 from fire_emblem_drafter import FE14, FE14Options, draft, validate_fates_relationships
 from fire_emblem_drafter.games.fe14.class_access import ClassAccess
-from fire_emblem_drafter.games.fe14.classes import borrowed_family, class_paths, extra_classes
+from fire_emblem_drafter.games.fe14.classes import borrowed_family, child_sets, class_paths, extra_classes, innate_sets
 from fire_emblem_drafter.games.fe14.data import RECRUITMENT
 from fire_emblem_drafter.games.fe14.relationships import FamilySolver, RelationshipChoice, pair
 
@@ -98,6 +98,15 @@ class FatesTests(unittest.TestCase):
         self.assertNotIn("dark-falcon", extra_classes(False, 2, False))
         self.assertEqual(1, extra_classes(False, 1, True)["lodestar"])
         self.assertNotIn("great-lord", extra_classes(False, 1, True))
+
+    def test_parallel_and_royal_inheritance(self):
+        def inherited(child, father, mother, talent="samurai"):
+            return child_sets(child, (father, mother), talent, lambda unit: innate_sets(unit, talent))
+        self.assertEqual(("sky-knight", "troubadour", "wyvern-rider"),
+                         inherited("shigure", "jakob", "azura"))
+        self.assertEqual(("outlaw", "dark-mage", "diviner"), inherited("nina", "niles", "nyx"))
+        self.assertEqual(("cavalier", "mercenary", "nohr-prince"), inherited("sophie", "silas", "corrin"))
+        self.assertEqual(("nohr-prince", "samurai", "mercenary"), inherited("kana", "ryoma", "corrin"))
 
     def test_conditional_class_and_support_results(self):
         options = FE14Options("revelation", 12, required_characters=("corrin", "shiro", "ryoma", "azura"),

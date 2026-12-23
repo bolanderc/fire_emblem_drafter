@@ -527,30 +527,6 @@ CHAPTER_NAMES = {
     ) + PARALOGUE_NAMES,
 }
 
-CHILD_MAP = {
-    "kana": "2x",
-    "shigure": "3x",
-    "dwyer": "4x",
-    "sophie": "5x",
-    "midori": "6x",
-    "shiro": "7x",
-    "kiragi": "8x",
-    "asugi": "9x",
-    "selkie": "10x",
-    "hisame": "11x",
-    "mitama": "12x",
-    "caeldori": "13x",
-    "rhajat": "14x",
-    "siegbert": "15x",
-    "forrest": "16x",
-    "ignatius": "17x",
-    "velouria": "18x",
-    "percy": "19x",
-    "ophelia": "20x",
-    "soleil": "21x",
-    "nina": "22x",
-}
-
 FIXED_PARENT = dict(zip(
     ("kana", "shigure", "dwyer", "sophie", "midori", "shiro", "kiragi", "asugi", "selkie",
      "hisame", "mitama", "caeldori", "rhajat", "siegbert", "forrest", "ignatius", "velouria",

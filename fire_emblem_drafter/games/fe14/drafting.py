@@ -14,7 +14,7 @@ from ...drafting.result import (
 from .chapters import CASTLE_RECRUITS, DLC_CLASS_MAP, available_maps, chapter_id, guests
 from .class_access import ClassAccess
 from .classes import PROMOTIONS, TALENTS, canon_class, extra_classes
-from .data import CHILDREN, FIXED_PARENT, NAMES, RECRUITMENT, ROYALS
+from .data import CHILDREN, RECRUITMENT, ROYALS
 from .game import SHURA
 from .relationships import FamilySolver, RelationshipChoice, female
 from .supports import CLASS_GUARD, support_pool

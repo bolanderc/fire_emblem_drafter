@@ -5,7 +5,7 @@ from itertools import combinations
 from typing import Tuple
 
 from ...models import Support, SupportBonus
-from .data import CAMPAIGNS, CHILDREN, FIXED_PARENT, NAMES, RECRUITMENT
+from .data import CAMPAIGNS, CHILDREN, FIXED_PARENT, RECRUITMENT
 from .relationships import FamilySolver, female, friendship_allowed, marriage_allowed, ordinary_support, pair, point_requirements
 from .support_data import ATTACK_INCREMENTS, CLASS_GUARD, GUARD_INCREMENTS
 

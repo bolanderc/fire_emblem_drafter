@@ -3493,7 +3493,6 @@
             },
             {
               "class_ids": [
-                "apothecary",
                 "monk",
                 "nohr-prince"
               ],
@@ -3658,8 +3657,7 @@
             {
               "class_ids": [
                 "monk",
-                "nohr-prince",
-                "samurai"
+                "nohr-prince"
               ],
               "grandparent_choices": [],
               "parent_ids": [
@@ -3998,8 +3996,8 @@
             {
               "class_ids": [
                 "apothecary",
-                "monk",
-                "ninja"
+                "ninja",
+                "nohr-prince"
               ],
               "grandparent_choices": [],
               "parent_ids": [
@@ -4173,7 +4171,8 @@
             {
               "class_ids": [
                 "apothecary",
-                "monk"
+                "monk",
+                "nohr-prince"
               ],
               "grandparent_choices": [],
               "parent_ids": [

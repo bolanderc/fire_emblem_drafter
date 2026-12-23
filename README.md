@@ -499,6 +499,8 @@ See [CHANGELOG.md](CHANGELOG.md) for release history.
 - [Serenes Forest — Hoshidan class sets](https://serenesforest.net/fire-emblem-fates/hoshidan-characters/class-sets/)
 - [Serenes Forest — Nohrian class sets](https://serenesforest.net/fire-emblem-fates/nohrian-characters/class-sets/)
 - [Serenes Forest — Parallel classes](https://serenesforest.net/fire-emblem-fates/classes/parallel-classes/)
+- [Fire Emblem Wiki — Inheritance](https://fireemblemwiki.org/wiki/Inheritance#Fates)
+- [Fire Emblem Wiki — Shigure's inherited class sets](https://fireemblemwiki.org/wiki/Shigure/Stats)
 - [Serenes Forest — Birthright supports](https://serenesforest.net/fire-emblem-fates/hoshidan-characters/supports/)
 - [Serenes Forest — Conquest supports](https://serenesforest.net/fire-emblem-fates/nohrian-characters/supports/)
 - [Serenes Forest — Revelation supports](https://serenesforest.net/fire-emblem-fates/revelation/supports/)
