@@ -3,7 +3,7 @@ from dataclasses import fields, replace
 
 from fire_emblem_drafter import (
     BaseDraftOptions, DraftOptions, FE7, FE7Options, FE8, FE8Options,
-    FE9, FE9Options, FE10, FE10Options, FE11, FE11Options, FE13, FE13Options, draft,
+    FE9, FE9Options, FE10, FE10Options, FE11, FE11Options, FE13, FE13Options, FE14, FE14Options, draft,
 )
 from fire_emblem_drafter.models import Game
 from tests.test_snapshots import CASES
@@ -11,7 +11,7 @@ from tests.test_snapshots import CASES
 
 GAME_OPTIONS = {
     FE7.id: FE7Options, FE8.id: FE8Options, FE9.id: FE9Options,
-    FE10.id: FE10Options, FE11.id: FE11Options, FE13.id: FE13Options,
+    FE10.id: FE10Options, FE11.id: FE11Options, FE13.id: FE13Options, FE14.id: FE14Options,
 }
 
 
@@ -32,6 +32,10 @@ class GameOptionsTests(unittest.TestCase):
             FE11Options: {"randomize_classes", "include_gaidens"},
             FE13Options: {"include_children", "avatar_gender", "parent_draft_policy", "required_marriages",
                           "randomize_classes", "include_spotpass_paralogues", "include_dlc_classes"},
+            FE14Options: {"include_children", "avatar_gender", "avatar_talent", "lord_scope",
+                          "parent_draft_policy", "required_marriages", "required_friendships",
+                          "randomize_classes", "include_partner_seals", "include_friendship_seals",
+                          "owned_campaign_count", "include_dlc_classes", "include_dlc_anna"},
         }
         for option_type, extra_fields in expected.items():
             with self.subTest(option_type=option_type.__name__):
@@ -53,7 +57,7 @@ class GameOptionsTests(unittest.TestCase):
 
     def test_base_options_use_game_defaults(self):
         for game, campaign in ((FE7, "hector"), (FE8, "eirika"), (FE9, "story"),
-                               (FE10, "story"), (FE11, "hard"), (FE13, "story")):
+                               (FE10, "story"), (FE11, "hard"), (FE13, "story"), (FE14, "birthright")):
             with self.subTest(game=game.id):
                 common = BaseDraftOptions(campaign, 12, seed=42)
                 default = GAME_OPTIONS[game.id](campaign, 12, seed=42)

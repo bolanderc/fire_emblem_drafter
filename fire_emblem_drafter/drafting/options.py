@@ -67,6 +67,23 @@ class FE13Options(BaseDraftOptions):
 
 
 @dataclass(frozen=True)
+class FE14Options(BaseDraftOptions):
+    include_children: bool = True
+    avatar_gender: str = "random"
+    avatar_talent: str = "random"
+    lord_scope: str = "corrin"
+    parent_draft_policy: str = "any"
+    required_marriages: Tuple[Tuple[str, str], ...] = ()
+    required_friendships: Tuple[Tuple[str, str], ...] = ()
+    randomize_classes: bool = False
+    include_partner_seals: bool = False
+    include_friendship_seals: bool = False
+    owned_campaign_count: int = 1
+    include_dlc_classes: bool = False
+    include_dlc_anna: bool = False
+
+
+@dataclass(frozen=True)
 class DraftOptions:
     """Compatibility options accepted by all games, with the original field order."""
 
@@ -101,6 +118,7 @@ _GAME_OPTIONS = {
     "fe10": FE10Options,
     "fe11": FE11Options,
     "fe13": FE13Options,
+    "fe14": FE14Options,
 }
 
 DraftOptionsInput = Union[BaseDraftOptions, DraftOptions]
@@ -134,8 +152,11 @@ def normalize_options(game: Game, options: DraftOptionsInput) -> DraftOptionsInp
         if game.id not in _GAME_OPTIONS:
             # Custom games may use the legacy campaign and clear settings.
             return options
-        return target(**{item.name: getattr(options, item.name) for item in fields(target)
-                         if hasattr(options, item.name)})
+        typed = {item.name: getattr(options, item.name) for item in fields(target)
+                 if hasattr(options, item.name)}
+        if target is FE14Options and typed.get("lord_scope") == "commanders":
+            typed["lord_scope"] = "corrin"
+        return target(**typed)
     if type(options) is BaseDraftOptions:
         return target(**{item.name: getattr(options, item.name) for item in fields(BaseDraftOptions)})
     return options
@@ -154,8 +175,8 @@ def _validate_legacy_options(game: Game, options: DraftOptions) -> None:
         return
     if options.include_gaidens:
         raise ValueError("Shadow Dragon options require FE11")
-    if options.randomize_classes and game.id not in ("fe8", "fe9", "fe13"):
-        raise ValueError("Class randomization requires FE8, FE9, FE11 or FE13")
+    if options.randomize_classes and game.id not in ("fe8", "fe9", "fe13", "fe14"):
+        raise ValueError("Class randomization requires FE8, FE9, FE11, FE13 or FE14")
     if game.id == "fe10":
         if options.include_lyn or options.include_postlude:
             raise ValueError("Radiant Dawn has one story campaign and no prelude or postlude")

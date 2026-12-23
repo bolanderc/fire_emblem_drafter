@@ -6,7 +6,7 @@ import unittest
 from dataclasses import asdict
 from pathlib import Path
 
-from fire_emblem_drafter import FE7, FE8, FE9, FE10, FE11, FE13, DraftOptions, FE13Options, draft
+from fire_emblem_drafter import FE7, FE8, FE9, FE10, FE11, FE13, FE14, DraftOptions, FE13Options, FE14Options, draft
 
 
 FIXTURE_DIR = Path(__file__).parent / "fixtures" / "drafts"
@@ -96,6 +96,24 @@ CASES = (
     ("fe13-spotpass-dlc", FE13, FE13Options(
         "story", 15, required_characters=("priam", "morgan"), include_spotpass_paralogues=True,
         include_dlc_classes=True, randomize_classes=True, seed=42,
+    )),
+    ("fe14-birthright", FE14, FE14Options("birthright", 12, seed=42)),
+    ("fe14-conquest", FE14, FE14Options("conquest", 12, seed=42)),
+    ("fe14-revelation", FE14, FE14Options("revelation", 12, seed=42)),
+    ("fe14-kaze-midori", FE14, FE14Options(
+        "birthright", 12, required_characters=("kaze", "midori"), seed=42,
+    )),
+    ("fe14-conquest-no-children", FE14, FE14Options(
+        "conquest", 12, include_children=False, randomize_classes=True, require_lords=True,
+        lords_count_toward_size=False, required_characters=("shura",), seed=42,
+    )),
+    ("fe14-revelation-relationships", FE14, FE14Options(
+        "revelation", 20, randomize_classes=True, include_partner_seals=True,
+        include_friendship_seals=True, parent_draft_policy="both", seed=42,
+    )),
+    ("fe14-dlc", FE14, FE14Options(
+        "revelation", 15, randomize_classes=True, include_dlc_classes=True, include_dlc_anna=True,
+        owned_campaign_count=3, required_characters=("anna",), seed=42,
     )),
 )
 

@@ -117,6 +117,41 @@ class MarriageValidation:
 
 
 @dataclass(frozen=True)
+class FatesClassChoice:
+    marriages: Tuple[Tuple[str, str], ...] = ()
+    friendships: Tuple[Tuple[str, str], ...] = ()
+
+
+@dataclass(frozen=True)
+class FatesClassRequirements:
+    character_id: str
+    choices: Tuple[FatesClassChoice, ...]
+
+
+@dataclass(frozen=True)
+class FatesDetails:
+    avatar_gender: str
+    avatar_talent: str
+    parent_draft_policy: str
+    required_marriages: Tuple[Tuple[str, str], ...]
+    required_friendships: Tuple[Tuple[str, str], ...]
+    parent_choices: Tuple[ChildParentChoices, ...]
+    class_requirements: Tuple[FatesClassRequirements, ...]
+    pair_up_bonuses: Tuple[PairUpClassBonus, ...]
+    recruitment_requirements: Tuple[Tuple[str, str], ...] = ()
+    include_dlc_anna: bool = False
+    excluded_character_ids: Tuple[str, ...] = ()
+    include_children: bool = True
+    owned_campaign_count: int = 1
+    include_dlc_classes: bool = False
+    include_partner_seals: bool = False
+    include_friendship_seals: bool = False
+    shura_choice: str = ""
+    avatar_boon: str = "hp"
+    avatar_bane: str = "luck"
+
+
+@dataclass(frozen=True)
 class DraftResult:
     game_id: str
     campaign: str
@@ -135,6 +170,7 @@ class DraftResult:
     class_assignments: Tuple[ClassAssignment, ...] = ()
     prologue_casualties: Optional[PrologueCasualties] = None
     awakening: Optional[AwakeningDetails] = None
+    fates: Optional[FatesDetails] = None
 
     @property
     def team_size(self) -> int:

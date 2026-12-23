@@ -1,14 +1,16 @@
 """Team generation and draft results."""
 
 from .engine import draft
-from .options import BaseDraftOptions, DraftOptions, FE7Options, FE8Options, FE9Options, FE10Options, FE11Options, FE13Options
+from .options import BaseDraftOptions, DraftOptions, FE7Options, FE8Options, FE9Options, FE10Options, FE11Options, FE13Options, FE14Options
 from .result import (
     ChapterCoverage, ClassAssignment, DraftEntry, DraftResult, PostludeUnlock,
     PrologueCasualties, RouteResult, TowerResult, AwakeningDetails, ChildParentChoices,
     ParentChoice, PairUpClassBonus, MarriageValidation,
+    FatesDetails, FatesClassChoice, FatesClassRequirements,
 )
 
 __all__ = ["draft", "DraftOptions", "DraftEntry", "DraftResult", "RouteResult", "ChapterCoverage",
            "PostludeUnlock", "TowerResult", "ClassAssignment", "PrologueCasualties",
            "BaseDraftOptions", "FE7Options", "FE8Options", "FE9Options", "FE10Options", "FE11Options", "FE13Options",
-           "AwakeningDetails", "ChildParentChoices", "ParentChoice", "PairUpClassBonus", "MarriageValidation"]
+           "AwakeningDetails", "ChildParentChoices", "ParentChoice", "PairUpClassBonus", "MarriageValidation",
+           "FE14Options", "FatesDetails", "FatesClassChoice", "FatesClassRequirements"]
