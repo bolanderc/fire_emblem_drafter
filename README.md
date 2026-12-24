@@ -1,6 +1,6 @@
 # Fire Emblem Drafter
 
-A Python library for generating legal Fire Emblem teams, finding compatible support pairings, and reporting required routes and map coverage. Version 0.7.1 supports The Blazing Blade (FE7), The Sacred Stones (FE8), Path of Radiance (FE9), Radiant Dawn (FE10), Shadow Dragon (FE11), Awakening (FE13), and Fates (FE14).
+A Python library for generating legal Fire Emblem teams, finding compatible support pairings, and reporting required routes and map coverage. Version 0.8.0 supports The Blazing Blade (FE7), The Sacred Stones (FE8), Path of Radiance (FE9), Radiant Dawn (FE10), Shadow Dragon (FE11), Awakening (FE13), Fates (FE14), and Echoes: Shadows of Valentia (FE15).
 
 ## Installation
 
@@ -57,15 +57,16 @@ Each game has a frozen options dataclass inheriting `BaseDraftOptions`, which co
 | `FE11Options` | `randomize_classes`, `include_gaidens` |
 | `FE13Options` | `include_children`, `avatar_gender`, `parent_draft_policy`, `required_marriages`, `randomize_classes`, `include_spotpass_paralogues`, `include_dlc_classes` |
 | `FE14Options` | `include_children`, `avatar_gender`, `avatar_talent`, `avatar_boon`, `avatar_bane`, `lord_scope`, `parent_draft_policy`, `required_marriages`, `required_friendships`, `randomize_classes`, `include_partner_seals`, `include_friendship_seals`, `owned_campaign_count`, `include_dlc_classes`, `include_dlc_anna` |
+| `FE15Options` | `alm_team_size`, `celica_team_size`, `include_postlude`, `thabes_size`, `randomize_classes`, `pitchfork_count`, `allow_dread_fighter_loop`, `include_overclasses`, `include_dlc_supports` |
 
 Import the matching options type from `fire_emblem_drafter` and pass it to `draft(game, options)`. The constructor accepts only its applicable settings, and `draft` validates that the options type matches the game. Use `BaseDraftOptions` directly for the game's defaults. Existing `DraftOptions` calls, including the original positional parameter order and `DraftOptions(**saved_options)`, remain supported. The entry point adapts them to the matching game-specific options.
 
 | Option | Behavior |
 | --- | --- |
-| `campaign` | FE7: `lyn`, `eliwood`, `hector`. FE8: `eirika`, `ephraim`, `creature-campaign`. FE9: `story`, `trial-maps`. FE10: `story`. FE11: `normal`, `hard`. FE13: `story` |
+| `campaign` | FE7: `lyn`, `eliwood`, `hector`. FE8: `eirika`, `ephraim`, `creature-campaign`. FE9: `story`, `trial-maps`. FE10: `story`. FE11: `normal`, `hard`. FE13: `story`. FE14: `birthright`, `conquest`, `revelation`. FE15: `story`, `act6` |
 | `team_size` | Number of counted draft slots |
 | `include_lyn` | Include Lyn's story before a main campaign |
-| `include_postlude` | Include Creature Campaign after either FE8 story route or Trial Maps after FE9's story |
+| `include_postlude` | Include Creature Campaign after FE8, Trial Maps after FE9, or Act 6 after FE15's story |
 | `require_lords` | Include all lords eligible for the campaign |
 | `lords_count_toward_size` | Count required lords toward team size (default `True`) or make them free |
 | `require_chapter_coverage` | Require a usable drafted unit or required free lord on every reachable map (default `True`) |
@@ -370,6 +371,42 @@ Support records are directional (receiver first). Each gives possible C/B/A/S ra
 
 Corrin's boon and bane are independently configurable with `avatar_boon` and `avatar_bane`. Both default to `"random"` and are selected reproducibly from the 56 legal distinct-stat combinations using the draft seed. Choose one or both explicitly from `hp`, `strength`, `magic`, `skill`, `speed`, `luck`, `defense` and `resistance`. Stat abbreviations and the in-game trait names (such as `"quick"` and `"unlucky"`) are also accepted. The resolved stats appear in `result.fates.avatar_boon` and `result.fates.avatar_bane`. They determine Corrin's Attack and Guard Stance support bonuses and the relevant inherited child bonuses without affecting roster or class selection. The engine assumes support grinding, training, survival and access to enabled content; it validates recruitment order and deadlines.
 
+## Echoes: Shadows of Valentia (FE15)
+
+Use `FE15Options` for the 34 native recruits across Acts 1–5 and the optional Act 6 postgame. The Cipher guests are excluded. The default draft chooses a combined roster and a legal division between Alm and Celica. Require both lords with `require_lords=True`, and optionally count them outside the draft size through `lords_count_toward_size=False`.
+
+```python
+from fire_emblem_drafter import FE15, FE15Options, draft
+
+# Any legal division of 16 counted slots.
+result = draft(FE15, FE15Options("story", 16, seed=42))
+
+# Exactly 10 Alm and 6 Celica slots, plus both free lords.
+result = draft(FE15, FE15Options(
+    "story", 16, alm_team_size=10, require_lords=True,
+    lords_count_toward_size=False, seed=42,
+))
+
+# Story and postgame with a ten-unit Thabes party and randomized classes.
+result = draft(FE15, FE15Options(
+    "story", 20, include_postlude=True, thabes_size=10,
+    randomize_classes=True, pitchfork_count=3,
+    allow_dread_fighter_loop=True, include_overclasses=True,
+    include_dlc_supports=True, seed=42,
+))
+
+# Standalone Act 6 assumes a completed save with the legal recruited roster.
+postgame = draft(FE15, FE15Options("act6", 12, thabes_size=10, seed=42))
+```
+
+Specify either `alm_team_size` or `celica_team_size` to derive the other from `team_size`, or supply both if they sum to the total. Quotas count the same slots as `team_size` and apply to story drafts. `result.valentia.army_assignments` reports the original army for each selected unit. Use `route_choices={"kliff-army": "kliff-celica", "faye-army": "faye-alm"}` to constrain the flexible villagers. The `desert` route has `recruit-sonya` and `recruit-deen` alternatives. Recruitment requirements and optional battles needed by the chosen roster appear in `result.valentia.recruitment_requirements` and `result.required_chapters`. Undrafted units can fulfill recruitment prerequisites.
+
+Coverage checks mandatory story battles from Act 1 through the final battle, with separate army availability until reunion. The childhood tutorial and optional encounters are exempt. Novis Cemetery precedes Saber's recruitment; the Act 2 Zofia Castle battle uses Celica and Saber, with Conrad as an allied guest. Alm must cover the three Act 5 solo fights. With Act 6 enabled, coverage includes the three Archanea sea battles and Thabes; the latter requires at least one selected lord. `thabes_size` is optional and generates an exact subset of 1–10 selected units, including a lord and counting any free lord toward deployment size. The subset appears in `result.valentia.thabes_character_ids`.
+
+Canonical class paths report recruitment classes and ordinary promotions. Villager branch choices remain open unless class randomization is enabled. The options `pitchfork_count` (0–3 available items), `allow_dread_fighter_loop` (one optional reset per unit), and `include_overclasses` are independent. With randomization enabled, the engine selects a legal path using the shared Pitchfork budget and class/gender restrictions. Enabled overclasses are additional possible final classes. Each selected unit has `result.valentia.class_paths` entries containing ordered `steps` and character-specific `spells`, including the class, level and any early-promotion adjustment. Celica and Alm have their respective scripted promotions in Acts 3 and 4. Ordinary spell levels carried across an early promotion use the listed level minus the actual level at promotion plus one. The reported adjustment uses the minimum legal promotion level where it is fixed. Training, survival and access to enabled DLC are assumed.
+
+Directional support records identify the receiver first. `support.bonus("none")` gives the fixed starting bonus (zero if absent), and `support.bonus("A")` gives the full A-rank bonus for a ranked pair. The point thresholds are the displayed cumulative totals, including the automatic point gained at each rank. `unlock_acts` and `maximum_rank` expose rank availability. Same-army pairs may grind repeatable battles, while cross-army pairs are limited to the final battle unless Act 6 is available. With `include_dlc_supports=True`, the additional Rise of the Deliverance support ranks list their unlock maps independently of class DLC.
+
 ## Project structure
 
 - `fire_emblem_drafter/models/` contains the shared character, chapter, game, support and route objects.
@@ -380,6 +417,7 @@ Corrin's boon and bane are independently configurable with `avatar_boon` and `av
 - `fire_emblem_drafter/games/fe11/` contains FE11 recruitment, survivor constraints, class capacity matching and directional supports.
 - `fire_emblem_drafter/games/fe13/` contains FE13 native recruitment, marriage matching, inherited class sets, world-map access and conditional supports.
 - `fire_emblem_drafter/games/fe14/` contains Fates routes, recruitment windows, global marriage/friendship feasibility, class inheritance and directional stance bonuses.
+- `fire_emblem_drafter/games/fe15/` contains Echoes armies, battle availability, class paths, spell learning, and directional supports.
 - `fire_emblem_drafter/drafting/` contains draft options, results and the shared engine.
 - `legacy/fireemblemrandomizer.py` preserves the original script and its existing data for future game implementations.
 
@@ -514,3 +552,18 @@ See [CHANGELOG.md](CHANGELOG.md) for release history.
 - [Fire Emblem Wiki — Corrin boon/bane Pair Up bonuses](https://fireemblemwiki.org/wiki/Corrin/Stats#Pair_Up_bonuses)
 - [Serenes Forest — DLC ownership rewards](https://serenesforest.net/fire-emblem-fates/miscellaneous/downloadable-content/)
 - [Serenes Forest — DLC maps and class item limits](https://serenesforest.net/fire-emblem-fates/miscellaneous/downloadable-content/maps/)
+
+## FE15 sources
+
+- [Serenes Forest — Recruitment](https://serenesforest.net/fire-emblem-echoes-shadows-valentia/characters/recruitment/)
+- [Serenes Forest — World map](https://serenesforest.net/fire-emblem-echoes-shadows-valentia/miscellaneous/world-map/)
+- [Fire Emblem Wiki — Story and Act 6 map list](https://fireemblemwiki.org/wiki/Act_6)
+- [Fire Emblem Wiki — Duma Temple and solo battles](https://fireemblemwiki.org/wiki/Together_to_the_End/Duma_Temple)
+- [Fire Emblem Wiki — Thabes deployment](https://fireemblemwiki.org/wiki/Act_6/Thabes_Labyrinth)
+- [GameFAQs — Zofia Castle battle](https://gamefaqs.gamespot.com/3ds/204443-fire-emblem-echoes-shadows-of-valentia/faqs/75674/act-two-scene-fourteen-zofia-castle)
+- [Serenes Forest — Class change](https://serenesforest.net/fire-emblem-echoes-shadows-valentia/classes/class-change/)
+- [Serenes Forest — Learned spells](https://serenesforest.net/fire-emblem-echoes-shadows-valentia/characters/learned-spells/)
+- [Serenes Forest — Support bonuses](https://serenesforest.net/fire-emblem-echoes-shadows-valentia/characters/support-bonus/)
+- [Serenes Forest — DLC supports](https://serenesforest.net/fire-emblem-echoes-shadows-valentia/characters/support-bonus/dlc/)
+- [Serenes Forest — Pitchforks and DLC maps](https://serenesforest.net/fire-emblem-echoes-shadows-valentia/miscellaneous/downloadable-content/maps/)
+- [Fire Emblem Wiki — Overclass spells](https://fireemblemwiki.org/wiki/Downloadable_content_in_Fire_Emblem_Echoes%3A_Shadows_of_Valentia)
