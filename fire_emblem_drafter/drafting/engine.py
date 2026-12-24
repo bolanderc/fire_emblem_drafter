@@ -131,6 +131,9 @@ def _slot_ids(game: Game, character_ids: Iterable[str]) -> set:
 def draft(game: Game, options: DraftOptionsInput) -> DraftResult:
     """Generate a legal roster and report every compatible route choice."""
     options = normalize_options(game, options)
+    if game.id == "fe16":
+        from ..games.fe16.drafting import draft_three_houses
+        return draft_three_houses(game, options)
     if game.id == "fe15":
         from ..games.fe15.drafting import draft_valentia
         return draft_valentia(game, options)

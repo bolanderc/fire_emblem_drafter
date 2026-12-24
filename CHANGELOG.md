@@ -2,6 +2,16 @@
 
 ## [Unreleased]
 
+## [0.9.0] - 2026-12-23
+
+### Added
+
+- Three Houses (FE16), with 40 native draft slots, all four main routes and standalone Cindered Shadows.
+- Seeded random selection among feasible campaigns, configurable campaign pool, route-specific lord and map coverage rules, exact recruitment thresholds, deadlines and return chapters.
+- Canonical and seeded randomized class development, certification skill targets, personal learnsets, budding talents, optional Dancer, and independent DLC recruit and class options.
+- Route-aware support rank windows, linked attack, gambit and adjutant bonuses, and eligible Byleth S supports.
+- Nine fixed-seed FE16 snapshots, recruitment and class legality regressions, and installed-package CI checks.
+
 ## [0.8.0] - 2026-12-23
 
 ### Added
