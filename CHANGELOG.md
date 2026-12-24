@@ -2,6 +2,17 @@
 
 ## [Unreleased]
 
+## [0.8.0] - 2026-12-23
+
+### Added
+
+- Shadows of Valentia (FE15) with 34 native recruits, Acts 1–5, combined story and Act 6, and standalone Act 6 drafts.
+- Optional exact Alm and Celica army sizes, flexible Kliff and Faye recruitment, mutually exclusive Sonya and Deen, recruitment prerequisites, and mandatory-map coverage including Alm's solo gauntlet.
+- Optional Thabes deployment subset with a legal lord and a maximum of ten units.
+- Seeded Villager promotions, limited Pitchfork reclassing, Dread Fighter loops, overclasses, and character-specific spell learning levels.
+- Directional innate and ranked support bonuses, rank thresholds and unlock acts, plus optional Rise of the Deliverance supports.
+- Four FE15 fixed-seed snapshots, coverage and class legality regressions, and installed-package CI checks.
+
 ## [0.7.1] - 2026-12-22
 
 ### Added

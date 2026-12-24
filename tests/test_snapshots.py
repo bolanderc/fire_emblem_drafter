@@ -6,7 +6,7 @@ import unittest
 from dataclasses import asdict
 from pathlib import Path
 
-from fire_emblem_drafter import FE7, FE8, FE9, FE10, FE11, FE13, FE14, DraftOptions, FE13Options, FE14Options, draft
+from fire_emblem_drafter import FE7, FE8, FE9, FE10, FE11, FE13, FE14, FE15, DraftOptions, FE13Options, FE14Options, FE15Options, draft
 
 
 FIXTURE_DIR = Path(__file__).parent / "fixtures" / "drafts"
@@ -116,6 +116,14 @@ CASES = (
         "revelation", 15, randomize_classes=True, include_dlc_classes=True, include_dlc_anna=True,
         owned_campaign_count=3, required_characters=("anna",), seed=42,
     )),
+    ("fe15-story", FE15, FE15Options("story", 16, seed=42)),
+    ("fe15-army-quotas", FE15, FE15Options("story", 16, alm_team_size=10, require_lords=True,
+        lords_count_toward_size=False, required_characters=("faye", "kliff", "sonya"),
+        route_choices={"faye-army": "faye-celica", "kliff-army": "kliff-alm"}, seed=42)),
+    ("fe15-act6", FE15, FE15Options("act6", 12, thabes_size=10, seed=42)),
+    ("fe15-story-act6", FE15, FE15Options("story", 20, include_postlude=True, thabes_size=10,
+        randomize_classes=True, pitchfork_count=3, allow_dread_fighter_loop=True, include_overclasses=True,
+        include_dlc_supports=True, required_characters=("faye", "lukas", "forsyth", "saber", "zeke"), seed=42)),
 )
 
 
