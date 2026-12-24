@@ -1,6 +1,6 @@
 # Fire Emblem Drafter
 
-A Python library for generating legal Fire Emblem teams, finding compatible support pairings, and reporting required routes and map coverage. Version 0.8.0 supports The Blazing Blade (FE7), The Sacred Stones (FE8), Path of Radiance (FE9), Radiant Dawn (FE10), Shadow Dragon (FE11), Awakening (FE13), Fates (FE14), and Echoes: Shadows of Valentia (FE15).
+A Python library for generating legal Fire Emblem teams, finding compatible support pairings, and reporting required routes and map coverage. Version 0.9.0 supports The Blazing Blade (FE7), The Sacred Stones (FE8), Path of Radiance (FE9), Radiant Dawn (FE10), Shadow Dragon (FE11), Awakening (FE13), Fates (FE14), Echoes: Shadows of Valentia (FE15), and Three Houses (FE16).
 
 ## Installation
 
@@ -57,13 +57,14 @@ Each game has a frozen options dataclass inheriting `BaseDraftOptions`, which co
 | `FE11Options` | `randomize_classes`, `include_gaidens` |
 | `FE13Options` | `include_children`, `avatar_gender`, `parent_draft_policy`, `required_marriages`, `randomize_classes`, `include_spotpass_paralogues`, `include_dlc_classes` |
 | `FE14Options` | `include_children`, `avatar_gender`, `avatar_talent`, `avatar_boon`, `avatar_bane`, `lord_scope`, `parent_draft_policy`, `required_marriages`, `required_friendships`, `randomize_classes`, `include_partner_seals`, `include_friendship_seals`, `owned_campaign_count`, `include_dlc_classes`, `include_dlc_anna` |
+| `FE16Options` | `campaign_pool`, `avatar_gender`, `randomize_classes`, `randomize_dancer`, `dancer_character_id`, `include_ashen_wolves`, `include_dlc_anna`, `include_dlc_classes`, `cindered_shadows_cleared_chapters` |
 | `FE15Options` | `alm_team_size`, `celica_team_size`, `include_postlude`, `thabes_size`, `randomize_classes`, `pitchfork_count`, `allow_dread_fighter_loop`, `include_overclasses`, `include_dlc_supports` |
 
 Import the matching options type from `fire_emblem_drafter` and pass it to `draft(game, options)`. The constructor accepts only its applicable settings, and `draft` validates that the options type matches the game. Use `BaseDraftOptions` directly for the game's defaults. Existing `DraftOptions` calls, including the original positional parameter order and `DraftOptions(**saved_options)`, remain supported. The entry point adapts them to the matching game-specific options.
 
 | Option | Behavior |
 | --- | --- |
-| `campaign` | FE7: `lyn`, `eliwood`, `hector`. FE8: `eirika`, `ephraim`, `creature-campaign`. FE9: `story`, `trial-maps`. FE10: `story`. FE11: `normal`, `hard`. FE13: `story`. FE14: `birthright`, `conquest`, `revelation`. FE15: `story`, `act6` |
+| `campaign` | FE7: `lyn`, `eliwood`, `hector`. FE8: `eirika`, `ephraim`, `creature-campaign`. FE9: `story`, `trial-maps`. FE10: `story`. FE11: `normal`, `hard`. FE13: `story`. FE14: `birthright`, `conquest`, `revelation`. FE15: `story`, `act6`. FE16: `crimson-flower`, `silver-snow`, `azure-moon`, `verdant-wind`, `cindered-shadows`, `random` |
 | `team_size` | Number of counted draft slots |
 | `include_lyn` | Include Lyn's story before a main campaign |
 | `include_postlude` | Include Creature Campaign after FE8, Trial Maps after FE9, or Act 6 after FE15's story |
@@ -82,9 +83,9 @@ Import the matching options type from `fire_emblem_drafter` and pass it to `draf
 | `new_game_plus` | FE10: permit Pelleas and Lehran after loading Clear Data (default `False`) |
 | `transferred_a_supports` | FE10: tuple of FE9 A-support character ID pairs (default empty) |
 | `include_gaidens` | FE11: permit feasible gaiden recruits (default `False`) |
-| `randomize_classes` | FE8: choose legal promotion paths. FE9: choose promotion weapon types. FE11: assign tier-legal reclasses. FE13: choose legal base/special classes and promotions (default `False`) |
+| `randomize_classes` | FE8: choose legal promotion paths. FE9: choose promotion weapon types. FE11: assign tier-legal reclasses. FE13: choose legal base/special classes and promotions. FE16: select legal final classes and development paths (default `False`) |
 | `include_children` | FE13: permit optional child recruits; Lucina remains available (default `True`) |
-| `avatar_gender` | FE13: `male`, `female`, or `random` (default) |
+| `avatar_gender` | FE13, FE14, FE16: `male`, `female`, or `random` (default) |
 | `parent_draft_policy` | FE13: `any` (default), `fixed`, or `both` |
 | `required_marriages` | FE13: tuple of pairs of character IDs (default empty) |
 | `include_spotpass_paralogues` | FE13: six additional native story characters (default `False`) |
@@ -407,6 +408,38 @@ Canonical class paths report recruitment classes and ordinary promotions. Villag
 
 Directional support records identify the receiver first. `support.bonus("none")` gives the fixed starting bonus (zero if absent), and `support.bonus("A")` gives the full A-rank bonus for a ranked pair. The point thresholds are the displayed cumulative totals, including the automatic point gained at each rank. `unlock_acts` and `maximum_rank` expose rank availability. Same-army pairs may grind repeatable battles, while cross-army pairs are limited to the final battle unless Act 6 is available. With `include_dlc_supports=True`, the additional Rise of the Deliverance support ranks list their unlock maps independently of class DLC.
 
+
+### Three Houses
+
+FE16 supports all four main campaigns and the standalone seven-chapter Cindered Shadows side story. Use `FE16Options("random", team_size, seed=42)` to select a feasible story campaign uniformly. The optional `campaign_pool` tuple can constrain the choices or include Cindered Shadows. The selected campaign appears in `result.campaign`. Reusing its explicit campaign with the same seed and remaining options reproduces the result.
+
+```python
+from fire_emblem_drafter import FE16, FE16Options, draft
+
+result = draft(FE16, FE16Options(
+    "random", 12, seed=42,
+    campaign_pool=("azure-moon", "verdant-wind"),
+    require_lords=True, lords_count_toward_size=False,
+    randomize_classes=True, randomize_dancer=True,
+    include_ashen_wolves=True, include_dlc_classes=True,
+    cindered_shadows_cleared_chapters=4,
+))
+
+print(result.campaign, result.three_houses.avatar_gender)
+for path in result.three_houses.class_paths:
+    print(path.character_id, path.final_class_id, path.skill_targets)
+for recruitment in result.three_houses.recruitments:
+    print(recruitment.character_id, recruitment.thresholds)
+```
+
+Required lords are Byleth and Edelgard, Seteth, Dimitri, or Claude respectively. Cindered Shadows requires Byleth, all three house leaders, and Yuri when lord requirements are enabled. Mandatory story maps and recruitment-critical paralogues (War for the Weak for Dedue) require coverage, including temporary absences and Hunting by Daybreak recruitment restrictions. Byleth may perform monastery recruitment and training when excluded from combat. Recruitment assumes a fresh playthrough with sufficient training, monastery activity and support building. The result reports recruitment windows, Byleth's stat and skill thresholds at available support levels, alternate recruitment, and recruitment-class windows. Optional paralogues include their availability, prerequisites, and additional recruits.
+
+Canonical class paths use character-specific preferred or story-associated development. Randomized classes select a legal final class and then a development path from curated alternatives, respecting gender, exclusive classes, and DLC availability. Certification requirements, seal and level requirements, skill targets, character strengths/weaknesses, budding talents, and spell/combat-art learnsets are returned for each character. The starting class in a path assumes earliest eligible recruitment; later recruitment classes are also reported. Training and individual weapon choices are left to the player.
+
+`randomize_dancer=True` permits one seeded eligible student to become Dancer. Set `dancer_character_id="petra"` to require a particular eligible student; recruitment must occur by the Chapter 9 White Heron Cup. Independent main-campaign DLC flags enable Ashen Wolves, Anna, and DLC classes. Cindered Shadows progress defaults to 7 cleared chapters; DLC classes unlock after Chapter 1, Constance after 2, Balthus after 4, Hapi after 5 and Yuri after 6. Standalone Cindered Shadows uses its fixed roster, preset certifications and skill ranks, and baseline support effects.
+
+Support results report legal rank windows and thresholds, linked attack bonuses, gambit bonuses and adjutant effects. Eligible Byleth S-support partners appear in `result.three_houses.s_support_character_ids` without imposing a marriage or ending.
+
 ## Project structure
 
 - `fire_emblem_drafter/models/` contains the shared character, chapter, game, support and route objects.
@@ -418,6 +451,7 @@ Directional support records identify the receiver first. `support.bonus("none")`
 - `fire_emblem_drafter/games/fe13/` contains FE13 native recruitment, marriage matching, inherited class sets, world-map access and conditional supports.
 - `fire_emblem_drafter/games/fe14/` contains Fates routes, recruitment windows, global marriage/friendship feasibility, class inheritance and directional stance bonuses.
 - `fire_emblem_drafter/games/fe15/` contains Echoes armies, battle availability, class paths, spell learning, and directional supports.
+- `fire_emblem_drafter/games/fe16/` contains Three Houses campaign selection, recruitment, class development, paralogues, skill data and support mechanics.
 - `fire_emblem_drafter/drafting/` contains draft options, results and the shared engine.
 - `legacy/fireemblemrandomizer.py` preserves the original script and its existing data for future game implementations.
 
@@ -440,7 +474,7 @@ python -m coverage xml
 
 The coverage configuration measures the production `fire_emblem_drafter` package and requires at least 90% combined coverage. CI applies the same gate on Python 3.8 and 3.12 and uploads a coverage XML report for each version.
 
-The 37 fixed-seed JSON snapshots under `tests/fixtures/drafts/` capture all supported campaigns, optional game modes and representative special rules. Each contains its draft options, the complete structured result, and derived summary values. CI compares them using two different Python hash seeds and verifies that legacy options produce identical results to matching game-specific options.
+The 50 fixed-seed JSON snapshots under `tests/fixtures/drafts/` capture all supported campaigns, optional game modes and representative special rules. Each contains its draft options, the complete structured result, and derived summary values. CI compares them using two different Python hash seeds and verifies that legacy options produce identical results to matching game-specific options.
 
 Run the snapshot checks alone with:
 
@@ -567,3 +601,11 @@ See [CHANGELOG.md](CHANGELOG.md) for release history.
 - [Serenes Forest — DLC supports](https://serenesforest.net/fire-emblem-echoes-shadows-valentia/characters/support-bonus/dlc/)
 - [Serenes Forest — Pitchforks and DLC maps](https://serenesforest.net/fire-emblem-echoes-shadows-valentia/miscellaneous/downloadable-content/maps/)
 - [Fire Emblem Wiki — Overclass spells](https://fireemblemwiki.org/wiki/Downloadable_content_in_Fire_Emblem_Echoes%3A_Shadows_of_Valentia)
+
+
+## FE16 sources
+
+- [Fire Emblem Wiki: Three Houses chapters](https://fireemblemwiki.org/wiki/List_of_chapters_in_Fire_Emblem%3A_Three_Houses), [characters](https://fireemblemwiki.org/wiki/List_of_characters_in_Fire_Emblem%3A_Three_Houses), [supports and individual rank windows](https://fireemblemwiki.org/wiki/List_of_supports_in_Fire_Emblem%3A_Three_Houses), [Cindered Shadows](https://fireemblemwiki.org/wiki/Cindered_Shadows), and [adjutants](https://fireemblemwiki.org/wiki/Adjutant).
+- [Serenes Forest recruitment](https://serenesforest.net/three-houses/characters/recruitment/), [skill levels](https://serenesforest.net/three-houses/characters/skill-levels/), [budding talents](https://serenesforest.net/three-houses/characters/budding-talents/), [learned spells](https://serenesforest.net/three-houses/characters/learned-spells/), [learned abilities and arts](https://serenesforest.net/three-houses/characters/learned-abilities-arts/), and [classes](https://serenesforest.net/three-houses/classes/detailed-view/).
+- [Triangle Attack recruitment](https://fe16.triangleattack.com/recruitment), [paralogues](https://fe16.triangleattack.com/paralogues), and [class data](https://fe16.triangleattack.com/classes/dlc).
+- [FE3H support points](https://www.fe3h.com/support_points) and [linked attacks](https://www.fe3h.com/linked_attacks).

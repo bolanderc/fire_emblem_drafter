@@ -1,0 +1,7057 @@
+{
+  "options": {
+    "avatar_gender": "female",
+    "campaign": "azure-moon",
+    "campaign_pool": null,
+    "cindered_shadows_cleared_chapters": 7,
+    "dancer_character_id": "felix",
+    "excluded_characters": [],
+    "include_ashen_wolves": true,
+    "include_dlc_anna": true,
+    "include_dlc_classes": true,
+    "lords_count_toward_size": true,
+    "randomize_classes": true,
+    "randomize_dancer": false,
+    "require_chapter_coverage": true,
+    "require_lords": false,
+    "required_characters": [
+      "yuri",
+      "hapi",
+      "anna"
+    ],
+    "route_choices": {},
+    "seed": 42,
+    "team_size": 12
+  },
+  "result": {
+    "awakening": null,
+    "campaign": "azure-moon",
+    "chapter_coverage": [
+      {
+        "chapter": {
+          "available_character_ids": [
+            "byleth",
+            "dimitri"
+          ],
+          "campaign": "azure-moon",
+          "free_guest_character_ids": [
+            "edelgard",
+            "claude"
+          ],
+          "id": "azure-moon:0",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "A Skirmish at Dawn",
+          "number": "0",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "dimitri"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "byleth",
+            "dimitri",
+            "dedue",
+            "felix",
+            "ashe",
+            "sylvain",
+            "mercedes",
+            "annette",
+            "ingrid"
+          ],
+          "campaign": "azure-moon",
+          "free_guest_character_ids": [],
+          "id": "azure-moon:1",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "Rivalry of the Houses",
+          "number": "1",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "dimitri",
+          "felix"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "byleth",
+            "ferdinand",
+            "linhardt",
+            "caspar",
+            "bernadetta",
+            "dorothea",
+            "petra",
+            "dimitri",
+            "dedue",
+            "felix",
+            "ashe",
+            "sylvain",
+            "mercedes",
+            "annette",
+            "ingrid",
+            "lorenz",
+            "raphael",
+            "ignatz",
+            "lysithea",
+            "marianne",
+            "hilda",
+            "leonie",
+            "yuri",
+            "balthus",
+            "constance",
+            "hapi"
+          ],
+          "campaign": "azure-moon",
+          "free_guest_character_ids": [],
+          "id": "azure-moon:2",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "Red Canyon Dominance",
+          "number": "2",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "bernadetta",
+          "constance",
+          "dimitri",
+          "felix",
+          "hapi",
+          "raphael",
+          "yuri"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "byleth",
+            "ferdinand",
+            "linhardt",
+            "caspar",
+            "bernadetta",
+            "dorothea",
+            "petra",
+            "dimitri",
+            "dedue",
+            "felix",
+            "ashe",
+            "sylvain",
+            "mercedes",
+            "annette",
+            "ingrid",
+            "lorenz",
+            "raphael",
+            "ignatz",
+            "lysithea",
+            "marianne",
+            "hilda",
+            "leonie",
+            "anna",
+            "yuri",
+            "balthus",
+            "constance",
+            "hapi"
+          ],
+          "campaign": "azure-moon",
+          "free_guest_character_ids": [],
+          "id": "azure-moon:3",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "The Magdred Ambush",
+          "number": "3",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "anna",
+          "bernadetta",
+          "constance",
+          "dimitri",
+          "felix",
+          "hapi",
+          "raphael",
+          "yuri"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "byleth",
+            "ferdinand",
+            "linhardt",
+            "caspar",
+            "bernadetta",
+            "dorothea",
+            "petra",
+            "dimitri",
+            "dedue",
+            "felix",
+            "ashe",
+            "sylvain",
+            "mercedes",
+            "annette",
+            "ingrid",
+            "lorenz",
+            "raphael",
+            "ignatz",
+            "lysithea",
+            "marianne",
+            "hilda",
+            "leonie",
+            "catherine",
+            "anna",
+            "yuri",
+            "balthus",
+            "constance",
+            "hapi"
+          ],
+          "campaign": "azure-moon",
+          "free_guest_character_ids": [],
+          "id": "azure-moon:4",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "Assault at the Rite of Rebirth",
+          "number": "4",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "anna",
+          "bernadetta",
+          "catherine",
+          "constance",
+          "dimitri",
+          "felix",
+          "hapi",
+          "raphael",
+          "yuri"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "byleth",
+            "ferdinand",
+            "linhardt",
+            "caspar",
+            "bernadetta",
+            "dorothea",
+            "petra",
+            "dimitri",
+            "dedue",
+            "felix",
+            "ashe",
+            "sylvain",
+            "mercedes",
+            "annette",
+            "ingrid",
+            "lorenz",
+            "raphael",
+            "ignatz",
+            "lysithea",
+            "marianne",
+            "hilda",
+            "leonie",
+            "catherine",
+            "cyril",
+            "anna",
+            "yuri",
+            "balthus",
+            "constance",
+            "hapi"
+          ],
+          "campaign": "azure-moon",
+          "free_guest_character_ids": [],
+          "id": "azure-moon:5",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "The Gautier Inheritance",
+          "number": "5",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "anna",
+          "bernadetta",
+          "catherine",
+          "constance",
+          "dimitri",
+          "felix",
+          "hapi",
+          "raphael",
+          "yuri"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "byleth",
+            "ferdinand",
+            "linhardt",
+            "caspar",
+            "bernadetta",
+            "dorothea",
+            "petra",
+            "dedue",
+            "felix",
+            "ashe",
+            "sylvain",
+            "mercedes",
+            "annette",
+            "ingrid",
+            "lorenz",
+            "raphael",
+            "ignatz",
+            "lysithea",
+            "marianne",
+            "hilda",
+            "leonie",
+            "catherine",
+            "shamir",
+            "cyril",
+            "anna",
+            "yuri",
+            "balthus",
+            "constance",
+            "hapi"
+          ],
+          "campaign": "azure-moon",
+          "free_guest_character_ids": [],
+          "id": "azure-moon:6",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "The Underground Chamber",
+          "number": "6",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "anna",
+          "bernadetta",
+          "catherine",
+          "constance",
+          "felix",
+          "hapi",
+          "raphael",
+          "shamir",
+          "yuri"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "byleth",
+            "ferdinand",
+            "linhardt",
+            "caspar",
+            "bernadetta",
+            "dorothea",
+            "petra",
+            "dimitri",
+            "dedue",
+            "felix",
+            "ashe",
+            "sylvain",
+            "mercedes",
+            "annette",
+            "ingrid",
+            "lorenz",
+            "raphael",
+            "ignatz",
+            "lysithea",
+            "marianne",
+            "hilda",
+            "leonie",
+            "flayn",
+            "catherine",
+            "shamir",
+            "cyril",
+            "anna",
+            "yuri",
+            "balthus",
+            "constance",
+            "hapi"
+          ],
+          "campaign": "azure-moon",
+          "free_guest_character_ids": [],
+          "id": "azure-moon:7",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "Battle of the Eagle and Lion",
+          "number": "7",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "anna",
+          "bernadetta",
+          "catherine",
+          "constance",
+          "dimitri",
+          "felix",
+          "hapi",
+          "raphael",
+          "shamir",
+          "yuri"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "byleth",
+            "ferdinand",
+            "linhardt",
+            "caspar",
+            "bernadetta",
+            "dorothea",
+            "petra",
+            "dimitri",
+            "dedue",
+            "felix",
+            "ashe",
+            "sylvain",
+            "mercedes",
+            "annette",
+            "ingrid",
+            "lorenz",
+            "raphael",
+            "ignatz",
+            "lysithea",
+            "marianne",
+            "hilda",
+            "leonie",
+            "flayn",
+            "manuela",
+            "hanneman",
+            "catherine",
+            "shamir",
+            "cyril",
+            "anna",
+            "yuri",
+            "balthus",
+            "constance",
+            "hapi"
+          ],
+          "campaign": "azure-moon",
+          "free_guest_character_ids": [],
+          "id": "azure-moon:8",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "The Remire Calamity",
+          "number": "8",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "anna",
+          "bernadetta",
+          "catherine",
+          "constance",
+          "dimitri",
+          "felix",
+          "hapi",
+          "manuela",
+          "raphael",
+          "shamir",
+          "yuri"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "byleth",
+            "ferdinand",
+            "linhardt",
+            "caspar",
+            "bernadetta",
+            "dorothea",
+            "petra",
+            "dimitri",
+            "dedue",
+            "felix",
+            "ashe",
+            "sylvain",
+            "mercedes",
+            "annette",
+            "ingrid",
+            "lorenz",
+            "raphael",
+            "ignatz",
+            "lysithea",
+            "marianne",
+            "hilda",
+            "leonie",
+            "flayn",
+            "manuela",
+            "hanneman",
+            "catherine",
+            "shamir",
+            "cyril",
+            "anna",
+            "yuri",
+            "balthus",
+            "constance",
+            "hapi"
+          ],
+          "campaign": "azure-moon",
+          "free_guest_character_ids": [],
+          "id": "azure-moon:9",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "Salvation at the Chapel",
+          "number": "9",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "anna",
+          "bernadetta",
+          "catherine",
+          "constance",
+          "dimitri",
+          "felix",
+          "hapi",
+          "manuela",
+          "raphael",
+          "shamir",
+          "yuri"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "byleth",
+            "ferdinand",
+            "linhardt",
+            "caspar",
+            "bernadetta",
+            "dorothea",
+            "petra",
+            "dimitri",
+            "dedue",
+            "felix",
+            "ashe",
+            "sylvain",
+            "mercedes",
+            "annette",
+            "ingrid",
+            "lorenz",
+            "raphael",
+            "ignatz",
+            "lysithea",
+            "marianne",
+            "hilda",
+            "leonie",
+            "flayn",
+            "manuela",
+            "hanneman",
+            "catherine",
+            "shamir",
+            "cyril",
+            "anna",
+            "yuri",
+            "balthus",
+            "constance",
+            "hapi"
+          ],
+          "campaign": "azure-moon",
+          "free_guest_character_ids": [],
+          "id": "azure-moon:10",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "The Sealed Forest Snare",
+          "number": "10",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "anna",
+          "bernadetta",
+          "catherine",
+          "constance",
+          "dimitri",
+          "felix",
+          "hapi",
+          "manuela",
+          "raphael",
+          "shamir",
+          "yuri"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "byleth",
+            "ferdinand",
+            "linhardt",
+            "caspar",
+            "bernadetta",
+            "dorothea",
+            "petra",
+            "dimitri",
+            "dedue",
+            "felix",
+            "ashe",
+            "sylvain",
+            "mercedes",
+            "annette",
+            "ingrid",
+            "lorenz",
+            "raphael",
+            "ignatz",
+            "lysithea",
+            "marianne",
+            "hilda",
+            "leonie",
+            "flayn",
+            "manuela",
+            "hanneman",
+            "catherine",
+            "shamir",
+            "alois",
+            "cyril",
+            "anna",
+            "yuri",
+            "balthus",
+            "constance",
+            "hapi"
+          ],
+          "campaign": "azure-moon",
+          "free_guest_character_ids": [],
+          "id": "azure-moon:11",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "Conflict in the Holy Tomb",
+          "number": "11",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "alois",
+          "anna",
+          "bernadetta",
+          "catherine",
+          "constance",
+          "dimitri",
+          "felix",
+          "hapi",
+          "manuela",
+          "raphael",
+          "shamir",
+          "yuri"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "byleth",
+            "ferdinand",
+            "linhardt",
+            "caspar",
+            "bernadetta",
+            "dorothea",
+            "petra",
+            "dimitri",
+            "dedue",
+            "felix",
+            "ashe",
+            "sylvain",
+            "mercedes",
+            "annette",
+            "ingrid",
+            "lorenz",
+            "raphael",
+            "ignatz",
+            "lysithea",
+            "marianne",
+            "hilda",
+            "leonie",
+            "seteth",
+            "flayn",
+            "manuela",
+            "hanneman",
+            "catherine",
+            "shamir",
+            "alois",
+            "cyril",
+            "anna",
+            "yuri",
+            "balthus",
+            "constance",
+            "hapi"
+          ],
+          "campaign": "azure-moon",
+          "free_guest_character_ids": [],
+          "id": "azure-moon:12",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "The Battle of Garreg Mach",
+          "number": "12",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "alois",
+          "anna",
+          "bernadetta",
+          "catherine",
+          "constance",
+          "dimitri",
+          "felix",
+          "hapi",
+          "manuela",
+          "raphael",
+          "shamir",
+          "yuri"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "byleth",
+            "dimitri",
+            "felix",
+            "ashe",
+            "sylvain",
+            "mercedes",
+            "annette",
+            "ingrid",
+            "gilbert"
+          ],
+          "campaign": "azure-moon",
+          "free_guest_character_ids": [],
+          "id": "azure-moon:13",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "Hunting by Daybreak",
+          "number": "13",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "dimitri",
+          "felix"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "byleth",
+            "ferdinand",
+            "linhardt",
+            "caspar",
+            "bernadetta",
+            "dorothea",
+            "petra",
+            "dimitri",
+            "felix",
+            "ashe",
+            "sylvain",
+            "mercedes",
+            "annette",
+            "ingrid",
+            "raphael",
+            "ignatz",
+            "lysithea",
+            "marianne",
+            "hilda",
+            "leonie",
+            "seteth",
+            "flayn",
+            "manuela",
+            "hanneman",
+            "catherine",
+            "shamir",
+            "alois",
+            "gilbert",
+            "cyril",
+            "anna",
+            "yuri",
+            "balthus",
+            "constance",
+            "hapi"
+          ],
+          "campaign": "azure-moon",
+          "free_guest_character_ids": [],
+          "id": "azure-moon:14",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "Protecting Garreg Mach",
+          "number": "14",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "alois",
+          "anna",
+          "bernadetta",
+          "catherine",
+          "constance",
+          "dimitri",
+          "felix",
+          "hapi",
+          "manuela",
+          "raphael",
+          "shamir",
+          "yuri"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "byleth",
+            "ferdinand",
+            "linhardt",
+            "caspar",
+            "bernadetta",
+            "dorothea",
+            "petra",
+            "dimitri",
+            "felix",
+            "ashe",
+            "sylvain",
+            "mercedes",
+            "annette",
+            "ingrid",
+            "raphael",
+            "ignatz",
+            "lysithea",
+            "marianne",
+            "hilda",
+            "leonie",
+            "seteth",
+            "flayn",
+            "manuela",
+            "hanneman",
+            "catherine",
+            "shamir",
+            "alois",
+            "gilbert",
+            "cyril",
+            "anna",
+            "yuri",
+            "balthus",
+            "constance",
+            "hapi"
+          ],
+          "campaign": "azure-moon",
+          "free_guest_character_ids": [],
+          "id": "azure-moon:15",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "Ambush at Ailell",
+          "number": "15",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "alois",
+          "anna",
+          "bernadetta",
+          "catherine",
+          "constance",
+          "dimitri",
+          "felix",
+          "hapi",
+          "manuela",
+          "raphael",
+          "shamir",
+          "yuri"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "byleth",
+            "ferdinand",
+            "linhardt",
+            "caspar",
+            "bernadetta",
+            "dorothea",
+            "petra",
+            "dimitri",
+            "dedue",
+            "felix",
+            "ashe",
+            "sylvain",
+            "mercedes",
+            "annette",
+            "ingrid",
+            "raphael",
+            "ignatz",
+            "lysithea",
+            "marianne",
+            "hilda",
+            "leonie",
+            "seteth",
+            "flayn",
+            "manuela",
+            "hanneman",
+            "catherine",
+            "shamir",
+            "alois",
+            "gilbert",
+            "cyril",
+            "anna",
+            "yuri",
+            "balthus",
+            "constance",
+            "hapi"
+          ],
+          "campaign": "azure-moon",
+          "free_guest_character_ids": [],
+          "id": "azure-moon:16",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "The Great Bridge Coup",
+          "number": "16",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "alois",
+          "anna",
+          "bernadetta",
+          "catherine",
+          "constance",
+          "dimitri",
+          "felix",
+          "hapi",
+          "manuela",
+          "raphael",
+          "shamir",
+          "yuri"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "byleth",
+            "ferdinand",
+            "linhardt",
+            "caspar",
+            "bernadetta",
+            "dorothea",
+            "petra",
+            "dimitri",
+            "dedue",
+            "felix",
+            "ashe",
+            "sylvain",
+            "mercedes",
+            "annette",
+            "ingrid",
+            "lorenz",
+            "raphael",
+            "ignatz",
+            "lysithea",
+            "marianne",
+            "hilda",
+            "leonie",
+            "seteth",
+            "flayn",
+            "manuela",
+            "hanneman",
+            "catherine",
+            "shamir",
+            "alois",
+            "gilbert",
+            "cyril",
+            "anna",
+            "yuri",
+            "balthus",
+            "constance",
+            "hapi"
+          ],
+          "campaign": "azure-moon",
+          "free_guest_character_ids": [],
+          "id": "azure-moon:17",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "To War at Gronder",
+          "number": "17",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "alois",
+          "anna",
+          "bernadetta",
+          "catherine",
+          "constance",
+          "dimitri",
+          "felix",
+          "hapi",
+          "manuela",
+          "raphael",
+          "shamir",
+          "yuri"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "byleth",
+            "ferdinand",
+            "linhardt",
+            "caspar",
+            "bernadetta",
+            "dorothea",
+            "petra",
+            "dimitri",
+            "dedue",
+            "felix",
+            "ashe",
+            "sylvain",
+            "mercedes",
+            "annette",
+            "ingrid",
+            "lorenz",
+            "raphael",
+            "ignatz",
+            "lysithea",
+            "marianne",
+            "hilda",
+            "leonie",
+            "seteth",
+            "flayn",
+            "manuela",
+            "hanneman",
+            "catherine",
+            "shamir",
+            "alois",
+            "gilbert",
+            "cyril",
+            "anna",
+            "yuri",
+            "balthus",
+            "constance",
+            "hapi"
+          ],
+          "campaign": "azure-moon",
+          "free_guest_character_ids": [],
+          "id": "azure-moon:18",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "Reclaiming the Capital",
+          "number": "18",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "alois",
+          "anna",
+          "bernadetta",
+          "catherine",
+          "constance",
+          "dimitri",
+          "felix",
+          "hapi",
+          "manuela",
+          "raphael",
+          "shamir",
+          "yuri"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "byleth",
+            "ferdinand",
+            "linhardt",
+            "caspar",
+            "bernadetta",
+            "dorothea",
+            "petra",
+            "dimitri",
+            "dedue",
+            "felix",
+            "ashe",
+            "sylvain",
+            "mercedes",
+            "annette",
+            "ingrid",
+            "lorenz",
+            "raphael",
+            "ignatz",
+            "lysithea",
+            "marianne",
+            "hilda",
+            "leonie",
+            "seteth",
+            "flayn",
+            "manuela",
+            "hanneman",
+            "catherine",
+            "shamir",
+            "alois",
+            "gilbert",
+            "cyril",
+            "anna",
+            "yuri",
+            "balthus",
+            "constance",
+            "hapi"
+          ],
+          "campaign": "azure-moon",
+          "free_guest_character_ids": [
+            "claude"
+          ],
+          "id": "azure-moon:19",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "Saving Derdriu",
+          "number": "19",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "alois",
+          "anna",
+          "bernadetta",
+          "catherine",
+          "constance",
+          "dimitri",
+          "felix",
+          "hapi",
+          "manuela",
+          "raphael",
+          "shamir",
+          "yuri"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "byleth",
+            "ferdinand",
+            "linhardt",
+            "caspar",
+            "bernadetta",
+            "dorothea",
+            "petra",
+            "dimitri",
+            "dedue",
+            "felix",
+            "ashe",
+            "sylvain",
+            "mercedes",
+            "annette",
+            "ingrid",
+            "lorenz",
+            "raphael",
+            "ignatz",
+            "lysithea",
+            "marianne",
+            "hilda",
+            "leonie",
+            "seteth",
+            "flayn",
+            "manuela",
+            "hanneman",
+            "catherine",
+            "shamir",
+            "alois",
+            "gilbert",
+            "cyril",
+            "anna",
+            "yuri",
+            "balthus",
+            "constance",
+            "hapi"
+          ],
+          "campaign": "azure-moon",
+          "free_guest_character_ids": [],
+          "id": "azure-moon:20",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "Taking Fort Merceus",
+          "number": "20",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "alois",
+          "anna",
+          "bernadetta",
+          "catherine",
+          "constance",
+          "dimitri",
+          "felix",
+          "hapi",
+          "manuela",
+          "raphael",
+          "shamir",
+          "yuri"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "byleth",
+            "ferdinand",
+            "linhardt",
+            "caspar",
+            "bernadetta",
+            "dorothea",
+            "petra",
+            "dimitri",
+            "dedue",
+            "felix",
+            "ashe",
+            "sylvain",
+            "mercedes",
+            "annette",
+            "ingrid",
+            "lorenz",
+            "raphael",
+            "ignatz",
+            "lysithea",
+            "marianne",
+            "hilda",
+            "leonie",
+            "seteth",
+            "flayn",
+            "manuela",
+            "hanneman",
+            "catherine",
+            "shamir",
+            "alois",
+            "gilbert",
+            "cyril",
+            "anna",
+            "yuri",
+            "balthus",
+            "constance",
+            "hapi"
+          ],
+          "campaign": "azure-moon",
+          "free_guest_character_ids": [],
+          "id": "azure-moon:21",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "Assault on Enbarr",
+          "number": "21",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "alois",
+          "anna",
+          "bernadetta",
+          "catherine",
+          "constance",
+          "dimitri",
+          "felix",
+          "hapi",
+          "manuela",
+          "raphael",
+          "shamir",
+          "yuri"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "byleth",
+            "ferdinand",
+            "linhardt",
+            "caspar",
+            "bernadetta",
+            "dorothea",
+            "petra",
+            "dimitri",
+            "dedue",
+            "felix",
+            "ashe",
+            "sylvain",
+            "mercedes",
+            "annette",
+            "ingrid",
+            "lorenz",
+            "raphael",
+            "ignatz",
+            "lysithea",
+            "marianne",
+            "hilda",
+            "leonie",
+            "seteth",
+            "flayn",
+            "manuela",
+            "hanneman",
+            "catherine",
+            "shamir",
+            "alois",
+            "gilbert",
+            "cyril",
+            "anna",
+            "yuri",
+            "balthus",
+            "constance",
+            "hapi"
+          ],
+          "campaign": "azure-moon",
+          "free_guest_character_ids": [],
+          "id": "azure-moon:22",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "Clash at the Imperial Capital",
+          "number": "22",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "alois",
+          "anna",
+          "bernadetta",
+          "catherine",
+          "constance",
+          "dimitri",
+          "felix",
+          "hapi",
+          "manuela",
+          "raphael",
+          "shamir",
+          "yuri"
+        ]
+      }
+    ],
+    "class_assignments": [
+      {
+        "assigned_class_id": "dark-flier",
+        "canon_class_id": "noble",
+        "character_id": "bernadetta",
+        "earliest_reclass_chapter_id": "",
+        "intermediate_class_ids": [
+          "monk",
+          "mage"
+        ],
+        "promotion_class_id": "",
+        "promotion_weapon_type": ""
+      },
+      {
+        "assigned_class_id": "war-monk",
+        "canon_class_id": "noble",
+        "character_id": "dimitri",
+        "earliest_reclass_chapter_id": "",
+        "intermediate_class_ids": [
+          "monk",
+          "priest"
+        ],
+        "promotion_class_id": "",
+        "promotion_weapon_type": ""
+      },
+      {
+        "assigned_class_id": "dancer",
+        "canon_class_id": "noble",
+        "character_id": "felix",
+        "earliest_reclass_chapter_id": "",
+        "intermediate_class_ids": [
+          "myrmidon"
+        ],
+        "promotion_class_id": "",
+        "promotion_weapon_type": ""
+      },
+      {
+        "assigned_class_id": "assassin",
+        "canon_class_id": "commoner",
+        "character_id": "raphael",
+        "earliest_reclass_chapter_id": "",
+        "intermediate_class_ids": [
+          "myrmidon",
+          "thief"
+        ],
+        "promotion_class_id": "",
+        "promotion_weapon_type": ""
+      },
+      {
+        "assigned_class_id": "fortress-knight",
+        "canon_class_id": "priest",
+        "character_id": "manuela",
+        "earliest_reclass_chapter_id": "",
+        "intermediate_class_ids": [
+          "fighter",
+          "armored-knight"
+        ],
+        "promotion_class_id": "",
+        "promotion_weapon_type": ""
+      },
+      {
+        "assigned_class_id": "war-cleric",
+        "canon_class_id": "swordmaster",
+        "character_id": "catherine",
+        "earliest_reclass_chapter_id": "",
+        "intermediate_class_ids": [
+          "fighter",
+          "brigand"
+        ],
+        "promotion_class_id": "",
+        "promotion_weapon_type": ""
+      },
+      {
+        "assigned_class_id": "warlock",
+        "canon_class_id": "sniper",
+        "character_id": "shamir",
+        "earliest_reclass_chapter_id": "",
+        "intermediate_class_ids": [
+          "monk",
+          "mage"
+        ],
+        "promotion_class_id": "",
+        "promotion_weapon_type": ""
+      },
+      {
+        "assigned_class_id": "wyvern-rider",
+        "canon_class_id": "warrior",
+        "character_id": "alois",
+        "earliest_reclass_chapter_id": "",
+        "intermediate_class_ids": [
+          "fighter",
+          "brigand"
+        ],
+        "promotion_class_id": "",
+        "promotion_weapon_type": ""
+      },
+      {
+        "assigned_class_id": "great-knight",
+        "canon_class_id": "myrmidon",
+        "character_id": "anna",
+        "earliest_reclass_chapter_id": "",
+        "intermediate_class_ids": [
+          "soldier",
+          "cavalier",
+          "paladin"
+        ],
+        "promotion_class_id": "",
+        "promotion_weapon_type": ""
+      },
+      {
+        "assigned_class_id": "warrior",
+        "canon_class_id": "commoner",
+        "character_id": "yuri",
+        "earliest_reclass_chapter_id": "",
+        "intermediate_class_ids": [
+          "fighter",
+          "brigand"
+        ],
+        "promotion_class_id": "",
+        "promotion_weapon_type": ""
+      },
+      {
+        "assigned_class_id": "assassin",
+        "canon_class_id": "noble",
+        "character_id": "constance",
+        "earliest_reclass_chapter_id": "",
+        "intermediate_class_ids": [
+          "myrmidon",
+          "thief"
+        ],
+        "promotion_class_id": "",
+        "promotion_weapon_type": ""
+      },
+      {
+        "assigned_class_id": "swordmaster",
+        "canon_class_id": "commoner",
+        "character_id": "hapi",
+        "earliest_reclass_chapter_id": "",
+        "intermediate_class_ids": [
+          "myrmidon",
+          "thief"
+        ],
+        "promotion_class_id": "",
+        "promotion_weapon_type": ""
+      }
+    ],
+    "coverage_feasible": true,
+    "drafted": [
+      {
+        "characters": [
+          {
+            "affinity": "",
+            "draft_slot_id": "",
+            "free": false,
+            "id": "bernadetta",
+            "is_lord": false,
+            "name": "Bernadetta",
+            "postlude_minimum_clears": 0,
+            "postlude_unlock": "",
+            "recruitment_chapter_ids": [
+              "azure-moon:2"
+            ],
+            "recruitment_requirement": "",
+            "support_partner_ids": [
+              "alois",
+              "byleth",
+              "caspar",
+              "dorothea",
+              "edelgard",
+              "felix",
+              "ferdinand",
+              "hubert",
+              "ingrid",
+              "jeritza",
+              "leonie",
+              "linhardt",
+              "petra",
+              "raphael",
+              "seteth",
+              "sylvain",
+              "yuri"
+            ]
+          }
+        ],
+        "id": "bernadetta"
+      },
+      {
+        "characters": [
+          {
+            "affinity": "",
+            "draft_slot_id": "",
+            "free": false,
+            "id": "dimitri",
+            "is_lord": true,
+            "name": "Dimitri",
+            "postlude_minimum_clears": 0,
+            "postlude_unlock": "",
+            "recruitment_chapter_ids": [
+              "azure-moon:1"
+            ],
+            "recruitment_requirement": "",
+            "support_partner_ids": [
+              "alois",
+              "annette",
+              "ashe",
+              "byleth",
+              "catherine",
+              "dedue",
+              "felix",
+              "flayn",
+              "gilbert",
+              "hapi",
+              "ingrid",
+              "marianne",
+              "mercedes",
+              "raphael",
+              "sylvain"
+            ]
+          }
+        ],
+        "id": "dimitri"
+      },
+      {
+        "characters": [
+          {
+            "affinity": "",
+            "draft_slot_id": "",
+            "free": false,
+            "id": "felix",
+            "is_lord": false,
+            "name": "Felix",
+            "postlude_minimum_clears": 0,
+            "postlude_unlock": "",
+            "recruitment_chapter_ids": [
+              "azure-moon:1"
+            ],
+            "recruitment_requirement": "",
+            "support_partner_ids": [
+              "annette",
+              "ashe",
+              "bernadetta",
+              "byleth",
+              "dedue",
+              "dimitri",
+              "dorothea",
+              "flayn",
+              "ingrid",
+              "leonie",
+              "lysithea",
+              "mercedes",
+              "seteth",
+              "sylvain"
+            ]
+          }
+        ],
+        "id": "felix"
+      },
+      {
+        "characters": [
+          {
+            "affinity": "",
+            "draft_slot_id": "",
+            "free": false,
+            "id": "raphael",
+            "is_lord": false,
+            "name": "Raphael",
+            "postlude_minimum_clears": 0,
+            "postlude_unlock": "",
+            "recruitment_chapter_ids": [
+              "azure-moon:2"
+            ],
+            "recruitment_requirement": "",
+            "support_partner_ids": [
+              "bernadetta",
+              "byleth",
+              "caspar",
+              "claude",
+              "dimitri",
+              "flayn",
+              "hilda",
+              "ignatz",
+              "ingrid",
+              "leonie",
+              "lorenz",
+              "lysithea",
+              "marianne",
+              "shamir"
+            ]
+          }
+        ],
+        "id": "raphael"
+      },
+      {
+        "characters": [
+          {
+            "affinity": "",
+            "draft_slot_id": "",
+            "free": false,
+            "id": "manuela",
+            "is_lord": false,
+            "name": "Manuela",
+            "postlude_minimum_clears": 0,
+            "postlude_unlock": "",
+            "recruitment_chapter_ids": [
+              "azure-moon:8"
+            ],
+            "recruitment_requirement": "",
+            "support_partner_ids": [
+              "alois",
+              "byleth",
+              "cyril",
+              "dorothea",
+              "edelgard",
+              "ferdinand",
+              "flayn",
+              "gilbert",
+              "hanneman",
+              "lorenz",
+              "seteth",
+              "sylvain"
+            ]
+          }
+        ],
+        "id": "manuela"
+      },
+      {
+        "characters": [
+          {
+            "affinity": "",
+            "draft_slot_id": "",
+            "free": false,
+            "id": "catherine",
+            "is_lord": false,
+            "name": "Catherine",
+            "postlude_minimum_clears": 0,
+            "postlude_unlock": "",
+            "recruitment_chapter_ids": [
+              "azure-moon:4"
+            ],
+            "recruitment_requirement": "",
+            "support_partner_ids": [
+              "alois",
+              "ashe",
+              "byleth",
+              "caspar",
+              "dimitri",
+              "gilbert",
+              "ingrid",
+              "leonie",
+              "linhardt",
+              "lorenz",
+              "lysithea",
+              "seteth",
+              "shamir"
+            ]
+          }
+        ],
+        "id": "catherine"
+      },
+      {
+        "characters": [
+          {
+            "affinity": "",
+            "draft_slot_id": "",
+            "free": false,
+            "id": "shamir",
+            "is_lord": false,
+            "name": "Shamir",
+            "postlude_minimum_clears": 0,
+            "postlude_unlock": "",
+            "recruitment_chapter_ids": [
+              "azure-moon:6"
+            ],
+            "recruitment_requirement": "",
+            "support_partner_ids": [
+              "alois",
+              "byleth",
+              "caspar",
+              "catherine",
+              "claude",
+              "cyril",
+              "dedue",
+              "hubert",
+              "ignatz",
+              "leonie",
+              "petra",
+              "raphael"
+            ]
+          }
+        ],
+        "id": "shamir"
+      },
+      {
+        "characters": [
+          {
+            "affinity": "",
+            "draft_slot_id": "",
+            "free": false,
+            "id": "alois",
+            "is_lord": false,
+            "name": "Alois",
+            "postlude_minimum_clears": 0,
+            "postlude_unlock": "",
+            "recruitment_chapter_ids": [
+              "azure-moon:11"
+            ],
+            "recruitment_requirement": "",
+            "support_partner_ids": [
+              "bernadetta",
+              "byleth",
+              "catherine",
+              "dimitri",
+              "gilbert",
+              "hanneman",
+              "leonie",
+              "manuela",
+              "mercedes",
+              "petra",
+              "shamir"
+            ]
+          }
+        ],
+        "id": "alois"
+      },
+      {
+        "characters": [
+          {
+            "affinity": "",
+            "draft_slot_id": "",
+            "free": false,
+            "id": "anna",
+            "is_lord": false,
+            "name": "Anna",
+            "postlude_minimum_clears": 0,
+            "postlude_unlock": "",
+            "recruitment_chapter_ids": [
+              "azure-moon:3"
+            ],
+            "recruitment_requirement": "Own Anna DLC and recruit her in the monastery",
+            "support_partner_ids": []
+          }
+        ],
+        "id": "anna"
+      },
+      {
+        "characters": [
+          {
+            "affinity": "",
+            "draft_slot_id": "",
+            "free": false,
+            "id": "yuri",
+            "is_lord": false,
+            "name": "Yuri",
+            "postlude_minimum_clears": 0,
+            "postlude_unlock": "",
+            "recruitment_chapter_ids": [
+              "azure-moon:2"
+            ],
+            "recruitment_requirement": "Clear Cindered Shadows Chapter 6 and recruit in Abyss during Part I",
+            "support_partner_ids": [
+              "balthus",
+              "bernadetta",
+              "byleth",
+              "constance",
+              "dorothea",
+              "hapi",
+              "ingrid"
+            ]
+          }
+        ],
+        "id": "yuri"
+      },
+      {
+        "characters": [
+          {
+            "affinity": "",
+            "draft_slot_id": "",
+            "free": false,
+            "id": "constance",
+            "is_lord": false,
+            "name": "Constance",
+            "postlude_minimum_clears": 0,
+            "postlude_unlock": "",
+            "recruitment_chapter_ids": [
+              "azure-moon:2"
+            ],
+            "recruitment_requirement": "Clear Cindered Shadows Chapter 2 and recruit in Abyss during Part I",
+            "support_partner_ids": [
+              "balthus",
+              "byleth",
+              "edelgard",
+              "ferdinand",
+              "hapi",
+              "jeritza",
+              "mercedes",
+              "yuri"
+            ]
+          }
+        ],
+        "id": "constance"
+      },
+      {
+        "characters": [
+          {
+            "affinity": "",
+            "draft_slot_id": "",
+            "free": false,
+            "id": "hapi",
+            "is_lord": false,
+            "name": "Hapi",
+            "postlude_minimum_clears": 0,
+            "postlude_unlock": "",
+            "recruitment_chapter_ids": [
+              "azure-moon:2"
+            ],
+            "recruitment_requirement": "Clear Cindered Shadows Chapter 5 and recruit in Abyss during Part I",
+            "support_partner_ids": [
+              "ashe",
+              "balthus",
+              "byleth",
+              "constance",
+              "dimitri",
+              "linhardt",
+              "yuri"
+            ]
+          }
+        ],
+        "id": "hapi"
+      }
+    ],
+    "fates": null,
+    "free": [],
+    "game_id": "fe16",
+    "include_lyn": false,
+    "include_postlude": false,
+    "innate_supports": [],
+    "postlude_unlocks": [],
+    "prologue_casualties": null,
+    "required_chapters": [],
+    "routes": [],
+    "supports": [
+      {
+        "affinities": [
+          "",
+          ""
+        ],
+        "bonuses": [
+          {
+            "attack": 0,
+            "avoid": 5,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 5
+          },
+          {
+            "attack": 0,
+            "avoid": 7,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 7
+          },
+          {
+            "attack": 0,
+            "avoid": 10,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 10
+          }
+        ],
+        "chapter_requirements": null,
+        "character_ids": [
+          "alois",
+          "bernadetta"
+        ],
+        "directional": false,
+        "maximum_rank": "A",
+        "ranks": [
+          {
+            "earliest_chapter": 11,
+            "latest_chapter": 22,
+            "points": 101,
+            "rank": "C",
+            "required_paralogue_id": ""
+          },
+          {
+            "earliest_chapter": 11,
+            "latest_chapter": 22,
+            "points": 301,
+            "rank": "B",
+            "required_paralogue_id": ""
+          },
+          {
+            "earliest_chapter": 13,
+            "latest_chapter": 22,
+            "points": 601,
+            "rank": "A",
+            "required_paralogue_id": ""
+          }
+        ],
+        "s_support_genders": [],
+        "special_might": false,
+        "starting_points": 0,
+        "starting_rank": ""
+      },
+      {
+        "affinities": [
+          "",
+          ""
+        ],
+        "bonuses": [
+          {
+            "attack": 0,
+            "avoid": 5,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 5
+          },
+          {
+            "attack": 0,
+            "avoid": 7,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 7
+          },
+          {
+            "attack": 0,
+            "avoid": 10,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 10
+          }
+        ],
+        "chapter_requirements": null,
+        "character_ids": [
+          "alois",
+          "catherine"
+        ],
+        "directional": false,
+        "maximum_rank": "A",
+        "ranks": [
+          {
+            "earliest_chapter": 11,
+            "latest_chapter": 22,
+            "points": 101,
+            "rank": "C",
+            "required_paralogue_id": ""
+          },
+          {
+            "earliest_chapter": 11,
+            "latest_chapter": 22,
+            "points": 301,
+            "rank": "B",
+            "required_paralogue_id": ""
+          },
+          {
+            "earliest_chapter": 13,
+            "latest_chapter": 22,
+            "points": 601,
+            "rank": "A",
+            "required_paralogue_id": ""
+          }
+        ],
+        "s_support_genders": [],
+        "special_might": false,
+        "starting_points": 0,
+        "starting_rank": ""
+      },
+      {
+        "affinities": [
+          "",
+          ""
+        ],
+        "bonuses": [
+          {
+            "attack": 0,
+            "avoid": 5,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 5
+          },
+          {
+            "attack": 0,
+            "avoid": 7,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 7
+          },
+          {
+            "attack": 0,
+            "avoid": 10,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 10
+          }
+        ],
+        "chapter_requirements": null,
+        "character_ids": [
+          "alois",
+          "dimitri"
+        ],
+        "directional": false,
+        "maximum_rank": "B+",
+        "ranks": [
+          {
+            "earliest_chapter": 11,
+            "latest_chapter": 22,
+            "points": 101,
+            "rank": "C",
+            "required_paralogue_id": ""
+          },
+          {
+            "earliest_chapter": 13,
+            "latest_chapter": 22,
+            "points": 301,
+            "rank": "B",
+            "required_paralogue_id": ""
+          },
+          {
+            "earliest_chapter": 13,
+            "latest_chapter": 22,
+            "points": 451,
+            "rank": "B+",
+            "required_paralogue_id": ""
+          }
+        ],
+        "s_support_genders": [],
+        "special_might": false,
+        "starting_points": 0,
+        "starting_rank": ""
+      },
+      {
+        "affinities": [
+          "",
+          ""
+        ],
+        "bonuses": [
+          {
+            "attack": 0,
+            "avoid": 5,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 5
+          },
+          {
+            "attack": 0,
+            "avoid": 7,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 7
+          },
+          {
+            "attack": 0,
+            "avoid": 10,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 10
+          }
+        ],
+        "chapter_requirements": null,
+        "character_ids": [
+          "alois",
+          "manuela"
+        ],
+        "directional": false,
+        "maximum_rank": "A",
+        "ranks": [
+          {
+            "earliest_chapter": 11,
+            "latest_chapter": 22,
+            "points": 101,
+            "rank": "C",
+            "required_paralogue_id": ""
+          },
+          {
+            "earliest_chapter": 11,
+            "latest_chapter": 22,
+            "points": 301,
+            "rank": "B",
+            "required_paralogue_id": ""
+          },
+          {
+            "earliest_chapter": 13,
+            "latest_chapter": 22,
+            "points": 601,
+            "rank": "A",
+            "required_paralogue_id": ""
+          }
+        ],
+        "s_support_genders": [],
+        "special_might": false,
+        "starting_points": 0,
+        "starting_rank": ""
+      },
+      {
+        "affinities": [
+          "",
+          ""
+        ],
+        "bonuses": [
+          {
+            "attack": 0,
+            "avoid": 5,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 5
+          },
+          {
+            "attack": 0,
+            "avoid": 7,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 7
+          },
+          {
+            "attack": 0,
+            "avoid": 10,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 10
+          }
+        ],
+        "chapter_requirements": null,
+        "character_ids": [
+          "alois",
+          "shamir"
+        ],
+        "directional": false,
+        "maximum_rank": "A",
+        "ranks": [
+          {
+            "earliest_chapter": 11,
+            "latest_chapter": 22,
+            "points": 101,
+            "rank": "C",
+            "required_paralogue_id": ""
+          },
+          {
+            "earliest_chapter": 11,
+            "latest_chapter": 22,
+            "points": 301,
+            "rank": "B",
+            "required_paralogue_id": ""
+          },
+          {
+            "earliest_chapter": 13,
+            "latest_chapter": 22,
+            "points": 601,
+            "rank": "A",
+            "required_paralogue_id": ""
+          }
+        ],
+        "s_support_genders": [],
+        "special_might": false,
+        "starting_points": 0,
+        "starting_rank": ""
+      },
+      {
+        "affinities": [
+          "",
+          ""
+        ],
+        "bonuses": [
+          {
+            "attack": 0,
+            "avoid": 5,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 5
+          },
+          {
+            "attack": 0,
+            "avoid": 7,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 7
+          },
+          {
+            "attack": 0,
+            "avoid": 10,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 10
+          }
+        ],
+        "chapter_requirements": null,
+        "character_ids": [
+          "bernadetta",
+          "felix"
+        ],
+        "directional": false,
+        "maximum_rank": "A+",
+        "ranks": [
+          {
+            "earliest_chapter": 2,
+            "latest_chapter": 22,
+            "points": 101,
+            "rank": "C",
+            "required_paralogue_id": ""
+          },
+          {
+            "earliest_chapter": 2,
+            "latest_chapter": 22,
+            "points": 301,
+            "rank": "B",
+            "required_paralogue_id": ""
+          },
+          {
+            "earliest_chapter": 13,
+            "latest_chapter": 22,
+            "points": 601,
+            "rank": "A",
+            "required_paralogue_id": ""
+          },
+          {
+            "earliest_chapter": 13,
+            "latest_chapter": 22,
+            "points": 801,
+            "rank": "A+",
+            "required_paralogue_id": ""
+          }
+        ],
+        "s_support_genders": [],
+        "special_might": false,
+        "starting_points": 0,
+        "starting_rank": ""
+      },
+      {
+        "affinities": [
+          "",
+          ""
+        ],
+        "bonuses": [
+          {
+            "attack": 0,
+            "avoid": 5,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 5
+          },
+          {
+            "attack": 0,
+            "avoid": 7,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 7
+          },
+          {
+            "attack": 0,
+            "avoid": 10,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 10
+          }
+        ],
+        "chapter_requirements": null,
+        "character_ids": [
+          "bernadetta",
+          "raphael"
+        ],
+        "directional": false,
+        "maximum_rank": "A+",
+        "ranks": [
+          {
+            "earliest_chapter": 2,
+            "latest_chapter": 22,
+            "points": 101,
+            "rank": "C",
+            "required_paralogue_id": ""
+          },
+          {
+            "earliest_chapter": 2,
+            "latest_chapter": 22,
+            "points": 301,
+            "rank": "B",
+            "required_paralogue_id": ""
+          },
+          {
+            "earliest_chapter": 13,
+            "latest_chapter": 22,
+            "points": 601,
+            "rank": "A",
+            "required_paralogue_id": ""
+          },
+          {
+            "earliest_chapter": 13,
+            "latest_chapter": 22,
+            "points": 801,
+            "rank": "A+",
+            "required_paralogue_id": ""
+          }
+        ],
+        "s_support_genders": [],
+        "special_might": false,
+        "starting_points": 0,
+        "starting_rank": ""
+      },
+      {
+        "affinities": [
+          "",
+          ""
+        ],
+        "bonuses": [
+          {
+            "attack": 0,
+            "avoid": 5,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 5
+          },
+          {
+            "attack": 0,
+            "avoid": 7,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 7
+          },
+          {
+            "attack": 0,
+            "avoid": 10,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 10
+          }
+        ],
+        "chapter_requirements": null,
+        "character_ids": [
+          "bernadetta",
+          "yuri"
+        ],
+        "directional": false,
+        "maximum_rank": "A",
+        "ranks": [
+          {
+            "earliest_chapter": 2,
+            "latest_chapter": 22,
+            "points": 101,
+            "rank": "C",
+            "required_paralogue_id": ""
+          },
+          {
+            "earliest_chapter": 2,
+            "latest_chapter": 22,
+            "points": 301,
+            "rank": "B",
+            "required_paralogue_id": ""
+          },
+          {
+            "earliest_chapter": 13,
+            "latest_chapter": 22,
+            "points": 601,
+            "rank": "A",
+            "required_paralogue_id": ""
+          }
+        ],
+        "s_support_genders": [],
+        "special_might": false,
+        "starting_points": 0,
+        "starting_rank": ""
+      },
+      {
+        "affinities": [
+          "",
+          ""
+        ],
+        "bonuses": [
+          {
+            "attack": 0,
+            "avoid": 5,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 5
+          },
+          {
+            "attack": 0,
+            "avoid": 7,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 7
+          },
+          {
+            "attack": 0,
+            "avoid": 10,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 10
+          }
+        ],
+        "chapter_requirements": null,
+        "character_ids": [
+          "catherine",
+          "dimitri"
+        ],
+        "directional": false,
+        "maximum_rank": "A+",
+        "ranks": [
+          {
+            "earliest_chapter": 4,
+            "latest_chapter": 22,
+            "points": 101,
+            "rank": "C",
+            "required_paralogue_id": ""
+          },
+          {
+            "earliest_chapter": 4,
+            "latest_chapter": 22,
+            "points": 301,
+            "rank": "B",
+            "required_paralogue_id": ""
+          },
+          {
+            "earliest_chapter": 13,
+            "latest_chapter": 22,
+            "points": 601,
+            "rank": "A",
+            "required_paralogue_id": ""
+          },
+          {
+            "earliest_chapter": 13,
+            "latest_chapter": 22,
+            "points": 801,
+            "rank": "A+",
+            "required_paralogue_id": ""
+          }
+        ],
+        "s_support_genders": [],
+        "special_might": false,
+        "starting_points": 0,
+        "starting_rank": ""
+      },
+      {
+        "affinities": [
+          "",
+          ""
+        ],
+        "bonuses": [
+          {
+            "attack": 1,
+            "avoid": 5,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 5
+          },
+          {
+            "attack": 2,
+            "avoid": 7,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 7
+          },
+          {
+            "attack": 3,
+            "avoid": 10,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 10
+          }
+        ],
+        "chapter_requirements": null,
+        "character_ids": [
+          "catherine",
+          "shamir"
+        ],
+        "directional": false,
+        "maximum_rank": "A+",
+        "ranks": [
+          {
+            "earliest_chapter": 6,
+            "latest_chapter": 22,
+            "points": 101,
+            "rank": "C",
+            "required_paralogue_id": ""
+          },
+          {
+            "earliest_chapter": 13,
+            "latest_chapter": 22,
+            "points": 301,
+            "rank": "B",
+            "required_paralogue_id": ""
+          },
+          {
+            "earliest_chapter": 13,
+            "latest_chapter": 22,
+            "points": 601,
+            "rank": "A",
+            "required_paralogue_id": ""
+          },
+          {
+            "earliest_chapter": 13,
+            "latest_chapter": 22,
+            "points": 801,
+            "rank": "A+",
+            "required_paralogue_id": ""
+          }
+        ],
+        "s_support_genders": [],
+        "special_might": true,
+        "starting_points": 0,
+        "starting_rank": ""
+      },
+      {
+        "affinities": [
+          "",
+          ""
+        ],
+        "bonuses": [
+          {
+            "attack": 0,
+            "avoid": 5,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 5
+          },
+          {
+            "attack": 0,
+            "avoid": 7,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 7
+          },
+          {
+            "attack": 0,
+            "avoid": 10,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 10
+          }
+        ],
+        "chapter_requirements": null,
+        "character_ids": [
+          "constance",
+          "hapi"
+        ],
+        "directional": false,
+        "maximum_rank": "A",
+        "ranks": [
+          {
+            "earliest_chapter": 2,
+            "latest_chapter": 22,
+            "points": 101,
+            "rank": "C",
+            "required_paralogue_id": ""
+          },
+          {
+            "earliest_chapter": 2,
+            "latest_chapter": 22,
+            "points": 301,
+            "rank": "B",
+            "required_paralogue_id": ""
+          },
+          {
+            "earliest_chapter": 13,
+            "latest_chapter": 22,
+            "points": 601,
+            "rank": "A",
+            "required_paralogue_id": ""
+          }
+        ],
+        "s_support_genders": [],
+        "special_might": false,
+        "starting_points": 0,
+        "starting_rank": ""
+      },
+      {
+        "affinities": [
+          "",
+          ""
+        ],
+        "bonuses": [
+          {
+            "attack": 0,
+            "avoid": 5,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 5
+          },
+          {
+            "attack": 0,
+            "avoid": 7,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 7
+          },
+          {
+            "attack": 0,
+            "avoid": 10,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 10
+          }
+        ],
+        "chapter_requirements": null,
+        "character_ids": [
+          "constance",
+          "yuri"
+        ],
+        "directional": false,
+        "maximum_rank": "A",
+        "ranks": [
+          {
+            "earliest_chapter": 2,
+            "latest_chapter": 22,
+            "points": 101,
+            "rank": "C",
+            "required_paralogue_id": ""
+          },
+          {
+            "earliest_chapter": 2,
+            "latest_chapter": 22,
+            "points": 301,
+            "rank": "B",
+            "required_paralogue_id": ""
+          },
+          {
+            "earliest_chapter": 13,
+            "latest_chapter": 22,
+            "points": 601,
+            "rank": "A",
+            "required_paralogue_id": ""
+          }
+        ],
+        "s_support_genders": [],
+        "special_might": false,
+        "starting_points": 0,
+        "starting_rank": ""
+      },
+      {
+        "affinities": [
+          "",
+          ""
+        ],
+        "bonuses": [
+          {
+            "attack": 0,
+            "avoid": 5,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 5
+          },
+          {
+            "attack": 0,
+            "avoid": 7,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 7
+          },
+          {
+            "attack": 0,
+            "avoid": 10,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 10
+          }
+        ],
+        "chapter_requirements": null,
+        "character_ids": [
+          "dimitri",
+          "felix"
+        ],
+        "directional": false,
+        "maximum_rank": "A",
+        "ranks": [
+          {
+            "earliest_chapter": 1,
+            "latest_chapter": 12,
+            "points": 101,
+            "rank": "C",
+            "required_paralogue_id": ""
+          },
+          {
+            "earliest_chapter": 1,
+            "latest_chapter": 22,
+            "points": 301,
+            "rank": "B",
+            "required_paralogue_id": ""
+          },
+          {
+            "earliest_chapter": 13,
+            "latest_chapter": 22,
+            "points": 601,
+            "rank": "A",
+            "required_paralogue_id": ""
+          }
+        ],
+        "s_support_genders": [],
+        "special_might": false,
+        "starting_points": 0,
+        "starting_rank": ""
+      },
+      {
+        "affinities": [
+          "",
+          ""
+        ],
+        "bonuses": [
+          {
+            "attack": 0,
+            "avoid": 5,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 5
+          },
+          {
+            "attack": 0,
+            "avoid": 7,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 7
+          },
+          {
+            "attack": 0,
+            "avoid": 10,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 10
+          }
+        ],
+        "chapter_requirements": null,
+        "character_ids": [
+          "dimitri",
+          "hapi"
+        ],
+        "directional": false,
+        "maximum_rank": "A",
+        "ranks": [
+          {
+            "earliest_chapter": 2,
+            "latest_chapter": 22,
+            "points": 101,
+            "rank": "C",
+            "required_paralogue_id": ""
+          },
+          {
+            "earliest_chapter": 2,
+            "latest_chapter": 22,
+            "points": 301,
+            "rank": "B",
+            "required_paralogue_id": ""
+          },
+          {
+            "earliest_chapter": 20,
+            "latest_chapter": 22,
+            "points": 601,
+            "rank": "A",
+            "required_paralogue_id": ""
+          }
+        ],
+        "s_support_genders": [],
+        "special_might": false,
+        "starting_points": 0,
+        "starting_rank": ""
+      },
+      {
+        "affinities": [
+          "",
+          ""
+        ],
+        "bonuses": [
+          {
+            "attack": 0,
+            "avoid": 5,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 5
+          },
+          {
+            "attack": 0,
+            "avoid": 7,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 7
+          },
+          {
+            "attack": 0,
+            "avoid": 10,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 10
+          }
+        ],
+        "chapter_requirements": null,
+        "character_ids": [
+          "dimitri",
+          "raphael"
+        ],
+        "directional": false,
+        "maximum_rank": "B",
+        "ranks": [
+          {
+            "earliest_chapter": 2,
+            "latest_chapter": 22,
+            "points": 101,
+            "rank": "C",
+            "required_paralogue_id": ""
+          },
+          {
+            "earliest_chapter": 2,
+            "latest_chapter": 22,
+            "points": 301,
+            "rank": "B",
+            "required_paralogue_id": ""
+          }
+        ],
+        "s_support_genders": [],
+        "special_might": false,
+        "starting_points": 0,
+        "starting_rank": ""
+      },
+      {
+        "affinities": [
+          "",
+          ""
+        ],
+        "bonuses": [
+          {
+            "attack": 0,
+            "avoid": 5,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 5
+          },
+          {
+            "attack": 0,
+            "avoid": 7,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 7
+          },
+          {
+            "attack": 0,
+            "avoid": 10,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 10
+          }
+        ],
+        "chapter_requirements": null,
+        "character_ids": [
+          "hapi",
+          "yuri"
+        ],
+        "directional": false,
+        "maximum_rank": "B",
+        "ranks": [
+          {
+            "earliest_chapter": 2,
+            "latest_chapter": 22,
+            "points": 101,
+            "rank": "C",
+            "required_paralogue_id": ""
+          },
+          {
+            "earliest_chapter": 2,
+            "latest_chapter": 22,
+            "points": 301,
+            "rank": "B",
+            "required_paralogue_id": ""
+          }
+        ],
+        "s_support_genders": [],
+        "special_might": false,
+        "starting_points": 0,
+        "starting_rank": ""
+      },
+      {
+        "affinities": [
+          "",
+          ""
+        ],
+        "bonuses": [
+          {
+            "attack": 0,
+            "avoid": 5,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 5
+          },
+          {
+            "attack": 0,
+            "avoid": 7,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 7
+          },
+          {
+            "attack": 0,
+            "avoid": 10,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 10
+          }
+        ],
+        "chapter_requirements": null,
+        "character_ids": [
+          "raphael",
+          "shamir"
+        ],
+        "directional": false,
+        "maximum_rank": "A+",
+        "ranks": [
+          {
+            "earliest_chapter": 6,
+            "latest_chapter": 22,
+            "points": 101,
+            "rank": "C",
+            "required_paralogue_id": ""
+          },
+          {
+            "earliest_chapter": 6,
+            "latest_chapter": 22,
+            "points": 301,
+            "rank": "B",
+            "required_paralogue_id": ""
+          },
+          {
+            "earliest_chapter": 13,
+            "latest_chapter": 22,
+            "points": 601,
+            "rank": "A",
+            "required_paralogue_id": ""
+          },
+          {
+            "earliest_chapter": 13,
+            "latest_chapter": 22,
+            "points": 801,
+            "rank": "A+",
+            "required_paralogue_id": ""
+          }
+        ],
+        "s_support_genders": [],
+        "special_might": false,
+        "starting_points": 0,
+        "starting_rank": ""
+      }
+    ],
+    "three_houses": {
+      "avatar_gender": "female",
+      "class_paths": [
+        {
+          "adjutant_type": "attack",
+          "base_skill_ranks": [
+            {
+              "rank": "E",
+              "skill": "sword"
+            },
+            {
+              "rank": "E+",
+              "skill": "lance"
+            },
+            {
+              "rank": "E",
+              "skill": "axe"
+            },
+            {
+              "rank": "D",
+              "skill": "bow"
+            },
+            {
+              "rank": "E",
+              "skill": "brawling"
+            },
+            {
+              "rank": "E",
+              "skill": "reason"
+            },
+            {
+              "rank": "E",
+              "skill": "faith"
+            },
+            {
+              "rank": "E",
+              "skill": "authority"
+            },
+            {
+              "rank": "E",
+              "skill": "heavy-armor"
+            },
+            {
+              "rank": "E",
+              "skill": "riding"
+            },
+            {
+              "rank": "E",
+              "skill": "flying"
+            }
+          ],
+          "budding_reward": "Pass",
+          "budding_talent": "riding",
+          "certifications": [
+            {
+              "class_id": "monk",
+              "minimum_level": 5,
+              "prerequisite_class_id": "",
+              "professor_rank": "",
+              "requirement": "",
+              "requirements": [
+                {
+                  "rank": "D",
+                  "skill": "reason"
+                }
+              ],
+              "seal": "Beginner Seal",
+              "unlock_chapter": 0
+            },
+            {
+              "class_id": "mage",
+              "minimum_level": 10,
+              "prerequisite_class_id": "",
+              "professor_rank": "",
+              "requirement": "",
+              "requirements": [
+                {
+                  "rank": "C",
+                  "skill": "reason"
+                }
+              ],
+              "seal": "Intermediate Seal",
+              "unlock_chapter": 0
+            },
+            {
+              "class_id": "dark-flier",
+              "minimum_level": 20,
+              "prerequisite_class_id": "",
+              "professor_rank": "",
+              "requirement": "",
+              "requirements": [
+                {
+                  "rank": "B+",
+                  "skill": "reason"
+                },
+                {
+                  "rank": "C",
+                  "skill": "flying"
+                }
+              ],
+              "seal": "Abyssian Exam Pass",
+              "unlock_chapter": 0
+            }
+          ],
+          "character_id": "bernadetta",
+          "class_combat_arts": [],
+          "class_spells": [],
+          "final_class_id": "dark-flier",
+          "fixed_skill_ranks": [],
+          "learnset": [
+            {
+              "kind": "combat-art",
+              "name": "Wrath Strike",
+              "rank": "D",
+              "skill": "sword"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Grounder",
+              "rank": "C",
+              "skill": "sword"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Tempest Lance",
+              "rank": "D",
+              "skill": "lance"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Knightkneeler",
+              "rank": "C",
+              "skill": "lance"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Smash",
+              "rank": "D",
+              "skill": "axe"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Helm Splitter",
+              "rank": "C",
+              "skill": "axe"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Curved Shot",
+              "rank": "D",
+              "skill": "bow"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Fading Blow",
+              "rank": "D",
+              "skill": "brawling"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Rushing Blow",
+              "rank": "C",
+              "skill": "brawling"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Healing Focus",
+              "rank": "B",
+              "skill": "brawling"
+            },
+            {
+              "kind": "spell",
+              "name": "Blizzard",
+              "rank": "D",
+              "skill": "reason"
+            },
+            {
+              "kind": "spell",
+              "name": "Thunder",
+              "rank": "D+",
+              "skill": "reason"
+            },
+            {
+              "kind": "spell",
+              "name": "Thoron",
+              "rank": "C",
+              "skill": "reason"
+            },
+            {
+              "kind": "spell",
+              "name": "Fimbulvetr",
+              "rank": "A",
+              "skill": "reason"
+            },
+            {
+              "kind": "spell",
+              "name": "Heal",
+              "rank": "D",
+              "skill": "faith"
+            },
+            {
+              "kind": "spell",
+              "name": "Nosferatu",
+              "rank": "D+",
+              "skill": "faith"
+            },
+            {
+              "kind": "spell",
+              "name": "Physic",
+              "rank": "C",
+              "skill": "faith"
+            },
+            {
+              "kind": "spell",
+              "name": "Rescue",
+              "rank": "A",
+              "skill": "faith"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Vengeance",
+              "rank": "C+",
+              "skill": "lance"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Deadeye",
+              "rank": "C+",
+              "skill": "bow"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Encloser",
+              "rank": "A",
+              "skill": "bow"
+            }
+          ],
+          "magic_available": true,
+          "magic_uses": "full",
+          "recruitment_class_id": "noble",
+          "skill_targets": [
+            {
+              "rank": "B+",
+              "skill": "reason"
+            },
+            {
+              "rank": "C",
+              "skill": "flying"
+            }
+          ],
+          "strengths": [
+            "lance",
+            "bow"
+          ],
+          "weaknesses": [
+            "sword",
+            "axe",
+            "brawling",
+            "heavy-armor"
+          ]
+        },
+        {
+          "adjutant_type": "guard",
+          "base_skill_ranks": [
+            {
+              "rank": "E+",
+              "skill": "sword"
+            },
+            {
+              "rank": "D+",
+              "skill": "lance"
+            },
+            {
+              "rank": "E",
+              "skill": "axe"
+            },
+            {
+              "rank": "E",
+              "skill": "bow"
+            },
+            {
+              "rank": "E",
+              "skill": "brawling"
+            },
+            {
+              "rank": "E",
+              "skill": "reason"
+            },
+            {
+              "rank": "E",
+              "skill": "faith"
+            },
+            {
+              "rank": "D",
+              "skill": "authority"
+            },
+            {
+              "rank": "E",
+              "skill": "heavy-armor"
+            },
+            {
+              "rank": "D+",
+              "skill": "riding"
+            },
+            {
+              "rank": "E",
+              "skill": "flying"
+            }
+          ],
+          "budding_reward": "Seal Movement",
+          "budding_talent": "riding",
+          "certifications": [
+            {
+              "class_id": "monk",
+              "minimum_level": 5,
+              "prerequisite_class_id": "",
+              "professor_rank": "",
+              "requirement": "",
+              "requirements": [
+                {
+                  "rank": "D",
+                  "skill": "faith"
+                }
+              ],
+              "seal": "Beginner Seal",
+              "unlock_chapter": 0
+            },
+            {
+              "class_id": "priest",
+              "minimum_level": 10,
+              "prerequisite_class_id": "",
+              "professor_rank": "",
+              "requirement": "",
+              "requirements": [
+                {
+                  "rank": "C",
+                  "skill": "faith"
+                }
+              ],
+              "seal": "Intermediate Seal",
+              "unlock_chapter": 0
+            },
+            {
+              "class_id": "war-monk",
+              "minimum_level": 20,
+              "prerequisite_class_id": "",
+              "professor_rank": "",
+              "requirement": "",
+              "requirements": [
+                {
+                  "rank": "B+",
+                  "skill": "brawling"
+                },
+                {
+                  "rank": "C+",
+                  "skill": "faith"
+                }
+              ],
+              "seal": "Abyssian Exam Pass",
+              "unlock_chapter": 0
+            }
+          ],
+          "character_id": "dimitri",
+          "class_combat_arts": [
+            "Pneuma Gale"
+          ],
+          "class_spells": [
+            "Heal"
+          ],
+          "final_class_id": "war-monk",
+          "fixed_skill_ranks": [],
+          "learnset": [
+            {
+              "kind": "combat-art",
+              "name": "Wrath Strike",
+              "rank": "D",
+              "skill": "sword"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Grounder",
+              "rank": "C",
+              "skill": "sword"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Tempest Lance",
+              "rank": "D",
+              "skill": "lance"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Knightkneeler",
+              "rank": "C",
+              "skill": "lance"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Smash",
+              "rank": "D",
+              "skill": "axe"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Helm Splitter",
+              "rank": "C",
+              "skill": "axe"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Curved Shot",
+              "rank": "D",
+              "skill": "bow"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Fading Blow",
+              "rank": "D",
+              "skill": "brawling"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Rushing Blow",
+              "rank": "C",
+              "skill": "brawling"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Healing Focus",
+              "rank": "B",
+              "skill": "brawling"
+            },
+            {
+              "kind": "spell",
+              "name": "Thunder",
+              "rank": "D",
+              "skill": "reason"
+            },
+            {
+              "kind": "spell",
+              "name": "Thoron",
+              "rank": "C",
+              "skill": "reason"
+            },
+            {
+              "kind": "spell",
+              "name": "Heal",
+              "rank": "D",
+              "skill": "faith"
+            },
+            {
+              "kind": "spell",
+              "name": "Nosferatu",
+              "rank": "D+",
+              "skill": "faith"
+            },
+            {
+              "kind": "spell",
+              "name": "Recover",
+              "rank": "C",
+              "skill": "faith"
+            },
+            {
+              "kind": "spell",
+              "name": "Aura",
+              "rank": "A",
+              "skill": "faith"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Sunder",
+              "rank": "C+",
+              "skill": "sword"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Windsweep",
+              "rank": "A",
+              "skill": "sword"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Monster Piercer",
+              "rank": "C+",
+              "skill": "lance"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Glowing Ember",
+              "rank": "A",
+              "skill": "lance"
+            }
+          ],
+          "magic_available": true,
+          "magic_uses": "half",
+          "recruitment_class_id": "noble",
+          "skill_targets": [
+            {
+              "rank": "B+",
+              "skill": "brawling"
+            },
+            {
+              "rank": "C+",
+              "skill": "faith"
+            }
+          ],
+          "strengths": [
+            "sword",
+            "lance",
+            "authority"
+          ],
+          "weaknesses": [
+            "axe",
+            "reason"
+          ]
+        },
+        {
+          "adjutant_type": "attack",
+          "base_skill_ranks": [
+            {
+              "rank": "D",
+              "skill": "sword"
+            },
+            {
+              "rank": "E",
+              "skill": "lance"
+            },
+            {
+              "rank": "E",
+              "skill": "axe"
+            },
+            {
+              "rank": "E+",
+              "skill": "bow"
+            },
+            {
+              "rank": "E+",
+              "skill": "brawling"
+            },
+            {
+              "rank": "E",
+              "skill": "reason"
+            },
+            {
+              "rank": "E",
+              "skill": "faith"
+            },
+            {
+              "rank": "E",
+              "skill": "authority"
+            },
+            {
+              "rank": "E",
+              "skill": "heavy-armor"
+            },
+            {
+              "rank": "E",
+              "skill": "riding"
+            },
+            {
+              "rank": "E",
+              "skill": "flying"
+            }
+          ],
+          "budding_reward": "Black Magic Crit +10",
+          "budding_talent": "reason",
+          "certifications": [
+            {
+              "class_id": "myrmidon",
+              "minimum_level": 5,
+              "prerequisite_class_id": "",
+              "professor_rank": "",
+              "requirement": "",
+              "requirements": [
+                {
+                  "rank": "D",
+                  "skill": "sword"
+                }
+              ],
+              "seal": "Beginner Seal",
+              "unlock_chapter": 0
+            },
+            {
+              "class_id": "dancer",
+              "minimum_level": 0,
+              "prerequisite_class_id": "",
+              "professor_rank": "",
+              "requirement": "Win the White Heron Cup with at least 13 Charm",
+              "requirements": [],
+              "seal": "",
+              "unlock_chapter": 9
+            }
+          ],
+          "character_id": "felix",
+          "class_combat_arts": [
+            "Sword Dance"
+          ],
+          "class_spells": [],
+          "final_class_id": "dancer",
+          "fixed_skill_ranks": [],
+          "learnset": [
+            {
+              "kind": "combat-art",
+              "name": "Wrath Strike",
+              "rank": "D",
+              "skill": "sword"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Grounder",
+              "rank": "C",
+              "skill": "sword"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Tempest Lance",
+              "rank": "D",
+              "skill": "lance"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Knightkneeler",
+              "rank": "C",
+              "skill": "lance"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Smash",
+              "rank": "D",
+              "skill": "axe"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Helm Splitter",
+              "rank": "C",
+              "skill": "axe"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Curved Shot",
+              "rank": "D",
+              "skill": "bow"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Fading Blow",
+              "rank": "D",
+              "skill": "brawling"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Rushing Blow",
+              "rank": "C",
+              "skill": "brawling"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Healing Focus",
+              "rank": "B",
+              "skill": "brawling"
+            },
+            {
+              "kind": "spell",
+              "name": "Thunder",
+              "rank": "D",
+              "skill": "reason"
+            },
+            {
+              "kind": "spell",
+              "name": "Thoron",
+              "rank": "C",
+              "skill": "reason"
+            },
+            {
+              "kind": "spell",
+              "name": "Heal",
+              "rank": "D",
+              "skill": "faith"
+            },
+            {
+              "kind": "spell",
+              "name": "Noferatu",
+              "rank": "D+",
+              "skill": "faith"
+            },
+            {
+              "kind": "spell",
+              "name": "Recover",
+              "rank": "C",
+              "skill": "faith"
+            },
+            {
+              "kind": "spell",
+              "name": "Restore",
+              "rank": "B",
+              "skill": "faith"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Sunder",
+              "rank": "C+",
+              "skill": "sword"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Finesse Blade",
+              "rank": "A",
+              "skill": "sword"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Heavy Draw",
+              "rank": "C+",
+              "skill": "bow"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Nimble Combo",
+              "rank": "C+",
+              "skill": "brawling"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Mystic Blow",
+              "rank": "A",
+              "skill": "brawling"
+            }
+          ],
+          "magic_available": true,
+          "magic_uses": "full",
+          "recruitment_class_id": "noble",
+          "skill_targets": [
+            {
+              "rank": "D",
+              "skill": "sword"
+            }
+          ],
+          "strengths": [
+            "sword",
+            "bow",
+            "brawling"
+          ],
+          "weaknesses": [
+            "authority"
+          ]
+        },
+        {
+          "adjutant_type": "attack",
+          "base_skill_ranks": [
+            {
+              "rank": "E",
+              "skill": "sword"
+            },
+            {
+              "rank": "E",
+              "skill": "lance"
+            },
+            {
+              "rank": "E+",
+              "skill": "axe"
+            },
+            {
+              "rank": "E",
+              "skill": "bow"
+            },
+            {
+              "rank": "D",
+              "skill": "brawling"
+            },
+            {
+              "rank": "E",
+              "skill": "reason"
+            },
+            {
+              "rank": "E",
+              "skill": "faith"
+            },
+            {
+              "rank": "E",
+              "skill": "authority"
+            },
+            {
+              "rank": "D",
+              "skill": "heavy-armor"
+            },
+            {
+              "rank": "E",
+              "skill": "riding"
+            },
+            {
+              "rank": "E",
+              "skill": "flying"
+            }
+          ],
+          "budding_reward": "",
+          "budding_talent": "",
+          "certifications": [
+            {
+              "class_id": "myrmidon",
+              "minimum_level": 5,
+              "prerequisite_class_id": "",
+              "professor_rank": "",
+              "requirement": "",
+              "requirements": [
+                {
+                  "rank": "D",
+                  "skill": "sword"
+                }
+              ],
+              "seal": "Beginner Seal",
+              "unlock_chapter": 0
+            },
+            {
+              "class_id": "thief",
+              "minimum_level": 10,
+              "prerequisite_class_id": "",
+              "professor_rank": "",
+              "requirement": "",
+              "requirements": [
+                {
+                  "rank": "C",
+                  "skill": "sword"
+                }
+              ],
+              "seal": "Intermediate Seal",
+              "unlock_chapter": 0
+            },
+            {
+              "class_id": "assassin",
+              "minimum_level": 20,
+              "prerequisite_class_id": "",
+              "professor_rank": "",
+              "requirement": "",
+              "requirements": [
+                {
+                  "rank": "B",
+                  "skill": "sword"
+                },
+                {
+                  "rank": "C",
+                  "skill": "bow"
+                }
+              ],
+              "seal": "Advanced Seal",
+              "unlock_chapter": 0
+            }
+          ],
+          "character_id": "raphael",
+          "class_combat_arts": [
+            "Assassinate"
+          ],
+          "class_spells": [],
+          "final_class_id": "assassin",
+          "fixed_skill_ranks": [],
+          "learnset": [
+            {
+              "kind": "combat-art",
+              "name": "Wrath Strike",
+              "rank": "D",
+              "skill": "sword"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Grounder",
+              "rank": "C",
+              "skill": "sword"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Tempest Lance",
+              "rank": "D",
+              "skill": "lance"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Knightkneeler",
+              "rank": "C",
+              "skill": "lance"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Smash",
+              "rank": "D",
+              "skill": "axe"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Helm Splitter",
+              "rank": "C",
+              "skill": "axe"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Curved Shot",
+              "rank": "D",
+              "skill": "bow"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Fading Blow",
+              "rank": "D",
+              "skill": "brawling"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Rushing Blow",
+              "rank": "C",
+              "skill": "brawling"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Healing Focus",
+              "rank": "B",
+              "skill": "brawling"
+            },
+            {
+              "kind": "spell",
+              "name": "Fire",
+              "rank": "D",
+              "skill": "reason"
+            },
+            {
+              "kind": "spell",
+              "name": "Bolganone",
+              "rank": "C",
+              "skill": "reason"
+            },
+            {
+              "kind": "spell",
+              "name": "Heal",
+              "rank": "D",
+              "skill": "faith"
+            },
+            {
+              "kind": "spell",
+              "name": "Nosferatu",
+              "rank": "D+",
+              "skill": "faith"
+            },
+            {
+              "kind": "spell",
+              "name": "Recover",
+              "rank": "C",
+              "skill": "faith"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Wild Abandon",
+              "rank": "C+",
+              "skill": "axe"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Monster Crusher",
+              "rank": "C+",
+              "skill": "brawling"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Draining Blow",
+              "rank": "A",
+              "skill": "brawling"
+            }
+          ],
+          "magic_available": false,
+          "magic_uses": "none",
+          "recruitment_class_id": "commoner",
+          "skill_targets": [
+            {
+              "rank": "B",
+              "skill": "sword"
+            },
+            {
+              "rank": "C",
+              "skill": "bow"
+            }
+          ],
+          "strengths": [
+            "axe",
+            "brawling",
+            "heavy-armor"
+          ],
+          "weaknesses": [
+            "bow",
+            "reason",
+            "riding"
+          ]
+        },
+        {
+          "adjutant_type": "guard",
+          "base_skill_ranks": [
+            {
+              "rank": "D",
+              "skill": "sword"
+            },
+            {
+              "rank": "E",
+              "skill": "lance"
+            },
+            {
+              "rank": "E",
+              "skill": "axe"
+            },
+            {
+              "rank": "E",
+              "skill": "bow"
+            },
+            {
+              "rank": "E",
+              "skill": "brawling"
+            },
+            {
+              "rank": "E",
+              "skill": "reason"
+            },
+            {
+              "rank": "C",
+              "skill": "faith"
+            },
+            {
+              "rank": "E",
+              "skill": "authority"
+            },
+            {
+              "rank": "E",
+              "skill": "heavy-armor"
+            },
+            {
+              "rank": "E",
+              "skill": "riding"
+            },
+            {
+              "rank": "D",
+              "skill": "flying"
+            }
+          ],
+          "budding_reward": "",
+          "budding_talent": "",
+          "certifications": [
+            {
+              "class_id": "fighter",
+              "minimum_level": 5,
+              "prerequisite_class_id": "",
+              "professor_rank": "",
+              "requirement": "",
+              "requirements": [
+                {
+                  "rank": "D",
+                  "skill": "axe"
+                }
+              ],
+              "seal": "Beginner Seal",
+              "unlock_chapter": 0
+            },
+            {
+              "class_id": "armored-knight",
+              "minimum_level": 10,
+              "prerequisite_class_id": "",
+              "professor_rank": "",
+              "requirement": "",
+              "requirements": [
+                {
+                  "rank": "C",
+                  "skill": "axe"
+                },
+                {
+                  "rank": "D",
+                  "skill": "heavy-armor"
+                }
+              ],
+              "seal": "Intermediate Seal",
+              "unlock_chapter": 0
+            },
+            {
+              "class_id": "fortress-knight",
+              "minimum_level": 20,
+              "prerequisite_class_id": "",
+              "professor_rank": "",
+              "requirement": "",
+              "requirements": [
+                {
+                  "rank": "B",
+                  "skill": "axe"
+                },
+                {
+                  "rank": "B",
+                  "skill": "heavy-armor"
+                }
+              ],
+              "seal": "Advanced Seal",
+              "unlock_chapter": 0
+            }
+          ],
+          "character_id": "manuela",
+          "class_combat_arts": [],
+          "class_spells": [],
+          "final_class_id": "fortress-knight",
+          "fixed_skill_ranks": [],
+          "learnset": [
+            {
+              "kind": "combat-art",
+              "name": "Wrath Strike",
+              "rank": "D",
+              "skill": "sword"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Grounder",
+              "rank": "C",
+              "skill": "sword"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Tempest Lance",
+              "rank": "D",
+              "skill": "lance"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Knightkneeler",
+              "rank": "C",
+              "skill": "lance"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Smash",
+              "rank": "D",
+              "skill": "axe"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Helm Splitter",
+              "rank": "C",
+              "skill": "axe"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Curved Shot",
+              "rank": "D",
+              "skill": "bow"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Fading Blow",
+              "rank": "D",
+              "skill": "brawling"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Rushing Blow",
+              "rank": "C",
+              "skill": "brawling"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Healing Focus",
+              "rank": "B",
+              "skill": "brawling"
+            },
+            {
+              "kind": "spell",
+              "name": "Thunder",
+              "rank": "D",
+              "skill": "reason"
+            },
+            {
+              "kind": "spell",
+              "name": "Bolganone",
+              "rank": "C",
+              "skill": "reason"
+            },
+            {
+              "kind": "spell",
+              "name": "Bolting",
+              "rank": "A",
+              "skill": "reason"
+            },
+            {
+              "kind": "spell",
+              "name": "Heal",
+              "rank": "D",
+              "skill": "faith"
+            },
+            {
+              "kind": "spell",
+              "name": "Nosferatu",
+              "rank": "D+",
+              "skill": "faith"
+            },
+            {
+              "kind": "spell",
+              "name": "Ward",
+              "rank": "C",
+              "skill": "faith"
+            },
+            {
+              "kind": "spell",
+              "name": "Silence",
+              "rank": "B",
+              "skill": "faith"
+            },
+            {
+              "kind": "spell",
+              "name": "Warp",
+              "rank": "A",
+              "skill": "faith"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Hexblade",
+              "rank": "C+",
+              "skill": "sword"
+            }
+          ],
+          "magic_available": false,
+          "magic_uses": "none",
+          "recruitment_class_id": "priest",
+          "skill_targets": [
+            {
+              "rank": "B",
+              "skill": "axe"
+            },
+            {
+              "rank": "B",
+              "skill": "heavy-armor"
+            }
+          ],
+          "strengths": [
+            "sword",
+            "faith",
+            "flying"
+          ],
+          "weaknesses": [
+            "reason",
+            "heavy-armor"
+          ]
+        },
+        {
+          "adjutant_type": "guard",
+          "base_skill_ranks": [
+            {
+              "rank": "B",
+              "skill": "sword"
+            },
+            {
+              "rank": "E",
+              "skill": "lance"
+            },
+            {
+              "rank": "E",
+              "skill": "axe"
+            },
+            {
+              "rank": "E",
+              "skill": "bow"
+            },
+            {
+              "rank": "D+",
+              "skill": "brawling"
+            },
+            {
+              "rank": "E",
+              "skill": "reason"
+            },
+            {
+              "rank": "E",
+              "skill": "faith"
+            },
+            {
+              "rank": "D",
+              "skill": "authority"
+            },
+            {
+              "rank": "E",
+              "skill": "heavy-armor"
+            },
+            {
+              "rank": "E",
+              "skill": "riding"
+            },
+            {
+              "rank": "E",
+              "skill": "flying"
+            }
+          ],
+          "budding_reward": "",
+          "budding_talent": "",
+          "certifications": [
+            {
+              "class_id": "fighter",
+              "minimum_level": 5,
+              "prerequisite_class_id": "",
+              "professor_rank": "",
+              "requirement": "",
+              "requirements": [
+                {
+                  "rank": "D",
+                  "skill": "axe"
+                }
+              ],
+              "seal": "Beginner Seal",
+              "unlock_chapter": 0
+            },
+            {
+              "class_id": "brigand",
+              "minimum_level": 10,
+              "prerequisite_class_id": "",
+              "professor_rank": "",
+              "requirement": "",
+              "requirements": [
+                {
+                  "rank": "C",
+                  "skill": "axe"
+                }
+              ],
+              "seal": "Intermediate Seal",
+              "unlock_chapter": 0
+            },
+            {
+              "class_id": "war-cleric",
+              "minimum_level": 20,
+              "prerequisite_class_id": "",
+              "professor_rank": "",
+              "requirement": "",
+              "requirements": [
+                {
+                  "rank": "B+",
+                  "skill": "brawling"
+                },
+                {
+                  "rank": "C+",
+                  "skill": "faith"
+                }
+              ],
+              "seal": "Abyssian Exam Pass",
+              "unlock_chapter": 0
+            }
+          ],
+          "character_id": "catherine",
+          "class_combat_arts": [
+            "Pneuma Gale"
+          ],
+          "class_spells": [
+            "Heal"
+          ],
+          "final_class_id": "war-cleric",
+          "fixed_skill_ranks": [],
+          "learnset": [
+            {
+              "kind": "combat-art",
+              "name": "Wrath Strike",
+              "rank": "D",
+              "skill": "sword"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Grounder",
+              "rank": "C",
+              "skill": "sword"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Tempest Lance",
+              "rank": "D",
+              "skill": "lance"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Knightkneeler",
+              "rank": "C",
+              "skill": "lance"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Smash",
+              "rank": "D",
+              "skill": "axe"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Helm Splitter",
+              "rank": "C",
+              "skill": "axe"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Curved Shot",
+              "rank": "D",
+              "skill": "bow"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Fading Blow",
+              "rank": "D",
+              "skill": "brawling"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Rushing Blow",
+              "rank": "C",
+              "skill": "brawling"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Healing Focus",
+              "rank": "B",
+              "skill": "brawling"
+            },
+            {
+              "kind": "spell",
+              "name": "Fire",
+              "rank": "D",
+              "skill": "reason"
+            },
+            {
+              "kind": "spell",
+              "name": "Bolganone",
+              "rank": "C",
+              "skill": "reason"
+            },
+            {
+              "kind": "spell",
+              "name": "Ragnarok",
+              "rank": "A",
+              "skill": "reason"
+            },
+            {
+              "kind": "spell",
+              "name": "Heal",
+              "rank": "D",
+              "skill": "faith"
+            },
+            {
+              "kind": "spell",
+              "name": "Nosferatu",
+              "rank": "D+",
+              "skill": "faith"
+            },
+            {
+              "kind": "spell",
+              "name": "Recover",
+              "rank": "C",
+              "skill": "faith"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Bane of Monsters",
+              "rank": "C+",
+              "skill": "sword"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Finesse Blade",
+              "rank": "A",
+              "skill": "sword"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Nimble Combo",
+              "rank": "C+",
+              "skill": "brawling"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Bombard",
+              "rank": "A",
+              "skill": "brawling"
+            }
+          ],
+          "magic_available": true,
+          "magic_uses": "half",
+          "recruitment_class_id": "swordmaster",
+          "skill_targets": [
+            {
+              "rank": "C",
+              "skill": "axe"
+            },
+            {
+              "rank": "B+",
+              "skill": "brawling"
+            },
+            {
+              "rank": "C+",
+              "skill": "faith"
+            }
+          ],
+          "strengths": [
+            "sword",
+            "brawling"
+          ],
+          "weaknesses": [
+            "reason"
+          ]
+        },
+        {
+          "adjutant_type": "attack",
+          "base_skill_ranks": [
+            {
+              "rank": "E",
+              "skill": "sword"
+            },
+            {
+              "rank": "D+",
+              "skill": "lance"
+            },
+            {
+              "rank": "E",
+              "skill": "axe"
+            },
+            {
+              "rank": "B",
+              "skill": "bow"
+            },
+            {
+              "rank": "E",
+              "skill": "brawling"
+            },
+            {
+              "rank": "E",
+              "skill": "reason"
+            },
+            {
+              "rank": "E",
+              "skill": "faith"
+            },
+            {
+              "rank": "D",
+              "skill": "authority"
+            },
+            {
+              "rank": "E",
+              "skill": "heavy-armor"
+            },
+            {
+              "rank": "E",
+              "skill": "riding"
+            },
+            {
+              "rank": "E",
+              "skill": "flying"
+            }
+          ],
+          "budding_reward": "",
+          "budding_talent": "",
+          "certifications": [
+            {
+              "class_id": "monk",
+              "minimum_level": 5,
+              "prerequisite_class_id": "",
+              "professor_rank": "",
+              "requirement": "",
+              "requirements": [
+                {
+                  "rank": "D",
+                  "skill": "reason"
+                }
+              ],
+              "seal": "Beginner Seal",
+              "unlock_chapter": 0
+            },
+            {
+              "class_id": "mage",
+              "minimum_level": 10,
+              "prerequisite_class_id": "",
+              "professor_rank": "",
+              "requirement": "",
+              "requirements": [
+                {
+                  "rank": "C",
+                  "skill": "reason"
+                }
+              ],
+              "seal": "Intermediate Seal",
+              "unlock_chapter": 0
+            },
+            {
+              "class_id": "warlock",
+              "minimum_level": 20,
+              "prerequisite_class_id": "",
+              "professor_rank": "",
+              "requirement": "",
+              "requirements": [
+                {
+                  "rank": "A",
+                  "skill": "reason"
+                }
+              ],
+              "seal": "Advanced Seal",
+              "unlock_chapter": 0
+            }
+          ],
+          "character_id": "shamir",
+          "class_combat_arts": [],
+          "class_spells": [],
+          "final_class_id": "warlock",
+          "fixed_skill_ranks": [],
+          "learnset": [
+            {
+              "kind": "combat-art",
+              "name": "Wrath Strike",
+              "rank": "D",
+              "skill": "sword"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Grounder",
+              "rank": "C",
+              "skill": "sword"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Tempest Lance",
+              "rank": "D",
+              "skill": "lance"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Knightkneeler",
+              "rank": "C",
+              "skill": "lance"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Smash",
+              "rank": "D",
+              "skill": "axe"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Helm Splitter",
+              "rank": "C",
+              "skill": "axe"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Curved Shot",
+              "rank": "D",
+              "skill": "bow"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Fading Blow",
+              "rank": "D",
+              "skill": "brawling"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Rushing Blow",
+              "rank": "C",
+              "skill": "brawling"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Healing Focus",
+              "rank": "B",
+              "skill": "brawling"
+            },
+            {
+              "kind": "spell",
+              "name": "Blizzard",
+              "rank": "D",
+              "skill": "reason"
+            },
+            {
+              "kind": "spell",
+              "name": "Wind",
+              "rank": "D+",
+              "skill": "reason"
+            },
+            {
+              "kind": "spell",
+              "name": "Sagittae",
+              "rank": "C",
+              "skill": "reason"
+            },
+            {
+              "kind": "spell",
+              "name": "Fimbulvetr",
+              "rank": "A",
+              "skill": "reason"
+            },
+            {
+              "kind": "spell",
+              "name": "Heal",
+              "rank": "D",
+              "skill": "faith"
+            },
+            {
+              "kind": "spell",
+              "name": "Nosferatu",
+              "rank": "D+",
+              "skill": "faith"
+            },
+            {
+              "kind": "spell",
+              "name": "Physic",
+              "rank": "C",
+              "skill": "faith"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Hit and Run",
+              "rank": "C+",
+              "skill": "lance"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Lance Jab",
+              "rank": "A",
+              "skill": "lance"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Heavy Draw",
+              "rank": "C+",
+              "skill": "bow"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Monster Blast",
+              "rank": "A",
+              "skill": "bow"
+            }
+          ],
+          "magic_available": true,
+          "magic_uses": "full",
+          "recruitment_class_id": "sniper",
+          "skill_targets": [
+            {
+              "rank": "A",
+              "skill": "reason"
+            }
+          ],
+          "strengths": [
+            "lance",
+            "bow"
+          ],
+          "weaknesses": [
+            "faith"
+          ]
+        },
+        {
+          "adjutant_type": "attack",
+          "base_skill_ranks": [
+            {
+              "rank": "E",
+              "skill": "sword"
+            },
+            {
+              "rank": "E",
+              "skill": "lance"
+            },
+            {
+              "rank": "C",
+              "skill": "axe"
+            },
+            {
+              "rank": "E",
+              "skill": "bow"
+            },
+            {
+              "rank": "D+",
+              "skill": "brawling"
+            },
+            {
+              "rank": "E",
+              "skill": "reason"
+            },
+            {
+              "rank": "E",
+              "skill": "faith"
+            },
+            {
+              "rank": "C",
+              "skill": "authority"
+            },
+            {
+              "rank": "C",
+              "skill": "heavy-armor"
+            },
+            {
+              "rank": "E",
+              "skill": "riding"
+            },
+            {
+              "rank": "E",
+              "skill": "flying"
+            }
+          ],
+          "budding_reward": "",
+          "budding_talent": "",
+          "certifications": [
+            {
+              "class_id": "fighter",
+              "minimum_level": 5,
+              "prerequisite_class_id": "",
+              "professor_rank": "",
+              "requirement": "",
+              "requirements": [
+                {
+                  "rank": "D",
+                  "skill": "axe"
+                }
+              ],
+              "seal": "Beginner Seal",
+              "unlock_chapter": 0
+            },
+            {
+              "class_id": "brigand",
+              "minimum_level": 10,
+              "prerequisite_class_id": "",
+              "professor_rank": "",
+              "requirement": "",
+              "requirements": [
+                {
+                  "rank": "C",
+                  "skill": "axe"
+                }
+              ],
+              "seal": "Intermediate Seal",
+              "unlock_chapter": 0
+            },
+            {
+              "class_id": "wyvern-rider",
+              "minimum_level": 20,
+              "prerequisite_class_id": "",
+              "professor_rank": "",
+              "requirement": "",
+              "requirements": [
+                {
+                  "rank": "B",
+                  "skill": "axe"
+                },
+                {
+                  "rank": "C",
+                  "skill": "flying"
+                }
+              ],
+              "seal": "Advanced Seal",
+              "unlock_chapter": 0
+            }
+          ],
+          "character_id": "alois",
+          "class_combat_arts": [],
+          "class_spells": [],
+          "final_class_id": "wyvern-rider",
+          "fixed_skill_ranks": [],
+          "learnset": [
+            {
+              "kind": "combat-art",
+              "name": "Wrath Strike",
+              "rank": "D",
+              "skill": "sword"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Grounder",
+              "rank": "C",
+              "skill": "sword"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Tempest Lance",
+              "rank": "D",
+              "skill": "lance"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Knightkneeler",
+              "rank": "C",
+              "skill": "lance"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Smash",
+              "rank": "D",
+              "skill": "axe"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Helm Splitter",
+              "rank": "C",
+              "skill": "axe"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Curved Shot",
+              "rank": "D",
+              "skill": "bow"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Fading Blow",
+              "rank": "D",
+              "skill": "brawling"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Rushing Blow",
+              "rank": "C",
+              "skill": "brawling"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Healing Focus",
+              "rank": "B",
+              "skill": "brawling"
+            },
+            {
+              "kind": "spell",
+              "name": "Fire",
+              "rank": "D",
+              "skill": "reason"
+            },
+            {
+              "kind": "spell",
+              "name": "Bolganone",
+              "rank": "C",
+              "skill": "reason"
+            },
+            {
+              "kind": "spell",
+              "name": "Heal",
+              "rank": "D",
+              "skill": "faith"
+            },
+            {
+              "kind": "spell",
+              "name": "Nosferatu",
+              "rank": "D+",
+              "skill": "faith"
+            },
+            {
+              "kind": "spell",
+              "name": "Recover",
+              "rank": "C",
+              "skill": "faith"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Spike",
+              "rank": "C+",
+              "skill": "axe"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Exhaustive Strike",
+              "rank": "A",
+              "skill": "axe"
+            },
+            {
+              "kind": "combat-art",
+              "name": "One-Two Punch",
+              "rank": "C+",
+              "skill": "brawling"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Mighty Blow",
+              "rank": "A",
+              "skill": "brawling"
+            }
+          ],
+          "magic_available": false,
+          "magic_uses": "none",
+          "recruitment_class_id": "warrior",
+          "skill_targets": [
+            {
+              "rank": "B",
+              "skill": "axe"
+            },
+            {
+              "rank": "C",
+              "skill": "flying"
+            }
+          ],
+          "strengths": [
+            "axe",
+            "brawling",
+            "heavy-armor"
+          ],
+          "weaknesses": [
+            "reason",
+            "flying"
+          ]
+        },
+        {
+          "adjutant_type": "guard",
+          "base_skill_ranks": [
+            {
+              "rank": "D",
+              "skill": "sword"
+            },
+            {
+              "rank": "E",
+              "skill": "lance"
+            },
+            {
+              "rank": "E+",
+              "skill": "axe"
+            },
+            {
+              "rank": "E+",
+              "skill": "bow"
+            },
+            {
+              "rank": "E",
+              "skill": "brawling"
+            },
+            {
+              "rank": "E",
+              "skill": "reason"
+            },
+            {
+              "rank": "E+",
+              "skill": "faith"
+            },
+            {
+              "rank": "E",
+              "skill": "authority"
+            },
+            {
+              "rank": "E",
+              "skill": "heavy-armor"
+            },
+            {
+              "rank": "E",
+              "skill": "riding"
+            },
+            {
+              "rank": "E",
+              "skill": "flying"
+            }
+          ],
+          "budding_reward": "Pass",
+          "budding_talent": "riding",
+          "certifications": [
+            {
+              "class_id": "soldier",
+              "minimum_level": 5,
+              "prerequisite_class_id": "",
+              "professor_rank": "",
+              "requirement": "",
+              "requirements": [
+                {
+                  "rank": "D",
+                  "skill": "lance"
+                }
+              ],
+              "seal": "Beginner Seal",
+              "unlock_chapter": 0
+            },
+            {
+              "class_id": "cavalier",
+              "minimum_level": 10,
+              "prerequisite_class_id": "",
+              "professor_rank": "",
+              "requirement": "",
+              "requirements": [
+                {
+                  "rank": "C",
+                  "skill": "lance"
+                },
+                {
+                  "rank": "D",
+                  "skill": "riding"
+                }
+              ],
+              "seal": "Intermediate Seal",
+              "unlock_chapter": 0
+            },
+            {
+              "class_id": "paladin",
+              "minimum_level": 20,
+              "prerequisite_class_id": "",
+              "professor_rank": "",
+              "requirement": "",
+              "requirements": [
+                {
+                  "rank": "B",
+                  "skill": "lance"
+                },
+                {
+                  "rank": "B",
+                  "skill": "riding"
+                }
+              ],
+              "seal": "Advanced Seal",
+              "unlock_chapter": 0
+            },
+            {
+              "class_id": "great-knight",
+              "minimum_level": 30,
+              "prerequisite_class_id": "",
+              "professor_rank": "C",
+              "requirement": "",
+              "requirements": [
+                {
+                  "rank": "B+",
+                  "skill": "axe"
+                },
+                {
+                  "rank": "A",
+                  "skill": "heavy-armor"
+                },
+                {
+                  "rank": "B+",
+                  "skill": "riding"
+                }
+              ],
+              "seal": "Master Seal",
+              "unlock_chapter": 0
+            }
+          ],
+          "character_id": "anna",
+          "class_combat_arts": [],
+          "class_spells": [],
+          "final_class_id": "great-knight",
+          "fixed_skill_ranks": [],
+          "learnset": [
+            {
+              "kind": "combat-art",
+              "name": "Wrath Strike",
+              "rank": "D",
+              "skill": "sword"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Grounder",
+              "rank": "C",
+              "skill": "sword"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Tempest Lance",
+              "rank": "D",
+              "skill": "lance"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Knightkneeler",
+              "rank": "C",
+              "skill": "lance"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Smash",
+              "rank": "D",
+              "skill": "axe"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Helm Splitter",
+              "rank": "C",
+              "skill": "axe"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Curved Shot",
+              "rank": "D",
+              "skill": "bow"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Fading Blow",
+              "rank": "D",
+              "skill": "brawling"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Rushing Blow",
+              "rank": "C",
+              "skill": "brawling"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Healing Focus",
+              "rank": "B",
+              "skill": "brawling"
+            },
+            {
+              "kind": "spell",
+              "name": "Fire",
+              "rank": "D",
+              "skill": "reason"
+            },
+            {
+              "kind": "spell",
+              "name": "Thunder",
+              "rank": "D+",
+              "skill": "reason"
+            },
+            {
+              "kind": "spell",
+              "name": "Meteor",
+              "rank": "A",
+              "skill": "reason"
+            },
+            {
+              "kind": "spell",
+              "name": "Heal",
+              "rank": "D",
+              "skill": "faith"
+            },
+            {
+              "kind": "spell",
+              "name": "Nosferatu",
+              "rank": "D+",
+              "skill": "faith"
+            },
+            {
+              "kind": "spell",
+              "name": "Ward",
+              "rank": "C",
+              "skill": "faith"
+            },
+            {
+              "kind": "spell",
+              "name": "Rescue",
+              "rank": "B",
+              "skill": "faith"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Soulblade",
+              "rank": "C+",
+              "skill": "sword"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Hexblade",
+              "rank": "A",
+              "skill": "sword"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Break Shot",
+              "rank": "C+",
+              "skill": "bow"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Spike",
+              "rank": "C+",
+              "skill": "axe"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Armored Strike",
+              "rank": "A",
+              "skill": "axe"
+            }
+          ],
+          "magic_available": false,
+          "magic_uses": "none",
+          "recruitment_class_id": "myrmidon",
+          "skill_targets": [
+            {
+              "rank": "B",
+              "skill": "lance"
+            },
+            {
+              "rank": "B+",
+              "skill": "axe"
+            },
+            {
+              "rank": "A",
+              "skill": "heavy-armor"
+            },
+            {
+              "rank": "B+",
+              "skill": "riding"
+            }
+          ],
+          "strengths": [
+            "sword",
+            "axe",
+            "bow",
+            "faith"
+          ],
+          "weaknesses": [
+            "reason",
+            "authority"
+          ]
+        },
+        {
+          "adjutant_type": "attack",
+          "base_skill_ranks": [
+            {
+              "rank": "D",
+              "skill": "sword"
+            },
+            {
+              "rank": "E",
+              "skill": "lance"
+            },
+            {
+              "rank": "E",
+              "skill": "axe"
+            },
+            {
+              "rank": "E",
+              "skill": "bow"
+            },
+            {
+              "rank": "E",
+              "skill": "brawling"
+            },
+            {
+              "rank": "E+",
+              "skill": "reason"
+            },
+            {
+              "rank": "D",
+              "skill": "faith"
+            },
+            {
+              "rank": "D",
+              "skill": "authority"
+            },
+            {
+              "rank": "E",
+              "skill": "heavy-armor"
+            },
+            {
+              "rank": "E",
+              "skill": "riding"
+            },
+            {
+              "rank": "E",
+              "skill": "flying"
+            }
+          ],
+          "budding_reward": "Deadeye",
+          "budding_talent": "bow",
+          "certifications": [
+            {
+              "class_id": "fighter",
+              "minimum_level": 5,
+              "prerequisite_class_id": "",
+              "professor_rank": "",
+              "requirement": "",
+              "requirements": [
+                {
+                  "rank": "D",
+                  "skill": "axe"
+                }
+              ],
+              "seal": "Beginner Seal",
+              "unlock_chapter": 0
+            },
+            {
+              "class_id": "brigand",
+              "minimum_level": 10,
+              "prerequisite_class_id": "",
+              "professor_rank": "",
+              "requirement": "",
+              "requirements": [
+                {
+                  "rank": "C",
+                  "skill": "axe"
+                }
+              ],
+              "seal": "Intermediate Seal",
+              "unlock_chapter": 0
+            },
+            {
+              "class_id": "warrior",
+              "minimum_level": 20,
+              "prerequisite_class_id": "",
+              "professor_rank": "",
+              "requirement": "",
+              "requirements": [
+                {
+                  "rank": "A",
+                  "skill": "axe"
+                }
+              ],
+              "seal": "Advanced Seal",
+              "unlock_chapter": 0
+            }
+          ],
+          "character_id": "yuri",
+          "class_combat_arts": [],
+          "class_spells": [],
+          "final_class_id": "warrior",
+          "fixed_skill_ranks": [],
+          "learnset": [
+            {
+              "kind": "combat-art",
+              "name": "Wrath Strike",
+              "rank": "D",
+              "skill": "sword"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Grounder",
+              "rank": "C",
+              "skill": "sword"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Tempest Lance",
+              "rank": "D",
+              "skill": "lance"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Knightkneeler",
+              "rank": "C",
+              "skill": "lance"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Smash",
+              "rank": "D",
+              "skill": "axe"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Helm Splitter",
+              "rank": "C",
+              "skill": "axe"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Curved Shot",
+              "rank": "D",
+              "skill": "bow"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Fading Blow",
+              "rank": "D",
+              "skill": "brawling"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Rushing Blow",
+              "rank": "C",
+              "skill": "brawling"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Healing Focus",
+              "rank": "B",
+              "skill": "brawling"
+            },
+            {
+              "kind": "spell",
+              "name": "Wind",
+              "rank": "D",
+              "skill": "reason"
+            },
+            {
+              "kind": "spell",
+              "name": "Cutting Gale",
+              "rank": "C",
+              "skill": "reason"
+            },
+            {
+              "kind": "spell",
+              "name": "Sagittae",
+              "rank": "B",
+              "skill": "reason"
+            },
+            {
+              "kind": "spell",
+              "name": "Excalibur",
+              "rank": "A",
+              "skill": "reason"
+            },
+            {
+              "kind": "spell",
+              "name": "Heal",
+              "rank": "D",
+              "skill": "faith"
+            },
+            {
+              "kind": "spell",
+              "name": "Nosferatu",
+              "rank": "D+",
+              "skill": "faith"
+            },
+            {
+              "kind": "spell",
+              "name": "Recover",
+              "rank": "C",
+              "skill": "faith"
+            },
+            {
+              "kind": "spell",
+              "name": "Silence",
+              "rank": "B",
+              "skill": "faith"
+            },
+            {
+              "kind": "spell",
+              "name": "Aura",
+              "rank": "A",
+              "skill": "faith"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Windsweep",
+              "rank": "C+",
+              "skill": "sword"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Finesse Blade",
+              "rank": "A",
+              "skill": "sword"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Deadeye",
+              "rank": "budding",
+              "skill": "bow"
+            }
+          ],
+          "magic_available": false,
+          "magic_uses": "none",
+          "recruitment_class_id": "commoner",
+          "skill_targets": [
+            {
+              "rank": "A",
+              "skill": "axe"
+            }
+          ],
+          "strengths": [
+            "sword",
+            "reason",
+            "faith",
+            "authority"
+          ],
+          "weaknesses": [
+            "lance",
+            "axe",
+            "riding",
+            "flying"
+          ]
+        },
+        {
+          "adjutant_type": "attack",
+          "base_skill_ranks": [
+            {
+              "rank": "E+",
+              "skill": "sword"
+            },
+            {
+              "rank": "E",
+              "skill": "lance"
+            },
+            {
+              "rank": "E",
+              "skill": "axe"
+            },
+            {
+              "rank": "E",
+              "skill": "bow"
+            },
+            {
+              "rank": "E",
+              "skill": "brawling"
+            },
+            {
+              "rank": "D",
+              "skill": "reason"
+            },
+            {
+              "rank": "E",
+              "skill": "faith"
+            },
+            {
+              "rank": "E",
+              "skill": "authority"
+            },
+            {
+              "rank": "E",
+              "skill": "heavy-armor"
+            },
+            {
+              "rank": "E",
+              "skill": "riding"
+            },
+            {
+              "rank": "D",
+              "skill": "flying"
+            }
+          ],
+          "budding_reward": "Mystic Blow",
+          "budding_talent": "brawling",
+          "certifications": [
+            {
+              "class_id": "myrmidon",
+              "minimum_level": 5,
+              "prerequisite_class_id": "",
+              "professor_rank": "",
+              "requirement": "",
+              "requirements": [
+                {
+                  "rank": "D",
+                  "skill": "sword"
+                }
+              ],
+              "seal": "Beginner Seal",
+              "unlock_chapter": 0
+            },
+            {
+              "class_id": "thief",
+              "minimum_level": 10,
+              "prerequisite_class_id": "",
+              "professor_rank": "",
+              "requirement": "",
+              "requirements": [
+                {
+                  "rank": "C",
+                  "skill": "sword"
+                }
+              ],
+              "seal": "Intermediate Seal",
+              "unlock_chapter": 0
+            },
+            {
+              "class_id": "assassin",
+              "minimum_level": 20,
+              "prerequisite_class_id": "",
+              "professor_rank": "",
+              "requirement": "",
+              "requirements": [
+                {
+                  "rank": "B",
+                  "skill": "sword"
+                },
+                {
+                  "rank": "C",
+                  "skill": "bow"
+                }
+              ],
+              "seal": "Advanced Seal",
+              "unlock_chapter": 0
+            }
+          ],
+          "character_id": "constance",
+          "class_combat_arts": [
+            "Assassinate"
+          ],
+          "class_spells": [],
+          "final_class_id": "assassin",
+          "fixed_skill_ranks": [],
+          "learnset": [
+            {
+              "kind": "combat-art",
+              "name": "Wrath Strike",
+              "rank": "D",
+              "skill": "sword"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Grounder",
+              "rank": "C",
+              "skill": "sword"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Tempest Lance",
+              "rank": "D",
+              "skill": "lance"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Knightkneeler",
+              "rank": "C",
+              "skill": "lance"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Smash",
+              "rank": "D",
+              "skill": "axe"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Helm Splitter",
+              "rank": "C",
+              "skill": "axe"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Curved Shot",
+              "rank": "D",
+              "skill": "bow"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Fading Blow",
+              "rank": "D",
+              "skill": "brawling"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Rushing Blow",
+              "rank": "C",
+              "skill": "brawling"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Healing Focus",
+              "rank": "B",
+              "skill": "brawling"
+            },
+            {
+              "kind": "spell",
+              "name": "Fire",
+              "rank": "D",
+              "skill": "reason"
+            },
+            {
+              "kind": "spell",
+              "name": "Sagittae",
+              "rank": "C",
+              "skill": "reason"
+            },
+            {
+              "kind": "spell",
+              "name": "Fimbulvetr",
+              "rank": "B",
+              "skill": "reason"
+            },
+            {
+              "kind": "spell",
+              "name": "Bolting",
+              "rank": "A",
+              "skill": "reason"
+            },
+            {
+              "kind": "spell",
+              "name": "Agnea’s Arrow",
+              "rank": "A+",
+              "skill": "reason"
+            },
+            {
+              "kind": "spell",
+              "name": "Heal",
+              "rank": "D",
+              "skill": "faith"
+            },
+            {
+              "kind": "spell",
+              "name": "Nosferatu",
+              "rank": "D+",
+              "skill": "faith"
+            },
+            {
+              "kind": "spell",
+              "name": "Ward",
+              "rank": "C",
+              "skill": "faith"
+            },
+            {
+              "kind": "spell",
+              "name": "Rescue",
+              "rank": "B",
+              "skill": "faith"
+            },
+            {
+              "kind": "spell",
+              "name": "Abraxas",
+              "rank": "A",
+              "skill": "faith"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Soulblade",
+              "rank": "C+",
+              "skill": "sword"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Hexblade",
+              "rank": "A",
+              "skill": "sword"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Mystic Blow",
+              "rank": "budding",
+              "skill": "brawling"
+            }
+          ],
+          "magic_available": false,
+          "magic_uses": "none",
+          "recruitment_class_id": "noble",
+          "skill_targets": [
+            {
+              "rank": "B",
+              "skill": "sword"
+            },
+            {
+              "rank": "C",
+              "skill": "bow"
+            }
+          ],
+          "strengths": [
+            "sword",
+            "reason",
+            "authority",
+            "flying"
+          ],
+          "weaknesses": [
+            "axe",
+            "heavy-armor"
+          ]
+        },
+        {
+          "adjutant_type": "attack",
+          "base_skill_ranks": [
+            {
+              "rank": "E+",
+              "skill": "sword"
+            },
+            {
+              "rank": "E",
+              "skill": "lance"
+            },
+            {
+              "rank": "E",
+              "skill": "axe"
+            },
+            {
+              "rank": "E",
+              "skill": "bow"
+            },
+            {
+              "rank": "E",
+              "skill": "brawling"
+            },
+            {
+              "rank": "D",
+              "skill": "reason"
+            },
+            {
+              "rank": "E",
+              "skill": "faith"
+            },
+            {
+              "rank": "E",
+              "skill": "authority"
+            },
+            {
+              "rank": "E",
+              "skill": "heavy-armor"
+            },
+            {
+              "rank": "D",
+              "skill": "riding"
+            },
+            {
+              "rank": "E",
+              "skill": "flying"
+            }
+          ],
+          "budding_reward": "Exhaustive Strike",
+          "budding_talent": "axe",
+          "certifications": [
+            {
+              "class_id": "myrmidon",
+              "minimum_level": 5,
+              "prerequisite_class_id": "",
+              "professor_rank": "",
+              "requirement": "",
+              "requirements": [
+                {
+                  "rank": "D",
+                  "skill": "sword"
+                }
+              ],
+              "seal": "Beginner Seal",
+              "unlock_chapter": 0
+            },
+            {
+              "class_id": "thief",
+              "minimum_level": 10,
+              "prerequisite_class_id": "",
+              "professor_rank": "",
+              "requirement": "",
+              "requirements": [
+                {
+                  "rank": "C",
+                  "skill": "sword"
+                }
+              ],
+              "seal": "Intermediate Seal",
+              "unlock_chapter": 0
+            },
+            {
+              "class_id": "swordmaster",
+              "minimum_level": 20,
+              "prerequisite_class_id": "",
+              "professor_rank": "",
+              "requirement": "",
+              "requirements": [
+                {
+                  "rank": "A",
+                  "skill": "sword"
+                }
+              ],
+              "seal": "Advanced Seal",
+              "unlock_chapter": 0
+            }
+          ],
+          "character_id": "hapi",
+          "class_combat_arts": [
+            "Astra"
+          ],
+          "class_spells": [],
+          "final_class_id": "swordmaster",
+          "fixed_skill_ranks": [],
+          "learnset": [
+            {
+              "kind": "combat-art",
+              "name": "Wrath Strike",
+              "rank": "D",
+              "skill": "sword"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Grounder",
+              "rank": "C",
+              "skill": "sword"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Tempest Lance",
+              "rank": "D",
+              "skill": "lance"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Knightkneeler",
+              "rank": "C",
+              "skill": "lance"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Smash",
+              "rank": "D",
+              "skill": "axe"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Helm Splitter",
+              "rank": "C",
+              "skill": "axe"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Curved Shot",
+              "rank": "D",
+              "skill": "bow"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Fading Blow",
+              "rank": "D",
+              "skill": "brawling"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Rushing Blow",
+              "rank": "C",
+              "skill": "brawling"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Healing Focus",
+              "rank": "B",
+              "skill": "brawling"
+            },
+            {
+              "kind": "spell",
+              "name": "Miasma Δ",
+              "rank": "D",
+              "skill": "reason"
+            },
+            {
+              "kind": "spell",
+              "name": "Swarm Ζ",
+              "rank": "D+",
+              "skill": "reason"
+            },
+            {
+              "kind": "spell",
+              "name": "Banshee Θ",
+              "rank": "C",
+              "skill": "reason"
+            },
+            {
+              "kind": "spell",
+              "name": "Death Γ",
+              "rank": "B",
+              "skill": "reason"
+            },
+            {
+              "kind": "spell",
+              "name": "Hades Ω",
+              "rank": "A",
+              "skill": "reason"
+            },
+            {
+              "kind": "spell",
+              "name": "Heal",
+              "rank": "D",
+              "skill": "faith"
+            },
+            {
+              "kind": "spell",
+              "name": "Nosferatu",
+              "rank": "D+",
+              "skill": "faith"
+            },
+            {
+              "kind": "spell",
+              "name": "Physic",
+              "rank": "C",
+              "skill": "faith"
+            },
+            {
+              "kind": "spell",
+              "name": "Seraphim",
+              "rank": "B",
+              "skill": "faith"
+            },
+            {
+              "kind": "spell",
+              "name": "Warp",
+              "rank": "A",
+              "skill": "faith"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Exhaustive Strike",
+              "rank": "budding",
+              "skill": "axe"
+            }
+          ],
+          "magic_available": false,
+          "magic_uses": "none",
+          "recruitment_class_id": "commoner",
+          "skill_targets": [
+            {
+              "rank": "A",
+              "skill": "sword"
+            }
+          ],
+          "strengths": [
+            "reason",
+            "riding",
+            "flying"
+          ],
+          "weaknesses": [
+            "brawling",
+            "authority",
+            "heavy-armor"
+          ]
+        }
+      ],
+      "dancer_character_id": "felix",
+      "paralogues": [
+        {
+          "additional_recruit_ids": [],
+          "chapter_id": "azure-moon:paralogue:tales-of-the-red-canyon",
+          "earliest_chapter": 8,
+          "either_recruit": false,
+          "latest_chapter": 10,
+          "prerequisite": "",
+          "required": false,
+          "required_recruits": [],
+          "unlocked_by_team": true
+        },
+        {
+          "additional_recruit_ids": [
+            "dedue"
+          ],
+          "chapter_id": "azure-moon:paralogue:war-for-the-weak",
+          "earliest_chapter": 6,
+          "either_recruit": false,
+          "latest_chapter": 11,
+          "prerequisite": "Dedue must survive",
+          "required": false,
+          "required_recruits": [
+            "dedue"
+          ],
+          "unlocked_by_team": false
+        },
+        {
+          "additional_recruit_ids": [],
+          "chapter_id": "azure-moon:paralogue:true-chivalry",
+          "earliest_chapter": 8,
+          "either_recruit": false,
+          "latest_chapter": 11,
+          "prerequisite": "",
+          "required": false,
+          "required_recruits": [
+            "felix"
+          ],
+          "unlocked_by_team": true
+        },
+        {
+          "additional_recruit_ids": [],
+          "chapter_id": "azure-moon:paralogue:falling-short-of-heaven",
+          "earliest_chapter": 9,
+          "either_recruit": true,
+          "latest_chapter": 11,
+          "prerequisite": "Both must be alive",
+          "required": false,
+          "required_recruits": [
+            "ashe",
+            "catherine"
+          ],
+          "unlocked_by_team": true
+        },
+        {
+          "additional_recruit_ids": [
+            "sylvain"
+          ],
+          "chapter_id": "azure-moon:paralogue:the-forgotten",
+          "earliest_chapter": 7,
+          "either_recruit": false,
+          "latest_chapter": 11,
+          "prerequisite": "",
+          "required": false,
+          "required_recruits": [
+            "sylvain"
+          ],
+          "unlocked_by_team": false
+        },
+        {
+          "additional_recruit_ids": [
+            "dorothea",
+            "ingrid"
+          ],
+          "chapter_id": "azure-moon:paralogue:rumored-nuptials",
+          "earliest_chapter": 7,
+          "either_recruit": true,
+          "latest_chapter": 11,
+          "prerequisite": "Both must be alive",
+          "required": false,
+          "required_recruits": [
+            "dorothea",
+            "ingrid"
+          ],
+          "unlocked_by_team": false
+        },
+        {
+          "additional_recruit_ids": [
+            "lorenz"
+          ],
+          "chapter_id": "azure-moon:paralogue:land-of-the-golden-deer",
+          "earliest_chapter": 7,
+          "either_recruit": false,
+          "latest_chapter": 11,
+          "prerequisite": "",
+          "required": false,
+          "required_recruits": [
+            "lorenz"
+          ],
+          "unlocked_by_team": false
+        },
+        {
+          "additional_recruit_ids": [],
+          "chapter_id": "azure-moon:paralogue:death-toll",
+          "earliest_chapter": 8,
+          "either_recruit": true,
+          "latest_chapter": 11,
+          "prerequisite": "Both must be alive",
+          "required": false,
+          "required_recruits": [
+            "raphael",
+            "ignatz"
+          ],
+          "unlocked_by_team": true
+        },
+        {
+          "additional_recruit_ids": [
+            "hilda"
+          ],
+          "chapter_id": "azure-moon:paralogue:dividing-the-world",
+          "earliest_chapter": 10,
+          "either_recruit": false,
+          "latest_chapter": 12,
+          "prerequisite": "Cyril must be alive even if unrecruited",
+          "required": false,
+          "required_recruits": [
+            "hilda"
+          ],
+          "unlocked_by_team": false
+        },
+        {
+          "additional_recruit_ids": [
+            "hilda",
+            "cyril"
+          ],
+          "chapter_id": "azure-moon:paralogue:dividing-the-world-war",
+          "earliest_chapter": 13,
+          "either_recruit": false,
+          "latest_chapter": 18,
+          "prerequisite": "",
+          "required": false,
+          "required_recruits": [
+            "hilda",
+            "cyril"
+          ],
+          "unlocked_by_team": false
+        },
+        {
+          "additional_recruit_ids": [],
+          "chapter_id": "azure-moon:paralogue:an-ocean-view",
+          "earliest_chapter": 9,
+          "either_recruit": false,
+          "latest_chapter": 11,
+          "prerequisite": "Seteth must be alive",
+          "required": false,
+          "required_recruits": [
+            "flayn"
+          ],
+          "unlocked_by_team": true
+        },
+        {
+          "additional_recruit_ids": [],
+          "chapter_id": "azure-moon:paralogue:oil-and-water",
+          "earliest_chapter": 8,
+          "either_recruit": true,
+          "latest_chapter": 11,
+          "prerequisite": "Both must be alive",
+          "required": false,
+          "required_recruits": [
+            "hanneman",
+            "manuela"
+          ],
+          "unlocked_by_team": true
+        },
+        {
+          "additional_recruit_ids": [],
+          "chapter_id": "azure-moon:paralogue:sword-and-shield-of-seiros",
+          "earliest_chapter": 7,
+          "either_recruit": true,
+          "latest_chapter": 11,
+          "prerequisite": "Both must be alive",
+          "required": false,
+          "required_recruits": [
+            "alois",
+            "shamir"
+          ],
+          "unlocked_by_team": true
+        },
+        {
+          "additional_recruit_ids": [],
+          "chapter_id": "azure-moon:paralogue:a-cursed-relic",
+          "earliest_chapter": 8,
+          "either_recruit": true,
+          "latest_chapter": 11,
+          "prerequisite": "Both must be alive",
+          "required": false,
+          "required_recruits": [
+            "yuri",
+            "constance"
+          ],
+          "unlocked_by_team": true
+        },
+        {
+          "additional_recruit_ids": [],
+          "chapter_id": "azure-moon:paralogue:black-market-scheme",
+          "earliest_chapter": 7,
+          "either_recruit": true,
+          "latest_chapter": 11,
+          "prerequisite": "Both must be alive",
+          "required": false,
+          "required_recruits": [
+            "balthus",
+            "hapi"
+          ],
+          "unlocked_by_team": true
+        },
+        {
+          "additional_recruit_ids": [],
+          "chapter_id": "azure-moon:paralogue:the-secret-merchant",
+          "earliest_chapter": 9,
+          "either_recruit": false,
+          "latest_chapter": 11,
+          "prerequisite": "",
+          "required": false,
+          "required_recruits": [
+            "anna"
+          ],
+          "unlocked_by_team": true
+        },
+        {
+          "additional_recruit_ids": [],
+          "chapter_id": "azure-moon:paralogue:eternal-guardian",
+          "earliest_chapter": 16,
+          "either_recruit": false,
+          "latest_chapter": 21,
+          "prerequisite": "Byleth and Rhea C support",
+          "required": false,
+          "required_recruits": [],
+          "unlocked_by_team": true
+        },
+        {
+          "additional_recruit_ids": [],
+          "chapter_id": "azure-moon:paralogue:the-silver-maiden",
+          "earliest_chapter": 19,
+          "either_recruit": false,
+          "latest_chapter": 21,
+          "prerequisite": "",
+          "required": false,
+          "required_recruits": [
+            "dimitri"
+          ],
+          "unlocked_by_team": true
+        },
+        {
+          "additional_recruit_ids": [
+            "mercedes",
+            "caspar"
+          ],
+          "chapter_id": "azure-moon:paralogue:the-face-beneath",
+          "earliest_chapter": 15,
+          "either_recruit": false,
+          "latest_chapter": 19,
+          "prerequisite": "",
+          "required": false,
+          "required_recruits": [
+            "mercedes",
+            "caspar"
+          ],
+          "unlocked_by_team": false
+        },
+        {
+          "additional_recruit_ids": [
+            "annette",
+            "gilbert"
+          ],
+          "chapter_id": "azure-moon:paralogue:weathervanes-of-fodlan",
+          "earliest_chapter": 14,
+          "either_recruit": false,
+          "latest_chapter": 18,
+          "prerequisite": "Annette and Gilbert C support",
+          "required": false,
+          "required_recruits": [
+            "annette",
+            "gilbert"
+          ],
+          "unlocked_by_team": false
+        },
+        {
+          "additional_recruit_ids": [
+            "ferdinand",
+            "lysithea"
+          ],
+          "chapter_id": "azure-moon:paralogue:retribution",
+          "earliest_chapter": 17,
+          "either_recruit": false,
+          "latest_chapter": 21,
+          "prerequisite": "",
+          "required": false,
+          "required_recruits": [
+            "ferdinand",
+            "lysithea"
+          ],
+          "unlocked_by_team": false
+        },
+        {
+          "additional_recruit_ids": [
+            "leonie",
+            "linhardt"
+          ],
+          "chapter_id": "azure-moon:paralogue:legend-of-the-lake",
+          "earliest_chapter": 15,
+          "either_recruit": false,
+          "latest_chapter": 21,
+          "prerequisite": "",
+          "required": false,
+          "required_recruits": [
+            "leonie",
+            "linhardt"
+          ],
+          "unlocked_by_team": false
+        },
+        {
+          "additional_recruit_ids": [
+            "petra"
+          ],
+          "chapter_id": "azure-moon:paralogue:foreign-land-and-sky",
+          "earliest_chapter": 15,
+          "either_recruit": false,
+          "latest_chapter": 18,
+          "prerequisite": "",
+          "required": false,
+          "required_recruits": [
+            "petra",
+            "bernadetta"
+          ],
+          "unlocked_by_team": false
+        },
+        {
+          "additional_recruit_ids": [
+            "marianne"
+          ],
+          "chapter_id": "azure-moon:paralogue:forgotten-hero",
+          "earliest_chapter": 15,
+          "either_recruit": false,
+          "latest_chapter": 21,
+          "prerequisite": "Byleth and Marianne C support",
+          "required": false,
+          "required_recruits": [
+            "marianne"
+          ],
+          "unlocked_by_team": false
+        }
+      ],
+      "recruitments": [
+        {
+          "alternate_chapter": null,
+          "character_id": "bernadetta",
+          "earliest_chapter": 2,
+          "latest_chapter": 12,
+          "method": "student",
+          "recruitment_classes": [
+            [
+              2,
+              2,
+              "noble"
+            ],
+            [
+              3,
+              5,
+              "fighter"
+            ],
+            [
+              6,
+              12,
+              "archer"
+            ]
+          ],
+          "requirements": [],
+          "return_chapter": null,
+          "skill": "bow",
+          "stat": "strength",
+          "thresholds": [
+            {
+              "automatic_offer": false,
+              "earliest_chapter": 2,
+              "latest_chapter": 12,
+              "skill_rank": "C",
+              "stat_value": 20,
+              "support_rank": "none"
+            },
+            {
+              "automatic_offer": false,
+              "earliest_chapter": 2,
+              "latest_chapter": 12,
+              "skill_rank": "C",
+              "stat_value": 16,
+              "support_rank": "C"
+            },
+            {
+              "automatic_offer": false,
+              "earliest_chapter": 2,
+              "latest_chapter": 12,
+              "skill_rank": "D+",
+              "stat_value": 12,
+              "support_rank": "C+"
+            },
+            {
+              "automatic_offer": true,
+              "earliest_chapter": 2,
+              "latest_chapter": 12,
+              "skill_rank": "D",
+              "stat_value": 8,
+              "support_rank": "B"
+            },
+            {
+              "automatic_offer": true,
+              "earliest_chapter": 2,
+              "latest_chapter": 12,
+              "skill_rank": "E+",
+              "stat_value": 4,
+              "support_rank": "B+"
+            }
+          ]
+        },
+        {
+          "alternate_chapter": null,
+          "character_id": "dimitri",
+          "earliest_chapter": 1,
+          "latest_chapter": 1,
+          "method": "house",
+          "recruitment_classes": [
+            [
+              1,
+              1,
+              "noble"
+            ]
+          ],
+          "requirements": [],
+          "return_chapter": null,
+          "skill": "",
+          "stat": "",
+          "thresholds": []
+        },
+        {
+          "alternate_chapter": null,
+          "character_id": "felix",
+          "earliest_chapter": 1,
+          "latest_chapter": 1,
+          "method": "house",
+          "recruitment_classes": [
+            [
+              1,
+              1,
+              "noble"
+            ]
+          ],
+          "requirements": [],
+          "return_chapter": null,
+          "skill": "",
+          "stat": "",
+          "thresholds": []
+        },
+        {
+          "alternate_chapter": null,
+          "character_id": "raphael",
+          "earliest_chapter": 2,
+          "latest_chapter": 12,
+          "method": "student",
+          "recruitment_classes": [
+            [
+              2,
+              2,
+              "commoner"
+            ],
+            [
+              3,
+              5,
+              "fighter"
+            ],
+            [
+              6,
+              12,
+              "brawler"
+            ]
+          ],
+          "requirements": [],
+          "return_chapter": null,
+          "skill": "heavy-armor",
+          "stat": "strength",
+          "thresholds": [
+            {
+              "automatic_offer": false,
+              "earliest_chapter": 2,
+              "latest_chapter": 12,
+              "skill_rank": "C",
+              "stat_value": 20,
+              "support_rank": "none"
+            },
+            {
+              "automatic_offer": false,
+              "earliest_chapter": 2,
+              "latest_chapter": 12,
+              "skill_rank": "C",
+              "stat_value": 16,
+              "support_rank": "C"
+            },
+            {
+              "automatic_offer": false,
+              "earliest_chapter": 2,
+              "latest_chapter": 12,
+              "skill_rank": "D+",
+              "stat_value": 12,
+              "support_rank": "C+"
+            },
+            {
+              "automatic_offer": true,
+              "earliest_chapter": 2,
+              "latest_chapter": 12,
+              "skill_rank": "D",
+              "stat_value": 8,
+              "support_rank": "B"
+            },
+            {
+              "automatic_offer": true,
+              "earliest_chapter": 2,
+              "latest_chapter": 12,
+              "skill_rank": "E+",
+              "stat_value": 4,
+              "support_rank": "B+"
+            }
+          ]
+        },
+        {
+          "alternate_chapter": null,
+          "character_id": "manuela",
+          "earliest_chapter": 8,
+          "latest_chapter": 12,
+          "method": "faculty",
+          "recruitment_classes": [
+            [
+              8,
+              12,
+              "priest"
+            ]
+          ],
+          "requirements": [],
+          "return_chapter": null,
+          "skill": "",
+          "stat": "level",
+          "thresholds": [
+            {
+              "automatic_offer": false,
+              "earliest_chapter": 8,
+              "latest_chapter": 12,
+              "skill_rank": "",
+              "stat_value": 15,
+              "support_rank": "none"
+            },
+            {
+              "automatic_offer": false,
+              "earliest_chapter": 8,
+              "latest_chapter": 12,
+              "skill_rank": "",
+              "stat_value": 12,
+              "support_rank": "C"
+            },
+            {
+              "automatic_offer": false,
+              "earliest_chapter": 8,
+              "latest_chapter": 12,
+              "skill_rank": "",
+              "stat_value": 9,
+              "support_rank": "C+"
+            },
+            {
+              "automatic_offer": false,
+              "earliest_chapter": 8,
+              "latest_chapter": 12,
+              "skill_rank": "",
+              "stat_value": 6,
+              "support_rank": "B"
+            },
+            {
+              "automatic_offer": false,
+              "earliest_chapter": 8,
+              "latest_chapter": 12,
+              "skill_rank": "",
+              "stat_value": 3,
+              "support_rank": "B+"
+            }
+          ]
+        },
+        {
+          "alternate_chapter": null,
+          "character_id": "catherine",
+          "earliest_chapter": 4,
+          "latest_chapter": 12,
+          "method": "faculty",
+          "recruitment_classes": [
+            [
+              4,
+              12,
+              "swordmaster"
+            ]
+          ],
+          "requirements": [],
+          "return_chapter": null,
+          "skill": "",
+          "stat": "level",
+          "thresholds": [
+            {
+              "automatic_offer": false,
+              "earliest_chapter": 4,
+              "latest_chapter": 12,
+              "skill_rank": "",
+              "stat_value": 15,
+              "support_rank": "none"
+            },
+            {
+              "automatic_offer": false,
+              "earliest_chapter": 4,
+              "latest_chapter": 12,
+              "skill_rank": "",
+              "stat_value": 12,
+              "support_rank": "C"
+            },
+            {
+              "automatic_offer": false,
+              "earliest_chapter": 4,
+              "latest_chapter": 12,
+              "skill_rank": "",
+              "stat_value": 9,
+              "support_rank": "C+"
+            },
+            {
+              "automatic_offer": false,
+              "earliest_chapter": 4,
+              "latest_chapter": 12,
+              "skill_rank": "",
+              "stat_value": 6,
+              "support_rank": "B"
+            },
+            {
+              "automatic_offer": false,
+              "earliest_chapter": 4,
+              "latest_chapter": 12,
+              "skill_rank": "",
+              "stat_value": 3,
+              "support_rank": "B+"
+            }
+          ]
+        },
+        {
+          "alternate_chapter": null,
+          "character_id": "shamir",
+          "earliest_chapter": 6,
+          "latest_chapter": 12,
+          "method": "faculty",
+          "recruitment_classes": [
+            [
+              6,
+              12,
+              "sniper"
+            ]
+          ],
+          "requirements": [],
+          "return_chapter": null,
+          "skill": "",
+          "stat": "level",
+          "thresholds": [
+            {
+              "automatic_offer": false,
+              "earliest_chapter": 6,
+              "latest_chapter": 12,
+              "skill_rank": "",
+              "stat_value": 15,
+              "support_rank": "none"
+            },
+            {
+              "automatic_offer": false,
+              "earliest_chapter": 6,
+              "latest_chapter": 12,
+              "skill_rank": "",
+              "stat_value": 12,
+              "support_rank": "C"
+            },
+            {
+              "automatic_offer": false,
+              "earliest_chapter": 6,
+              "latest_chapter": 12,
+              "skill_rank": "",
+              "stat_value": 9,
+              "support_rank": "C+"
+            }
+          ]
+        },
+        {
+          "alternate_chapter": null,
+          "character_id": "alois",
+          "earliest_chapter": 11,
+          "latest_chapter": 11,
+          "method": "faculty",
+          "recruitment_classes": [
+            [
+              11,
+              11,
+              "warrior"
+            ]
+          ],
+          "requirements": [],
+          "return_chapter": null,
+          "skill": "",
+          "stat": "level",
+          "thresholds": [
+            {
+              "automatic_offer": false,
+              "earliest_chapter": 11,
+              "latest_chapter": 11,
+              "skill_rank": "",
+              "stat_value": 15,
+              "support_rank": "none"
+            },
+            {
+              "automatic_offer": false,
+              "earliest_chapter": 11,
+              "latest_chapter": 11,
+              "skill_rank": "",
+              "stat_value": 12,
+              "support_rank": "C"
+            },
+            {
+              "automatic_offer": false,
+              "earliest_chapter": 11,
+              "latest_chapter": 11,
+              "skill_rank": "",
+              "stat_value": 9,
+              "support_rank": "C+"
+            }
+          ]
+        },
+        {
+          "alternate_chapter": null,
+          "character_id": "anna",
+          "earliest_chapter": 3,
+          "latest_chapter": 21,
+          "method": "dlc",
+          "recruitment_classes": [
+            [
+              3,
+              5,
+              "myrmidon"
+            ],
+            [
+              6,
+              21,
+              "thief"
+            ]
+          ],
+          "requirements": [
+            "Own Anna DLC and recruit her in the monastery"
+          ],
+          "return_chapter": null,
+          "skill": "",
+          "stat": "",
+          "thresholds": []
+        },
+        {
+          "alternate_chapter": null,
+          "character_id": "yuri",
+          "earliest_chapter": 2,
+          "latest_chapter": 12,
+          "method": "dlc",
+          "recruitment_classes": [
+            [
+              2,
+              2,
+              "commoner"
+            ],
+            [
+              3,
+              5,
+              "myrmidon"
+            ],
+            [
+              6,
+              12,
+              "thief"
+            ]
+          ],
+          "requirements": [
+            "Clear Cindered Shadows Chapter 6 and recruit in Abyss during Part I"
+          ],
+          "return_chapter": null,
+          "skill": "",
+          "stat": "",
+          "thresholds": []
+        },
+        {
+          "alternate_chapter": null,
+          "character_id": "constance",
+          "earliest_chapter": 2,
+          "latest_chapter": 12,
+          "method": "dlc",
+          "recruitment_classes": [
+            [
+              2,
+              2,
+              "noble"
+            ],
+            [
+              3,
+              5,
+              "monk"
+            ],
+            [
+              6,
+              12,
+              "mage"
+            ]
+          ],
+          "requirements": [
+            "Clear Cindered Shadows Chapter 2 and recruit in Abyss during Part I"
+          ],
+          "return_chapter": null,
+          "skill": "",
+          "stat": "",
+          "thresholds": []
+        },
+        {
+          "alternate_chapter": null,
+          "character_id": "hapi",
+          "earliest_chapter": 2,
+          "latest_chapter": 12,
+          "method": "dlc",
+          "recruitment_classes": [
+            [
+              2,
+              2,
+              "commoner"
+            ],
+            [
+              3,
+              5,
+              "monk"
+            ],
+            [
+              6,
+              12,
+              "mage"
+            ]
+          ],
+          "requirements": [
+            "Clear Cindered Shadows Chapter 5 and recruit in Abyss during Part I"
+          ],
+          "return_chapter": null,
+          "skill": "",
+          "stat": "",
+          "thresholds": []
+        }
+      ],
+      "route_requirements": [],
+      "s_support_character_ids": [
+        "alois",
+        "dimitri",
+        "felix",
+        "raphael",
+        "yuri"
+      ]
+    },
+    "tower": null,
+    "valentia": null
+  },
+  "summary": {
+    "character_ids": [
+      "bernadetta",
+      "dimitri",
+      "felix",
+      "raphael",
+      "manuela",
+      "catherine",
+      "shamir",
+      "alois",
+      "anna",
+      "yuri",
+      "constance",
+      "hapi"
+    ],
+    "covered_chapter_ids": [
+      "azure-moon:0",
+      "azure-moon:1",
+      "azure-moon:2",
+      "azure-moon:3",
+      "azure-moon:4",
+      "azure-moon:5",
+      "azure-moon:6",
+      "azure-moon:7",
+      "azure-moon:8",
+      "azure-moon:9",
+      "azure-moon:10",
+      "azure-moon:11",
+      "azure-moon:12",
+      "azure-moon:13",
+      "azure-moon:14",
+      "azure-moon:15",
+      "azure-moon:16",
+      "azure-moon:17",
+      "azure-moon:18",
+      "azure-moon:19",
+      "azure-moon:20",
+      "azure-moon:21",
+      "azure-moon:22"
+    ],
+    "drafted_names": [
+      "Bernadetta",
+      "Dimitri",
+      "Felix",
+      "Raphael",
+      "Manuela",
+      "Catherine",
+      "Shamir",
+      "Alois",
+      "Anna",
+      "Yuri",
+      "Constance",
+      "Hapi"
+    ],
+    "free_names": [],
+    "required_route_ids": [],
+    "team_size": 12,
+    "tower_size": null
+  }
+}
