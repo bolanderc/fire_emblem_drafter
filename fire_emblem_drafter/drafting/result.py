@@ -152,6 +152,47 @@ class FatesDetails:
 
 
 @dataclass(frozen=True)
+class ArmyAssignment:
+    character_id: str
+    army: str
+
+
+@dataclass(frozen=True)
+class ValentiaClassStep:
+    class_id: str
+    method: str
+    minimum_level: int = 1
+    unlock_act: int = 0
+
+
+@dataclass(frozen=True)
+class ValentiaSpell:
+    class_id: str
+    name: str
+    learn_level: int
+    # Minimum level in the next class if promoted at the earliest legal level.
+    early_promotion_class_id: str = ""
+    early_promotion_level: Optional[int] = None
+
+
+@dataclass(frozen=True)
+class ValentiaClassPath:
+    character_id: str
+    steps: Tuple[ValentiaClassStep, ...]
+    spells: Tuple[ValentiaSpell, ...]
+    branch_choices: Tuple[str, ...] = ()
+
+
+@dataclass(frozen=True)
+class ValentiaDetails:
+    army_assignments: Tuple[ArmyAssignment, ...]
+    class_paths: Tuple[ValentiaClassPath, ...]
+    recruitment_requirements: Tuple[Tuple[str, str], ...] = ()
+    thabes_character_ids: Tuple[str, ...] = ()
+    pitchforks_used: int = 0
+
+
+@dataclass(frozen=True)
 class DraftResult:
     game_id: str
     campaign: str
@@ -171,6 +212,7 @@ class DraftResult:
     prologue_casualties: Optional[PrologueCasualties] = None
     awakening: Optional[AwakeningDetails] = None
     fates: Optional[FatesDetails] = None
+    valentia: Optional[ValentiaDetails] = None
 
     @property
     def team_size(self) -> int:

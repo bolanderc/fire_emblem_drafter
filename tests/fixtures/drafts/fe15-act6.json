@@ -1,0 +1,2061 @@
+{
+  "options": {
+    "allow_dread_fighter_loop": false,
+    "alm_team_size": null,
+    "campaign": "act6",
+    "celica_team_size": null,
+    "excluded_characters": [],
+    "include_dlc_supports": false,
+    "include_overclasses": false,
+    "include_postlude": false,
+    "lords_count_toward_size": true,
+    "pitchfork_count": 0,
+    "randomize_classes": false,
+    "require_chapter_coverage": true,
+    "require_lords": false,
+    "required_characters": [],
+    "route_choices": {},
+    "seed": 42,
+    "team_size": 12,
+    "thabes_size": 10
+  },
+  "result": {
+    "awakening": null,
+    "campaign": "act6",
+    "chapter_coverage": [
+      {
+        "chapter": {
+          "available_character_ids": [
+            "alm",
+            "lukas",
+            "gray",
+            "tobin",
+            "kliff",
+            "faye",
+            "silque",
+            "clair",
+            "clive",
+            "forsyth",
+            "python",
+            "luthier",
+            "mathilda",
+            "delthea",
+            "tatiana",
+            "zeke",
+            "mycen",
+            "celica",
+            "mae",
+            "boey",
+            "genny",
+            "saber",
+            "valbar",
+            "kamui",
+            "leon",
+            "palla",
+            "catria",
+            "atlas",
+            "jesse",
+            "sonya",
+            "est",
+            "nomah",
+            "conrad"
+          ],
+          "campaign": "act6",
+          "free_guest_character_ids": [],
+          "id": "6:seaway-2",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "Archanea Seaway 2 Battle",
+          "number": "6",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "alm",
+          "atlas",
+          "boey",
+          "celica",
+          "clive",
+          "conrad",
+          "delthea",
+          "jesse",
+          "leon",
+          "luthier",
+          "mae",
+          "sonya"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "alm",
+            "lukas",
+            "gray",
+            "tobin",
+            "kliff",
+            "faye",
+            "silque",
+            "clair",
+            "clive",
+            "forsyth",
+            "python",
+            "luthier",
+            "mathilda",
+            "delthea",
+            "tatiana",
+            "zeke",
+            "mycen",
+            "celica",
+            "mae",
+            "boey",
+            "genny",
+            "saber",
+            "valbar",
+            "kamui",
+            "leon",
+            "palla",
+            "catria",
+            "atlas",
+            "jesse",
+            "sonya",
+            "est",
+            "nomah",
+            "conrad"
+          ],
+          "campaign": "act6",
+          "free_guest_character_ids": [],
+          "id": "6:seaway-4",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "Archanea Seaway 4 Battle",
+          "number": "6",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "alm",
+          "atlas",
+          "boey",
+          "celica",
+          "clive",
+          "conrad",
+          "delthea",
+          "jesse",
+          "leon",
+          "luthier",
+          "mae",
+          "sonya"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "alm",
+            "lukas",
+            "gray",
+            "tobin",
+            "kliff",
+            "faye",
+            "silque",
+            "clair",
+            "clive",
+            "forsyth",
+            "python",
+            "luthier",
+            "mathilda",
+            "delthea",
+            "tatiana",
+            "zeke",
+            "mycen",
+            "celica",
+            "mae",
+            "boey",
+            "genny",
+            "saber",
+            "valbar",
+            "kamui",
+            "leon",
+            "palla",
+            "catria",
+            "atlas",
+            "jesse",
+            "sonya",
+            "est",
+            "nomah",
+            "conrad"
+          ],
+          "campaign": "act6",
+          "free_guest_character_ids": [],
+          "id": "6:seaway-6",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "Archanea Seaway 6 Battle",
+          "number": "6",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "alm",
+          "atlas",
+          "boey",
+          "celica",
+          "clive",
+          "conrad",
+          "delthea",
+          "jesse",
+          "leon",
+          "luthier",
+          "mae",
+          "sonya"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "alm",
+            "lukas",
+            "gray",
+            "tobin",
+            "kliff",
+            "faye",
+            "silque",
+            "clair",
+            "clive",
+            "forsyth",
+            "python",
+            "luthier",
+            "mathilda",
+            "delthea",
+            "tatiana",
+            "zeke",
+            "mycen",
+            "celica",
+            "mae",
+            "boey",
+            "genny",
+            "saber",
+            "valbar",
+            "kamui",
+            "leon",
+            "palla",
+            "catria",
+            "atlas",
+            "jesse",
+            "sonya",
+            "est",
+            "nomah",
+            "conrad"
+          ],
+          "campaign": "act6",
+          "free_guest_character_ids": [],
+          "id": "6:thabes",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "Thabes Labyrinth",
+          "number": "6",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "alm",
+          "atlas",
+          "celica",
+          "clive",
+          "conrad",
+          "jesse",
+          "leon",
+          "luthier",
+          "mae",
+          "sonya"
+        ]
+      }
+    ],
+    "class_assignments": [
+      {
+        "assigned_class_id": "fighter",
+        "canon_class_id": "fighter",
+        "character_id": "alm",
+        "earliest_reclass_chapter_id": "",
+        "intermediate_class_ids": [],
+        "promotion_class_id": "hero",
+        "promotion_weapon_type": ""
+      },
+      {
+        "assigned_class_id": "villager-m",
+        "canon_class_id": "villager-m",
+        "character_id": "atlas",
+        "earliest_reclass_chapter_id": "",
+        "intermediate_class_ids": [],
+        "promotion_class_id": "",
+        "promotion_weapon_type": ""
+      },
+      {
+        "assigned_class_id": "mage-m",
+        "canon_class_id": "mage-m",
+        "character_id": "boey",
+        "earliest_reclass_chapter_id": "",
+        "intermediate_class_ids": [],
+        "promotion_class_id": "sage",
+        "promotion_weapon_type": ""
+      },
+      {
+        "assigned_class_id": "celica-priestess",
+        "canon_class_id": "celica-priestess",
+        "character_id": "celica",
+        "earliest_reclass_chapter_id": "",
+        "intermediate_class_ids": [],
+        "promotion_class_id": "princess",
+        "promotion_weapon_type": ""
+      },
+      {
+        "assigned_class_id": "cavalier",
+        "canon_class_id": "cavalier",
+        "character_id": "clive",
+        "earliest_reclass_chapter_id": "",
+        "intermediate_class_ids": [
+          "paladin"
+        ],
+        "promotion_class_id": "gold-knight",
+        "promotion_weapon_type": ""
+      },
+      {
+        "assigned_class_id": "paladin",
+        "canon_class_id": "paladin",
+        "character_id": "conrad",
+        "earliest_reclass_chapter_id": "",
+        "intermediate_class_ids": [],
+        "promotion_class_id": "gold-knight",
+        "promotion_weapon_type": ""
+      },
+      {
+        "assigned_class_id": "mage-f",
+        "canon_class_id": "mage-f",
+        "character_id": "delthea",
+        "earliest_reclass_chapter_id": "",
+        "intermediate_class_ids": [],
+        "promotion_class_id": "priestess",
+        "promotion_weapon_type": ""
+      },
+      {
+        "assigned_class_id": "mercenary",
+        "canon_class_id": "mercenary",
+        "character_id": "jesse",
+        "earliest_reclass_chapter_id": "",
+        "intermediate_class_ids": [
+          "myrmidon"
+        ],
+        "promotion_class_id": "dread-fighter",
+        "promotion_weapon_type": ""
+      },
+      {
+        "assigned_class_id": "archer",
+        "canon_class_id": "archer",
+        "character_id": "leon",
+        "earliest_reclass_chapter_id": "",
+        "intermediate_class_ids": [
+          "sniper"
+        ],
+        "promotion_class_id": "bow-knight",
+        "promotion_weapon_type": ""
+      },
+      {
+        "assigned_class_id": "mage-m",
+        "canon_class_id": "mage-m",
+        "character_id": "luthier",
+        "earliest_reclass_chapter_id": "",
+        "intermediate_class_ids": [],
+        "promotion_class_id": "sage",
+        "promotion_weapon_type": ""
+      },
+      {
+        "assigned_class_id": "mage-f",
+        "canon_class_id": "mage-f",
+        "character_id": "mae",
+        "earliest_reclass_chapter_id": "",
+        "intermediate_class_ids": [],
+        "promotion_class_id": "priestess",
+        "promotion_weapon_type": ""
+      },
+      {
+        "assigned_class_id": "mage-f",
+        "canon_class_id": "mage-f",
+        "character_id": "sonya",
+        "earliest_reclass_chapter_id": "",
+        "intermediate_class_ids": [],
+        "promotion_class_id": "priestess",
+        "promotion_weapon_type": ""
+      }
+    ],
+    "coverage_feasible": true,
+    "drafted": [
+      {
+        "characters": [
+          {
+            "affinity": "",
+            "draft_slot_id": "",
+            "free": false,
+            "id": "alm",
+            "is_lord": true,
+            "name": "Alm",
+            "postlude_minimum_clears": 0,
+            "postlude_unlock": "",
+            "recruitment_chapter_ids": [
+              "1:ram-woods"
+            ],
+            "recruitment_requirement": "",
+            "support_partner_ids": [
+              "celica",
+              "clair",
+              "faye",
+              "gray",
+              "kliff",
+              "mycen",
+              "tobin"
+            ]
+          }
+        ],
+        "id": "alm"
+      },
+      {
+        "characters": [
+          {
+            "affinity": "",
+            "draft_slot_id": "",
+            "free": false,
+            "id": "clive",
+            "is_lord": false,
+            "name": "Clive",
+            "postlude_minimum_clears": 0,
+            "postlude_unlock": "",
+            "recruitment_chapter_ids": [
+              "1:deliverance-hideout"
+            ],
+            "recruitment_requirement": "Reach the Deliverance Hideout",
+            "support_partner_ids": [
+              "clair",
+              "forsyth",
+              "lukas",
+              "mathilda",
+              "python"
+            ]
+          }
+        ],
+        "id": "clive"
+      },
+      {
+        "characters": [
+          {
+            "affinity": "",
+            "draft_slot_id": "",
+            "free": false,
+            "id": "luthier",
+            "is_lord": false,
+            "name": "Luthier",
+            "postlude_minimum_clears": 0,
+            "postlude_unlock": "",
+            "recruitment_chapter_ids": [
+              "3:forest-crossroads"
+            ],
+            "recruitment_requirement": "Recruit in Forest Village after Forest Crossroads",
+            "support_partner_ids": [
+              "delthea"
+            ]
+          }
+        ],
+        "id": "luthier"
+      },
+      {
+        "characters": [
+          {
+            "affinity": "",
+            "draft_slot_id": "",
+            "free": false,
+            "id": "delthea",
+            "is_lord": false,
+            "name": "Delthea",
+            "postlude_minimum_clears": 0,
+            "postlude_unlock": "",
+            "recruitment_chapter_ids": [
+              "3:sluice-gate"
+            ],
+            "recruitment_requirement": "Defeat Tatarrah and keep Delthea alive at the Sluice Gate",
+            "support_partner_ids": [
+              "clair",
+              "luthier"
+            ]
+          }
+        ],
+        "id": "delthea"
+      },
+      {
+        "characters": [
+          {
+            "affinity": "",
+            "draft_slot_id": "",
+            "free": false,
+            "id": "celica",
+            "is_lord": true,
+            "name": "Celica",
+            "postlude_minimum_clears": 0,
+            "postlude_unlock": "",
+            "recruitment_chapter_ids": [
+              "2:novis-cemetery"
+            ],
+            "recruitment_requirement": "",
+            "support_partner_ids": [
+              "alm",
+              "atlas",
+              "boey",
+              "conrad",
+              "faye",
+              "genny",
+              "gray",
+              "kliff",
+              "mae",
+              "nomah",
+              "tobin"
+            ]
+          }
+        ],
+        "id": "celica"
+      },
+      {
+        "characters": [
+          {
+            "affinity": "",
+            "draft_slot_id": "",
+            "free": false,
+            "id": "mae",
+            "is_lord": false,
+            "name": "Mae",
+            "postlude_minimum_clears": 0,
+            "postlude_unlock": "",
+            "recruitment_chapter_ids": [
+              "2:novis-cemetery"
+            ],
+            "recruitment_requirement": "",
+            "support_partner_ids": [
+              "boey",
+              "celica",
+              "genny",
+              "nomah"
+            ]
+          }
+        ],
+        "id": "mae"
+      },
+      {
+        "characters": [
+          {
+            "affinity": "",
+            "draft_slot_id": "",
+            "free": false,
+            "id": "boey",
+            "is_lord": false,
+            "name": "Boey",
+            "postlude_minimum_clears": 0,
+            "postlude_unlock": "",
+            "recruitment_chapter_ids": [
+              "2:novis-cemetery"
+            ],
+            "recruitment_requirement": "",
+            "support_partner_ids": [
+              "celica",
+              "genny",
+              "mae",
+              "nomah"
+            ]
+          }
+        ],
+        "id": "boey"
+      },
+      {
+        "characters": [
+          {
+            "affinity": "",
+            "draft_slot_id": "",
+            "free": false,
+            "id": "leon",
+            "is_lord": false,
+            "name": "Leon",
+            "postlude_minimum_clears": 0,
+            "postlude_unlock": "",
+            "recruitment_chapter_ids": [
+              "2:pirate-throne"
+            ],
+            "recruitment_requirement": "Keep Leon alive; recruit Valbar first after Pirate Throne",
+            "support_partner_ids": [
+              "kamui",
+              "valbar"
+            ]
+          }
+        ],
+        "id": "leon"
+      },
+      {
+        "characters": [
+          {
+            "affinity": "",
+            "draft_slot_id": "",
+            "free": false,
+            "id": "atlas",
+            "is_lord": false,
+            "name": "Atlas",
+            "postlude_minimum_clears": 0,
+            "postlude_unlock": "",
+            "recruitment_chapter_ids": [
+              "3:desert-stronghold"
+            ],
+            "recruitment_requirement": "Recruit in Mountain Village; clear Grieth's Citadel before advancing toward Mila",
+            "support_partner_ids": [
+              "celica"
+            ]
+          }
+        ],
+        "id": "atlas"
+      },
+      {
+        "characters": [
+          {
+            "affinity": "",
+            "draft_slot_id": "",
+            "free": false,
+            "id": "jesse",
+            "is_lord": false,
+            "name": "Jesse",
+            "postlude_minimum_clears": 0,
+            "postlude_unlock": "",
+            "recruitment_chapter_ids": [
+              "3:desert-stronghold"
+            ],
+            "recruitment_requirement": "Release Jesse after Desert Stronghold",
+            "support_partner_ids": [
+              "deen",
+              "saber",
+              "silque"
+            ]
+          }
+        ],
+        "id": "jesse"
+      },
+      {
+        "characters": [
+          {
+            "affinity": "",
+            "draft_slot_id": "",
+            "free": false,
+            "id": "sonya",
+            "is_lord": false,
+            "name": "Sonya",
+            "postlude_minimum_clears": 0,
+            "postlude_unlock": "",
+            "recruitment_chapter_ids": [
+              "3:grieth"
+            ],
+            "recruitment_requirement": "Defeat Deen in the Northern Desert; recruit Sonya after Grieth's Citadel",
+            "support_partner_ids": [
+              "genny"
+            ]
+          }
+        ],
+        "id": "sonya"
+      },
+      {
+        "characters": [
+          {
+            "affinity": "",
+            "draft_slot_id": "",
+            "free": false,
+            "id": "conrad",
+            "is_lord": false,
+            "name": "Conrad",
+            "postlude_minimum_clears": 0,
+            "postlude_unlock": "",
+            "recruitment_chapter_ids": [
+              "4:dolth-keep"
+            ],
+            "recruitment_requirement": "",
+            "support_partner_ids": [
+              "celica"
+            ]
+          }
+        ],
+        "id": "conrad"
+      }
+    ],
+    "fates": null,
+    "free": [],
+    "game_id": "fe15",
+    "include_lyn": false,
+    "include_postlude": true,
+    "innate_supports": [],
+    "postlude_unlocks": [],
+    "prologue_casualties": null,
+    "required_chapters": [],
+    "routes": [
+      {
+        "compatible_choices": [
+          {
+            "excluded_character_ids": [
+              "deen"
+            ],
+            "id": "recruit-sonya",
+            "name": "Recruit Sonya",
+            "requirement": "Defeat Deen in Northern Desert"
+          }
+        ],
+        "id": "desert",
+        "name": "Desert recruitment"
+      },
+      {
+        "compatible_choices": [
+          {
+            "excluded_character_ids": [],
+            "id": "kliff-alm",
+            "name": "Alm",
+            "requirement": "Recruit Kliff in Act 1"
+          },
+          {
+            "excluded_character_ids": [],
+            "id": "kliff-celica",
+            "name": "Celica",
+            "requirement": "Leave Kliff in Ram; recruit with Celica at the end of Act 2"
+          }
+        ],
+        "id": "kliff-army",
+        "name": "Kliff's army"
+      },
+      {
+        "compatible_choices": [
+          {
+            "excluded_character_ids": [],
+            "id": "faye-alm",
+            "name": "Alm",
+            "requirement": "Recruit Faye in Act 1"
+          },
+          {
+            "excluded_character_ids": [],
+            "id": "faye-celica",
+            "name": "Celica",
+            "requirement": "Leave Faye in Ram; recruit with Celica at the end of Act 2"
+          }
+        ],
+        "id": "faye-army",
+        "name": "Faye's army"
+      }
+    ],
+    "supports": [
+      {
+        "affinities": [
+          "",
+          ""
+        ],
+        "bonuses": [],
+        "chapter_requirements": null,
+        "character_ids": [
+          "alm",
+          "celica"
+        ],
+        "directional": true,
+        "dlc_chapter_id": "",
+        "innate_bonus": {
+          "attack": 0,
+          "avoid": 0,
+          "critical": 20,
+          "critical_avoid": 10,
+          "defense": 0,
+          "hit": 0
+        },
+        "maximum_rank": "",
+        "point_requirements": [],
+        "starting_points": 0,
+        "starting_rank": "",
+        "unlock_acts": []
+      },
+      {
+        "affinities": [
+          "",
+          ""
+        ],
+        "bonuses": [
+          {
+            "attack": 0,
+            "avoid": 5,
+            "critical": 0,
+            "critical_avoid": 3,
+            "defense": 0,
+            "hit": 0
+          },
+          {
+            "attack": 0,
+            "avoid": 5,
+            "critical": 0,
+            "critical_avoid": 7,
+            "defense": 0,
+            "hit": 0
+          },
+          {
+            "attack": 0,
+            "avoid": 10,
+            "critical": 0,
+            "critical_avoid": 7,
+            "defense": 0,
+            "hit": 0
+          }
+        ],
+        "chapter_requirements": null,
+        "character_ids": [
+          "luthier",
+          "delthea"
+        ],
+        "directional": true,
+        "dlc_chapter_id": "",
+        "innate_bonus": {
+          "attack": 0,
+          "avoid": 5,
+          "critical": 0,
+          "critical_avoid": 0,
+          "defense": 0,
+          "hit": 0
+        },
+        "maximum_rank": "A",
+        "point_requirements": [
+          15,
+          35,
+          60
+        ],
+        "starting_points": 1,
+        "starting_rank": "",
+        "unlock_acts": [
+          3,
+          3,
+          4
+        ]
+      },
+      {
+        "affinities": [
+          "",
+          ""
+        ],
+        "bonuses": [
+          {
+            "attack": 0,
+            "avoid": 5,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 5
+          },
+          {
+            "attack": 0,
+            "avoid": 5,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 10
+          },
+          {
+            "attack": 0,
+            "avoid": 10,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 10
+          }
+        ],
+        "chapter_requirements": null,
+        "character_ids": [
+          "delthea",
+          "luthier"
+        ],
+        "directional": true,
+        "dlc_chapter_id": "",
+        "innate_bonus": {
+          "attack": 0,
+          "avoid": 0,
+          "critical": 0,
+          "critical_avoid": 0,
+          "defense": 0,
+          "hit": 5
+        },
+        "maximum_rank": "A",
+        "point_requirements": [
+          15,
+          35,
+          60
+        ],
+        "starting_points": 1,
+        "starting_rank": "",
+        "unlock_acts": [
+          3,
+          3,
+          4
+        ]
+      },
+      {
+        "affinities": [
+          "",
+          ""
+        ],
+        "bonuses": [],
+        "chapter_requirements": null,
+        "character_ids": [
+          "celica",
+          "alm"
+        ],
+        "directional": true,
+        "dlc_chapter_id": "",
+        "innate_bonus": {
+          "attack": 0,
+          "avoid": 0,
+          "critical": 10,
+          "critical_avoid": 20,
+          "defense": 0,
+          "hit": 0
+        },
+        "maximum_rank": "",
+        "point_requirements": [],
+        "starting_points": 0,
+        "starting_rank": "",
+        "unlock_acts": []
+      },
+      {
+        "affinities": [
+          "",
+          ""
+        ],
+        "bonuses": [
+          {
+            "attack": 0,
+            "avoid": 5,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 0
+          },
+          {
+            "attack": 0,
+            "avoid": 10,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 0
+          },
+          {
+            "attack": 0,
+            "avoid": 10,
+            "critical": 3,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 0
+          }
+        ],
+        "chapter_requirements": null,
+        "character_ids": [
+          "celica",
+          "mae"
+        ],
+        "directional": true,
+        "dlc_chapter_id": "",
+        "innate_bonus": null,
+        "maximum_rank": "A",
+        "point_requirements": [
+          20,
+          45,
+          90
+        ],
+        "starting_points": 1,
+        "starting_rank": "",
+        "unlock_acts": [
+          2,
+          2,
+          3
+        ]
+      },
+      {
+        "affinities": [
+          "",
+          ""
+        ],
+        "bonuses": [],
+        "chapter_requirements": null,
+        "character_ids": [
+          "celica",
+          "boey"
+        ],
+        "directional": true,
+        "dlc_chapter_id": "",
+        "innate_bonus": {
+          "attack": 0,
+          "avoid": 0,
+          "critical": 0,
+          "critical_avoid": 0,
+          "defense": 0,
+          "hit": 5
+        },
+        "maximum_rank": "",
+        "point_requirements": [],
+        "starting_points": 0,
+        "starting_rank": "",
+        "unlock_acts": []
+      },
+      {
+        "affinities": [
+          "",
+          ""
+        ],
+        "bonuses": [
+          {
+            "attack": 0,
+            "avoid": 0,
+            "critical": 3,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 0
+          },
+          {
+            "attack": 0,
+            "avoid": 0,
+            "critical": 7,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 0
+          },
+          {
+            "attack": 0,
+            "avoid": 0,
+            "critical": 12,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 0
+          }
+        ],
+        "chapter_requirements": null,
+        "character_ids": [
+          "celica",
+          "atlas"
+        ],
+        "directional": true,
+        "dlc_chapter_id": "",
+        "innate_bonus": {
+          "attack": 0,
+          "avoid": 0,
+          "critical": 3,
+          "critical_avoid": 0,
+          "defense": 0,
+          "hit": 0
+        },
+        "maximum_rank": "A",
+        "point_requirements": [
+          15,
+          35,
+          60
+        ],
+        "starting_points": 1,
+        "starting_rank": "",
+        "unlock_acts": [
+          3,
+          4,
+          4
+        ]
+      },
+      {
+        "affinities": [
+          "",
+          ""
+        ],
+        "bonuses": [
+          {
+            "attack": 0,
+            "avoid": 5,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 5
+          },
+          {
+            "attack": 0,
+            "avoid": 5,
+            "critical": 3,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 5
+          },
+          {
+            "attack": 0,
+            "avoid": 5,
+            "critical": 3,
+            "critical_avoid": 3,
+            "defense": 0,
+            "hit": 5
+          }
+        ],
+        "chapter_requirements": null,
+        "character_ids": [
+          "celica",
+          "conrad"
+        ],
+        "directional": true,
+        "dlc_chapter_id": "",
+        "innate_bonus": {
+          "attack": 0,
+          "avoid": 0,
+          "critical": 0,
+          "critical_avoid": 0,
+          "defense": 0,
+          "hit": 5
+        },
+        "maximum_rank": "A",
+        "point_requirements": [
+          10,
+          25,
+          45
+        ],
+        "starting_points": 1,
+        "starting_rank": "",
+        "unlock_acts": [
+          3,
+          3,
+          3
+        ]
+      },
+      {
+        "affinities": [
+          "",
+          ""
+        ],
+        "bonuses": [
+          {
+            "attack": 0,
+            "avoid": 5,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 0
+          },
+          {
+            "attack": 0,
+            "avoid": 10,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 0
+          },
+          {
+            "attack": 0,
+            "avoid": 10,
+            "critical": 0,
+            "critical_avoid": 3,
+            "defense": 0,
+            "hit": 0
+          }
+        ],
+        "chapter_requirements": null,
+        "character_ids": [
+          "mae",
+          "celica"
+        ],
+        "directional": true,
+        "dlc_chapter_id": "",
+        "innate_bonus": null,
+        "maximum_rank": "A",
+        "point_requirements": [
+          20,
+          45,
+          90
+        ],
+        "starting_points": 1,
+        "starting_rank": "",
+        "unlock_acts": [
+          2,
+          2,
+          3
+        ]
+      },
+      {
+        "affinities": [
+          "",
+          ""
+        ],
+        "bonuses": [
+          {
+            "attack": 0,
+            "avoid": 0,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 5
+          },
+          {
+            "attack": 0,
+            "avoid": 0,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 10
+          },
+          {
+            "attack": 0,
+            "avoid": 0,
+            "critical": 0,
+            "critical_avoid": 3,
+            "defense": 0,
+            "hit": 10
+          }
+        ],
+        "chapter_requirements": null,
+        "character_ids": [
+          "mae",
+          "boey"
+        ],
+        "directional": true,
+        "dlc_chapter_id": "",
+        "innate_bonus": null,
+        "maximum_rank": "A",
+        "point_requirements": [
+          20,
+          45,
+          90
+        ],
+        "starting_points": 1,
+        "starting_rank": "",
+        "unlock_acts": [
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "affinities": [
+          "",
+          ""
+        ],
+        "bonuses": [],
+        "chapter_requirements": null,
+        "character_ids": [
+          "boey",
+          "celica"
+        ],
+        "directional": true,
+        "dlc_chapter_id": "",
+        "innate_bonus": {
+          "attack": 0,
+          "avoid": 0,
+          "critical": 0,
+          "critical_avoid": 0,
+          "defense": 0,
+          "hit": 5
+        },
+        "maximum_rank": "",
+        "point_requirements": [],
+        "starting_points": 0,
+        "starting_rank": "",
+        "unlock_acts": []
+      },
+      {
+        "affinities": [
+          "",
+          ""
+        ],
+        "bonuses": [
+          {
+            "attack": 0,
+            "avoid": 5,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 0
+          },
+          {
+            "attack": 0,
+            "avoid": 10,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 0
+          },
+          {
+            "attack": 0,
+            "avoid": 10,
+            "critical": 3,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 0
+          }
+        ],
+        "chapter_requirements": null,
+        "character_ids": [
+          "boey",
+          "mae"
+        ],
+        "directional": true,
+        "dlc_chapter_id": "",
+        "innate_bonus": null,
+        "maximum_rank": "A",
+        "point_requirements": [
+          20,
+          45,
+          90
+        ],
+        "starting_points": 1,
+        "starting_rank": "",
+        "unlock_acts": [
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "affinities": [
+          "",
+          ""
+        ],
+        "bonuses": [
+          {
+            "attack": 0,
+            "avoid": 5,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 0
+          },
+          {
+            "attack": 0,
+            "avoid": 10,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 0
+          },
+          {
+            "attack": 0,
+            "avoid": 10,
+            "critical": 0,
+            "critical_avoid": 3,
+            "defense": 0,
+            "hit": 0
+          }
+        ],
+        "chapter_requirements": null,
+        "character_ids": [
+          "atlas",
+          "celica"
+        ],
+        "directional": true,
+        "dlc_chapter_id": "",
+        "innate_bonus": null,
+        "maximum_rank": "A",
+        "point_requirements": [
+          15,
+          35,
+          60
+        ],
+        "starting_points": 1,
+        "starting_rank": "",
+        "unlock_acts": [
+          3,
+          4,
+          4
+        ]
+      },
+      {
+        "affinities": [
+          "",
+          ""
+        ],
+        "bonuses": [
+          {
+            "attack": 0,
+            "avoid": 5,
+            "critical": 0,
+            "critical_avoid": 3,
+            "defense": 0,
+            "hit": 0
+          },
+          {
+            "attack": 0,
+            "avoid": 10,
+            "critical": 0,
+            "critical_avoid": 3,
+            "defense": 0,
+            "hit": 0
+          },
+          {
+            "attack": 0,
+            "avoid": 10,
+            "critical": 0,
+            "critical_avoid": 7,
+            "defense": 0,
+            "hit": 0
+          }
+        ],
+        "chapter_requirements": null,
+        "character_ids": [
+          "conrad",
+          "celica"
+        ],
+        "directional": true,
+        "dlc_chapter_id": "",
+        "innate_bonus": {
+          "attack": 0,
+          "avoid": 0,
+          "critical": 0,
+          "critical_avoid": 3,
+          "defense": 0,
+          "hit": 0
+        },
+        "maximum_rank": "A",
+        "point_requirements": [
+          10,
+          25,
+          45
+        ],
+        "starting_points": 1,
+        "starting_rank": "",
+        "unlock_acts": [
+          3,
+          3,
+          3
+        ]
+      }
+    ],
+    "tower": null,
+    "valentia": {
+      "army_assignments": [
+        {
+          "army": "alm",
+          "character_id": "alm"
+        },
+        {
+          "army": "celica",
+          "character_id": "atlas"
+        },
+        {
+          "army": "celica",
+          "character_id": "boey"
+        },
+        {
+          "army": "celica",
+          "character_id": "celica"
+        },
+        {
+          "army": "alm",
+          "character_id": "clive"
+        },
+        {
+          "army": "celica",
+          "character_id": "conrad"
+        },
+        {
+          "army": "alm",
+          "character_id": "delthea"
+        },
+        {
+          "army": "celica",
+          "character_id": "jesse"
+        },
+        {
+          "army": "celica",
+          "character_id": "leon"
+        },
+        {
+          "army": "alm",
+          "character_id": "luthier"
+        },
+        {
+          "army": "celica",
+          "character_id": "mae"
+        },
+        {
+          "army": "celica",
+          "character_id": "sonya"
+        }
+      ],
+      "class_paths": [
+        {
+          "branch_choices": [],
+          "character_id": "alm",
+          "spells": [],
+          "steps": [
+            {
+              "class_id": "fighter",
+              "method": "recruitment",
+              "minimum_level": 1,
+              "unlock_act": 0
+            },
+            {
+              "class_id": "hero",
+              "method": "story",
+              "minimum_level": 1,
+              "unlock_act": 4
+            }
+          ]
+        },
+        {
+          "branch_choices": [
+            "mercenary",
+            "soldier",
+            "archer",
+            "cavalier",
+            "mage-m"
+          ],
+          "character_id": "atlas",
+          "spells": [
+            {
+              "class_id": "mage-m",
+              "early_promotion_class_id": "",
+              "early_promotion_level": null,
+              "learn_level": 1,
+              "name": "Fire"
+            },
+            {
+              "class_id": "mage-m",
+              "early_promotion_class_id": "",
+              "early_promotion_level": null,
+              "learn_level": 8,
+              "name": "Sagittae"
+            },
+            {
+              "class_id": "sage",
+              "early_promotion_class_id": "",
+              "early_promotion_level": null,
+              "learn_level": 1,
+              "name": "Recover"
+            },
+            {
+              "class_id": "sage",
+              "early_promotion_class_id": "",
+              "early_promotion_level": null,
+              "learn_level": 4,
+              "name": "Rescue"
+            }
+          ],
+          "steps": [
+            {
+              "class_id": "villager-m",
+              "method": "recruitment",
+              "minimum_level": 1,
+              "unlock_act": 0
+            }
+          ]
+        },
+        {
+          "branch_choices": [],
+          "character_id": "boey",
+          "spells": [
+            {
+              "class_id": "mage-m",
+              "early_promotion_class_id": "",
+              "early_promotion_level": null,
+              "learn_level": 1,
+              "name": "Fire"
+            },
+            {
+              "class_id": "mage-m",
+              "early_promotion_class_id": "",
+              "early_promotion_level": null,
+              "learn_level": 3,
+              "name": "Thunder"
+            },
+            {
+              "class_id": "mage-m",
+              "early_promotion_class_id": "",
+              "early_promotion_level": null,
+              "learn_level": 12,
+              "name": "Sagittae"
+            },
+            {
+              "class_id": "mage-m",
+              "early_promotion_class_id": "sage",
+              "early_promotion_level": 7,
+              "learn_level": 18,
+              "name": "Excalibur"
+            },
+            {
+              "class_id": "sage",
+              "early_promotion_class_id": "",
+              "early_promotion_level": null,
+              "learn_level": 1,
+              "name": "Recover"
+            }
+          ],
+          "steps": [
+            {
+              "class_id": "mage-m",
+              "method": "recruitment",
+              "minimum_level": 1,
+              "unlock_act": 0
+            },
+            {
+              "class_id": "sage",
+              "method": "promotion",
+              "minimum_level": 12,
+              "unlock_act": 0
+            }
+          ]
+        },
+        {
+          "branch_choices": [],
+          "character_id": "celica",
+          "spells": [
+            {
+              "class_id": "celica-priestess",
+              "early_promotion_class_id": "",
+              "early_promotion_level": null,
+              "learn_level": 1,
+              "name": "Fire"
+            },
+            {
+              "class_id": "celica-priestess",
+              "early_promotion_class_id": "",
+              "early_promotion_level": null,
+              "learn_level": 5,
+              "name": "Seraphim"
+            },
+            {
+              "class_id": "celica-priestess",
+              "early_promotion_class_id": "",
+              "early_promotion_level": null,
+              "learn_level": 8,
+              "name": "Thunder"
+            },
+            {
+              "class_id": "celica-priestess",
+              "early_promotion_class_id": "",
+              "early_promotion_level": null,
+              "learn_level": 9,
+              "name": "Recover"
+            },
+            {
+              "class_id": "celica-priestess",
+              "early_promotion_class_id": "",
+              "early_promotion_level": null,
+              "learn_level": 15,
+              "name": "Excalibur"
+            },
+            {
+              "class_id": "celica-priestess",
+              "early_promotion_class_id": "",
+              "early_promotion_level": null,
+              "learn_level": 20,
+              "name": "Ragnarok"
+            }
+          ],
+          "steps": [
+            {
+              "class_id": "celica-priestess",
+              "method": "recruitment",
+              "minimum_level": 1,
+              "unlock_act": 0
+            },
+            {
+              "class_id": "princess",
+              "method": "story",
+              "minimum_level": 1,
+              "unlock_act": 3
+            }
+          ]
+        },
+        {
+          "branch_choices": [],
+          "character_id": "clive",
+          "spells": [],
+          "steps": [
+            {
+              "class_id": "cavalier",
+              "method": "recruitment",
+              "minimum_level": 1,
+              "unlock_act": 0
+            },
+            {
+              "class_id": "paladin",
+              "method": "promotion",
+              "minimum_level": 7,
+              "unlock_act": 0
+            },
+            {
+              "class_id": "gold-knight",
+              "method": "promotion",
+              "minimum_level": 10,
+              "unlock_act": 0
+            }
+          ]
+        },
+        {
+          "branch_choices": [],
+          "character_id": "conrad",
+          "spells": [],
+          "steps": [
+            {
+              "class_id": "paladin",
+              "method": "recruitment",
+              "minimum_level": 1,
+              "unlock_act": 0
+            },
+            {
+              "class_id": "gold-knight",
+              "method": "promotion",
+              "minimum_level": 10,
+              "unlock_act": 0
+            }
+          ]
+        },
+        {
+          "branch_choices": [],
+          "character_id": "delthea",
+          "spells": [
+            {
+              "class_id": "mage-f",
+              "early_promotion_class_id": "",
+              "early_promotion_level": null,
+              "learn_level": 1,
+              "name": "Fire"
+            },
+            {
+              "class_id": "mage-f",
+              "early_promotion_class_id": "",
+              "early_promotion_level": null,
+              "learn_level": 1,
+              "name": "Aura"
+            },
+            {
+              "class_id": "mage-f",
+              "early_promotion_class_id": "",
+              "early_promotion_level": null,
+              "learn_level": 11,
+              "name": "Seraphim"
+            },
+            {
+              "class_id": "mage-f",
+              "early_promotion_class_id": "priestess",
+              "early_promotion_level": 3,
+              "learn_level": 16,
+              "name": "Ragnarok"
+            },
+            {
+              "class_id": "priestess",
+              "early_promotion_class_id": "",
+              "early_promotion_level": null,
+              "learn_level": 1,
+              "name": "Recover"
+            },
+            {
+              "class_id": "priestess",
+              "early_promotion_class_id": "",
+              "early_promotion_level": null,
+              "learn_level": 10,
+              "name": "Rewarp"
+            }
+          ],
+          "steps": [
+            {
+              "class_id": "mage-f",
+              "method": "recruitment",
+              "minimum_level": 1,
+              "unlock_act": 0
+            },
+            {
+              "class_id": "priestess",
+              "method": "promotion",
+              "minimum_level": 14,
+              "unlock_act": 0
+            }
+          ]
+        },
+        {
+          "branch_choices": [],
+          "character_id": "jesse",
+          "spells": [],
+          "steps": [
+            {
+              "class_id": "mercenary",
+              "method": "recruitment",
+              "minimum_level": 1,
+              "unlock_act": 0
+            },
+            {
+              "class_id": "myrmidon",
+              "method": "promotion",
+              "minimum_level": 7,
+              "unlock_act": 0
+            },
+            {
+              "class_id": "dread-fighter",
+              "method": "promotion",
+              "minimum_level": 10,
+              "unlock_act": 0
+            }
+          ]
+        },
+        {
+          "branch_choices": [],
+          "character_id": "leon",
+          "spells": [],
+          "steps": [
+            {
+              "class_id": "archer",
+              "method": "recruitment",
+              "minimum_level": 1,
+              "unlock_act": 0
+            },
+            {
+              "class_id": "sniper",
+              "method": "promotion",
+              "minimum_level": 7,
+              "unlock_act": 0
+            },
+            {
+              "class_id": "bow-knight",
+              "method": "promotion",
+              "minimum_level": 10,
+              "unlock_act": 0
+            }
+          ]
+        },
+        {
+          "branch_choices": [],
+          "character_id": "luthier",
+          "spells": [
+            {
+              "class_id": "mage-m",
+              "early_promotion_class_id": "",
+              "early_promotion_level": null,
+              "learn_level": 1,
+              "name": "Fire"
+            },
+            {
+              "class_id": "mage-m",
+              "early_promotion_class_id": "",
+              "early_promotion_level": null,
+              "learn_level": 1,
+              "name": "Excalibur"
+            },
+            {
+              "class_id": "mage-m",
+              "early_promotion_class_id": "",
+              "early_promotion_level": null,
+              "learn_level": 10,
+              "name": "Thunder"
+            },
+            {
+              "class_id": "mage-m",
+              "early_promotion_class_id": "sage",
+              "early_promotion_level": 4,
+              "learn_level": 15,
+              "name": "Sagittae"
+            },
+            {
+              "class_id": "sage",
+              "early_promotion_class_id": "",
+              "early_promotion_level": null,
+              "learn_level": 1,
+              "name": "Recover"
+            }
+          ],
+          "steps": [
+            {
+              "class_id": "mage-m",
+              "method": "recruitment",
+              "minimum_level": 1,
+              "unlock_act": 0
+            },
+            {
+              "class_id": "sage",
+              "method": "promotion",
+              "minimum_level": 12,
+              "unlock_act": 0
+            }
+          ]
+        },
+        {
+          "branch_choices": [],
+          "character_id": "mae",
+          "spells": [
+            {
+              "class_id": "mage-f",
+              "early_promotion_class_id": "",
+              "early_promotion_level": null,
+              "learn_level": 1,
+              "name": "Fire"
+            },
+            {
+              "class_id": "mage-f",
+              "early_promotion_class_id": "",
+              "early_promotion_level": null,
+              "learn_level": 1,
+              "name": "Thunder"
+            },
+            {
+              "class_id": "mage-f",
+              "early_promotion_class_id": "",
+              "early_promotion_level": null,
+              "learn_level": 9,
+              "name": "Aura"
+            },
+            {
+              "class_id": "mage-f",
+              "early_promotion_class_id": "",
+              "early_promotion_level": null,
+              "learn_level": 14,
+              "name": "Seraphim"
+            },
+            {
+              "class_id": "priestess",
+              "early_promotion_class_id": "",
+              "early_promotion_level": null,
+              "learn_level": 1,
+              "name": "Recover"
+            },
+            {
+              "class_id": "priestess",
+              "early_promotion_class_id": "",
+              "early_promotion_level": null,
+              "learn_level": 6,
+              "name": "Silence"
+            }
+          ],
+          "steps": [
+            {
+              "class_id": "mage-f",
+              "method": "recruitment",
+              "minimum_level": 1,
+              "unlock_act": 0
+            },
+            {
+              "class_id": "priestess",
+              "method": "promotion",
+              "minimum_level": 14,
+              "unlock_act": 0
+            }
+          ]
+        },
+        {
+          "branch_choices": [],
+          "character_id": "sonya",
+          "spells": [
+            {
+              "class_id": "mage-f",
+              "early_promotion_class_id": "",
+              "early_promotion_level": null,
+              "learn_level": 1,
+              "name": "Fire"
+            },
+            {
+              "class_id": "mage-f",
+              "early_promotion_class_id": "",
+              "early_promotion_level": null,
+              "learn_level": 1,
+              "name": "Thunder"
+            },
+            {
+              "class_id": "mage-f",
+              "early_promotion_class_id": "",
+              "early_promotion_level": null,
+              "learn_level": 1,
+              "name": "Excalibur"
+            },
+            {
+              "class_id": "priestess",
+              "early_promotion_class_id": "",
+              "early_promotion_level": null,
+              "learn_level": 1,
+              "name": "Recover"
+            },
+            {
+              "class_id": "priestess",
+              "early_promotion_class_id": "",
+              "early_promotion_level": null,
+              "learn_level": 5,
+              "name": "Rewarp"
+            },
+            {
+              "class_id": "priestess",
+              "early_promotion_class_id": "",
+              "early_promotion_level": null,
+              "learn_level": 10,
+              "name": "Entrap"
+            }
+          ],
+          "steps": [
+            {
+              "class_id": "mage-f",
+              "method": "recruitment",
+              "minimum_level": 1,
+              "unlock_act": 0
+            },
+            {
+              "class_id": "priestess",
+              "method": "promotion",
+              "minimum_level": 14,
+              "unlock_act": 0
+            }
+          ]
+        }
+      ],
+      "pitchforks_used": 0,
+      "recruitment_requirements": [],
+      "thabes_character_ids": [
+        "alm",
+        "sonya",
+        "luthier",
+        "jesse",
+        "clive",
+        "leon",
+        "conrad",
+        "celica",
+        "atlas",
+        "mae"
+      ]
+    }
+  },
+  "summary": {
+    "character_ids": [
+      "alm",
+      "clive",
+      "luthier",
+      "delthea",
+      "celica",
+      "mae",
+      "boey",
+      "leon",
+      "atlas",
+      "jesse",
+      "sonya",
+      "conrad"
+    ],
+    "covered_chapter_ids": [
+      "6:seaway-2",
+      "6:seaway-4",
+      "6:seaway-6",
+      "6:thabes"
+    ],
+    "drafted_names": [
+      "Alm",
+      "Clive",
+      "Luthier",
+      "Delthea",
+      "Celica",
+      "Mae",
+      "Boey",
+      "Leon",
+      "Atlas",
+      "Jesse",
+      "Sonya",
+      "Conrad"
+    ],
+    "free_names": [],
+    "required_route_ids": [
+      "desert"
+    ],
+    "team_size": 12,
+    "tower_size": null
+  }
+}

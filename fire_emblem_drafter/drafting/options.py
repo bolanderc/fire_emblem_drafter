@@ -86,6 +86,19 @@ class FE14Options(BaseDraftOptions):
 
 
 @dataclass(frozen=True)
+class FE15Options(BaseDraftOptions):
+    alm_team_size: Optional[int] = None
+    celica_team_size: Optional[int] = None
+    include_postlude: bool = False
+    thabes_size: Optional[int] = None
+    randomize_classes: bool = False
+    pitchfork_count: int = 0
+    allow_dread_fighter_loop: bool = False
+    include_overclasses: bool = False
+    include_dlc_supports: bool = False
+
+
+@dataclass(frozen=True)
 class DraftOptions:
     """Compatibility options accepted by all games, with the original field order."""
 
@@ -121,6 +134,7 @@ _GAME_OPTIONS = {
     "fe11": FE11Options,
     "fe13": FE13Options,
     "fe14": FE14Options,
+    "fe15": FE15Options,
 }
 
 DraftOptionsInput = Union[BaseDraftOptions, DraftOptions]
@@ -177,8 +191,8 @@ def _validate_legacy_options(game: Game, options: DraftOptions) -> None:
         return
     if options.include_gaidens:
         raise ValueError("Shadow Dragon options require FE11")
-    if options.randomize_classes and game.id not in ("fe8", "fe9", "fe13", "fe14"):
-        raise ValueError("Class randomization requires FE8, FE9, FE11, FE13 or FE14")
+    if options.randomize_classes and game.id not in ("fe8", "fe9", "fe13", "fe14", "fe15"):
+        raise ValueError("Class randomization requires FE8, FE9, FE11, FE13, FE14 or FE15")
     if game.id == "fe10":
         if options.include_lyn or options.include_postlude:
             raise ValueError("Radiant Dawn has one story campaign and no prelude or postlude")

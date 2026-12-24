@@ -20,9 +20,14 @@ from .models import UnitClass, CharacterClassProfile
 from .models import AwakeningSupport, InnateSupport
 from .drafting.options import FE14Options
 from .drafting.result import FatesDetails, FatesClassChoice, FatesClassRequirements
+from .games.fe15 import FE15
+from .games.fe15.supports import ValentiaSupport
+from .drafting import FE15Options, ArmyAssignment, ValentiaClassPath, ValentiaClassStep, ValentiaDetails, ValentiaSpell
 
 __all__ = ["draft", "DraftEntry", "DraftOptions", "DraftResult", "RouteResult", "ChapterCoverage", "PostludeUnlock", "TowerResult", "InnateSupport", "FE7", "FE8", "FE9", "FE10", "FE11", "ClassAssignment", "PrologueCasualties", "UnitClass", "CharacterClassProfile", "BaseDraftOptions", "FE7Options", "FE8Options", "FE9Options", "FE10Options", "FE11Options"]
 __all__ += ["FE13", "FE13Options", "AwakeningDetails", "ChildParentChoices", "ParentChoice", "PairUpClassBonus",
             "MarriageValidation", "AwakeningSupport", "validate_awakening_marriages", "pair_up_bonus", "dual_support_bonus"]
 __all__ += ["FE14", "FE14Options", "FatesDetails", "FatesClassChoice", "FatesClassRequirements",
             "FatesSupport", "FatesBonusChoice", "validate_fates_relationships"]
+__all__ += ["FE15", "FE15Options", "ValentiaSupport", "ArmyAssignment", "ValentiaClassPath", "ValentiaClassStep",
+            "ValentiaDetails", "ValentiaSpell"]
