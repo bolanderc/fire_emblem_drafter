@@ -6,7 +6,7 @@ import unittest
 from dataclasses import asdict
 from pathlib import Path
 
-from fire_emblem_drafter import FE7, FE8, FE9, FE10, FE11, FE13, FE14, FE15, DraftOptions, FE13Options, FE14Options, FE15Options, draft
+from fire_emblem_drafter import FE7, FE8, FE9, FE10, FE11, FE13, FE14, FE15, FE16, DraftOptions, FE13Options, FE14Options, FE15Options, FE16Options, draft
 
 
 FIXTURE_DIR = Path(__file__).parent / "fixtures" / "drafts"
@@ -124,6 +124,18 @@ CASES = (
     ("fe15-story-act6", FE15, FE15Options("story", 20, include_postlude=True, thabes_size=10,
         randomize_classes=True, pitchfork_count=3, allow_dread_fighter_loop=True, include_overclasses=True,
         include_dlc_supports=True, required_characters=("faye", "lukas", "forsyth", "saber", "zeke"), seed=42)),
+    ("fe16-crimson-flower", FE16, FE16Options("crimson-flower", 12, seed=42)),
+    ("fe16-silver-snow", FE16, FE16Options("silver-snow", 12, require_lords=True, lords_count_toward_size=False, seed=42)),
+    ("fe16-azure-moon", FE16, FE16Options("azure-moon", 12, required_characters=("dedue",), seed=42)),
+    ("fe16-verdant-wind", FE16, FE16Options("verdant-wind", 12, seed=42)),
+    ("fe16-cindered-shadows", FE16, FE16Options("cindered-shadows", 8, randomize_classes=True, seed=42)),
+    ("fe16-random", FE16, FE16Options("random", 12, randomize_classes=True, seed=42)),
+    ("fe16-random-pool", FE16, FE16Options("random", 8, campaign_pool=("cindered-shadows", "crimson-flower"), seed=42)),
+    ("fe16-dlc-dancer", FE16, FE16Options("azure-moon", 12, avatar_gender="female", randomize_classes=True,
+        include_ashen_wolves=True, include_dlc_classes=True, include_dlc_anna=True,
+        required_characters=("yuri", "hapi", "anna"), dancer_character_id="felix", seed=42)),
+    ("fe16-partial-dlc", FE16, FE16Options("verdant-wind", 12, include_ashen_wolves=True,
+        cindered_shadows_cleared_chapters=4, required_characters=("balthus", "constance"), seed=42)),
 )
 
 

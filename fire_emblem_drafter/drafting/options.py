@@ -99,6 +99,19 @@ class FE15Options(BaseDraftOptions):
 
 
 @dataclass(frozen=True)
+class FE16Options(BaseDraftOptions):
+    campaign_pool: Optional[Tuple[str, ...]] = None
+    avatar_gender: str = "random"
+    randomize_classes: bool = False
+    randomize_dancer: bool = False
+    dancer_character_id: Optional[str] = None
+    include_ashen_wolves: bool = False
+    include_dlc_anna: bool = False
+    include_dlc_classes: bool = False
+    cindered_shadows_cleared_chapters: int = 7
+
+
+@dataclass(frozen=True)
 class DraftOptions:
     """Compatibility options accepted by all games, with the original field order."""
 
@@ -135,6 +148,7 @@ _GAME_OPTIONS = {
     "fe13": FE13Options,
     "fe14": FE14Options,
     "fe15": FE15Options,
+    "fe16": FE16Options,
 }
 
 DraftOptionsInput = Union[BaseDraftOptions, DraftOptions]
@@ -142,7 +156,9 @@ DraftOptionsInput = Union[BaseDraftOptions, DraftOptions]
 
 def normalize_options(game: Game, options: DraftOptionsInput) -> DraftOptionsInput:
     """Validate the shared input and adapt legacy calls at the API boundary."""
-    if options.campaign not in game.campaigns:
+    if options.campaign not in game.campaigns and not (
+        game.id == "fe16" and isinstance(options, FE16Options) and options.campaign == "random"
+    ):
         raise ValueError(f"Unknown campaign: {options.campaign}")
     if isinstance(options.team_size, bool) or not isinstance(options.team_size, int) or options.team_size < 0:
         raise ValueError("Team size must be a nonnegative integer")
@@ -191,8 +207,8 @@ def _validate_legacy_options(game: Game, options: DraftOptions) -> None:
         return
     if options.include_gaidens:
         raise ValueError("Shadow Dragon options require FE11")
-    if options.randomize_classes and game.id not in ("fe8", "fe9", "fe13", "fe14", "fe15"):
-        raise ValueError("Class randomization requires FE8, FE9, FE11, FE13, FE14 or FE15")
+    if options.randomize_classes and game.id not in ("fe8", "fe9", "fe13", "fe14", "fe15", "fe16"):
+        raise ValueError("Class randomization requires FE8, FE9, FE11, FE13, FE14, FE15 or FE16")
     if game.id == "fe10":
         if options.include_lyn or options.include_postlude:
             raise ValueError("Radiant Dawn has one story campaign and no prelude or postlude")

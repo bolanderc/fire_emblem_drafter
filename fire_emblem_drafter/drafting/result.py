@@ -193,6 +193,102 @@ class ValentiaDetails:
 
 
 @dataclass(frozen=True)
+class SkillRank:
+    skill: str
+    rank: str
+
+
+@dataclass(frozen=True)
+class SkillLearnsetEntry:
+    skill: str
+    rank: str
+    name: str
+    kind: str
+
+
+@dataclass(frozen=True)
+class ThreeHousesCertification:
+    class_id: str
+    minimum_level: int = 0
+    seal: str = ""
+    requirements: Tuple[SkillRank, ...] = ()
+    prerequisite_class_id: str = ""
+    unlock_chapter: int = 0
+    professor_rank: str = ""
+    requirement: str = ""
+
+
+@dataclass(frozen=True)
+class ThreeHousesClassPath:
+    character_id: str
+    recruitment_class_id: str
+    final_class_id: str
+    certifications: Tuple[ThreeHousesCertification, ...]
+    skill_targets: Tuple[SkillRank, ...]
+    strengths: Tuple[str, ...]
+    weaknesses: Tuple[str, ...]
+    budding_talent: str
+    budding_reward: str
+    learnset: Tuple[SkillLearnsetEntry, ...]
+    magic_available: bool = False
+    class_combat_arts: Tuple[str, ...] = ()
+    fixed_skill_ranks: Tuple[SkillRank, ...] = ()
+    base_skill_ranks: Tuple[SkillRank, ...] = ()
+    magic_uses: str = "none"
+    class_spells: Tuple[str, ...] = ()
+    adjutant_type: str = "attack"
+
+
+@dataclass(frozen=True)
+class RecruitmentThreshold:
+    support_rank: str
+    stat_value: int
+    skill_rank: str = ""
+    automatic_offer: bool = False
+    earliest_chapter: int = 0
+    latest_chapter: int = 0
+
+
+@dataclass(frozen=True)
+class ThreeHousesRecruitment:
+    character_id: str
+    earliest_chapter: int
+    latest_chapter: int
+    method: str
+    stat: str = ""
+    skill: str = ""
+    thresholds: Tuple[RecruitmentThreshold, ...] = ()
+    requirements: Tuple[str, ...] = ()
+    alternate_chapter: Optional[int] = None
+    return_chapter: Optional[int] = None
+    recruitment_classes: Tuple[Tuple[int, int, str], ...] = ()
+
+
+@dataclass(frozen=True)
+class ThreeHousesParalogue:
+    chapter_id: str
+    earliest_chapter: int
+    latest_chapter: int
+    required_recruits: Tuple[str, ...] = ()
+    either_recruit: bool = False
+    required: bool = False
+    prerequisite: str = ""
+    unlocked_by_team: bool = False
+    additional_recruit_ids: Tuple[str, ...] = ()
+
+
+@dataclass(frozen=True)
+class ThreeHousesDetails:
+    avatar_gender: str
+    recruitments: Tuple[ThreeHousesRecruitment, ...]
+    class_paths: Tuple[ThreeHousesClassPath, ...]
+    paralogues: Tuple[ThreeHousesParalogue, ...]
+    s_support_character_ids: Tuple[str, ...] = ()
+    dancer_character_id: str = ""
+    route_requirements: Tuple[str, ...] = ()
+
+
+@dataclass(frozen=True)
 class DraftResult:
     game_id: str
     campaign: str
@@ -213,6 +309,7 @@ class DraftResult:
     awakening: Optional[AwakeningDetails] = None
     fates: Optional[FatesDetails] = None
     valentia: Optional[ValentiaDetails] = None
+    three_houses: Optional[ThreeHousesDetails] = None
 
     @property
     def team_size(self) -> int:

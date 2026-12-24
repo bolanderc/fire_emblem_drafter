@@ -23,6 +23,10 @@ from .drafting.result import FatesDetails, FatesClassChoice, FatesClassRequireme
 from .games.fe15 import FE15
 from .games.fe15.supports import ValentiaSupport
 from .drafting import FE15Options, ArmyAssignment, ValentiaClassPath, ValentiaClassStep, ValentiaDetails, ValentiaSpell
+from .games.fe16 import FE16
+from .games.fe16.supports import ThreeHousesSupport, ThreeHousesSupportRank, ThreeHousesAdjutantBonus
+from .drafting import (FE16Options, SkillRank, SkillLearnsetEntry, ThreeHousesCertification, ThreeHousesClassPath,
+                       ThreeHousesDetails, ThreeHousesRecruitment, ThreeHousesParalogue, RecruitmentThreshold)
 
 __all__ = ["draft", "DraftEntry", "DraftOptions", "DraftResult", "RouteResult", "ChapterCoverage", "PostludeUnlock", "TowerResult", "InnateSupport", "FE7", "FE8", "FE9", "FE10", "FE11", "ClassAssignment", "PrologueCasualties", "UnitClass", "CharacterClassProfile", "BaseDraftOptions", "FE7Options", "FE8Options", "FE9Options", "FE10Options", "FE11Options"]
 __all__ += ["FE13", "FE13Options", "AwakeningDetails", "ChildParentChoices", "ParentChoice", "PairUpClassBonus",
@@ -31,3 +35,6 @@ __all__ += ["FE14", "FE14Options", "FatesDetails", "FatesClassChoice", "FatesCla
             "FatesSupport", "FatesBonusChoice", "validate_fates_relationships"]
 __all__ += ["FE15", "FE15Options", "ValentiaSupport", "ArmyAssignment", "ValentiaClassPath", "ValentiaClassStep",
             "ValentiaDetails", "ValentiaSpell"]
+__all__ += ["FE16", "FE16Options", "SkillRank", "SkillLearnsetEntry", "ThreeHousesCertification", "ThreeHousesClassPath",
+            "ThreeHousesDetails", "ThreeHousesRecruitment", "ThreeHousesParalogue", "RecruitmentThreshold",
+            "ThreeHousesSupport", "ThreeHousesSupportRank", "ThreeHousesAdjutantBonus"]
