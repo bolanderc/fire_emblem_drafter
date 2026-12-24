@@ -115,7 +115,7 @@ class Game:
                             and not set(profile.promotion_override) <= set(canon.promotion_choices))
                         or not set(profile.reclass_class_ids) <= classes.keys()):
                     raise ValueError(f"Invalid class profile: {profile.character_id}")
-            tiers = {"trainee": 0, "base": 1, "advanced": 2}
+            tiers = {"trainee": 0, "base": 1, "advanced": 2, "third": 3, "overclass": 4}
             for unit_class in self.classes:
                 if not set(unit_class.promotion_choices) <= classes.keys():
                     raise ValueError(f"Unknown promotion: {unit_class.id}")
