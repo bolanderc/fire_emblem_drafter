@@ -3122,6 +3122,7 @@
         "id": "ophelia"
       }
     ],
+    "engage": null,
     "fates": {
       "avatar_bane": "luck",
       "avatar_boon": "speed",

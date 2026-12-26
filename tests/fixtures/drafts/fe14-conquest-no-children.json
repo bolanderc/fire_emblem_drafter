@@ -3004,6 +3004,7 @@
         "id": "benny"
       }
     ],
+    "engage": null,
     "fates": {
       "avatar_bane": "luck",
       "avatar_boon": "magic",

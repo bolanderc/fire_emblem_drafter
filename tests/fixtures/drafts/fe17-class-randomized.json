@@ -1,0 +1,5993 @@
+{
+  "options": {
+    "campaign": "story",
+    "excluded_characters": [],
+    "include_dlc_emblems": false,
+    "include_xenologue_classes": false,
+    "include_xenologue_recruits": false,
+    "lords_count_toward_size": true,
+    "randomize_classes": true,
+    "randomize_emblems": false,
+    "require_chapter_coverage": true,
+    "require_lords": false,
+    "required_characters": [],
+    "route_choices": {},
+    "seed": 42,
+    "team_size": 12,
+    "xenologue_cleared_after_chapter": 6
+  },
+  "result": {
+    "awakening": null,
+    "campaign": "story",
+    "chapter_coverage": [
+      {
+        "chapter": {
+          "available_character_ids": [
+            "alear"
+          ],
+          "campaign": "story",
+          "free_guest_character_ids": [],
+          "id": "story:0",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "The Emblems",
+          "number": "0",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "alear"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "alear",
+            "vander"
+          ],
+          "campaign": "story",
+          "free_guest_character_ids": [],
+          "id": "story:1",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "Awake at Last",
+          "number": "1",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "alear"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "alear",
+            "vander",
+            "clanne",
+            "framme"
+          ],
+          "campaign": "story",
+          "free_guest_character_ids": [],
+          "id": "story:2",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "Queen Lumera",
+          "number": "2",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "alear"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "alear",
+            "vander",
+            "clanne",
+            "framme",
+            "alfred",
+            "boucheron",
+            "etie"
+          ],
+          "campaign": "story",
+          "free_guest_character_ids": [],
+          "id": "story:3",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "Hostilities",
+          "number": "3",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "alear",
+          "alfred",
+          "boucheron"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "alear",
+            "vander",
+            "clanne",
+            "framme",
+            "alfred",
+            "boucheron",
+            "etie",
+            "celine",
+            "chloe",
+            "louis"
+          ],
+          "campaign": "story",
+          "free_guest_character_ids": [],
+          "id": "story:4",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "A Land in Bloom",
+          "number": "4",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "alear",
+          "alfred",
+          "boucheron",
+          "chloe"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "alear",
+            "vander",
+            "clanne",
+            "framme",
+            "alfred",
+            "boucheron",
+            "etie",
+            "celine",
+            "chloe",
+            "louis"
+          ],
+          "campaign": "story",
+          "free_guest_character_ids": [],
+          "id": "story:5",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "Retaking the Castle",
+          "number": "5",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "alear",
+          "alfred",
+          "boucheron",
+          "chloe"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "alear",
+            "vander",
+            "clanne",
+            "framme",
+            "alfred",
+            "boucheron",
+            "etie",
+            "celine",
+            "chloe",
+            "louis",
+            "jean",
+            "yunaka"
+          ],
+          "campaign": "story",
+          "free_guest_character_ids": [],
+          "id": "story:6",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "The Stolen Ring",
+          "number": "6",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "alear",
+          "alfred",
+          "boucheron",
+          "chloe"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "alear",
+            "vander",
+            "clanne",
+            "framme",
+            "alfred",
+            "boucheron",
+            "etie",
+            "celine",
+            "chloe",
+            "louis",
+            "jean",
+            "yunaka",
+            "alcryst",
+            "anna",
+            "citrinne",
+            "lapis"
+          ],
+          "campaign": "story",
+          "free_guest_character_ids": [],
+          "id": "story:7",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "Dark Emblem",
+          "number": "7",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "alear",
+          "alfred",
+          "anna",
+          "boucheron",
+          "chloe"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "alear",
+            "vander",
+            "clanne",
+            "framme",
+            "alfred",
+            "boucheron",
+            "etie",
+            "celine",
+            "chloe",
+            "louis",
+            "jean",
+            "yunaka",
+            "alcryst",
+            "anna",
+            "citrinne",
+            "lapis",
+            "amber",
+            "diamant"
+          ],
+          "campaign": "story",
+          "free_guest_character_ids": [],
+          "id": "story:8",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "The Kingdom of Might",
+          "number": "8",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "alear",
+          "alfred",
+          "anna",
+          "boucheron",
+          "chloe"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "alear",
+            "vander",
+            "clanne",
+            "framme",
+            "alfred",
+            "boucheron",
+            "etie",
+            "celine",
+            "chloe",
+            "louis",
+            "jean",
+            "yunaka",
+            "alcryst",
+            "anna",
+            "citrinne",
+            "lapis",
+            "amber",
+            "diamant",
+            "jade"
+          ],
+          "campaign": "story",
+          "free_guest_character_ids": [],
+          "id": "story:9",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "A Clash of Forces",
+          "number": "9",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "alear",
+          "alfred",
+          "anna",
+          "boucheron",
+          "chloe",
+          "jade"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "alear",
+            "vander",
+            "clanne",
+            "framme",
+            "alfred",
+            "boucheron",
+            "etie",
+            "celine",
+            "chloe",
+            "louis",
+            "jean",
+            "yunaka",
+            "alcryst",
+            "anna",
+            "citrinne",
+            "lapis",
+            "amber",
+            "diamant",
+            "jade"
+          ],
+          "campaign": "story",
+          "free_guest_character_ids": [],
+          "id": "story:10",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "The Fell Dragon Sombron",
+          "number": "10",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "alear",
+          "alfred",
+          "anna",
+          "boucheron",
+          "chloe",
+          "jade"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "alear",
+            "vander",
+            "clanne",
+            "framme",
+            "alfred",
+            "boucheron",
+            "etie",
+            "celine",
+            "chloe",
+            "louis",
+            "jean",
+            "yunaka",
+            "alcryst",
+            "anna",
+            "citrinne",
+            "lapis",
+            "amber",
+            "diamant",
+            "jade",
+            "ivy",
+            "kagetsu",
+            "zelkov"
+          ],
+          "campaign": "story",
+          "free_guest_character_ids": [],
+          "id": "story:11",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "Retreat",
+          "number": "11",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "alear",
+          "alfred",
+          "anna",
+          "boucheron",
+          "chloe",
+          "jade",
+          "zelkov"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "alear",
+            "vander",
+            "clanne",
+            "framme",
+            "alfred",
+            "boucheron",
+            "etie",
+            "celine",
+            "chloe",
+            "louis",
+            "jean",
+            "yunaka",
+            "alcryst",
+            "anna",
+            "citrinne",
+            "lapis",
+            "amber",
+            "diamant",
+            "jade",
+            "ivy",
+            "kagetsu",
+            "zelkov",
+            "bunet",
+            "fogado",
+            "pandreo"
+          ],
+          "campaign": "story",
+          "free_guest_character_ids": [],
+          "id": "story:12",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "The Sentinels",
+          "number": "12",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "alear",
+          "alfred",
+          "anna",
+          "boucheron",
+          "chloe",
+          "jade",
+          "zelkov"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "alear",
+            "vander",
+            "clanne",
+            "framme",
+            "alfred",
+            "boucheron",
+            "etie",
+            "celine",
+            "chloe",
+            "louis",
+            "jean",
+            "yunaka",
+            "alcryst",
+            "anna",
+            "citrinne",
+            "lapis",
+            "amber",
+            "diamant",
+            "jade",
+            "ivy",
+            "kagetsu",
+            "zelkov",
+            "bunet",
+            "fogado",
+            "pandreo",
+            "merrin",
+            "panette",
+            "timerra"
+          ],
+          "campaign": "story",
+          "free_guest_character_ids": [],
+          "id": "story:13",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "Heroes of the Oasis",
+          "number": "13",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "alear",
+          "alfred",
+          "anna",
+          "boucheron",
+          "chloe",
+          "jade",
+          "zelkov"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "alear",
+            "vander",
+            "clanne",
+            "framme",
+            "alfred",
+            "boucheron",
+            "etie",
+            "celine",
+            "chloe",
+            "louis",
+            "jean",
+            "yunaka",
+            "alcryst",
+            "anna",
+            "citrinne",
+            "lapis",
+            "amber",
+            "diamant",
+            "jade",
+            "ivy",
+            "kagetsu",
+            "zelkov",
+            "bunet",
+            "fogado",
+            "pandreo",
+            "merrin",
+            "panette",
+            "timerra"
+          ],
+          "campaign": "story",
+          "free_guest_character_ids": [],
+          "id": "story:14",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "The Battle for Solm",
+          "number": "14",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "alear",
+          "alfred",
+          "anna",
+          "boucheron",
+          "chloe",
+          "jade",
+          "zelkov"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "alear",
+            "vander",
+            "clanne",
+            "framme",
+            "alfred",
+            "boucheron",
+            "etie",
+            "celine",
+            "chloe",
+            "louis",
+            "jean",
+            "yunaka",
+            "alcryst",
+            "anna",
+            "citrinne",
+            "lapis",
+            "amber",
+            "diamant",
+            "jade",
+            "ivy",
+            "kagetsu",
+            "zelkov",
+            "bunet",
+            "fogado",
+            "pandreo",
+            "merrin",
+            "panette",
+            "timerra",
+            "hortensia",
+            "seadall"
+          ],
+          "campaign": "story",
+          "free_guest_character_ids": [],
+          "id": "story:15",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "Dancer in the Ruins",
+          "number": "15",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "alear",
+          "alfred",
+          "anna",
+          "boucheron",
+          "chloe",
+          "hortensia",
+          "jade",
+          "zelkov"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "alear",
+            "vander",
+            "clanne",
+            "framme",
+            "alfred",
+            "boucheron",
+            "etie",
+            "celine",
+            "chloe",
+            "louis",
+            "jean",
+            "yunaka",
+            "alcryst",
+            "anna",
+            "citrinne",
+            "lapis",
+            "amber",
+            "diamant",
+            "jade",
+            "ivy",
+            "kagetsu",
+            "zelkov",
+            "bunet",
+            "fogado",
+            "pandreo",
+            "merrin",
+            "panette",
+            "timerra",
+            "hortensia",
+            "seadall",
+            "goldmary",
+            "rosado"
+          ],
+          "campaign": "story",
+          "free_guest_character_ids": [],
+          "id": "story:16",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "Seashore Travels",
+          "number": "16",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "alear",
+          "alfred",
+          "anna",
+          "boucheron",
+          "chloe",
+          "hortensia",
+          "jade",
+          "zelkov"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "alear",
+            "vander",
+            "clanne",
+            "framme",
+            "alfred",
+            "boucheron",
+            "etie",
+            "celine",
+            "chloe",
+            "louis",
+            "jean",
+            "yunaka",
+            "alcryst",
+            "anna",
+            "citrinne",
+            "lapis",
+            "amber",
+            "diamant",
+            "jade",
+            "ivy",
+            "kagetsu",
+            "zelkov",
+            "bunet",
+            "fogado",
+            "pandreo",
+            "merrin",
+            "panette",
+            "timerra",
+            "hortensia",
+            "seadall",
+            "goldmary",
+            "rosado"
+          ],
+          "campaign": "story",
+          "free_guest_character_ids": [],
+          "id": "story:17",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "Serenity in Ruin",
+          "number": "17",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "alear",
+          "alfred",
+          "anna",
+          "boucheron",
+          "chloe",
+          "hortensia",
+          "jade",
+          "zelkov"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "alear",
+            "vander",
+            "clanne",
+            "framme",
+            "alfred",
+            "boucheron",
+            "etie",
+            "celine",
+            "chloe",
+            "louis",
+            "jean",
+            "yunaka",
+            "alcryst",
+            "anna",
+            "citrinne",
+            "lapis",
+            "amber",
+            "diamant",
+            "jade",
+            "ivy",
+            "kagetsu",
+            "zelkov",
+            "bunet",
+            "fogado",
+            "pandreo",
+            "merrin",
+            "panette",
+            "timerra",
+            "hortensia",
+            "seadall",
+            "goldmary",
+            "rosado",
+            "lindon"
+          ],
+          "campaign": "story",
+          "free_guest_character_ids": [],
+          "id": "story:18",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "The Cold Voyage",
+          "number": "18",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "alear",
+          "alfred",
+          "anna",
+          "boucheron",
+          "chloe",
+          "hortensia",
+          "jade",
+          "lindon",
+          "zelkov"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "alear",
+            "vander",
+            "clanne",
+            "framme",
+            "alfred",
+            "boucheron",
+            "etie",
+            "celine",
+            "chloe",
+            "louis",
+            "jean",
+            "yunaka",
+            "alcryst",
+            "anna",
+            "citrinne",
+            "lapis",
+            "amber",
+            "diamant",
+            "jade",
+            "ivy",
+            "kagetsu",
+            "zelkov",
+            "bunet",
+            "fogado",
+            "pandreo",
+            "merrin",
+            "panette",
+            "timerra",
+            "hortensia",
+            "seadall",
+            "goldmary",
+            "rosado",
+            "lindon",
+            "saphir"
+          ],
+          "campaign": "story",
+          "free_guest_character_ids": [],
+          "id": "story:19",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "The Dead Town",
+          "number": "19",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "alear",
+          "alfred",
+          "anna",
+          "boucheron",
+          "chloe",
+          "hortensia",
+          "jade",
+          "lindon",
+          "saphir",
+          "zelkov"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "alear",
+            "vander",
+            "clanne",
+            "framme",
+            "alfred",
+            "boucheron",
+            "etie",
+            "celine",
+            "chloe",
+            "louis",
+            "jean",
+            "yunaka",
+            "alcryst",
+            "anna",
+            "citrinne",
+            "lapis",
+            "amber",
+            "diamant",
+            "jade",
+            "ivy",
+            "kagetsu",
+            "zelkov",
+            "bunet",
+            "fogado",
+            "pandreo",
+            "merrin",
+            "panette",
+            "timerra",
+            "hortensia",
+            "seadall",
+            "goldmary",
+            "rosado",
+            "lindon",
+            "saphir"
+          ],
+          "campaign": "story",
+          "free_guest_character_ids": [],
+          "id": "story:20",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "The Kingless Castle",
+          "number": "20",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "alear",
+          "alfred",
+          "anna",
+          "boucheron",
+          "chloe",
+          "hortensia",
+          "jade",
+          "lindon",
+          "saphir",
+          "zelkov"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "alear",
+            "vander",
+            "clanne",
+            "framme",
+            "alfred",
+            "boucheron",
+            "etie",
+            "celine",
+            "chloe",
+            "louis",
+            "jean",
+            "yunaka",
+            "alcryst",
+            "anna",
+            "citrinne",
+            "lapis",
+            "amber",
+            "diamant",
+            "jade",
+            "ivy",
+            "kagetsu",
+            "zelkov",
+            "bunet",
+            "fogado",
+            "pandreo",
+            "merrin",
+            "panette",
+            "timerra",
+            "hortensia",
+            "seadall",
+            "goldmary",
+            "rosado",
+            "lindon",
+            "saphir",
+            "mauvier"
+          ],
+          "campaign": "story",
+          "free_guest_character_ids": [],
+          "id": "story:21",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "The Return",
+          "number": "21",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "alear",
+          "alfred",
+          "anna",
+          "boucheron",
+          "chloe",
+          "hortensia",
+          "jade",
+          "lindon",
+          "mauvier",
+          "saphir",
+          "zelkov"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "alear",
+            "vander",
+            "clanne",
+            "framme",
+            "alfred",
+            "boucheron",
+            "etie",
+            "celine",
+            "chloe",
+            "louis",
+            "jean",
+            "yunaka",
+            "alcryst",
+            "anna",
+            "citrinne",
+            "lapis",
+            "amber",
+            "diamant",
+            "jade",
+            "ivy",
+            "kagetsu",
+            "zelkov",
+            "bunet",
+            "fogado",
+            "pandreo",
+            "merrin",
+            "panette",
+            "timerra",
+            "hortensia",
+            "seadall",
+            "goldmary",
+            "rosado",
+            "lindon",
+            "saphir",
+            "mauvier",
+            "veyle"
+          ],
+          "campaign": "story",
+          "free_guest_character_ids": [],
+          "id": "story:22",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "The Fell & the Divine",
+          "number": "22",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "alear",
+          "alfred",
+          "anna",
+          "boucheron",
+          "chloe",
+          "hortensia",
+          "jade",
+          "lindon",
+          "mauvier",
+          "saphir",
+          "veyle",
+          "zelkov"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "alear",
+            "vander",
+            "clanne",
+            "framme",
+            "alfred",
+            "boucheron",
+            "etie",
+            "celine",
+            "chloe",
+            "louis",
+            "jean",
+            "yunaka",
+            "alcryst",
+            "anna",
+            "citrinne",
+            "lapis",
+            "amber",
+            "diamant",
+            "jade",
+            "ivy",
+            "kagetsu",
+            "zelkov",
+            "bunet",
+            "fogado",
+            "pandreo",
+            "merrin",
+            "panette",
+            "timerra",
+            "hortensia",
+            "seadall",
+            "goldmary",
+            "rosado",
+            "lindon",
+            "saphir",
+            "mauvier",
+            "veyle"
+          ],
+          "campaign": "story",
+          "free_guest_character_ids": [],
+          "id": "story:23",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "The Four Hounds",
+          "number": "23",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "alear",
+          "alfred",
+          "anna",
+          "boucheron",
+          "chloe",
+          "hortensia",
+          "jade",
+          "lindon",
+          "mauvier",
+          "saphir",
+          "veyle",
+          "zelkov"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "alear",
+            "vander",
+            "clanne",
+            "framme",
+            "alfred",
+            "boucheron",
+            "etie",
+            "celine",
+            "chloe",
+            "louis",
+            "jean",
+            "yunaka",
+            "alcryst",
+            "anna",
+            "citrinne",
+            "lapis",
+            "amber",
+            "diamant",
+            "jade",
+            "ivy",
+            "kagetsu",
+            "zelkov",
+            "bunet",
+            "fogado",
+            "pandreo",
+            "merrin",
+            "panette",
+            "timerra",
+            "hortensia",
+            "seadall",
+            "goldmary",
+            "rosado",
+            "lindon",
+            "saphir",
+            "mauvier",
+            "veyle"
+          ],
+          "campaign": "story",
+          "free_guest_character_ids": [],
+          "id": "story:24",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "Recollections",
+          "number": "24",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "alear",
+          "alfred",
+          "anna",
+          "boucheron",
+          "chloe",
+          "hortensia",
+          "jade",
+          "lindon",
+          "mauvier",
+          "saphir",
+          "veyle",
+          "zelkov"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "alear",
+            "vander",
+            "clanne",
+            "framme",
+            "alfred",
+            "boucheron",
+            "etie",
+            "celine",
+            "chloe",
+            "louis",
+            "jean",
+            "yunaka",
+            "alcryst",
+            "anna",
+            "citrinne",
+            "lapis",
+            "amber",
+            "diamant",
+            "jade",
+            "ivy",
+            "kagetsu",
+            "zelkov",
+            "bunet",
+            "fogado",
+            "pandreo",
+            "merrin",
+            "panette",
+            "timerra",
+            "hortensia",
+            "seadall",
+            "goldmary",
+            "rosado",
+            "lindon",
+            "saphir",
+            "mauvier",
+            "veyle"
+          ],
+          "campaign": "story",
+          "free_guest_character_ids": [],
+          "id": "story:25",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "The Final Guardian",
+          "number": "25",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "alear",
+          "alfred",
+          "anna",
+          "boucheron",
+          "chloe",
+          "hortensia",
+          "jade",
+          "lindon",
+          "mauvier",
+          "saphir",
+          "veyle",
+          "zelkov"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "alear",
+            "vander",
+            "clanne",
+            "framme",
+            "alfred",
+            "boucheron",
+            "etie",
+            "celine",
+            "chloe",
+            "louis",
+            "jean",
+            "yunaka",
+            "alcryst",
+            "anna",
+            "citrinne",
+            "lapis",
+            "amber",
+            "diamant",
+            "jade",
+            "ivy",
+            "kagetsu",
+            "zelkov",
+            "bunet",
+            "fogado",
+            "pandreo",
+            "merrin",
+            "panette",
+            "timerra",
+            "hortensia",
+            "seadall",
+            "goldmary",
+            "rosado",
+            "lindon",
+            "saphir",
+            "mauvier",
+            "veyle"
+          ],
+          "campaign": "story",
+          "free_guest_character_ids": [],
+          "id": "story:26",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "The Last Engage",
+          "number": "26",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "alear",
+          "alfred",
+          "anna",
+          "boucheron",
+          "chloe",
+          "hortensia",
+          "jade",
+          "lindon",
+          "mauvier",
+          "saphir",
+          "veyle",
+          "zelkov"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "alear",
+            "vander",
+            "clanne",
+            "framme",
+            "alfred",
+            "boucheron",
+            "etie",
+            "celine",
+            "chloe",
+            "louis",
+            "jean",
+            "yunaka",
+            "anna"
+          ],
+          "campaign": "story",
+          "free_guest_character_ids": [],
+          "id": "story:paralogue:mysterious-merchant",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "Mysterious Merchant",
+          "number": "7+",
+          "optional": true,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "alear",
+          "alfred",
+          "anna",
+          "boucheron",
+          "chloe"
+        ]
+      }
+    ],
+    "class_assignments": [
+      {
+        "assigned_class_id": "general-sword",
+        "canon_class_id": "dragon-child",
+        "character_id": "alear",
+        "earliest_reclass_chapter_id": "story:7",
+        "intermediate_class_ids": [
+          "divine-dragon"
+        ],
+        "promotion_class_id": "",
+        "promotion_weapon_type": ""
+      },
+      {
+        "assigned_class_id": "halberdier",
+        "canon_class_id": "noble-cavalry",
+        "character_id": "alfred",
+        "earliest_reclass_chapter_id": "story:8",
+        "intermediate_class_ids": [
+          "avenir"
+        ],
+        "promotion_class_id": "",
+        "promotion_weapon_type": ""
+      },
+      {
+        "assigned_class_id": "bow-knight-sword",
+        "canon_class_id": "axe-fighter",
+        "character_id": "anna",
+        "earliest_reclass_chapter_id": "story:9",
+        "intermediate_class_ids": [
+          "berserker"
+        ],
+        "promotion_class_id": "",
+        "promotion_weapon_type": ""
+      },
+      {
+        "assigned_class_id": "great-knight-sword-lance",
+        "canon_class_id": "axe-fighter",
+        "character_id": "boucheron",
+        "earliest_reclass_chapter_id": "story:12",
+        "intermediate_class_ids": [
+          "berserker"
+        ],
+        "promotion_class_id": "",
+        "promotion_weapon_type": ""
+      },
+      {
+        "assigned_class_id": "wolf-knight-axe",
+        "canon_class_id": "lance-flier",
+        "character_id": "chloe",
+        "earliest_reclass_chapter_id": "story:12",
+        "intermediate_class_ids": [
+          "griffin-knight-lance"
+        ],
+        "promotion_class_id": "",
+        "promotion_weapon_type": ""
+      },
+      {
+        "assigned_class_id": "mage-knight-sword",
+        "canon_class_id": "wing-tamer",
+        "character_id": "hortensia",
+        "earliest_reclass_chapter_id": "story:15",
+        "intermediate_class_ids": [
+          "sleipnir-rider"
+        ],
+        "promotion_class_id": "",
+        "promotion_weapon_type": ""
+      },
+      {
+        "assigned_class_id": "general-axe",
+        "canon_class_id": "axe-armor",
+        "character_id": "jade",
+        "earliest_reclass_chapter_id": "story:12",
+        "intermediate_class_ids": [],
+        "promotion_class_id": "",
+        "promotion_weapon_type": ""
+      },
+      {
+        "assigned_class_id": "general-sword",
+        "canon_class_id": "sage",
+        "character_id": "lindon",
+        "earliest_reclass_chapter_id": "story:19",
+        "intermediate_class_ids": [],
+        "promotion_class_id": "",
+        "promotion_weapon_type": ""
+      },
+      {
+        "assigned_class_id": "sage",
+        "canon_class_id": "royal-knight",
+        "character_id": "mauvier",
+        "earliest_reclass_chapter_id": "story:23",
+        "intermediate_class_ids": [],
+        "promotion_class_id": "",
+        "promotion_weapon_type": ""
+      },
+      {
+        "assigned_class_id": "bow-knight-axe",
+        "canon_class_id": "warrior",
+        "character_id": "saphir",
+        "earliest_reclass_chapter_id": "story:20",
+        "intermediate_class_ids": [],
+        "promotion_class_id": "",
+        "promotion_weapon_type": ""
+      },
+      {
+        "assigned_class_id": "mage-knight-sword",
+        "canon_class_id": "fell-child-veyle",
+        "character_id": "veyle",
+        "earliest_reclass_chapter_id": "story:23",
+        "intermediate_class_ids": [],
+        "promotion_class_id": "",
+        "promotion_weapon_type": ""
+      },
+      {
+        "assigned_class_id": "swordmaster",
+        "canon_class_id": "thief",
+        "character_id": "zelkov",
+        "earliest_reclass_chapter_id": "story:20",
+        "intermediate_class_ids": [],
+        "promotion_class_id": "",
+        "promotion_weapon_type": ""
+      }
+    ],
+    "coverage_feasible": true,
+    "drafted": [
+      {
+        "characters": [
+          {
+            "affinity": "balanced",
+            "draft_slot_id": "",
+            "free": false,
+            "id": "alear",
+            "is_lord": true,
+            "name": "Alear",
+            "postlude_minimum_clears": 0,
+            "postlude_unlock": "",
+            "recruitment_chapter_ids": [
+              "story:0"
+            ],
+            "recruitment_requirement": "Automatic story recruitment.",
+            "support_partner_ids": [
+              "alcryst",
+              "alfred",
+              "amber",
+              "anna",
+              "boucheron",
+              "bunet",
+              "celine",
+              "chloe",
+              "citrinne",
+              "clanne",
+              "diamant",
+              "etie",
+              "fogado",
+              "framme",
+              "goldmary",
+              "gregory",
+              "hortensia",
+              "ivy",
+              "jade",
+              "jean",
+              "kagetsu",
+              "lapis",
+              "lindon",
+              "louis",
+              "madeline",
+              "mauvier",
+              "merrin",
+              "nel",
+              "pandreo",
+              "panette",
+              "rafal",
+              "rosado",
+              "saphir",
+              "seadall",
+              "timerra",
+              "vander",
+              "veyle",
+              "yunaka",
+              "zelestia",
+              "zelkov"
+            ]
+          }
+        ],
+        "id": "alear"
+      },
+      {
+        "characters": [
+          {
+            "affinity": "avoid",
+            "draft_slot_id": "",
+            "free": false,
+            "id": "alfred",
+            "is_lord": false,
+            "name": "Alfred",
+            "postlude_minimum_clears": 0,
+            "postlude_unlock": "",
+            "recruitment_chapter_ids": [
+              "story:3"
+            ],
+            "recruitment_requirement": "Automatic story recruitment.",
+            "support_partner_ids": [
+              "alear",
+              "amber",
+              "boucheron",
+              "bunet",
+              "celine",
+              "diamant",
+              "etie",
+              "ivy",
+              "rafal",
+              "timerra",
+              "vander",
+              "veyle",
+              "yunaka"
+            ]
+          }
+        ],
+        "id": "alfred"
+      },
+      {
+        "characters": [
+          {
+            "affinity": "critical",
+            "draft_slot_id": "",
+            "free": false,
+            "id": "boucheron",
+            "is_lord": false,
+            "name": "Boucheron",
+            "postlude_minimum_clears": 0,
+            "postlude_unlock": "",
+            "recruitment_chapter_ids": [
+              "story:3"
+            ],
+            "recruitment_requirement": "Automatic story recruitment.",
+            "support_partner_ids": [
+              "alcryst",
+              "alear",
+              "alfred",
+              "etie",
+              "framme",
+              "goldmary",
+              "kagetsu",
+              "lapis",
+              "lindon",
+              "panette",
+              "zelkov"
+            ]
+          }
+        ],
+        "id": "boucheron"
+      },
+      {
+        "characters": [
+          {
+            "affinity": "balanced",
+            "draft_slot_id": "",
+            "free": false,
+            "id": "chloe",
+            "is_lord": false,
+            "name": "Chloé",
+            "postlude_minimum_clears": 0,
+            "postlude_unlock": "",
+            "recruitment_chapter_ids": [
+              "story:4"
+            ],
+            "recruitment_requirement": "Automatic story recruitment.",
+            "support_partner_ids": [
+              "alear",
+              "amber",
+              "bunet",
+              "celine",
+              "citrinne",
+              "framme",
+              "hortensia",
+              "jean",
+              "louis",
+              "merrin",
+              "seadall"
+            ]
+          }
+        ],
+        "id": "chloe"
+      },
+      {
+        "characters": [
+          {
+            "affinity": "hit",
+            "draft_slot_id": "",
+            "free": false,
+            "id": "anna",
+            "is_lord": false,
+            "name": "Anna",
+            "postlude_minimum_clears": 0,
+            "postlude_unlock": "",
+            "recruitment_chapter_ids": [
+              "story:paralogue:mysterious-merchant"
+            ],
+            "recruitment_requirement": "Talk with Alear during Mysterious Merchant, or keep Anna alive until the end.",
+            "support_partner_ids": [
+              "alear",
+              "bunet",
+              "framme",
+              "hortensia",
+              "lapis",
+              "mauvier",
+              "timerra",
+              "zelkov"
+            ]
+          }
+        ],
+        "id": "anna"
+      },
+      {
+        "characters": [
+          {
+            "affinity": "hit",
+            "draft_slot_id": "",
+            "free": false,
+            "id": "jade",
+            "is_lord": false,
+            "name": "Jade",
+            "postlude_minimum_clears": 0,
+            "postlude_unlock": "",
+            "recruitment_chapter_ids": [
+              "story:9"
+            ],
+            "recruitment_requirement": "Talk with Alear or Diamant, or keep Jade alive until the end.",
+            "support_partner_ids": [
+              "alear",
+              "amber",
+              "bunet",
+              "diamant",
+              "etie",
+              "jean",
+              "kagetsu",
+              "lindon",
+              "louis",
+              "rosado",
+              "timerra"
+            ]
+          }
+        ],
+        "id": "jade"
+      },
+      {
+        "characters": [
+          {
+            "affinity": "hit",
+            "draft_slot_id": "",
+            "free": false,
+            "id": "zelkov",
+            "is_lord": false,
+            "name": "Zelkov",
+            "postlude_minimum_clears": 0,
+            "postlude_unlock": "",
+            "recruitment_chapter_ids": [
+              "story:11"
+            ],
+            "recruitment_requirement": "Joins during Chapter 11 when Ivy's group arrives.",
+            "support_partner_ids": [
+              "alear",
+              "amber",
+              "anna",
+              "boucheron",
+              "citrinne",
+              "clanne",
+              "ivy",
+              "jean",
+              "kagetsu",
+              "louis",
+              "yunaka"
+            ]
+          }
+        ],
+        "id": "zelkov"
+      },
+      {
+        "characters": [
+          {
+            "affinity": "avoid",
+            "draft_slot_id": "",
+            "free": false,
+            "id": "hortensia",
+            "is_lord": false,
+            "name": "Hortensia",
+            "postlude_minimum_clears": 0,
+            "postlude_unlock": "",
+            "recruitment_chapter_ids": [
+              "story:14"
+            ],
+            "recruitment_requirement": "Automatically joins after Chapter 14.",
+            "support_partner_ids": [
+              "alcryst",
+              "alear",
+              "anna",
+              "celine",
+              "chloe",
+              "clanne",
+              "fogado",
+              "goldmary",
+              "ivy",
+              "lindon",
+              "rosado",
+              "veyle"
+            ]
+          }
+        ],
+        "id": "hortensia"
+      },
+      {
+        "characters": [
+          {
+            "affinity": "balanced",
+            "draft_slot_id": "",
+            "free": false,
+            "id": "lindon",
+            "is_lord": false,
+            "name": "Lindon",
+            "postlude_minimum_clears": 0,
+            "postlude_unlock": "",
+            "recruitment_chapter_ids": [
+              "story:18"
+            ],
+            "recruitment_requirement": "Talk with Alear, Ivy or Hortensia during Chapter 18.",
+            "support_partner_ids": [
+              "alear",
+              "boucheron",
+              "hortensia",
+              "jade",
+              "jean",
+              "mauvier",
+              "saphir",
+              "vander"
+            ]
+          }
+        ],
+        "id": "lindon"
+      },
+      {
+        "characters": [
+          {
+            "affinity": "avoid",
+            "draft_slot_id": "",
+            "free": false,
+            "id": "saphir",
+            "is_lord": false,
+            "name": "Saphir",
+            "postlude_minimum_clears": 0,
+            "postlude_unlock": "",
+            "recruitment_chapter_ids": [
+              "story:19"
+            ],
+            "recruitment_requirement": "Talk with Alear, Diamant or Alcryst, or keep Saphir alive until the end.",
+            "support_partner_ids": [
+              "alcryst",
+              "alear",
+              "diamant",
+              "goldmary",
+              "lindon",
+              "louis",
+              "panette",
+              "vander"
+            ]
+          }
+        ],
+        "id": "saphir"
+      },
+      {
+        "characters": [
+          {
+            "affinity": "default",
+            "draft_slot_id": "",
+            "free": false,
+            "id": "mauvier",
+            "is_lord": false,
+            "name": "Mauvier",
+            "postlude_minimum_clears": 0,
+            "postlude_unlock": "",
+            "recruitment_chapter_ids": [
+              "story:21"
+            ],
+            "recruitment_requirement": "Automatic story recruitment.",
+            "support_partner_ids": [
+              "alear",
+              "amber",
+              "anna",
+              "bunet",
+              "celine",
+              "gregory",
+              "ivy",
+              "lindon",
+              "madeline",
+              "pandreo",
+              "rafal",
+              "rosado",
+              "vander",
+              "veyle",
+              "zelestia"
+            ]
+          }
+        ],
+        "id": "mauvier"
+      },
+      {
+        "characters": [
+          {
+            "affinity": "default",
+            "draft_slot_id": "",
+            "free": false,
+            "id": "veyle",
+            "is_lord": false,
+            "name": "Veyle",
+            "postlude_minimum_clears": 0,
+            "postlude_unlock": "",
+            "recruitment_chapter_ids": [
+              "story:22"
+            ],
+            "recruitment_requirement": "Automatic story recruitment.",
+            "support_partner_ids": [
+              "alear",
+              "alfred",
+              "citrinne",
+              "clanne",
+              "diamant",
+              "gregory",
+              "hortensia",
+              "ivy",
+              "madeline",
+              "mauvier",
+              "merrin",
+              "nel",
+              "pandreo",
+              "seadall",
+              "timerra",
+              "zelestia"
+            ]
+          }
+        ],
+        "id": "veyle"
+      }
+    ],
+    "engage": {
+      "chapter_22_rule": "Base Emblems are collected in battle as Dark Emblems; permanent loadouts resume in Chapter 23.",
+      "class_paths": [
+        {
+          "character_id": "alear",
+          "final_class_id": "general-sword",
+          "initial_proficiencies": [
+            "sword",
+            "arts"
+          ],
+          "learned_proficiencies": [],
+          "recruitment_class_id": "dragon-child",
+          "steps": [
+            {
+              "class_id": "divine-dragon",
+              "earliest_chapter": 7,
+              "minimum_level": 10,
+              "proficiencies": [
+                "sword",
+                "arts"
+              ],
+              "seal": "Master Seal"
+            },
+            {
+              "class_id": "general-sword",
+              "earliest_chapter": 9,
+              "minimum_level": 1,
+              "proficiencies": [
+                "sword"
+              ],
+              "seal": "Second Seal"
+            }
+          ],
+          "unit_type": "armored",
+          "weapon_ranks": [
+            [
+              "sword",
+              "S"
+            ]
+          ]
+        },
+        {
+          "character_id": "alfred",
+          "final_class_id": "halberdier",
+          "initial_proficiencies": [
+            "lance",
+            "sword"
+          ],
+          "learned_proficiencies": [],
+          "recruitment_class_id": "noble-cavalry",
+          "steps": [
+            {
+              "class_id": "avenir",
+              "earliest_chapter": 8,
+              "minimum_level": 10,
+              "proficiencies": [
+                "sword",
+                "lance"
+              ],
+              "seal": "Master Seal"
+            },
+            {
+              "class_id": "halberdier",
+              "earliest_chapter": 9,
+              "minimum_level": 1,
+              "proficiencies": [
+                "lance"
+              ],
+              "seal": "Second Seal"
+            }
+          ],
+          "unit_type": "backup",
+          "weapon_ranks": [
+            [
+              "lance",
+              "S"
+            ]
+          ]
+        },
+        {
+          "character_id": "anna",
+          "final_class_id": "bow-knight-sword",
+          "initial_proficiencies": [
+            "bow",
+            "axe"
+          ],
+          "learned_proficiencies": [
+            {
+              "bond_level": 9,
+              "emblem_id": "byleth",
+              "first_training_chapter": 15,
+              "weapon_type": "sword"
+            }
+          ],
+          "recruitment_class_id": "axe-fighter",
+          "steps": [
+            {
+              "class_id": "berserker",
+              "earliest_chapter": 9,
+              "minimum_level": 10,
+              "proficiencies": [
+                "axe"
+              ],
+              "seal": "Master Seal"
+            },
+            {
+              "class_id": "bow-knight-sword",
+              "earliest_chapter": 15,
+              "minimum_level": 1,
+              "proficiencies": [
+                "sword",
+                "bow"
+              ],
+              "seal": "Second Seal"
+            }
+          ],
+          "unit_type": "cavalry",
+          "weapon_ranks": [
+            [
+              "sword",
+              "C"
+            ],
+            [
+              "bow",
+              "A"
+            ]
+          ]
+        },
+        {
+          "character_id": "boucheron",
+          "final_class_id": "great-knight-sword-lance",
+          "initial_proficiencies": [
+            "axe"
+          ],
+          "learned_proficiencies": [
+            {
+              "bond_level": 6,
+              "emblem_id": "sigurd",
+              "first_training_chapter": 5,
+              "weapon_type": "lance"
+            },
+            {
+              "bond_level": 9,
+              "emblem_id": "sigurd",
+              "first_training_chapter": 5,
+              "weapon_type": "sword"
+            }
+          ],
+          "recruitment_class_id": "axe-fighter",
+          "steps": [
+            {
+              "class_id": "berserker",
+              "earliest_chapter": 12,
+              "minimum_level": 10,
+              "proficiencies": [
+                "axe"
+              ],
+              "seal": "Master Seal"
+            },
+            {
+              "class_id": "great-knight-sword-lance",
+              "earliest_chapter": 12,
+              "minimum_level": 1,
+              "proficiencies": [
+                "sword",
+                "lance"
+              ],
+              "seal": "Second Seal"
+            }
+          ],
+          "unit_type": "cavalry",
+          "weapon_ranks": [
+            [
+              "sword",
+              "B"
+            ],
+            [
+              "lance",
+              "B"
+            ]
+          ]
+        },
+        {
+          "character_id": "chloe",
+          "final_class_id": "wolf-knight-axe",
+          "initial_proficiencies": [
+            "lance",
+            "staff"
+          ],
+          "learned_proficiencies": [
+            {
+              "bond_level": 2,
+              "emblem_id": "leif",
+              "first_training_chapter": 9,
+              "weapon_type": "axe"
+            },
+            {
+              "bond_level": 4,
+              "emblem_id": "leif",
+              "first_training_chapter": 9,
+              "weapon_type": "knife"
+            }
+          ],
+          "recruitment_class_id": "lance-flier",
+          "steps": [
+            {
+              "class_id": "griffin-knight-lance",
+              "earliest_chapter": 12,
+              "minimum_level": 10,
+              "proficiencies": [
+                "lance",
+                "staff"
+              ],
+              "seal": "Master Seal"
+            },
+            {
+              "class_id": "wolf-knight-axe",
+              "earliest_chapter": 12,
+              "minimum_level": 1,
+              "proficiencies": [
+                "axe",
+                "knife"
+              ],
+              "seal": "Second Seal"
+            }
+          ],
+          "unit_type": "cavalry",
+          "weapon_ranks": [
+            [
+              "axe",
+              "B"
+            ],
+            [
+              "knife",
+              "A"
+            ]
+          ]
+        },
+        {
+          "character_id": "hortensia",
+          "final_class_id": "mage-knight-sword",
+          "initial_proficiencies": [
+            "staff",
+            "tome"
+          ],
+          "learned_proficiencies": [
+            {
+              "bond_level": 9,
+              "emblem_id": "celica",
+              "first_training_chapter": 21,
+              "weapon_type": "sword"
+            }
+          ],
+          "recruitment_class_id": "wing-tamer",
+          "steps": [
+            {
+              "class_id": "sleipnir-rider",
+              "earliest_chapter": 15,
+              "minimum_level": 10,
+              "proficiencies": [
+                "tome",
+                "staff"
+              ],
+              "seal": "Master Seal"
+            },
+            {
+              "class_id": "mage-knight-sword",
+              "earliest_chapter": 21,
+              "minimum_level": 1,
+              "proficiencies": [
+                "sword",
+                "tome"
+              ],
+              "seal": "Second Seal"
+            }
+          ],
+          "unit_type": "cavalry",
+          "weapon_ranks": [
+            [
+              "sword",
+              "B"
+            ],
+            [
+              "tome",
+              "A"
+            ]
+          ]
+        },
+        {
+          "character_id": "jade",
+          "final_class_id": "general-axe",
+          "initial_proficiencies": [
+            "axe"
+          ],
+          "learned_proficiencies": [],
+          "recruitment_class_id": "axe-armor",
+          "steps": [
+            {
+              "class_id": "general-axe",
+              "earliest_chapter": 12,
+              "minimum_level": 10,
+              "proficiencies": [
+                "axe"
+              ],
+              "seal": "Master Seal"
+            }
+          ],
+          "unit_type": "armored",
+          "weapon_ranks": [
+            [
+              "axe",
+              "S"
+            ]
+          ]
+        },
+        {
+          "character_id": "lindon",
+          "final_class_id": "general-sword",
+          "initial_proficiencies": [
+            "staff",
+            "tome"
+          ],
+          "learned_proficiencies": [
+            {
+              "bond_level": 8,
+              "emblem_id": "lyn",
+              "first_training_chapter": 19,
+              "weapon_type": "sword"
+            }
+          ],
+          "recruitment_class_id": "sage",
+          "steps": [
+            {
+              "class_id": "general-sword",
+              "earliest_chapter": 19,
+              "minimum_level": 1,
+              "proficiencies": [
+                "sword"
+              ],
+              "seal": "Second Seal"
+            }
+          ],
+          "unit_type": "armored",
+          "weapon_ranks": [
+            [
+              "sword",
+              "A"
+            ]
+          ]
+        },
+        {
+          "character_id": "mauvier",
+          "final_class_id": "sage",
+          "initial_proficiencies": [
+            "staff",
+            "lance"
+          ],
+          "learned_proficiencies": [
+            {
+              "bond_level": 9,
+              "emblem_id": "micaiah",
+              "first_training_chapter": 23,
+              "weapon_type": "tome"
+            }
+          ],
+          "recruitment_class_id": "royal-knight",
+          "steps": [
+            {
+              "class_id": "sage",
+              "earliest_chapter": 23,
+              "minimum_level": 1,
+              "proficiencies": [
+                "tome",
+                "staff"
+              ],
+              "seal": "Second Seal"
+            }
+          ],
+          "unit_type": "mystical",
+          "weapon_ranks": [
+            [
+              "tome",
+              "S"
+            ],
+            [
+              "staff",
+              "A"
+            ]
+          ]
+        },
+        {
+          "character_id": "saphir",
+          "final_class_id": "bow-knight-axe",
+          "initial_proficiencies": [
+            "axe",
+            "bow"
+          ],
+          "learned_proficiencies": [],
+          "recruitment_class_id": "warrior",
+          "steps": [
+            {
+              "class_id": "bow-knight-axe",
+              "earliest_chapter": 20,
+              "minimum_level": 1,
+              "proficiencies": [
+                "axe",
+                "bow"
+              ],
+              "seal": "Second Seal"
+            }
+          ],
+          "unit_type": "cavalry",
+          "weapon_ranks": [
+            [
+              "axe",
+              "B"
+            ],
+            [
+              "bow",
+              "A"
+            ]
+          ]
+        },
+        {
+          "character_id": "veyle",
+          "final_class_id": "mage-knight-sword",
+          "initial_proficiencies": [
+            "tome",
+            "knife"
+          ],
+          "learned_proficiencies": [
+            {
+              "bond_level": 8,
+              "emblem_id": "marth",
+              "first_training_chapter": 23,
+              "weapon_type": "sword"
+            }
+          ],
+          "recruitment_class_id": "fell-child-veyle",
+          "steps": [
+            {
+              "class_id": "mage-knight-sword",
+              "earliest_chapter": 23,
+              "minimum_level": 21,
+              "proficiencies": [
+                "sword",
+                "tome"
+              ],
+              "seal": "Second Seal"
+            }
+          ],
+          "unit_type": "cavalry",
+          "weapon_ranks": [
+            [
+              "sword",
+              "B"
+            ],
+            [
+              "tome",
+              "A"
+            ]
+          ]
+        },
+        {
+          "character_id": "zelkov",
+          "final_class_id": "swordmaster",
+          "initial_proficiencies": [
+            "knife"
+          ],
+          "learned_proficiencies": [
+            {
+              "bond_level": 6,
+              "emblem_id": "roy",
+              "first_training_chapter": 20,
+              "weapon_type": "sword"
+            }
+          ],
+          "recruitment_class_id": "thief",
+          "steps": [
+            {
+              "class_id": "swordmaster",
+              "earliest_chapter": 20,
+              "minimum_level": 21,
+              "proficiencies": [
+                "sword"
+              ],
+              "seal": "Second Seal"
+            }
+          ],
+          "unit_type": "backup",
+          "weapon_ranks": [
+            [
+              "sword",
+              "S"
+            ]
+          ]
+        }
+      ],
+      "emblems": [
+        {
+          "acquisition_paralogue_id": "",
+          "availability_windows": [
+            [
+              15,
+              21
+            ],
+            [
+              23,
+              26
+            ]
+          ],
+          "bond_cap_paralogue_id": "story:paralogue:the-instructor",
+          "character_id": "anna",
+          "dlc": false,
+          "emblem_id": "byleth",
+          "name": "Byleth",
+          "proficiency_bond_levels": [
+            [
+              "sword",
+              9
+            ],
+            [
+              "arts",
+              6
+            ]
+          ],
+          "training_windows": [
+            [
+              15,
+              21
+            ],
+            [
+              23,
+              26
+            ]
+          ],
+          "usable_story_chapters": [
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            23,
+            24,
+            25,
+            26
+          ]
+        },
+        {
+          "acquisition_paralogue_id": "",
+          "availability_windows": [
+            [
+              5,
+              10
+            ],
+            [
+              21,
+              21
+            ],
+            [
+              23,
+              26
+            ]
+          ],
+          "bond_cap_paralogue_id": "story:paralogue:the-caring-princess",
+          "character_id": "hortensia",
+          "dlc": false,
+          "emblem_id": "celica",
+          "name": "Celica",
+          "proficiency_bond_levels": [
+            [
+              "sword",
+              9
+            ],
+            [
+              "tome",
+              6
+            ]
+          ],
+          "training_windows": [
+            [
+              5,
+              10
+            ],
+            [
+              21,
+              21
+            ],
+            [
+              23,
+              26
+            ]
+          ],
+          "usable_story_chapters": [
+            21,
+            23,
+            24,
+            25,
+            26
+          ]
+        },
+        {
+          "acquisition_paralogue_id": "",
+          "availability_windows": [
+            [
+              16,
+              21
+            ],
+            [
+              23,
+              26
+            ]
+          ],
+          "bond_cap_paralogue_id": "story:paralogue:the-crux-of-fate",
+          "character_id": "saphir",
+          "dlc": false,
+          "emblem_id": "corrin",
+          "name": "Corrin",
+          "proficiency_bond_levels": [
+            [
+              "sword",
+              6
+            ]
+          ],
+          "training_windows": [
+            [
+              16,
+              21
+            ],
+            [
+              23,
+              26
+            ]
+          ],
+          "usable_story_chapters": [
+            20,
+            21,
+            23,
+            24,
+            25,
+            26
+          ]
+        },
+        {
+          "acquisition_paralogue_id": "",
+          "availability_windows": [
+            [
+              17,
+              21
+            ],
+            [
+              23,
+              26
+            ]
+          ],
+          "bond_cap_paralogue_id": "story:paralogue:the-azure-twin",
+          "character_id": "alfred",
+          "dlc": false,
+          "emblem_id": "eirika",
+          "name": "Eirika / Ephraim",
+          "proficiency_bond_levels": [
+            [
+              "sword",
+              9
+            ],
+            [
+              "lance",
+              6
+            ]
+          ],
+          "training_windows": [
+            [
+              17,
+              21
+            ],
+            [
+              23,
+              26
+            ]
+          ],
+          "usable_story_chapters": [
+            17,
+            18,
+            19,
+            20,
+            21,
+            23,
+            24,
+            25,
+            26
+          ]
+        },
+        {
+          "acquisition_paralogue_id": "",
+          "availability_windows": [
+            [
+              14,
+              21
+            ],
+            [
+              23,
+              26
+            ]
+          ],
+          "bond_cap_paralogue_id": "story:paralogue:the-radiant-hero",
+          "character_id": "jade",
+          "dlc": false,
+          "emblem_id": "ike",
+          "name": "Ike",
+          "proficiency_bond_levels": [
+            [
+              "sword",
+              9
+            ],
+            [
+              "axe",
+              6
+            ]
+          ],
+          "training_windows": [
+            [
+              14,
+              21
+            ],
+            [
+              23,
+              26
+            ]
+          ],
+          "usable_story_chapters": [
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            23,
+            24,
+            25,
+            26
+          ]
+        },
+        {
+          "acquisition_paralogue_id": "",
+          "availability_windows": [
+            [
+              9,
+              10
+            ],
+            [
+              18,
+              21
+            ],
+            [
+              23,
+              26
+            ]
+          ],
+          "bond_cap_paralogue_id": "story:paralogue:the-sage-lord",
+          "character_id": "chloe",
+          "dlc": false,
+          "emblem_id": "leif",
+          "name": "Leif",
+          "proficiency_bond_levels": [
+            [
+              "sword",
+              8
+            ],
+            [
+              "lance",
+              7
+            ],
+            [
+              "axe",
+              2
+            ],
+            [
+              "bow",
+              3
+            ],
+            [
+              "knife",
+              4
+            ],
+            [
+              "staff",
+              6
+            ]
+          ],
+          "training_windows": [
+            [
+              9,
+              10
+            ],
+            [
+              18,
+              21
+            ],
+            [
+              23,
+              26
+            ]
+          ],
+          "usable_story_chapters": [
+            9,
+            10,
+            18,
+            19,
+            20,
+            21,
+            23,
+            24,
+            25,
+            26
+          ]
+        },
+        {
+          "acquisition_paralogue_id": "",
+          "availability_windows": [
+            [
+              12,
+              21
+            ],
+            [
+              23,
+              26
+            ]
+          ],
+          "bond_cap_paralogue_id": "story:paralogue:the-exalt",
+          "character_id": "alear",
+          "dlc": false,
+          "emblem_id": "lucina",
+          "name": "Lucina",
+          "proficiency_bond_levels": [
+            [
+              "sword",
+              6
+            ],
+            [
+              "bow",
+              8
+            ]
+          ],
+          "training_windows": [
+            [
+              12,
+              21
+            ],
+            [
+              23,
+              26
+            ]
+          ],
+          "usable_story_chapters": [
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            23,
+            24,
+            25,
+            26
+          ]
+        },
+        {
+          "acquisition_paralogue_id": "",
+          "availability_windows": [
+            [
+              12,
+              21
+            ],
+            [
+              23,
+              26
+            ]
+          ],
+          "bond_cap_paralogue_id": "story:paralogue:the-lady-of-the-plains",
+          "character_id": "lindon",
+          "dlc": false,
+          "emblem_id": "lyn",
+          "name": "Lyn",
+          "proficiency_bond_levels": [
+            [
+              "sword",
+              8
+            ],
+            [
+              "bow",
+              6
+            ]
+          ],
+          "training_windows": [
+            [
+              12,
+              21
+            ],
+            [
+              23,
+              26
+            ]
+          ],
+          "usable_story_chapters": [
+            19,
+            20,
+            21,
+            23,
+            24,
+            25,
+            26
+          ]
+        },
+        {
+          "acquisition_paralogue_id": "",
+          "availability_windows": [
+            [
+              4,
+              10
+            ],
+            [
+              23,
+              26
+            ]
+          ],
+          "bond_cap_paralogue_id": "story:paralogue:the-hero-king",
+          "character_id": "veyle",
+          "dlc": false,
+          "emblem_id": "marth",
+          "name": "Marth",
+          "proficiency_bond_levels": [
+            [
+              "sword",
+              8
+            ]
+          ],
+          "training_windows": [
+            [
+              5,
+              10
+            ],
+            [
+              23,
+              26
+            ]
+          ],
+          "usable_story_chapters": [
+            23,
+            24,
+            25,
+            26
+          ]
+        },
+        {
+          "acquisition_paralogue_id": "",
+          "availability_windows": [
+            [
+              7,
+              10
+            ],
+            [
+              20,
+              21
+            ],
+            [
+              23,
+              26
+            ]
+          ],
+          "bond_cap_paralogue_id": "story:paralogue:the-dawn-maiden",
+          "character_id": "mauvier",
+          "dlc": false,
+          "emblem_id": "micaiah",
+          "name": "Micaiah",
+          "proficiency_bond_levels": [
+            [
+              "knife",
+              6
+            ],
+            [
+              "tome",
+              9
+            ],
+            [
+              "staff",
+              3
+            ]
+          ],
+          "training_windows": [
+            [
+              7,
+              10
+            ],
+            [
+              20,
+              21
+            ],
+            [
+              23,
+              26
+            ]
+          ],
+          "usable_story_chapters": [
+            23,
+            24,
+            25,
+            26
+          ]
+        },
+        {
+          "acquisition_paralogue_id": "",
+          "availability_windows": [
+            [
+              9,
+              10
+            ],
+            [
+              20,
+              21
+            ],
+            [
+              23,
+              26
+            ]
+          ],
+          "bond_cap_paralogue_id": "story:paralogue:the-young-lion",
+          "character_id": "zelkov",
+          "dlc": false,
+          "emblem_id": "roy",
+          "name": "Roy",
+          "proficiency_bond_levels": [
+            [
+              "sword",
+              6
+            ]
+          ],
+          "training_windows": [
+            [
+              9,
+              10
+            ],
+            [
+              20,
+              21
+            ],
+            [
+              23,
+              26
+            ]
+          ],
+          "usable_story_chapters": [
+            20,
+            21,
+            23,
+            24,
+            25,
+            26
+          ]
+        },
+        {
+          "acquisition_paralogue_id": "",
+          "availability_windows": [
+            [
+              4,
+              10
+            ],
+            [
+              18,
+              21
+            ],
+            [
+              23,
+              26
+            ]
+          ],
+          "bond_cap_paralogue_id": "story:paralogue:the-holy-knight",
+          "character_id": "boucheron",
+          "dlc": false,
+          "emblem_id": "sigurd",
+          "name": "Sigurd",
+          "proficiency_bond_levels": [
+            [
+              "sword",
+              9
+            ],
+            [
+              "lance",
+              6
+            ]
+          ],
+          "training_windows": [
+            [
+              5,
+              10
+            ],
+            [
+              18,
+              21
+            ],
+            [
+              23,
+              26
+            ]
+          ],
+          "usable_story_chapters": [
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            18,
+            19,
+            20,
+            21,
+            23,
+            24,
+            25,
+            26
+          ]
+        }
+      ],
+      "engage_plus_chapter": 23,
+      "pact_ring_character_ids": [
+        "alfred",
+        "anna",
+        "boucheron",
+        "chloe",
+        "hortensia",
+        "jade",
+        "lindon",
+        "mauvier",
+        "saphir",
+        "veyle",
+        "zelkov"
+      ],
+      "recruitments": [
+        {
+          "character_id": "alear",
+          "first_story_chapter": 0,
+          "join_chapter_id": "story:0",
+          "requirement": "Automatic story recruitment.",
+          "starting_class_id": "dragon-child"
+        },
+        {
+          "character_id": "alfred",
+          "first_story_chapter": 3,
+          "join_chapter_id": "story:3",
+          "requirement": "Automatic story recruitment.",
+          "starting_class_id": "noble-cavalry"
+        },
+        {
+          "character_id": "anna",
+          "first_story_chapter": 7,
+          "join_chapter_id": "story:paralogue:mysterious-merchant",
+          "requirement": "Talk with Alear during Mysterious Merchant, or keep Anna alive until the end.",
+          "starting_class_id": "axe-fighter"
+        },
+        {
+          "character_id": "boucheron",
+          "first_story_chapter": 3,
+          "join_chapter_id": "story:3",
+          "requirement": "Automatic story recruitment.",
+          "starting_class_id": "axe-fighter"
+        },
+        {
+          "character_id": "chloe",
+          "first_story_chapter": 4,
+          "join_chapter_id": "story:4",
+          "requirement": "Automatic story recruitment.",
+          "starting_class_id": "lance-flier"
+        },
+        {
+          "character_id": "hortensia",
+          "first_story_chapter": 15,
+          "join_chapter_id": "story:14",
+          "requirement": "Automatically joins after Chapter 14.",
+          "starting_class_id": "wing-tamer"
+        },
+        {
+          "character_id": "jade",
+          "first_story_chapter": 9,
+          "join_chapter_id": "story:9",
+          "requirement": "Talk with Alear or Diamant, or keep Jade alive until the end.",
+          "starting_class_id": "axe-armor"
+        },
+        {
+          "character_id": "lindon",
+          "first_story_chapter": 18,
+          "join_chapter_id": "story:18",
+          "requirement": "Talk with Alear, Ivy or Hortensia during Chapter 18.",
+          "starting_class_id": "sage"
+        },
+        {
+          "character_id": "mauvier",
+          "first_story_chapter": 21,
+          "join_chapter_id": "story:21",
+          "requirement": "Automatic story recruitment.",
+          "starting_class_id": "royal-knight"
+        },
+        {
+          "character_id": "saphir",
+          "first_story_chapter": 19,
+          "join_chapter_id": "story:19",
+          "requirement": "Talk with Alear, Diamant or Alcryst, or keep Saphir alive until the end.",
+          "starting_class_id": "warrior"
+        },
+        {
+          "character_id": "veyle",
+          "first_story_chapter": 22,
+          "join_chapter_id": "story:22",
+          "requirement": "Automatic story recruitment.",
+          "starting_class_id": "fell-child-veyle"
+        },
+        {
+          "character_id": "zelkov",
+          "first_story_chapter": 11,
+          "join_chapter_id": "story:11",
+          "requirement": "Joins during Chapter 11 when Ivy's group arrives.",
+          "starting_class_id": "thief"
+        }
+      ],
+      "scripted_pairings": [
+        {
+          "chapter": 0,
+          "character_id": "alear",
+          "emblem_id": "marth",
+          "requirement": "Prologue tutorial"
+        },
+        {
+          "chapter": 1,
+          "character_id": "alear",
+          "emblem_id": "marth",
+          "requirement": "Acquired during battle"
+        },
+        {
+          "chapter": 2,
+          "character_id": "alear",
+          "emblem_id": "marth",
+          "requirement": "Tutorial loadout"
+        },
+        {
+          "chapter": 3,
+          "character_id": "alear",
+          "emblem_id": "marth",
+          "requirement": "Tutorial loadout"
+        },
+        {
+          "chapter": 4,
+          "character_id": "celine",
+          "emblem_id": "celica",
+          "requirement": "Joins equipped"
+        },
+        {
+          "chapter": 6,
+          "character_id": "yunaka",
+          "emblem_id": "micaiah",
+          "requirement": "After recovering the ring from the thief"
+        },
+        {
+          "chapter": 8,
+          "character_id": "diamant",
+          "emblem_id": "roy",
+          "requirement": "Joins equipped"
+        },
+        {
+          "chapter": 11,
+          "character_id": "alear",
+          "emblem_id": "lucina",
+          "requirement": "When Ivy's group appears"
+        },
+        {
+          "chapter": 11,
+          "character_id": "ivy",
+          "emblem_id": "lyn",
+          "requirement": "When Ivy's group appears"
+        },
+        {
+          "chapter": 13,
+          "character_id": "timerra",
+          "emblem_id": "ike",
+          "requirement": "Joins equipped"
+        },
+        {
+          "chapter": 15,
+          "character_id": "seadall",
+          "emblem_id": "corrin",
+          "requirement": "After Alear talks to Seadall"
+        },
+        {
+          "chapter": 16,
+          "character_id": "rosado",
+          "emblem_id": "eirika",
+          "requirement": "Joins equipped"
+        },
+        {
+          "chapter": 22,
+          "character_id": "alear",
+          "emblem_id": "marth",
+          "requirement": "Dark Emblem at the start"
+        }
+      ],
+      "unlocks": [
+        {
+          "chapter_id": "story:paralogue:budding-talent",
+          "earliest_chapter": 6,
+          "required": false,
+          "requirement": "Recruit Jean",
+          "unavailable_emblem_id": ""
+        },
+        {
+          "chapter_id": "story:paralogue:mysterious-merchant",
+          "earliest_chapter": 7,
+          "required": true,
+          "requirement": "Recruit Anna",
+          "unavailable_emblem_id": ""
+        },
+        {
+          "chapter_id": "story:paralogue:the-exalt",
+          "earliest_chapter": 12,
+          "required": false,
+          "requirement": "Raise Lucina's bond cap to 20",
+          "unavailable_emblem_id": "lucina"
+        },
+        {
+          "chapter_id": "story:paralogue:the-lady-of-the-plains",
+          "earliest_chapter": 13,
+          "required": false,
+          "requirement": "Raise Lyn's bond cap to 20",
+          "unavailable_emblem_id": "lyn"
+        },
+        {
+          "chapter_id": "story:paralogue:the-radiant-hero",
+          "earliest_chapter": 14,
+          "required": false,
+          "requirement": "Raise Ike's bond cap to 20",
+          "unavailable_emblem_id": "ike"
+        },
+        {
+          "chapter_id": "story:paralogue:the-instructor",
+          "earliest_chapter": 15,
+          "required": false,
+          "requirement": "Raise Byleth's bond cap to 20",
+          "unavailable_emblem_id": "byleth"
+        },
+        {
+          "chapter_id": "story:paralogue:the-crux-of-fate",
+          "earliest_chapter": 16,
+          "required": false,
+          "requirement": "Raise Corrin's bond cap to 20",
+          "unavailable_emblem_id": "corrin"
+        },
+        {
+          "chapter_id": "story:paralogue:the-azure-twin",
+          "earliest_chapter": 17,
+          "required": false,
+          "requirement": "Raise Eirika's bond cap to 20",
+          "unavailable_emblem_id": "eirika"
+        },
+        {
+          "chapter_id": "story:paralogue:the-holy-knight",
+          "earliest_chapter": 18,
+          "required": false,
+          "requirement": "Raise Sigurd's bond cap to 20",
+          "unavailable_emblem_id": "sigurd"
+        },
+        {
+          "chapter_id": "story:paralogue:the-sage-lord",
+          "earliest_chapter": 18,
+          "required": false,
+          "requirement": "Raise Leif's bond cap to 20",
+          "unavailable_emblem_id": "leif"
+        },
+        {
+          "chapter_id": "story:paralogue:the-dawn-maiden",
+          "earliest_chapter": 20,
+          "required": false,
+          "requirement": "Raise Micaiah's bond cap to 20",
+          "unavailable_emblem_id": "micaiah"
+        },
+        {
+          "chapter_id": "story:paralogue:the-young-lion",
+          "earliest_chapter": 20,
+          "required": false,
+          "requirement": "Raise Roy's bond cap to 20",
+          "unavailable_emblem_id": "roy"
+        },
+        {
+          "chapter_id": "story:paralogue:the-caring-princess",
+          "earliest_chapter": 21,
+          "required": false,
+          "requirement": "Raise Celica's bond cap to 20",
+          "unavailable_emblem_id": "celica"
+        },
+        {
+          "chapter_id": "story:paralogue:the-hero-king",
+          "earliest_chapter": 23,
+          "required": false,
+          "requirement": "Raise Marth's bond cap to 20",
+          "unavailable_emblem_id": "marth"
+        },
+        {
+          "chapter_id": "story:paralogue:the-connector",
+          "earliest_chapter": 23,
+          "required": false,
+          "requirement": "Obtain the Pact Ring",
+          "unavailable_emblem_id": ""
+        }
+      ],
+      "xenologue_cleared_after_chapter": null
+    },
+    "fates": null,
+    "free": [],
+    "game_id": "fe17",
+    "include_lyn": false,
+    "include_postlude": false,
+    "innate_supports": [],
+    "postlude_unlocks": [],
+    "prologue_casualties": null,
+    "required_chapters": [
+      {
+        "available_character_ids": [
+          "alear",
+          "vander",
+          "clanne",
+          "framme",
+          "alfred",
+          "boucheron",
+          "etie",
+          "celine",
+          "chloe",
+          "louis",
+          "jean",
+          "yunaka",
+          "anna"
+        ],
+        "campaign": "story",
+        "free_guest_character_ids": [],
+        "id": "story:paralogue:mysterious-merchant",
+        "linked_game_ids": [],
+        "minimum_clear_difficulty": "",
+        "name": "Mysterious Merchant",
+        "number": "7+",
+        "optional": true,
+        "requirement": "",
+        "requires_prelude": false,
+        "route_choice_id": null
+      }
+    ],
+    "routes": [],
+    "supports": [
+      {
+        "affinities": [
+          "balanced",
+          "avoid"
+        ],
+        "bonuses": [
+          {
+            "attack": 0,
+            "avoid": 5,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 10
+          },
+          {
+            "attack": 0,
+            "avoid": 5,
+            "critical": 3,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 10
+          },
+          {
+            "attack": 0,
+            "avoid": 5,
+            "critical": 3,
+            "critical_avoid": 5,
+            "defense": 0,
+            "hit": 10
+          },
+          {
+            "attack": 0,
+            "avoid": 5,
+            "critical": 6,
+            "critical_avoid": 5,
+            "defense": 0,
+            "hit": 10
+          }
+        ],
+        "chapter_requirements": null,
+        "character_ids": [
+          "alear",
+          "alfred"
+        ],
+        "directional": true,
+        "maximum_rank": "S",
+        "pact_ring_required": true,
+        "point_requirements": [
+          5,
+          15,
+          25
+        ],
+        "starting_points": 1,
+        "starting_rank": ""
+      },
+      {
+        "affinities": [
+          "avoid",
+          "balanced"
+        ],
+        "bonuses": [
+          {
+            "attack": 0,
+            "avoid": 5,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 10
+          },
+          {
+            "attack": 0,
+            "avoid": 5,
+            "critical": 3,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 10
+          },
+          {
+            "attack": 0,
+            "avoid": 10,
+            "critical": 3,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 10
+          },
+          {
+            "attack": 0,
+            "avoid": 20,
+            "critical": 3,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 10
+          }
+        ],
+        "chapter_requirements": null,
+        "character_ids": [
+          "alfred",
+          "alear"
+        ],
+        "directional": true,
+        "maximum_rank": "S",
+        "pact_ring_required": true,
+        "point_requirements": [
+          5,
+          15,
+          25
+        ],
+        "starting_points": 1,
+        "starting_rank": ""
+      },
+      {
+        "affinities": [
+          "balanced",
+          "hit"
+        ],
+        "bonuses": [
+          {
+            "attack": 0,
+            "avoid": 5,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 10
+          },
+          {
+            "attack": 0,
+            "avoid": 5,
+            "critical": 3,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 10
+          },
+          {
+            "attack": 0,
+            "avoid": 5,
+            "critical": 3,
+            "critical_avoid": 5,
+            "defense": 0,
+            "hit": 10
+          },
+          {
+            "attack": 0,
+            "avoid": 5,
+            "critical": 6,
+            "critical_avoid": 5,
+            "defense": 0,
+            "hit": 10
+          }
+        ],
+        "chapter_requirements": null,
+        "character_ids": [
+          "alear",
+          "anna"
+        ],
+        "directional": true,
+        "maximum_rank": "S",
+        "pact_ring_required": true,
+        "point_requirements": [
+          5,
+          15,
+          25
+        ],
+        "starting_points": 1,
+        "starting_rank": ""
+      },
+      {
+        "affinities": [
+          "hit",
+          "balanced"
+        ],
+        "bonuses": [
+          {
+            "attack": 0,
+            "avoid": 0,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 15
+          },
+          {
+            "attack": 0,
+            "avoid": 5,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 15
+          },
+          {
+            "attack": 0,
+            "avoid": 5,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 20
+          },
+          {
+            "attack": 0,
+            "avoid": 5,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 30
+          }
+        ],
+        "chapter_requirements": null,
+        "character_ids": [
+          "anna",
+          "alear"
+        ],
+        "directional": true,
+        "maximum_rank": "S",
+        "pact_ring_required": true,
+        "point_requirements": [
+          5,
+          15,
+          25
+        ],
+        "starting_points": 1,
+        "starting_rank": ""
+      },
+      {
+        "affinities": [
+          "balanced",
+          "critical"
+        ],
+        "bonuses": [
+          {
+            "attack": 0,
+            "avoid": 5,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 10
+          },
+          {
+            "attack": 0,
+            "avoid": 5,
+            "critical": 3,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 10
+          },
+          {
+            "attack": 0,
+            "avoid": 5,
+            "critical": 3,
+            "critical_avoid": 5,
+            "defense": 0,
+            "hit": 10
+          },
+          {
+            "attack": 0,
+            "avoid": 5,
+            "critical": 6,
+            "critical_avoid": 5,
+            "defense": 0,
+            "hit": 10
+          }
+        ],
+        "chapter_requirements": null,
+        "character_ids": [
+          "alear",
+          "boucheron"
+        ],
+        "directional": true,
+        "maximum_rank": "S",
+        "pact_ring_required": true,
+        "point_requirements": [
+          5,
+          15,
+          25
+        ],
+        "starting_points": 1,
+        "starting_rank": ""
+      },
+      {
+        "affinities": [
+          "critical",
+          "balanced"
+        ],
+        "bonuses": [
+          {
+            "attack": 0,
+            "avoid": 0,
+            "critical": 3,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 10
+          },
+          {
+            "attack": 0,
+            "avoid": 0,
+            "critical": 3,
+            "critical_avoid": 5,
+            "defense": 0,
+            "hit": 10
+          },
+          {
+            "attack": 0,
+            "avoid": 0,
+            "critical": 6,
+            "critical_avoid": 5,
+            "defense": 0,
+            "hit": 10
+          },
+          {
+            "attack": 0,
+            "avoid": 0,
+            "critical": 12,
+            "critical_avoid": 5,
+            "defense": 0,
+            "hit": 10
+          }
+        ],
+        "chapter_requirements": null,
+        "character_ids": [
+          "boucheron",
+          "alear"
+        ],
+        "directional": true,
+        "maximum_rank": "S",
+        "pact_ring_required": true,
+        "point_requirements": [
+          5,
+          15,
+          25
+        ],
+        "starting_points": 1,
+        "starting_rank": ""
+      },
+      {
+        "affinities": [
+          "balanced",
+          "balanced"
+        ],
+        "bonuses": [
+          {
+            "attack": 0,
+            "avoid": 5,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 10
+          },
+          {
+            "attack": 0,
+            "avoid": 5,
+            "critical": 3,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 10
+          },
+          {
+            "attack": 0,
+            "avoid": 5,
+            "critical": 3,
+            "critical_avoid": 5,
+            "defense": 0,
+            "hit": 10
+          },
+          {
+            "attack": 0,
+            "avoid": 5,
+            "critical": 6,
+            "critical_avoid": 5,
+            "defense": 0,
+            "hit": 10
+          }
+        ],
+        "chapter_requirements": null,
+        "character_ids": [
+          "alear",
+          "chloe"
+        ],
+        "directional": true,
+        "maximum_rank": "S",
+        "pact_ring_required": true,
+        "point_requirements": [
+          5,
+          15,
+          25
+        ],
+        "starting_points": 1,
+        "starting_rank": ""
+      },
+      {
+        "affinities": [
+          "balanced",
+          "balanced"
+        ],
+        "bonuses": [
+          {
+            "attack": 0,
+            "avoid": 5,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 10
+          },
+          {
+            "attack": 0,
+            "avoid": 5,
+            "critical": 3,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 10
+          },
+          {
+            "attack": 0,
+            "avoid": 5,
+            "critical": 3,
+            "critical_avoid": 5,
+            "defense": 0,
+            "hit": 10
+          },
+          {
+            "attack": 0,
+            "avoid": 5,
+            "critical": 6,
+            "critical_avoid": 5,
+            "defense": 0,
+            "hit": 10
+          }
+        ],
+        "chapter_requirements": null,
+        "character_ids": [
+          "chloe",
+          "alear"
+        ],
+        "directional": true,
+        "maximum_rank": "S",
+        "pact_ring_required": true,
+        "point_requirements": [
+          5,
+          15,
+          25
+        ],
+        "starting_points": 1,
+        "starting_rank": ""
+      },
+      {
+        "affinities": [
+          "balanced",
+          "avoid"
+        ],
+        "bonuses": [
+          {
+            "attack": 0,
+            "avoid": 5,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 10
+          },
+          {
+            "attack": 0,
+            "avoid": 5,
+            "critical": 3,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 10
+          },
+          {
+            "attack": 0,
+            "avoid": 5,
+            "critical": 3,
+            "critical_avoid": 5,
+            "defense": 0,
+            "hit": 10
+          },
+          {
+            "attack": 0,
+            "avoid": 5,
+            "critical": 6,
+            "critical_avoid": 5,
+            "defense": 0,
+            "hit": 10
+          }
+        ],
+        "chapter_requirements": null,
+        "character_ids": [
+          "alear",
+          "hortensia"
+        ],
+        "directional": true,
+        "maximum_rank": "S",
+        "pact_ring_required": true,
+        "point_requirements": [
+          3,
+          12,
+          15
+        ],
+        "starting_points": 1,
+        "starting_rank": ""
+      },
+      {
+        "affinities": [
+          "avoid",
+          "balanced"
+        ],
+        "bonuses": [
+          {
+            "attack": 0,
+            "avoid": 5,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 10
+          },
+          {
+            "attack": 0,
+            "avoid": 5,
+            "critical": 3,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 10
+          },
+          {
+            "attack": 0,
+            "avoid": 10,
+            "critical": 3,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 10
+          },
+          {
+            "attack": 0,
+            "avoid": 20,
+            "critical": 3,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 10
+          }
+        ],
+        "chapter_requirements": null,
+        "character_ids": [
+          "hortensia",
+          "alear"
+        ],
+        "directional": true,
+        "maximum_rank": "S",
+        "pact_ring_required": true,
+        "point_requirements": [
+          3,
+          12,
+          15
+        ],
+        "starting_points": 1,
+        "starting_rank": ""
+      },
+      {
+        "affinities": [
+          "balanced",
+          "hit"
+        ],
+        "bonuses": [
+          {
+            "attack": 0,
+            "avoid": 5,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 10
+          },
+          {
+            "attack": 0,
+            "avoid": 5,
+            "critical": 3,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 10
+          },
+          {
+            "attack": 0,
+            "avoid": 5,
+            "critical": 3,
+            "critical_avoid": 5,
+            "defense": 0,
+            "hit": 10
+          },
+          {
+            "attack": 0,
+            "avoid": 5,
+            "critical": 6,
+            "critical_avoid": 5,
+            "defense": 0,
+            "hit": 10
+          }
+        ],
+        "chapter_requirements": null,
+        "character_ids": [
+          "alear",
+          "jade"
+        ],
+        "directional": true,
+        "maximum_rank": "S",
+        "pact_ring_required": true,
+        "point_requirements": [
+          5,
+          15,
+          25
+        ],
+        "starting_points": 1,
+        "starting_rank": ""
+      },
+      {
+        "affinities": [
+          "hit",
+          "balanced"
+        ],
+        "bonuses": [
+          {
+            "attack": 0,
+            "avoid": 0,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 15
+          },
+          {
+            "attack": 0,
+            "avoid": 5,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 15
+          },
+          {
+            "attack": 0,
+            "avoid": 5,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 20
+          },
+          {
+            "attack": 0,
+            "avoid": 5,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 30
+          }
+        ],
+        "chapter_requirements": null,
+        "character_ids": [
+          "jade",
+          "alear"
+        ],
+        "directional": true,
+        "maximum_rank": "S",
+        "pact_ring_required": true,
+        "point_requirements": [
+          5,
+          15,
+          25
+        ],
+        "starting_points": 1,
+        "starting_rank": ""
+      },
+      {
+        "affinities": [
+          "balanced",
+          "balanced"
+        ],
+        "bonuses": [
+          {
+            "attack": 0,
+            "avoid": 5,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 10
+          },
+          {
+            "attack": 0,
+            "avoid": 5,
+            "critical": 3,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 10
+          },
+          {
+            "attack": 0,
+            "avoid": 5,
+            "critical": 3,
+            "critical_avoid": 5,
+            "defense": 0,
+            "hit": 10
+          },
+          {
+            "attack": 0,
+            "avoid": 5,
+            "critical": 6,
+            "critical_avoid": 5,
+            "defense": 0,
+            "hit": 10
+          }
+        ],
+        "chapter_requirements": null,
+        "character_ids": [
+          "alear",
+          "lindon"
+        ],
+        "directional": true,
+        "maximum_rank": "S",
+        "pact_ring_required": true,
+        "point_requirements": [
+          3,
+          7,
+          10
+        ],
+        "starting_points": 1,
+        "starting_rank": ""
+      },
+      {
+        "affinities": [
+          "balanced",
+          "balanced"
+        ],
+        "bonuses": [
+          {
+            "attack": 0,
+            "avoid": 5,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 10
+          },
+          {
+            "attack": 0,
+            "avoid": 5,
+            "critical": 3,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 10
+          },
+          {
+            "attack": 0,
+            "avoid": 5,
+            "critical": 3,
+            "critical_avoid": 5,
+            "defense": 0,
+            "hit": 10
+          },
+          {
+            "attack": 0,
+            "avoid": 5,
+            "critical": 6,
+            "critical_avoid": 5,
+            "defense": 0,
+            "hit": 10
+          }
+        ],
+        "chapter_requirements": null,
+        "character_ids": [
+          "lindon",
+          "alear"
+        ],
+        "directional": true,
+        "maximum_rank": "S",
+        "pact_ring_required": true,
+        "point_requirements": [
+          3,
+          7,
+          10
+        ],
+        "starting_points": 1,
+        "starting_rank": ""
+      },
+      {
+        "affinities": [
+          "balanced",
+          "default"
+        ],
+        "bonuses": [
+          {
+            "attack": 0,
+            "avoid": 5,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 10
+          },
+          {
+            "attack": 0,
+            "avoid": 5,
+            "critical": 3,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 10
+          },
+          {
+            "attack": 0,
+            "avoid": 5,
+            "critical": 3,
+            "critical_avoid": 5,
+            "defense": 0,
+            "hit": 10
+          },
+          {
+            "attack": 0,
+            "avoid": 5,
+            "critical": 6,
+            "critical_avoid": 5,
+            "defense": 0,
+            "hit": 10
+          }
+        ],
+        "chapter_requirements": null,
+        "character_ids": [
+          "alear",
+          "mauvier"
+        ],
+        "directional": true,
+        "maximum_rank": "S",
+        "pact_ring_required": true,
+        "point_requirements": [
+          3,
+          7,
+          10
+        ],
+        "starting_points": 1,
+        "starting_rank": ""
+      },
+      {
+        "affinities": [
+          "default",
+          "balanced"
+        ],
+        "bonuses": [
+          {
+            "attack": 0,
+            "avoid": 0,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 10
+          },
+          {
+            "attack": 0,
+            "avoid": 0,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 10
+          },
+          {
+            "attack": 0,
+            "avoid": 0,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 10
+          },
+          {
+            "attack": 0,
+            "avoid": 0,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 10
+          }
+        ],
+        "chapter_requirements": null,
+        "character_ids": [
+          "mauvier",
+          "alear"
+        ],
+        "directional": true,
+        "maximum_rank": "S",
+        "pact_ring_required": true,
+        "point_requirements": [
+          3,
+          7,
+          10
+        ],
+        "starting_points": 1,
+        "starting_rank": ""
+      },
+      {
+        "affinities": [
+          "balanced",
+          "avoid"
+        ],
+        "bonuses": [
+          {
+            "attack": 0,
+            "avoid": 5,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 10
+          },
+          {
+            "attack": 0,
+            "avoid": 5,
+            "critical": 3,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 10
+          },
+          {
+            "attack": 0,
+            "avoid": 5,
+            "critical": 3,
+            "critical_avoid": 5,
+            "defense": 0,
+            "hit": 10
+          },
+          {
+            "attack": 0,
+            "avoid": 5,
+            "critical": 6,
+            "critical_avoid": 5,
+            "defense": 0,
+            "hit": 10
+          }
+        ],
+        "chapter_requirements": null,
+        "character_ids": [
+          "alear",
+          "saphir"
+        ],
+        "directional": true,
+        "maximum_rank": "S",
+        "pact_ring_required": true,
+        "point_requirements": [
+          3,
+          7,
+          10
+        ],
+        "starting_points": 1,
+        "starting_rank": ""
+      },
+      {
+        "affinities": [
+          "avoid",
+          "balanced"
+        ],
+        "bonuses": [
+          {
+            "attack": 0,
+            "avoid": 5,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 10
+          },
+          {
+            "attack": 0,
+            "avoid": 5,
+            "critical": 3,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 10
+          },
+          {
+            "attack": 0,
+            "avoid": 10,
+            "critical": 3,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 10
+          },
+          {
+            "attack": 0,
+            "avoid": 20,
+            "critical": 3,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 10
+          }
+        ],
+        "chapter_requirements": null,
+        "character_ids": [
+          "saphir",
+          "alear"
+        ],
+        "directional": true,
+        "maximum_rank": "S",
+        "pact_ring_required": true,
+        "point_requirements": [
+          3,
+          7,
+          10
+        ],
+        "starting_points": 1,
+        "starting_rank": ""
+      },
+      {
+        "affinities": [
+          "balanced",
+          "default"
+        ],
+        "bonuses": [
+          {
+            "attack": 0,
+            "avoid": 5,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 10
+          },
+          {
+            "attack": 0,
+            "avoid": 5,
+            "critical": 3,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 10
+          },
+          {
+            "attack": 0,
+            "avoid": 5,
+            "critical": 3,
+            "critical_avoid": 5,
+            "defense": 0,
+            "hit": 10
+          },
+          {
+            "attack": 0,
+            "avoid": 5,
+            "critical": 6,
+            "critical_avoid": 5,
+            "defense": 0,
+            "hit": 10
+          }
+        ],
+        "chapter_requirements": null,
+        "character_ids": [
+          "alear",
+          "veyle"
+        ],
+        "directional": true,
+        "maximum_rank": "S",
+        "pact_ring_required": true,
+        "point_requirements": [
+          3,
+          7,
+          10
+        ],
+        "starting_points": 1,
+        "starting_rank": ""
+      },
+      {
+        "affinities": [
+          "default",
+          "balanced"
+        ],
+        "bonuses": [
+          {
+            "attack": 0,
+            "avoid": 0,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 10
+          },
+          {
+            "attack": 0,
+            "avoid": 0,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 10
+          },
+          {
+            "attack": 0,
+            "avoid": 0,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 10
+          },
+          {
+            "attack": 0,
+            "avoid": 0,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 10
+          }
+        ],
+        "chapter_requirements": null,
+        "character_ids": [
+          "veyle",
+          "alear"
+        ],
+        "directional": true,
+        "maximum_rank": "S",
+        "pact_ring_required": true,
+        "point_requirements": [
+          3,
+          7,
+          10
+        ],
+        "starting_points": 1,
+        "starting_rank": ""
+      },
+      {
+        "affinities": [
+          "balanced",
+          "hit"
+        ],
+        "bonuses": [
+          {
+            "attack": 0,
+            "avoid": 5,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 10
+          },
+          {
+            "attack": 0,
+            "avoid": 5,
+            "critical": 3,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 10
+          },
+          {
+            "attack": 0,
+            "avoid": 5,
+            "critical": 3,
+            "critical_avoid": 5,
+            "defense": 0,
+            "hit": 10
+          },
+          {
+            "attack": 0,
+            "avoid": 5,
+            "critical": 6,
+            "critical_avoid": 5,
+            "defense": 0,
+            "hit": 10
+          }
+        ],
+        "chapter_requirements": null,
+        "character_ids": [
+          "alear",
+          "zelkov"
+        ],
+        "directional": true,
+        "maximum_rank": "S",
+        "pact_ring_required": true,
+        "point_requirements": [
+          5,
+          15,
+          25
+        ],
+        "starting_points": 1,
+        "starting_rank": ""
+      },
+      {
+        "affinities": [
+          "hit",
+          "balanced"
+        ],
+        "bonuses": [
+          {
+            "attack": 0,
+            "avoid": 0,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 15
+          },
+          {
+            "attack": 0,
+            "avoid": 5,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 15
+          },
+          {
+            "attack": 0,
+            "avoid": 5,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 20
+          },
+          {
+            "attack": 0,
+            "avoid": 5,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 30
+          }
+        ],
+        "chapter_requirements": null,
+        "character_ids": [
+          "zelkov",
+          "alear"
+        ],
+        "directional": true,
+        "maximum_rank": "S",
+        "pact_ring_required": true,
+        "point_requirements": [
+          5,
+          15,
+          25
+        ],
+        "starting_points": 1,
+        "starting_rank": ""
+      },
+      {
+        "affinities": [
+          "avoid",
+          "critical"
+        ],
+        "bonuses": [
+          {
+            "attack": 0,
+            "avoid": 5,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 10
+          },
+          {
+            "attack": 0,
+            "avoid": 5,
+            "critical": 3,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 10
+          },
+          {
+            "attack": 0,
+            "avoid": 10,
+            "critical": 3,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 10
+          }
+        ],
+        "chapter_requirements": null,
+        "character_ids": [
+          "alfred",
+          "boucheron"
+        ],
+        "directional": true,
+        "maximum_rank": "A",
+        "pact_ring_required": false,
+        "point_requirements": [
+          5,
+          5,
+          15
+        ],
+        "starting_points": 1,
+        "starting_rank": ""
+      },
+      {
+        "affinities": [
+          "critical",
+          "avoid"
+        ],
+        "bonuses": [
+          {
+            "attack": 0,
+            "avoid": 0,
+            "critical": 3,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 10
+          },
+          {
+            "attack": 0,
+            "avoid": 0,
+            "critical": 3,
+            "critical_avoid": 5,
+            "defense": 0,
+            "hit": 10
+          },
+          {
+            "attack": 0,
+            "avoid": 0,
+            "critical": 6,
+            "critical_avoid": 5,
+            "defense": 0,
+            "hit": 10
+          }
+        ],
+        "chapter_requirements": null,
+        "character_ids": [
+          "boucheron",
+          "alfred"
+        ],
+        "directional": true,
+        "maximum_rank": "A",
+        "pact_ring_required": false,
+        "point_requirements": [
+          5,
+          5,
+          15
+        ],
+        "starting_points": 1,
+        "starting_rank": ""
+      },
+      {
+        "affinities": [
+          "avoid",
+          "default"
+        ],
+        "bonuses": [
+          {
+            "attack": 0,
+            "avoid": 5,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 10
+          },
+          {
+            "attack": 0,
+            "avoid": 5,
+            "critical": 3,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 10
+          },
+          {
+            "attack": 0,
+            "avoid": 10,
+            "critical": 3,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 10
+          }
+        ],
+        "chapter_requirements": null,
+        "character_ids": [
+          "alfred",
+          "veyle"
+        ],
+        "directional": true,
+        "maximum_rank": "A",
+        "pact_ring_required": false,
+        "point_requirements": [
+          3,
+          3,
+          6
+        ],
+        "starting_points": 1,
+        "starting_rank": ""
+      },
+      {
+        "affinities": [
+          "default",
+          "avoid"
+        ],
+        "bonuses": [
+          {
+            "attack": 0,
+            "avoid": 0,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 10
+          },
+          {
+            "attack": 0,
+            "avoid": 0,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 10
+          },
+          {
+            "attack": 0,
+            "avoid": 0,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 10
+          }
+        ],
+        "chapter_requirements": null,
+        "character_ids": [
+          "veyle",
+          "alfred"
+        ],
+        "directional": true,
+        "maximum_rank": "A",
+        "pact_ring_required": false,
+        "point_requirements": [
+          3,
+          3,
+          6
+        ],
+        "starting_points": 1,
+        "starting_rank": ""
+      },
+      {
+        "affinities": [
+          "hit",
+          "avoid"
+        ],
+        "bonuses": [
+          {
+            "attack": 0,
+            "avoid": 0,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 15
+          },
+          {
+            "attack": 0,
+            "avoid": 5,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 15
+          },
+          {
+            "attack": 0,
+            "avoid": 5,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 20
+          }
+        ],
+        "chapter_requirements": null,
+        "character_ids": [
+          "anna",
+          "hortensia"
+        ],
+        "directional": true,
+        "maximum_rank": "A",
+        "pact_ring_required": false,
+        "point_requirements": [
+          5,
+          5,
+          15
+        ],
+        "starting_points": 1,
+        "starting_rank": ""
+      },
+      {
+        "affinities": [
+          "avoid",
+          "hit"
+        ],
+        "bonuses": [
+          {
+            "attack": 0,
+            "avoid": 5,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 10
+          },
+          {
+            "attack": 0,
+            "avoid": 5,
+            "critical": 3,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 10
+          },
+          {
+            "attack": 0,
+            "avoid": 10,
+            "critical": 3,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 10
+          }
+        ],
+        "chapter_requirements": null,
+        "character_ids": [
+          "hortensia",
+          "anna"
+        ],
+        "directional": true,
+        "maximum_rank": "A",
+        "pact_ring_required": false,
+        "point_requirements": [
+          5,
+          5,
+          15
+        ],
+        "starting_points": 1,
+        "starting_rank": ""
+      },
+      {
+        "affinities": [
+          "hit",
+          "default"
+        ],
+        "bonuses": [
+          {
+            "attack": 0,
+            "avoid": 0,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 15
+          },
+          {
+            "attack": 0,
+            "avoid": 5,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 15
+          },
+          {
+            "attack": 0,
+            "avoid": 5,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 20
+          }
+        ],
+        "chapter_requirements": null,
+        "character_ids": [
+          "anna",
+          "mauvier"
+        ],
+        "directional": true,
+        "maximum_rank": "A",
+        "pact_ring_required": false,
+        "point_requirements": [
+          3,
+          3,
+          6
+        ],
+        "starting_points": 1,
+        "starting_rank": ""
+      },
+      {
+        "affinities": [
+          "default",
+          "hit"
+        ],
+        "bonuses": [
+          {
+            "attack": 0,
+            "avoid": 0,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 10
+          },
+          {
+            "attack": 0,
+            "avoid": 0,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 10
+          },
+          {
+            "attack": 0,
+            "avoid": 0,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 10
+          }
+        ],
+        "chapter_requirements": null,
+        "character_ids": [
+          "mauvier",
+          "anna"
+        ],
+        "directional": true,
+        "maximum_rank": "A",
+        "pact_ring_required": false,
+        "point_requirements": [
+          3,
+          3,
+          6
+        ],
+        "starting_points": 1,
+        "starting_rank": ""
+      },
+      {
+        "affinities": [
+          "hit",
+          "hit"
+        ],
+        "bonuses": [
+          {
+            "attack": 0,
+            "avoid": 0,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 15
+          },
+          {
+            "attack": 0,
+            "avoid": 5,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 15
+          },
+          {
+            "attack": 0,
+            "avoid": 5,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 20
+          }
+        ],
+        "chapter_requirements": null,
+        "character_ids": [
+          "anna",
+          "zelkov"
+        ],
+        "directional": true,
+        "maximum_rank": "A",
+        "pact_ring_required": false,
+        "point_requirements": [
+          5,
+          5,
+          15
+        ],
+        "starting_points": 1,
+        "starting_rank": ""
+      },
+      {
+        "affinities": [
+          "hit",
+          "hit"
+        ],
+        "bonuses": [
+          {
+            "attack": 0,
+            "avoid": 0,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 15
+          },
+          {
+            "attack": 0,
+            "avoid": 5,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 15
+          },
+          {
+            "attack": 0,
+            "avoid": 5,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 20
+          }
+        ],
+        "chapter_requirements": null,
+        "character_ids": [
+          "zelkov",
+          "anna"
+        ],
+        "directional": true,
+        "maximum_rank": "A",
+        "pact_ring_required": false,
+        "point_requirements": [
+          5,
+          5,
+          15
+        ],
+        "starting_points": 1,
+        "starting_rank": ""
+      },
+      {
+        "affinities": [
+          "critical",
+          "balanced"
+        ],
+        "bonuses": [
+          {
+            "attack": 0,
+            "avoid": 0,
+            "critical": 3,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 10
+          },
+          {
+            "attack": 0,
+            "avoid": 0,
+            "critical": 3,
+            "critical_avoid": 5,
+            "defense": 0,
+            "hit": 10
+          },
+          {
+            "attack": 0,
+            "avoid": 0,
+            "critical": 6,
+            "critical_avoid": 5,
+            "defense": 0,
+            "hit": 10
+          }
+        ],
+        "chapter_requirements": null,
+        "character_ids": [
+          "boucheron",
+          "lindon"
+        ],
+        "directional": true,
+        "maximum_rank": "A",
+        "pact_ring_required": false,
+        "point_requirements": [
+          3,
+          3,
+          6
+        ],
+        "starting_points": 1,
+        "starting_rank": ""
+      },
+      {
+        "affinities": [
+          "balanced",
+          "critical"
+        ],
+        "bonuses": [
+          {
+            "attack": 0,
+            "avoid": 5,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 10
+          },
+          {
+            "attack": 0,
+            "avoid": 5,
+            "critical": 3,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 10
+          },
+          {
+            "attack": 0,
+            "avoid": 5,
+            "critical": 3,
+            "critical_avoid": 5,
+            "defense": 0,
+            "hit": 10
+          }
+        ],
+        "chapter_requirements": null,
+        "character_ids": [
+          "lindon",
+          "boucheron"
+        ],
+        "directional": true,
+        "maximum_rank": "A",
+        "pact_ring_required": false,
+        "point_requirements": [
+          3,
+          3,
+          6
+        ],
+        "starting_points": 1,
+        "starting_rank": ""
+      },
+      {
+        "affinities": [
+          "critical",
+          "hit"
+        ],
+        "bonuses": [
+          {
+            "attack": 0,
+            "avoid": 0,
+            "critical": 3,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 10
+          },
+          {
+            "attack": 0,
+            "avoid": 0,
+            "critical": 3,
+            "critical_avoid": 5,
+            "defense": 0,
+            "hit": 10
+          },
+          {
+            "attack": 0,
+            "avoid": 0,
+            "critical": 6,
+            "critical_avoid": 5,
+            "defense": 0,
+            "hit": 10
+          }
+        ],
+        "chapter_requirements": null,
+        "character_ids": [
+          "boucheron",
+          "zelkov"
+        ],
+        "directional": true,
+        "maximum_rank": "A",
+        "pact_ring_required": false,
+        "point_requirements": [
+          5,
+          5,
+          15
+        ],
+        "starting_points": 1,
+        "starting_rank": ""
+      },
+      {
+        "affinities": [
+          "hit",
+          "critical"
+        ],
+        "bonuses": [
+          {
+            "attack": 0,
+            "avoid": 0,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 15
+          },
+          {
+            "attack": 0,
+            "avoid": 5,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 15
+          },
+          {
+            "attack": 0,
+            "avoid": 5,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 20
+          }
+        ],
+        "chapter_requirements": null,
+        "character_ids": [
+          "zelkov",
+          "boucheron"
+        ],
+        "directional": true,
+        "maximum_rank": "A",
+        "pact_ring_required": false,
+        "point_requirements": [
+          5,
+          5,
+          15
+        ],
+        "starting_points": 1,
+        "starting_rank": ""
+      },
+      {
+        "affinities": [
+          "balanced",
+          "avoid"
+        ],
+        "bonuses": [
+          {
+            "attack": 0,
+            "avoid": 5,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 10
+          },
+          {
+            "attack": 0,
+            "avoid": 5,
+            "critical": 3,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 10
+          },
+          {
+            "attack": 0,
+            "avoid": 5,
+            "critical": 3,
+            "critical_avoid": 5,
+            "defense": 0,
+            "hit": 10
+          }
+        ],
+        "chapter_requirements": null,
+        "character_ids": [
+          "chloe",
+          "hortensia"
+        ],
+        "directional": true,
+        "maximum_rank": "A",
+        "pact_ring_required": false,
+        "point_requirements": [
+          3,
+          6,
+          9
+        ],
+        "starting_points": 1,
+        "starting_rank": ""
+      },
+      {
+        "affinities": [
+          "avoid",
+          "balanced"
+        ],
+        "bonuses": [
+          {
+            "attack": 0,
+            "avoid": 5,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 10
+          },
+          {
+            "attack": 0,
+            "avoid": 5,
+            "critical": 3,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 10
+          },
+          {
+            "attack": 0,
+            "avoid": 10,
+            "critical": 3,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 10
+          }
+        ],
+        "chapter_requirements": null,
+        "character_ids": [
+          "hortensia",
+          "chloe"
+        ],
+        "directional": true,
+        "maximum_rank": "A",
+        "pact_ring_required": false,
+        "point_requirements": [
+          3,
+          6,
+          9
+        ],
+        "starting_points": 1,
+        "starting_rank": ""
+      },
+      {
+        "affinities": [
+          "avoid",
+          "balanced"
+        ],
+        "bonuses": [
+          {
+            "attack": 0,
+            "avoid": 5,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 10
+          },
+          {
+            "attack": 0,
+            "avoid": 5,
+            "critical": 3,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 10
+          },
+          {
+            "attack": 0,
+            "avoid": 10,
+            "critical": 3,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 10
+          }
+        ],
+        "chapter_requirements": null,
+        "character_ids": [
+          "hortensia",
+          "lindon"
+        ],
+        "directional": true,
+        "maximum_rank": "A",
+        "pact_ring_required": false,
+        "point_requirements": [
+          3,
+          3,
+          6
+        ],
+        "starting_points": 1,
+        "starting_rank": ""
+      },
+      {
+        "affinities": [
+          "balanced",
+          "avoid"
+        ],
+        "bonuses": [
+          {
+            "attack": 0,
+            "avoid": 5,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 10
+          },
+          {
+            "attack": 0,
+            "avoid": 5,
+            "critical": 3,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 10
+          },
+          {
+            "attack": 0,
+            "avoid": 5,
+            "critical": 3,
+            "critical_avoid": 5,
+            "defense": 0,
+            "hit": 10
+          }
+        ],
+        "chapter_requirements": null,
+        "character_ids": [
+          "lindon",
+          "hortensia"
+        ],
+        "directional": true,
+        "maximum_rank": "A",
+        "pact_ring_required": false,
+        "point_requirements": [
+          3,
+          3,
+          6
+        ],
+        "starting_points": 1,
+        "starting_rank": ""
+      },
+      {
+        "affinities": [
+          "avoid",
+          "default"
+        ],
+        "bonuses": [
+          {
+            "attack": 0,
+            "avoid": 5,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 10
+          },
+          {
+            "attack": 0,
+            "avoid": 5,
+            "critical": 3,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 10
+          },
+          {
+            "attack": 0,
+            "avoid": 10,
+            "critical": 3,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 10
+          }
+        ],
+        "chapter_requirements": null,
+        "character_ids": [
+          "hortensia",
+          "veyle"
+        ],
+        "directional": true,
+        "maximum_rank": "A",
+        "pact_ring_required": false,
+        "point_requirements": [
+          3,
+          3,
+          6
+        ],
+        "starting_points": 1,
+        "starting_rank": ""
+      },
+      {
+        "affinities": [
+          "default",
+          "avoid"
+        ],
+        "bonuses": [
+          {
+            "attack": 0,
+            "avoid": 0,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 10
+          },
+          {
+            "attack": 0,
+            "avoid": 0,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 10
+          },
+          {
+            "attack": 0,
+            "avoid": 0,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 10
+          }
+        ],
+        "chapter_requirements": null,
+        "character_ids": [
+          "veyle",
+          "hortensia"
+        ],
+        "directional": true,
+        "maximum_rank": "A",
+        "pact_ring_required": false,
+        "point_requirements": [
+          3,
+          3,
+          6
+        ],
+        "starting_points": 1,
+        "starting_rank": ""
+      },
+      {
+        "affinities": [
+          "hit",
+          "balanced"
+        ],
+        "bonuses": [
+          {
+            "attack": 0,
+            "avoid": 0,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 15
+          },
+          {
+            "attack": 0,
+            "avoid": 5,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 15
+          },
+          {
+            "attack": 0,
+            "avoid": 5,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 20
+          }
+        ],
+        "chapter_requirements": null,
+        "character_ids": [
+          "jade",
+          "lindon"
+        ],
+        "directional": true,
+        "maximum_rank": "A",
+        "pact_ring_required": false,
+        "point_requirements": [
+          3,
+          3,
+          6
+        ],
+        "starting_points": 1,
+        "starting_rank": ""
+      },
+      {
+        "affinities": [
+          "balanced",
+          "hit"
+        ],
+        "bonuses": [
+          {
+            "attack": 0,
+            "avoid": 5,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 10
+          },
+          {
+            "attack": 0,
+            "avoid": 5,
+            "critical": 3,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 10
+          },
+          {
+            "attack": 0,
+            "avoid": 5,
+            "critical": 3,
+            "critical_avoid": 5,
+            "defense": 0,
+            "hit": 10
+          }
+        ],
+        "chapter_requirements": null,
+        "character_ids": [
+          "lindon",
+          "jade"
+        ],
+        "directional": true,
+        "maximum_rank": "A",
+        "pact_ring_required": false,
+        "point_requirements": [
+          3,
+          3,
+          6
+        ],
+        "starting_points": 1,
+        "starting_rank": ""
+      },
+      {
+        "affinities": [
+          "balanced",
+          "default"
+        ],
+        "bonuses": [
+          {
+            "attack": 0,
+            "avoid": 5,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 10
+          },
+          {
+            "attack": 0,
+            "avoid": 5,
+            "critical": 3,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 10
+          },
+          {
+            "attack": 0,
+            "avoid": 5,
+            "critical": 3,
+            "critical_avoid": 5,
+            "defense": 0,
+            "hit": 10
+          }
+        ],
+        "chapter_requirements": null,
+        "character_ids": [
+          "lindon",
+          "mauvier"
+        ],
+        "directional": true,
+        "maximum_rank": "A",
+        "pact_ring_required": false,
+        "point_requirements": [
+          3,
+          3,
+          6
+        ],
+        "starting_points": 1,
+        "starting_rank": ""
+      },
+      {
+        "affinities": [
+          "default",
+          "balanced"
+        ],
+        "bonuses": [
+          {
+            "attack": 0,
+            "avoid": 0,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 10
+          },
+          {
+            "attack": 0,
+            "avoid": 0,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 10
+          },
+          {
+            "attack": 0,
+            "avoid": 0,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 10
+          }
+        ],
+        "chapter_requirements": null,
+        "character_ids": [
+          "mauvier",
+          "lindon"
+        ],
+        "directional": true,
+        "maximum_rank": "A",
+        "pact_ring_required": false,
+        "point_requirements": [
+          3,
+          3,
+          6
+        ],
+        "starting_points": 1,
+        "starting_rank": ""
+      },
+      {
+        "affinities": [
+          "balanced",
+          "avoid"
+        ],
+        "bonuses": [
+          {
+            "attack": 0,
+            "avoid": 5,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 10
+          },
+          {
+            "attack": 0,
+            "avoid": 5,
+            "critical": 3,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 10
+          },
+          {
+            "attack": 0,
+            "avoid": 5,
+            "critical": 3,
+            "critical_avoid": 5,
+            "defense": 0,
+            "hit": 10
+          }
+        ],
+        "chapter_requirements": null,
+        "character_ids": [
+          "lindon",
+          "saphir"
+        ],
+        "directional": true,
+        "maximum_rank": "A",
+        "pact_ring_required": false,
+        "point_requirements": [
+          3,
+          3,
+          6
+        ],
+        "starting_points": 1,
+        "starting_rank": ""
+      },
+      {
+        "affinities": [
+          "avoid",
+          "balanced"
+        ],
+        "bonuses": [
+          {
+            "attack": 0,
+            "avoid": 5,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 10
+          },
+          {
+            "attack": 0,
+            "avoid": 5,
+            "critical": 3,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 10
+          },
+          {
+            "attack": 0,
+            "avoid": 10,
+            "critical": 3,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 10
+          }
+        ],
+        "chapter_requirements": null,
+        "character_ids": [
+          "saphir",
+          "lindon"
+        ],
+        "directional": true,
+        "maximum_rank": "A",
+        "pact_ring_required": false,
+        "point_requirements": [
+          3,
+          3,
+          6
+        ],
+        "starting_points": 1,
+        "starting_rank": ""
+      },
+      {
+        "affinities": [
+          "default",
+          "default"
+        ],
+        "bonuses": [
+          {
+            "attack": 0,
+            "avoid": 0,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 10
+          },
+          {
+            "attack": 0,
+            "avoid": 0,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 10
+          },
+          {
+            "attack": 0,
+            "avoid": 0,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 10
+          }
+        ],
+        "chapter_requirements": null,
+        "character_ids": [
+          "mauvier",
+          "veyle"
+        ],
+        "directional": true,
+        "maximum_rank": "A",
+        "pact_ring_required": false,
+        "point_requirements": [
+          3,
+          3,
+          6
+        ],
+        "starting_points": 1,
+        "starting_rank": ""
+      },
+      {
+        "affinities": [
+          "default",
+          "default"
+        ],
+        "bonuses": [
+          {
+            "attack": 0,
+            "avoid": 0,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 10
+          },
+          {
+            "attack": 0,
+            "avoid": 0,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 10
+          },
+          {
+            "attack": 0,
+            "avoid": 0,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 10
+          }
+        ],
+        "chapter_requirements": null,
+        "character_ids": [
+          "veyle",
+          "mauvier"
+        ],
+        "directional": true,
+        "maximum_rank": "A",
+        "pact_ring_required": false,
+        "point_requirements": [
+          3,
+          3,
+          6
+        ],
+        "starting_points": 1,
+        "starting_rank": ""
+      }
+    ],
+    "three_houses": null,
+    "tower": null,
+    "valentia": null
+  },
+  "summary": {
+    "character_ids": [
+      "alear",
+      "alfred",
+      "boucheron",
+      "chloe",
+      "anna",
+      "jade",
+      "zelkov",
+      "hortensia",
+      "lindon",
+      "saphir",
+      "mauvier",
+      "veyle"
+    ],
+    "covered_chapter_ids": [
+      "story:0",
+      "story:1",
+      "story:2",
+      "story:3",
+      "story:4",
+      "story:5",
+      "story:6",
+      "story:7",
+      "story:8",
+      "story:9",
+      "story:10",
+      "story:11",
+      "story:12",
+      "story:13",
+      "story:14",
+      "story:15",
+      "story:16",
+      "story:17",
+      "story:18",
+      "story:19",
+      "story:20",
+      "story:21",
+      "story:22",
+      "story:23",
+      "story:24",
+      "story:25",
+      "story:26",
+      "story:paralogue:mysterious-merchant"
+    ],
+    "drafted_names": [
+      "Alear",
+      "Alfred",
+      "Boucheron",
+      "Chloé",
+      "Anna",
+      "Jade",
+      "Zelkov",
+      "Hortensia",
+      "Lindon",
+      "Saphir",
+      "Mauvier",
+      "Veyle"
+    ],
+    "free_names": [],
+    "required_route_ids": [],
+    "team_size": 12,
+    "tower_size": null
+  }
+}

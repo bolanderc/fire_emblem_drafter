@@ -38,3 +38,10 @@ __all__ += ["FE15", "FE15Options", "ValentiaSupport", "ArmyAssignment", "Valenti
 __all__ += ["FE16", "FE16Options", "SkillRank", "SkillLearnsetEntry", "ThreeHousesCertification", "ThreeHousesClassPath",
             "ThreeHousesDetails", "ThreeHousesRecruitment", "ThreeHousesParalogue", "RecruitmentThreshold",
             "ThreeHousesSupport", "ThreeHousesSupportRank", "ThreeHousesAdjutantBonus"]
+
+from .games.fe17 import FE17, EngageSupport
+from .drafting import (FE17Options, EngageDetails, EngageRecruitment, EngageEmblem, EngageScriptedPairing,
+                       EngageProficiency, EngageClassStep, EngageClassPath, EngageUnlock)
+
+__all__ += ["FE17", "FE17Options", "EngageSupport", "EngageDetails", "EngageRecruitment", "EngageEmblem",
+            "EngageScriptedPairing", "EngageProficiency", "EngageClassStep", "EngageClassPath", "EngageUnlock"]
