@@ -1,6 +1,6 @@
 # Fire Emblem Drafter
 
-A Python library for generating legal Fire Emblem teams, finding compatible support pairings, and reporting required routes and map coverage. Version 0.9.0 supports The Blazing Blade (FE7), The Sacred Stones (FE8), Path of Radiance (FE9), Radiant Dawn (FE10), Shadow Dragon (FE11), Awakening (FE13), Fates (FE14), Echoes: Shadows of Valentia (FE15), and Three Houses (FE16).
+A Python library for generating legal Fire Emblem teams, finding compatible support pairings, and reporting required routes and map coverage. Version 0.10.0 supports The Blazing Blade (FE7), The Sacred Stones (FE8), Path of Radiance (FE9), Radiant Dawn (FE10), Shadow Dragon (FE11), Awakening (FE13), Fates (FE14), Echoes: Shadows of Valentia (FE15), Three Houses (FE16), and Engage (FE17).
 
 ## Installation
 
@@ -57,6 +57,7 @@ Each game has a frozen options dataclass inheriting `BaseDraftOptions`, which co
 | `FE11Options` | `randomize_classes`, `include_gaidens` |
 | `FE13Options` | `include_children`, `avatar_gender`, `parent_draft_policy`, `required_marriages`, `randomize_classes`, `include_spotpass_paralogues`, `include_dlc_classes` |
 | `FE14Options` | `include_children`, `avatar_gender`, `avatar_talent`, `avatar_boon`, `avatar_bane`, `lord_scope`, `parent_draft_policy`, `required_marriages`, `required_friendships`, `randomize_classes`, `include_partner_seals`, `include_friendship_seals`, `owned_campaign_count`, `include_dlc_classes`, `include_dlc_anna` |
+| `FE17Options` | `randomize_emblems`, `randomize_classes`, `include_dlc_emblems`, `include_xenologue_recruits`, `include_xenologue_classes`, `xenologue_cleared_after_chapter` |
 | `FE16Options` | `campaign_pool`, `avatar_gender`, `randomize_classes`, `randomize_dancer`, `dancer_character_id`, `include_ashen_wolves`, `include_dlc_anna`, `include_dlc_classes`, `cindered_shadows_cleared_chapters` |
 | `FE15Options` | `alm_team_size`, `celica_team_size`, `include_postlude`, `thabes_size`, `randomize_classes`, `pitchfork_count`, `allow_dread_fighter_loop`, `include_overclasses`, `include_dlc_supports` |
 
@@ -64,7 +65,7 @@ Import the matching options type from `fire_emblem_drafter` and pass it to `draf
 
 | Option | Behavior |
 | --- | --- |
-| `campaign` | FE7: `lyn`, `eliwood`, `hector`. FE8: `eirika`, `ephraim`, `creature-campaign`. FE9: `story`, `trial-maps`. FE10: `story`. FE11: `normal`, `hard`. FE13: `story`. FE14: `birthright`, `conquest`, `revelation`. FE15: `story`, `act6`. FE16: `crimson-flower`, `silver-snow`, `azure-moon`, `verdant-wind`, `cindered-shadows`, `random` |
+| `campaign` | FE7: `lyn`, `eliwood`, `hector`. FE8: `eirika`, `ephraim`, `creature-campaign`. FE9: `story`, `trial-maps`. FE10: `story`. FE11: `normal`, `hard`. FE13: `story`. FE14: `birthright`, `conquest`, `revelation`. FE15: `story`, `act6`. FE16: `crimson-flower`, `silver-snow`, `azure-moon`, `verdant-wind`, `cindered-shadows`, `random`. FE17: `story` |
 | `team_size` | Number of counted draft slots |
 | `include_lyn` | Include Lyn's story before a main campaign |
 | `include_postlude` | Include Creature Campaign after FE8, Trial Maps after FE9, or Act 6 after FE15's story |
@@ -83,7 +84,7 @@ Import the matching options type from `fire_emblem_drafter` and pass it to `draf
 | `new_game_plus` | FE10: permit Pelleas and Lehran after loading Clear Data (default `False`) |
 | `transferred_a_supports` | FE10: tuple of FE9 A-support character ID pairs (default empty) |
 | `include_gaidens` | FE11: permit feasible gaiden recruits (default `False`) |
-| `randomize_classes` | FE8: choose legal promotion paths. FE9: choose promotion weapon types. FE11: assign tier-legal reclasses. FE13: choose legal base/special classes and promotions. FE16: select legal final classes and development paths (default `False`) |
+| `randomize_classes` | FE8: choose legal promotion paths. FE9: choose promotion weapon types. FE11: assign tier-legal reclasses. FE13: choose legal base/special classes and promotions. FE16: select legal final classes and development paths. FE17: select legal final classes using assigned Emblems (default `False`) |
 | `include_children` | FE13: permit optional child recruits; Lucina remains available (default `True`) |
 | `avatar_gender` | FE13, FE14, FE16: `male`, `female`, or `random` (default) |
 | `parent_draft_policy` | FE13: `any` (default), `fixed`, or `both` |
@@ -440,6 +441,36 @@ Canonical class paths use character-specific preferred or story-associated devel
 
 Support results report legal rank windows and thresholds, linked attack bonuses, gambit bonuses and adjutant effects. Eligible Byleth S-support partners appear in `result.three_houses.s_support_character_ids` without imposing a marriage or ending.
 
+### Engage
+
+FE17 supports the main story, including optional Jean and Anna recruitment and the independent DLC Emblem Bracelets, Fell Xenologue recruits and Xenologue classes. Alear is the required lord when enabled. Coverage includes the solo prologue, all 26 numbered story chapters and paralogues necessary for the draft. Undrafted characters may perform required recruitment talks and story actions.
+
+```python
+from fire_emblem_drafter import FE17, FE17Options, draft
+
+result = draft(FE17, FE17Options(
+    "story", 5, seed=42,
+    randomize_emblems=True,
+    randomize_classes=True,
+))
+
+for emblem in result.engage.emblems:
+    print(emblem.name, emblem.character_id, emblem.usable_story_chapters)
+
+for path in result.engage.class_paths:
+    print(path.character_id, path.final_class_id, path.learned_proficiencies, path.steps)
+```
+
+The 12 base Emblems are assigned permanently, including all enabled DLC Bracelets as seven additional equipment slots. The seeded distribution gives every team member one Emblem before assigning another, so the example has a 3/3/2/2/2 distribution. A unit can equip one of their assigned Emblems at a time. With both randomization options off, Emblem ownership is left to the player. Class randomization automatically enables permanent ownership.
+
+The result separates freely assignable combat windows, scripted holders (including Chapter 11), and Arena training windows. The six Emblems lost at the end of Chapter 10 retain their owners and become usable again upon recovery. Chapter 22 uses scripted Dark Emblem pickups; normal loadouts resume in Chapter 23. Engage+ is a story ability. Craftable Bond Rings remain available outside the draft.
+
+Randomized classes use each unit's starting proficiencies and Arena training with their own Emblems. Proficiencies remain learned even when the source Emblem is absent. Each path reports the final class's weapon variants and ranks, proficiency sources, required bond levels, level requirements, seals, and a joint class-change schedule. The schedule uses the earliest feasible preparation windows given the tracked seal supply, including the Master Seal chest in Anna's paralogue when required; it assumes the player handles character leveling, gold, and Bond Fragments. Optional seal rewards beyond this schedule can enable earlier changes in play.
+
+`include_dlc_emblems=True` includes all seven DLC Bracelets; the six Divine Paralogues required to obtain them are checked when the Bracelets are assigned. `include_xenologue_recruits=True` enables Nel, Rafal, Zelestia, Gregory and Madeline. `include_xenologue_classes=True` enables Enchanter and Mage Cannoneer, with their separate class-change items. Both Xenologue flags assume completion of the six side-story maps after Chapter 6 by default; set `xenologue_cleared_after_chapter` to an integer from 6 to 25 to delay the rewards (Chapters 10 and 21 are excluded because their following battles are consecutive).
+
+The result includes directional support bonuses, point requirements between successive ranks, and eligible Alear Pact Ring partners. The S bonuses require completing The Connector and giving that partner the sole Pact Ring. Support training and the recipient choice are left to the player.
+
 ## Project structure
 
 - `fire_emblem_drafter/models/` contains the shared character, chapter, game, support and route objects.
@@ -452,6 +483,7 @@ Support results report legal rank windows and thresholds, linked attack bonuses,
 - `fire_emblem_drafter/games/fe14/` contains Fates routes, recruitment windows, global marriage/friendship feasibility, class inheritance and directional stance bonuses.
 - `fire_emblem_drafter/games/fe15/` contains Echoes armies, battle availability, class paths, spell learning, and directional supports.
 - `fire_emblem_drafter/games/fe16/` contains Three Houses campaign selection, recruitment, class development, paralogues, skill data and support mechanics.
+- `fire_emblem_drafter/games/fe17/` contains Engage recruitment, class paths, Emblem ownership and availability, and directional supports.
 - `fire_emblem_drafter/drafting/` contains draft options, results and the shared engine.
 - `legacy/fireemblemrandomizer.py` preserves the original script and its existing data for future game implementations.
 
@@ -474,7 +506,7 @@ python -m coverage xml
 
 The coverage configuration measures the production `fire_emblem_drafter` package and requires at least 90% combined coverage. CI applies the same gate on Python 3.8 and 3.12 and uploads a coverage XML report for each version.
 
-The 50 fixed-seed JSON snapshots under `tests/fixtures/drafts/` capture all supported campaigns, optional game modes and representative special rules. Each contains its draft options, the complete structured result, and derived summary values. CI compares them using two different Python hash seeds and verifies that legacy options produce identical results to matching game-specific options.
+The 56 fixed-seed JSON snapshots under `tests/fixtures/drafts/` capture all supported campaigns, optional game modes and representative special rules. Each contains its draft options, the complete structured result, and derived summary values. CI compares them using two different Python hash seeds and verifies that legacy options produce identical results to matching game-specific options.
 
 Run the snapshot checks alone with:
 
@@ -609,3 +641,11 @@ See [CHANGELOG.md](CHANGELOG.md) for release history.
 - [Serenes Forest recruitment](https://serenesforest.net/three-houses/characters/recruitment/), [skill levels](https://serenesforest.net/three-houses/characters/skill-levels/), [budding talents](https://serenesforest.net/three-houses/characters/budding-talents/), [learned spells](https://serenesforest.net/three-houses/characters/learned-spells/), [learned abilities and arts](https://serenesforest.net/three-houses/characters/learned-abilities-arts/), and [classes](https://serenesforest.net/three-houses/classes/detailed-view/).
 - [Triangle Attack recruitment](https://fe16.triangleattack.com/recruitment), [paralogues](https://fe16.triangleattack.com/paralogues), and [class data](https://fe16.triangleattack.com/classes/dlc).
 - [FE3H support points](https://www.fe3h.com/support_points) and [linked attacks](https://www.fe3h.com/linked_attacks).
+
+
+## FE17 sources
+
+- [Triangle Attack recruitment](https://fe17.triangleattack.com/recruitment), [characters](https://fe17.triangleattack.com/characters), and [classes](https://fe17.triangleattack.com/classes).
+- [Serenes Forest Emblem acquisition](https://serenesforest.net/engage/emblems/how-to-obtain/), [paralogues](https://serenesforest.net/engage/miscellaneous/paralogues/), [class weapon data](https://serenesforest.net/engage/classes/other-data/), and [item shop stock](https://serenesforest.net/engage/somniel/item-shop/).
+- [Serenes Forest support list](https://serenesforest.net/engage/characters/support-list/) and [directional support bonuses](https://serenesforest.net/engage/characters/support-bonus/).
+- [Fire Emblem Wiki chapter list](https://fireemblemwiki.org/wiki/List_of_chapters_in_Fire_Emblem_Engage), [proficiencies](https://fireemblemwiki.org/wiki/Proficiency), [DLC content](https://fireemblemwiki.org/wiki/Downloadable_content_in_Fire_Emblem_Engage), and [Chapter 22](https://fireemblemwiki.org/wiki/The_Fell_%26_the_Divine).

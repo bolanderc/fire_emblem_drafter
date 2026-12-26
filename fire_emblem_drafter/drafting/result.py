@@ -289,6 +289,88 @@ class ThreeHousesDetails:
 
 
 @dataclass(frozen=True)
+class EngageRecruitment:
+    character_id: str
+    join_chapter_id: str
+    first_story_chapter: int
+    requirement: str
+    starting_class_id: str
+
+
+@dataclass(frozen=True)
+class EngageEmblem:
+    emblem_id: str
+    name: str
+    character_id: str
+    dlc: bool
+    availability_windows: Tuple[Tuple[int, int], ...]
+    usable_story_chapters: Tuple[int, ...]
+    training_windows: Tuple[Tuple[int, int], ...]
+    proficiency_bond_levels: Tuple[Tuple[str, int], ...]
+    acquisition_paralogue_id: str = ""
+    bond_cap_paralogue_id: str = ""
+
+
+@dataclass(frozen=True)
+class EngageScriptedPairing:
+    chapter: int
+    emblem_id: str
+    character_id: str
+    requirement: str = ""
+
+
+@dataclass(frozen=True)
+class EngageProficiency:
+    weapon_type: str
+    emblem_id: str
+    bond_level: int
+    first_training_chapter: int
+
+
+@dataclass(frozen=True)
+class EngageClassStep:
+    class_id: str
+    seal: str
+    minimum_level: int
+    earliest_chapter: int
+    proficiencies: Tuple[str, ...]
+
+
+@dataclass(frozen=True)
+class EngageClassPath:
+    character_id: str
+    recruitment_class_id: str
+    final_class_id: str
+    initial_proficiencies: Tuple[str, ...]
+    learned_proficiencies: Tuple[EngageProficiency, ...]
+    steps: Tuple[EngageClassStep, ...]
+    weapon_ranks: Tuple[Tuple[str, str], ...]
+    unit_type: str
+
+
+@dataclass(frozen=True)
+class EngageUnlock:
+    chapter_id: str
+    earliest_chapter: int
+    requirement: str
+    required: bool = False
+    unavailable_emblem_id: str = ""
+
+
+@dataclass(frozen=True)
+class EngageDetails:
+    recruitments: Tuple[EngageRecruitment, ...]
+    emblems: Tuple[EngageEmblem, ...]
+    scripted_pairings: Tuple[EngageScriptedPairing, ...]
+    class_paths: Tuple[EngageClassPath, ...]
+    unlocks: Tuple[EngageUnlock, ...]
+    pact_ring_character_ids: Tuple[str, ...]
+    engage_plus_chapter: int = 23
+    xenologue_cleared_after_chapter: Optional[int] = None
+    chapter_22_rule: str = "Base Emblems are collected in battle as Dark Emblems; permanent loadouts resume in Chapter 23."
+
+
+@dataclass(frozen=True)
 class DraftResult:
     game_id: str
     campaign: str
@@ -310,6 +392,7 @@ class DraftResult:
     fates: Optional[FatesDetails] = None
     valentia: Optional[ValentiaDetails] = None
     three_houses: Optional[ThreeHousesDetails] = None
+    engage: Optional[EngageDetails] = None
 
     @property
     def team_size(self) -> int:

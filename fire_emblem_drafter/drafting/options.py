@@ -112,6 +112,16 @@ class FE16Options(BaseDraftOptions):
 
 
 @dataclass(frozen=True)
+class FE17Options(BaseDraftOptions):
+    randomize_emblems: bool = False
+    randomize_classes: bool = False
+    include_dlc_emblems: bool = False
+    include_xenologue_recruits: bool = False
+    include_xenologue_classes: bool = False
+    xenologue_cleared_after_chapter: int = 6
+
+
+@dataclass(frozen=True)
 class DraftOptions:
     """Compatibility options accepted by all games, with the original field order."""
 
@@ -149,6 +159,7 @@ _GAME_OPTIONS = {
     "fe14": FE14Options,
     "fe15": FE15Options,
     "fe16": FE16Options,
+    "fe17": FE17Options,
 }
 
 DraftOptionsInput = Union[BaseDraftOptions, DraftOptions]
@@ -207,8 +218,8 @@ def _validate_legacy_options(game: Game, options: DraftOptions) -> None:
         return
     if options.include_gaidens:
         raise ValueError("Shadow Dragon options require FE11")
-    if options.randomize_classes and game.id not in ("fe8", "fe9", "fe13", "fe14", "fe15", "fe16"):
-        raise ValueError("Class randomization requires FE8, FE9, FE11, FE13, FE14, FE15 or FE16")
+    if options.randomize_classes and game.id not in ("fe8", "fe9", "fe13", "fe14", "fe15", "fe16", "fe17"):
+        raise ValueError("Class randomization requires FE8, FE9, FE11, FE13, FE14, FE15, FE16 or FE17")
     if game.id == "fe10":
         if options.include_lyn or options.include_postlude:
             raise ValueError("Radiant Dawn has one story campaign and no prelude or postlude")
