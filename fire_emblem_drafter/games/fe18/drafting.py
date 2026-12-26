@@ -1,0 +1,182 @@
+"""Seeded route/roster solving for Fortune's Weave."""
+
+import random
+from collections import defaultdict
+from dataclasses import replace
+from itertools import combinations
+from ...drafting.engine import _slot_ids
+from ...drafting.result import (DraftEntry, DraftResult, ChapterCoverage, ClassAssignment, FortuneDetails,
+                                FortuneRecruitment)
+from .budget import plan_recruitments, item_requirement
+from .calendar import action_date, DEADLINES
+from .classes import plan_classes
+from .data import CHARACTERS, QUESTS
+from .game import ROUTES, SALVATION, LORDS, route_recruits, salvation_recruits, story_chapters, quest_chapter, chapter_id, QUEST_ITEMS
+from .supports import attainable_ranks, result_supports
+
+
+def prior_records(options):
+    routes = set(options.completed_routes if options.completed_routes is not None else
+                 (() if options.fresh_start or options.prior_drafts or options.prior_recruits else ROUTES))
+    if not routes <= set(ROUTES):
+        raise ValueError("Unknown completed Flame Lord route")
+    quests = set(options.completed_quests or ())
+    records = defaultdict(dict)
+    assume = options.prior_recruits is None and not options.prior_drafts and not options.fresh_start
+    if assume:
+        for route in routes:
+            for unit in route_recruits(route):
+                records[unit][route] = CHARACTERS[unit][2]
+    for route, units in (options.prior_recruits or {}).items():
+        if route not in ROUTES or not set(units) <= set(route_recruits(route)):
+            raise ValueError("Invalid prior route roster")
+        routes.add(route)
+        for unit in units:
+            records[unit][route] = CHARACTERS[unit][2]
+    seen = set()
+    for result in options.prior_drafts:
+        if not isinstance(result, DraftResult) or result.game_id != "fe18" or result.campaign not in ROUTES or not result.fortunes_weave:
+            raise ValueError("Prior drafts must be Fortune's Weave Parts I–II draft results")
+        if result.campaign in seen:
+            raise ValueError("Supply one prior draft per Flame Lord")
+        seen.add(result.campaign)
+        routes.add(result.campaign)
+        for path in result.fortunes_weave.class_paths:
+            records[path.character_id][result.campaign] = path.final_class_id
+        quests.update(result.fortunes_weave.required_quest_ids)
+        quests.update(result.fortunes_weave.budget.completed_quest_ids)
+    return records, tuple(sorted(routes)), quests, assume
+
+
+def recruitment_details(route, row, chapter, turn):
+    first = "1449-" + row.date if row.date else f"1449-{row.month:02}" if row.month else ""
+    date = action_date(route, chapter, turn)
+    items = list(row.items)
+    items.extend(QUEST_ITEMS[q] for q in row.quests if q in QUEST_ITEMS)
+    quest_deadlines = [QUESTS[q][2][route][1] for q in row.quests if q in QUESTS and route in QUESTS[q][2]
+                       and QUESTS[q][2][route][1]]
+    deadline = min(quest_deadlines) if quest_deadlines else DEADLINES.get(route, {}).get(12, "") if route in ROUTES else ""
+    return FortuneRecruitment(row.unit, row.method, row.contact, first, row.earliest,
+                              first if row.contact == row.earliest else "", chapter, date, deadline,
+                              row.renown, row.support, row.gold, tuple(item_requirement(*item) for item in items),
+                              row.quests, row.choices, row.requirement, "day" if date else "month" if first else "chapter")
+
+
+def solve_route(game, options, rng, route):
+    if route == SALVATION:
+        records, completed_routes, quests, assume = prior_records(options)
+        recruits = salvation_recruits(records, completed_routes, quests, assume)
+    else:
+        recruits = route_recruits(route)
+        completed_routes = tuple(sorted(options.completed_routes if options.completed_routes is not None else
+                                        (() if options.fresh_start else ROUTES)))
+    required = _slot_ids(game, options.required_characters)
+    excluded = _slot_ids(game, options.excluded_characters)
+    if options.require_lords:
+        required |= {unit for unit, row in recruits.items() if row.method == "lord"}
+    if options.require_auto_recruits:
+        required |= {unit for unit, row in recruits.items() if row.method in ("auto", "tutorial")}
+    free = {unit for unit in required if unit in LORDS and options.require_lords and not options.lords_count_toward_size}
+    candidates = set(recruits) - excluded
+    if not required <= candidates or len(required - free) > options.team_size or options.team_size > len(candidates - free):
+        raise ValueError("No legal Fortune's Weave roster satisfies required characters and team size")
+    pool = sorted(candidates - required)
+    rng.shuffle(pool)
+    size = options.team_size - len(required - free)
+    initial = set(story_chapters(route, recruits, {})[0].available_character_ids)
+    gender = rng.choice(("m", "f")) if options.avatar_gender == "random" else options.avatar_gender
+    # Prefer independently shuffled rosters; exhaust combinations for small
+    # requests. Larger searches use bounded seeded sampling for practical API latency.
+    tried = set()
+    samples = [tuple(pool[:size])]
+    samples.extend(tuple(sorted(rng.sample(pool, size))) for _ in range(250))
+    samples.extend(combinations(pool, size) if size <= 2 else ())
+    for extra in samples:
+        selected = required | set(extra)
+        key = frozenset(selected)
+        if key in tried:
+            continue
+        tried.add(key)
+        if options.require_chapter_coverage and not selected & initial:
+            continue
+        if options.require_recruit_supports:
+            potential = defaultdict(set)
+            for support in game.supports:
+                if set(support.character_ids) <= selected and attainable_ranks(support, route, selected):
+                    a, b = support.character_ids
+                    potential[a].add(b)
+                    potential[b].add(a)
+            if any(not potential[unit] for unit in selected if recruits[unit].method == "optional"):
+                continue
+        plan = plan_recruitments(route, recruits, selected, options)
+        if plan is None:
+            continue
+        ledger, planned, quest_ids = plan
+        joins = {unit: chapter for unit, (chapter, _) in planned.items()}
+        classes = plan_classes(route, recruits, selected, planned, options, rng, ledger, gender)
+        if classes is None:
+            continue
+        paths, ledger = classes
+        supports = result_supports(game, route, selected, paths, joins)
+        partners = defaultdict(list)
+        for support in supports:
+            if support.conversation_ranks:
+                a, b = support.character_ids
+                partners[a].append(b)
+                partners[b].append(a)
+        if options.require_recruit_supports and any(not partners[unit] for unit in selected if recruits[unit].method == "optional"):
+            continue
+        quest_ids.update(q for path in paths for step in path.steps for q in step.quest_ids)
+        quests = tuple(quest_chapter(route, q, (QUESTS[q][2][route][0] or next((step.planned_chapter for path in paths for step in path.steps if q in step.quest_ids), 12)), recruits, joins)
+                       for q in sorted(quest_ids) if QUESTS[q][7] or q.startswith("para-") or q == "q-047")
+        chapters = story_chapters(route, recruits, joins)
+        coverage = tuple(ChapterCoverage(chapter, tuple(sorted(selected & set(chapter.available_character_ids))))
+                         for chapter in chapters + quests)
+        if options.require_chapter_coverage and not all(row.covered for row in coverage):
+            continue
+        entries = tuple(DraftEntry(character.id, (replace(character, recruitment_chapter_ids=(chapter_id(route, joins[character.id]),),
+                              recruitment_requirement=recruits[character.id].requirement),))
+                        for character in game.characters if character.id in selected)
+        details = FortuneDetails(tuple(recruitment_details(route, recruits[unit], *planned[unit]) for unit in sorted(selected)),
+                                 paths, ledger.finish(), gender, completed_routes,
+                                 tuple((unit, tuple(sorted(partners[unit]))) for unit in sorted(selected)),
+                                 tuple(sorted(quest_ids)))
+        assignments = tuple(ClassAssignment(path.character_id, path.recruitment_class_id, path.final_class_id,
+                              intermediate_class_ids=tuple(step.class_id for step in path.steps[:-1])) for path in paths)
+        return DraftResult(game.id, route, False, tuple(e for e in entries if e.id not in free),
+                           tuple(e for e in entries if e.id in free), supports, (), quests, coverage,
+                           coverage_feasible=all(row.covered for row in coverage), class_assignments=assignments,
+                           fortunes_weave=details)
+    raise ValueError(f"No feasible Fortune's Weave draft found for {route} with these constraints")
+
+
+def draft_fortunes_weave(game, options):
+    if options.route_choices:
+        raise ValueError("Select a Flame Lord via campaign or campaign_pool")
+    if options.avatar_gender not in ("m", "f", "random"):
+        raise ValueError("avatar_gender must be m, f or random")
+    for value in (options.starting_gold, options.starting_renown_points, *options.starting_inventory.values(),
+                  *options.starting_support_points.values()):
+        if type(value) is not int or value < 0:
+            raise ValueError("Starting resources must be nonnegative integers")
+    if set(options.completed_quests or ()) - set(QUESTS):
+        raise ValueError("Unknown completed quest")
+    if options.completed_routes is not None and not set(options.completed_routes) <= set(ROUTES):
+        raise ValueError("Unknown completed Flame Lord route")
+    if options.campaign != "salvation" and (options.prior_drafts or options.prior_recruits is not None):
+        raise ValueError("Prior draft records are only accepted for Salvation")
+    rng = random.Random(options.seed)
+    if options.campaign == "random":
+        pool = list(options.campaign_pool if options.campaign_pool is not None else ROUTES)
+        if not pool or len(set(pool)) != len(pool) or not set(pool) <= set(ROUTES):
+            raise ValueError("Random campaign pool must contain distinct Flame Lords")
+        rng.shuffle(pool)
+        for route in pool:
+            try:
+                return solve_route(game, options, rng, route)
+            except ValueError:
+                continue
+        raise ValueError("No feasible draft in the requested campaign pool")
+    if options.campaign_pool is not None:
+        raise ValueError("campaign_pool requires campaign=random")
+    return solve_route(game, options, rng, options.campaign)

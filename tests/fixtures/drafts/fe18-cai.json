@@ -1,0 +1,7319 @@
+{
+  "options": {
+    "avatar_gender": "random",
+    "campaign": "cai",
+    "campaign_pool": null,
+    "completed_quests": null,
+    "completed_routes": null,
+    "excluded_characters": [],
+    "fresh_start": false,
+    "include_limited_classes": false,
+    "lords_count_toward_size": true,
+    "prior_drafts": [],
+    "prior_recruits": null,
+    "randomize_classes": false,
+    "require_auto_recruits": true,
+    "require_chapter_coverage": true,
+    "require_lords": true,
+    "require_recruit_supports": false,
+    "required_characters": [],
+    "route_choices": {},
+    "seed": 42,
+    "starting_gold": 0,
+    "starting_inventory": {},
+    "starting_renown_points": 0,
+    "starting_support_points": {},
+    "team_size": 6
+  },
+  "result": {
+    "awakening": null,
+    "campaign": "cai",
+    "chapter_coverage": [
+      {
+        "chapter": {
+          "available_character_ids": [
+            "cai",
+            "peter",
+            "tialla"
+          ],
+          "campaign": "cai",
+          "free_guest_character_ids": [],
+          "id": "cai:part1:1",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "Uproar in Ribeira",
+          "number": "1",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "cai",
+          "peter",
+          "tialla"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "cai",
+            "peter",
+            "tialla"
+          ],
+          "campaign": "cai",
+          "free_guest_character_ids": [],
+          "id": "cai:part1:2",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "Road to the Capital",
+          "number": "2",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "cai",
+          "peter",
+          "tialla"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "cai",
+            "catania",
+            "dante",
+            "goliath",
+            "guzran",
+            "io",
+            "jester",
+            "loretta",
+            "ninae",
+            "noctula",
+            "nydine",
+            "peter",
+            "sofia",
+            "tialla",
+            "yang-jie"
+          ],
+          "campaign": "cai",
+          "free_guest_character_ids": [],
+          "id": "cai:part1:3",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "Partings and Hopes",
+          "number": "3",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "cai",
+          "guzran",
+          "peter",
+          "tialla"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "cai",
+            "catania",
+            "dadao",
+            "dante",
+            "fianna",
+            "goliath",
+            "guzran",
+            "io",
+            "jester",
+            "lilian",
+            "loretta",
+            "lysander",
+            "mu",
+            "nezha",
+            "ninae",
+            "noctula",
+            "nydine",
+            "peter",
+            "seteth",
+            "simon",
+            "sofia",
+            "tialla",
+            "yang-jie"
+          ],
+          "campaign": "cai",
+          "free_guest_character_ids": [],
+          "id": "cai:part1:4",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "Festival of the Strong",
+          "number": "4",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "cai",
+          "guzran",
+          "peter",
+          "tialla"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "cai",
+            "catania",
+            "dadao",
+            "dante",
+            "esmeralda",
+            "fianna",
+            "goliath",
+            "guzran",
+            "io",
+            "jester",
+            "lilian",
+            "loretta",
+            "lysander",
+            "majide",
+            "mikaela",
+            "mu",
+            "nezha",
+            "ninae",
+            "noctula",
+            "nydine",
+            "olympia",
+            "peter",
+            "seteth",
+            "simon",
+            "sirocco",
+            "sofia",
+            "tialla",
+            "yang-jie",
+            "zarcone"
+          ],
+          "campaign": "cai",
+          "free_guest_character_ids": [],
+          "id": "cai:part1:5",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "Cai's Battle",
+          "number": "5",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "cai",
+          "guzran",
+          "peter",
+          "tialla"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "benditz",
+            "cai",
+            "catania",
+            "dadao",
+            "dante",
+            "esmeralda",
+            "fianna",
+            "goliath",
+            "guzran",
+            "io",
+            "jasmine",
+            "jester",
+            "kiroc",
+            "lilian",
+            "loretta",
+            "ludia",
+            "lysander",
+            "majide",
+            "mikaela",
+            "mu",
+            "nezha",
+            "ninae",
+            "noctula",
+            "nydine",
+            "olympia",
+            "peter",
+            "seteth",
+            "simon",
+            "sirocco",
+            "sofia",
+            "tialla",
+            "ultand",
+            "yang-jie",
+            "zarcone"
+          ],
+          "campaign": "cai",
+          "free_guest_character_ids": [],
+          "id": "cai:part1:6",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "To the Land of Cybele",
+          "number": "6",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "cai",
+          "guzran",
+          "peter",
+          "tialla",
+          "ultand"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "alexandra",
+            "benditz",
+            "cai",
+            "catania",
+            "dadao",
+            "dante",
+            "esmeralda",
+            "fianna",
+            "goliath",
+            "guzran",
+            "halvin",
+            "io",
+            "jasmine",
+            "jester",
+            "kiroc",
+            "lilian",
+            "loretta",
+            "ludia",
+            "lysander",
+            "majide",
+            "mikaela",
+            "mu",
+            "nezha",
+            "ninae",
+            "noctula",
+            "nuzzuo",
+            "nydine",
+            "olympia",
+            "peter",
+            "seteth",
+            "simon",
+            "sirocco",
+            "sofia",
+            "tialla",
+            "ultand",
+            "yang-jie",
+            "zarcone"
+          ],
+          "campaign": "cai",
+          "free_guest_character_ids": [],
+          "id": "cai:part1:7",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "Opposed Agendas",
+          "number": "7",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "cai",
+          "guzran",
+          "halvin",
+          "peter",
+          "tialla",
+          "ultand"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "alexandra",
+            "benditz",
+            "cai",
+            "catania",
+            "dadao",
+            "dante",
+            "esmeralda",
+            "fianna",
+            "goliath",
+            "guzran",
+            "halvin",
+            "inyoni",
+            "io",
+            "jasmine",
+            "jester",
+            "kiroc",
+            "lilian",
+            "loretta",
+            "ludia",
+            "lysander",
+            "majide",
+            "mikaela",
+            "mu",
+            "nezha",
+            "ninae",
+            "noctula",
+            "nuzzuo",
+            "nydine",
+            "olympia",
+            "peter",
+            "seteth",
+            "simon",
+            "sirocco",
+            "sofia",
+            "tialla",
+            "ultand",
+            "yang-jie",
+            "zarcone"
+          ],
+          "campaign": "cai",
+          "free_guest_character_ids": [],
+          "id": "cai:part1:8",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "Unyielding Feelings",
+          "number": "8",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "cai",
+          "guzran",
+          "halvin",
+          "peter",
+          "tialla",
+          "ultand"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "alexandra",
+            "benditz",
+            "cai",
+            "catania",
+            "dadao",
+            "dante",
+            "esmeralda",
+            "fianna",
+            "goliath",
+            "guzran",
+            "halvin",
+            "inyoni",
+            "io",
+            "jasmine",
+            "jester",
+            "kiroc",
+            "lilian",
+            "loretta",
+            "ludia",
+            "lysander",
+            "majide",
+            "mikaela",
+            "mu",
+            "nezha",
+            "ninae",
+            "noctula",
+            "nuzzuo",
+            "nydine",
+            "olympia",
+            "peter",
+            "seteth",
+            "simon",
+            "sirocco",
+            "sofia",
+            "tialla",
+            "ultand",
+            "yang-jie",
+            "zarcone"
+          ],
+          "campaign": "cai",
+          "free_guest_character_ids": [],
+          "id": "cai:part1:9",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "Mystery at Aurora's Temple",
+          "number": "9",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "cai",
+          "guzran",
+          "halvin",
+          "peter",
+          "tialla",
+          "ultand"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "alexandra",
+            "benditz",
+            "cai",
+            "catania",
+            "dadao",
+            "dante",
+            "esmeralda",
+            "fianna",
+            "goliath",
+            "guzran",
+            "halvin",
+            "inyoni",
+            "io",
+            "jasmine",
+            "jester",
+            "kiroc",
+            "lilian",
+            "loretta",
+            "ludia",
+            "lysander",
+            "majide",
+            "mikaela",
+            "mu",
+            "nezha",
+            "ninae",
+            "noctula",
+            "nuzzuo",
+            "nydine",
+            "olympia",
+            "peppe",
+            "peter",
+            "seteth",
+            "simon",
+            "sirocco",
+            "sofia",
+            "tialla",
+            "ultand",
+            "ursula",
+            "yang-jie",
+            "zarcone"
+          ],
+          "campaign": "cai",
+          "free_guest_character_ids": [],
+          "id": "cai:part1:10",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "Precious Time",
+          "number": "10",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "cai",
+          "guzran",
+          "halvin",
+          "peter",
+          "tialla",
+          "ultand"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "alexandra",
+            "benditz",
+            "cai",
+            "catania",
+            "dadao",
+            "dante",
+            "diego",
+            "esmeralda",
+            "fianna",
+            "goliath",
+            "guzran",
+            "halvin",
+            "inyoni",
+            "io",
+            "jasmine",
+            "jester",
+            "kiroc",
+            "lilian",
+            "loretta",
+            "ludia",
+            "lysander",
+            "majide",
+            "mikaela",
+            "mu",
+            "nezha",
+            "ninae",
+            "noctula",
+            "nuzzuo",
+            "nydine",
+            "olympia",
+            "peppe",
+            "peter",
+            "seteth",
+            "simon",
+            "sirocco",
+            "sofia",
+            "tialla",
+            "ultand",
+            "ursula",
+            "yang-jie",
+            "zarcone"
+          ],
+          "campaign": "cai",
+          "free_guest_character_ids": [],
+          "id": "cai:part1:11",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "Dagda's Cauldron",
+          "number": "11",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "cai",
+          "guzran",
+          "halvin",
+          "peter",
+          "tialla",
+          "ultand"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "alexandra",
+            "benditz",
+            "cai",
+            "catania",
+            "dadao",
+            "dante",
+            "diego",
+            "esmeralda",
+            "fianna",
+            "goliath",
+            "guzran",
+            "halvin",
+            "inyoni",
+            "io",
+            "jasmine",
+            "jester",
+            "kiroc",
+            "lilian",
+            "loretta",
+            "ludia",
+            "lysander",
+            "majide",
+            "mikaela",
+            "mu",
+            "nezha",
+            "ninae",
+            "noctula",
+            "nuzzuo",
+            "nydine",
+            "olympia",
+            "peppe",
+            "peter",
+            "seteth",
+            "simon",
+            "sirocco",
+            "sofia",
+            "tialla",
+            "ultand",
+            "ursula",
+            "yang-jie",
+            "zarcone"
+          ],
+          "campaign": "cai",
+          "free_guest_character_ids": [],
+          "id": "cai:part1:12",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "Just One Wish",
+          "number": "12",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "cai",
+          "guzran",
+          "halvin",
+          "peter",
+          "tialla",
+          "ultand"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "alexandra",
+            "benditz",
+            "cai",
+            "catania",
+            "dadao",
+            "dante",
+            "diego",
+            "esmeralda",
+            "fianna",
+            "goliath",
+            "guzran",
+            "halvin",
+            "inyoni",
+            "io",
+            "jasmine",
+            "jester",
+            "kiroc",
+            "lilian",
+            "loretta",
+            "ludia",
+            "lysander",
+            "majide",
+            "mikaela",
+            "mu",
+            "nezha",
+            "ninae",
+            "noctula",
+            "nuzzuo",
+            "nydine",
+            "olympia",
+            "peppe",
+            "peter",
+            "seteth",
+            "simon",
+            "sirocco",
+            "sofia",
+            "tialla",
+            "ultand",
+            "ursula",
+            "yang-jie",
+            "zarcone"
+          ],
+          "campaign": "cai",
+          "free_guest_character_ids": [],
+          "id": "cai:part2:1",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "The Battle of Klytius Plains",
+          "number": "13",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "cai",
+          "guzran",
+          "halvin",
+          "peter",
+          "tialla",
+          "ultand"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "alexandra",
+            "benditz",
+            "cai",
+            "catania",
+            "dadao",
+            "dante",
+            "diego",
+            "esmeralda",
+            "fianna",
+            "goliath",
+            "guzran",
+            "halvin",
+            "inyoni",
+            "io",
+            "jasmine",
+            "jester",
+            "kiroc",
+            "lilian",
+            "loretta",
+            "ludia",
+            "lysander",
+            "majide",
+            "mikaela",
+            "mu",
+            "nezha",
+            "ninae",
+            "noctula",
+            "nuzzuo",
+            "nydine",
+            "olympia",
+            "peppe",
+            "peter",
+            "seteth",
+            "simon",
+            "sirocco",
+            "sofia",
+            "tialla",
+            "ultand",
+            "ursula",
+            "yang-jie",
+            "zarcone"
+          ],
+          "campaign": "cai",
+          "free_guest_character_ids": [],
+          "id": "cai:part2:2",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "Showdown at Agris Stronghold",
+          "number": "14",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "cai",
+          "guzran",
+          "halvin",
+          "peter",
+          "tialla",
+          "ultand"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "alexandra",
+            "benditz",
+            "cai",
+            "catania",
+            "dadao",
+            "dante",
+            "diego",
+            "esmeralda",
+            "fianna",
+            "goliath",
+            "guzran",
+            "halvin",
+            "inyoni",
+            "io",
+            "jasmine",
+            "jester",
+            "kiroc",
+            "lilian",
+            "loretta",
+            "ludia",
+            "lysander",
+            "majide",
+            "mikaela",
+            "mu",
+            "nezha",
+            "ninae",
+            "noctula",
+            "nuzzuo",
+            "nydine",
+            "olympia",
+            "peppe",
+            "peter",
+            "seteth",
+            "simon",
+            "sirocco",
+            "sofia",
+            "tialla",
+            "ultand",
+            "ursula",
+            "yang-jie",
+            "zarcone"
+          ],
+          "campaign": "cai",
+          "free_guest_character_ids": [],
+          "id": "cai:part2:3",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "Beyond the Salt Road",
+          "number": "15",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "cai",
+          "guzran",
+          "halvin",
+          "peter",
+          "tialla",
+          "ultand"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "alexandra",
+            "benditz",
+            "cai",
+            "catania",
+            "dadao",
+            "dante",
+            "diego",
+            "esmeralda",
+            "fianna",
+            "goliath",
+            "guzran",
+            "halvin",
+            "inyoni",
+            "io",
+            "jasmine",
+            "jester",
+            "kiroc",
+            "lilian",
+            "loretta",
+            "ludia",
+            "lysander",
+            "majide",
+            "mikaela",
+            "mu",
+            "nezha",
+            "ninae",
+            "noctula",
+            "nuzzuo",
+            "nydine",
+            "olympia",
+            "peppe",
+            "peter",
+            "seteth",
+            "simon",
+            "sirocco",
+            "sofia",
+            "tialla",
+            "ultand",
+            "ursula",
+            "yang-jie",
+            "zarcone"
+          ],
+          "campaign": "cai",
+          "free_guest_character_ids": [],
+          "id": "cai:part2:4",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "The Storming of Dagsion",
+          "number": "16",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "cai",
+          "guzran",
+          "halvin",
+          "peter",
+          "tialla",
+          "ultand"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "alexandra",
+            "benditz",
+            "cai",
+            "catania",
+            "dadao",
+            "dante",
+            "diego",
+            "esmeralda",
+            "fianna",
+            "goliath",
+            "guzran",
+            "halvin",
+            "inyoni",
+            "io",
+            "jasmine",
+            "jester",
+            "kiroc",
+            "lilian",
+            "loretta",
+            "ludia",
+            "lysander",
+            "majide",
+            "mikaela",
+            "mu",
+            "nezha",
+            "ninae",
+            "noctula",
+            "nuzzuo",
+            "nydine",
+            "olympia",
+            "peppe",
+            "peter",
+            "seteth",
+            "simon",
+            "sirocco",
+            "sofia",
+            "tialla",
+            "ultand",
+            "ursula",
+            "yang-jie",
+            "zarcone"
+          ],
+          "campaign": "cai",
+          "free_guest_character_ids": [],
+          "id": "cai:part2:5",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "Divine Emperor Dagda",
+          "number": "17",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "cai",
+          "guzran",
+          "halvin",
+          "peter",
+          "tialla",
+          "ultand"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "alexandra",
+            "benditz",
+            "cai",
+            "catania",
+            "dadao",
+            "dante",
+            "diego",
+            "esmeralda",
+            "fianna",
+            "goliath",
+            "guzran",
+            "halvin",
+            "inyoni",
+            "io",
+            "jasmine",
+            "jester",
+            "kiroc",
+            "lilian",
+            "loretta",
+            "ludia",
+            "lysander",
+            "majide",
+            "mikaela",
+            "mu",
+            "nezha",
+            "ninae",
+            "noctula",
+            "nuzzuo",
+            "nydine",
+            "olympia",
+            "peppe",
+            "peter",
+            "seteth",
+            "simon",
+            "sirocco",
+            "sofia",
+            "tialla",
+            "ultand",
+            "ursula",
+            "yang-jie",
+            "zarcone"
+          ],
+          "campaign": "cai",
+          "free_guest_character_ids": [],
+          "id": "cai:part2:6",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "The Underworld Incarnate",
+          "number": "18",
+          "optional": false,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "usable_character_ids": [
+          "cai",
+          "guzran",
+          "halvin",
+          "peter",
+          "tialla",
+          "ultand"
+        ]
+      }
+    ],
+    "class_assignments": [
+      {
+        "assigned_class_id": "bardinger",
+        "canon_class_id": "commoner",
+        "character_id": "cai",
+        "earliest_reclass_chapter_id": "",
+        "intermediate_class_ids": [
+          "ornius-rider",
+          "armored-ornius-rider"
+        ],
+        "promotion_class_id": "",
+        "promotion_weapon_type": ""
+      },
+      {
+        "assigned_class_id": "warrior",
+        "canon_class_id": "gladiator",
+        "character_id": "guzran",
+        "earliest_reclass_chapter_id": "",
+        "intermediate_class_ids": [
+          "brigand"
+        ],
+        "promotion_class_id": "",
+        "promotion_weapon_type": ""
+      },
+      {
+        "assigned_class_id": "sniper",
+        "canon_class_id": "hunter",
+        "character_id": "halvin",
+        "earliest_reclass_chapter_id": "",
+        "intermediate_class_ids": [
+          "charioteer"
+        ],
+        "promotion_class_id": "",
+        "promotion_weapon_type": ""
+      },
+      {
+        "assigned_class_id": "warrior",
+        "canon_class_id": "commoner",
+        "character_id": "peter",
+        "earliest_reclass_chapter_id": "",
+        "intermediate_class_ids": [
+          "soldier",
+          "archer"
+        ],
+        "promotion_class_id": "",
+        "promotion_weapon_type": ""
+      },
+      {
+        "assigned_class_id": "commoner",
+        "canon_class_id": "commoner",
+        "character_id": "tialla",
+        "earliest_reclass_chapter_id": "",
+        "intermediate_class_ids": [],
+        "promotion_class_id": "",
+        "promotion_weapon_type": ""
+      },
+      {
+        "assigned_class_id": "diviner",
+        "canon_class_id": "diviner",
+        "character_id": "ultand",
+        "earliest_reclass_chapter_id": "",
+        "intermediate_class_ids": [],
+        "promotion_class_id": "",
+        "promotion_weapon_type": ""
+      }
+    ],
+    "coverage_feasible": true,
+    "drafted": [
+      {
+        "characters": [
+          {
+            "affinity": "",
+            "draft_slot_id": "",
+            "free": false,
+            "id": "cai",
+            "is_lord": true,
+            "name": "Cai",
+            "postlude_minimum_clears": 0,
+            "postlude_unlock": "",
+            "recruitment_chapter_ids": [
+              "cai:part1:1"
+            ],
+            "recruitment_requirement": "",
+            "support_partner_ids": [
+              "alexandra",
+              "anatolia",
+              "aswan",
+              "benditz",
+              "bertrand",
+              "bonaventure",
+              "buccar",
+              "catania",
+              "centurio",
+              "creek",
+              "dadao",
+              "dante",
+              "diego",
+              "dietrich",
+              "eshmel",
+              "esmeralda",
+              "fabio",
+              "fianna",
+              "gaitz",
+              "goliath",
+              "guzran",
+              "halvin",
+              "hong-hua",
+              "inyoni",
+              "io",
+              "jasmine",
+              "jester",
+              "kiroc",
+              "klapka",
+              "leda",
+              "lilian",
+              "loretta",
+              "ludia",
+              "lysander",
+              "majide",
+              "mikaela",
+              "mu",
+              "nathan",
+              "nezha",
+              "ninae",
+              "noctula",
+              "nuzzuo",
+              "nydine",
+              "olympia",
+              "orchel",
+              "peppe",
+              "peter",
+              "seteth",
+              "sha-lan",
+              "simon",
+              "sirocco",
+              "sofia",
+              "tahonia",
+              "talimun",
+              "theodora",
+              "tialla",
+              "tobias",
+              "troy",
+              "ultand",
+              "ursula",
+              "yang-jie",
+              "zarcone"
+            ]
+          }
+        ],
+        "id": "cai"
+      },
+      {
+        "characters": [
+          {
+            "affinity": "",
+            "draft_slot_id": "",
+            "free": false,
+            "id": "guzran",
+            "is_lord": false,
+            "name": "Guzran",
+            "postlude_minimum_clears": 0,
+            "postlude_unlock": "",
+            "recruitment_chapter_ids": [
+              "cai:part1:3"
+            ],
+            "recruitment_requirement": "",
+            "support_partner_ids": [
+              "alexandra",
+              "anatolia",
+              "aswan",
+              "benditz",
+              "bertrand",
+              "bonaventure",
+              "buccar",
+              "cai",
+              "catania",
+              "centurio",
+              "creek",
+              "dadao",
+              "dante",
+              "diego",
+              "dietrich",
+              "eshmel",
+              "esmeralda",
+              "fabio",
+              "fianna",
+              "gaitz",
+              "goliath",
+              "halvin",
+              "hong-hua",
+              "inyoni",
+              "io",
+              "jasmine",
+              "jester",
+              "kiroc",
+              "klapka",
+              "leda",
+              "lilian",
+              "loretta",
+              "ludia",
+              "lysander",
+              "majide",
+              "mikaela",
+              "mu",
+              "nathan",
+              "nezha",
+              "ninae",
+              "noctula",
+              "nuzzuo",
+              "nydine",
+              "olympia",
+              "orchel",
+              "peppe",
+              "peter",
+              "seteth",
+              "sha-lan",
+              "simon",
+              "sirocco",
+              "sofia",
+              "tahonia",
+              "talimun",
+              "theodora",
+              "tialla",
+              "tobias",
+              "troy",
+              "ultand",
+              "ursula",
+              "yang-jie",
+              "zarcone"
+            ]
+          }
+        ],
+        "id": "guzran"
+      },
+      {
+        "characters": [
+          {
+            "affinity": "",
+            "draft_slot_id": "",
+            "free": false,
+            "id": "peter",
+            "is_lord": false,
+            "name": "Peter",
+            "postlude_minimum_clears": 0,
+            "postlude_unlock": "",
+            "recruitment_chapter_ids": [
+              "cai:part1:1"
+            ],
+            "recruitment_requirement": "",
+            "support_partner_ids": [
+              "alexandra",
+              "anatolia",
+              "aswan",
+              "benditz",
+              "bertrand",
+              "bonaventure",
+              "buccar",
+              "cai",
+              "catania",
+              "centurio",
+              "creek",
+              "dadao",
+              "dante",
+              "diego",
+              "dietrich",
+              "eshmel",
+              "esmeralda",
+              "fabio",
+              "fianna",
+              "gaitz",
+              "goliath",
+              "guzran",
+              "halvin",
+              "hong-hua",
+              "inyoni",
+              "io",
+              "jasmine",
+              "jester",
+              "kiroc",
+              "klapka",
+              "leda",
+              "lilian",
+              "loretta",
+              "ludia",
+              "lysander",
+              "majide",
+              "mikaela",
+              "mu",
+              "nathan",
+              "nezha",
+              "ninae",
+              "noctula",
+              "nuzzuo",
+              "nydine",
+              "olympia",
+              "orchel",
+              "peppe",
+              "seteth",
+              "sha-lan",
+              "simon",
+              "sirocco",
+              "sofia",
+              "tahonia",
+              "talimun",
+              "theodora",
+              "tialla",
+              "tobias",
+              "troy",
+              "ultand",
+              "ursula",
+              "yang-jie",
+              "zarcone"
+            ]
+          }
+        ],
+        "id": "peter"
+      },
+      {
+        "characters": [
+          {
+            "affinity": "",
+            "draft_slot_id": "",
+            "free": false,
+            "id": "tialla",
+            "is_lord": false,
+            "name": "Tialla",
+            "postlude_minimum_clears": 0,
+            "postlude_unlock": "",
+            "recruitment_chapter_ids": [
+              "cai:part1:1"
+            ],
+            "recruitment_requirement": "",
+            "support_partner_ids": [
+              "alexandra",
+              "anatolia",
+              "aswan",
+              "benditz",
+              "bertrand",
+              "bonaventure",
+              "buccar",
+              "cai",
+              "catania",
+              "centurio",
+              "creek",
+              "dadao",
+              "dante",
+              "diego",
+              "dietrich",
+              "eshmel",
+              "esmeralda",
+              "fabio",
+              "fianna",
+              "gaitz",
+              "goliath",
+              "guzran",
+              "halvin",
+              "hong-hua",
+              "inyoni",
+              "io",
+              "jasmine",
+              "jester",
+              "kiroc",
+              "klapka",
+              "leda",
+              "lilian",
+              "loretta",
+              "ludia",
+              "lysander",
+              "majide",
+              "mikaela",
+              "mu",
+              "nathan",
+              "nezha",
+              "ninae",
+              "noctula",
+              "nuzzuo",
+              "nydine",
+              "olympia",
+              "orchel",
+              "peppe",
+              "peter",
+              "seteth",
+              "sha-lan",
+              "simon",
+              "sirocco",
+              "sofia",
+              "tahonia",
+              "talimun",
+              "theodora",
+              "tobias",
+              "troy",
+              "ultand",
+              "ursula",
+              "yang-jie",
+              "zarcone"
+            ]
+          }
+        ],
+        "id": "tialla"
+      },
+      {
+        "characters": [
+          {
+            "affinity": "",
+            "draft_slot_id": "",
+            "free": false,
+            "id": "halvin",
+            "is_lord": false,
+            "name": "Halvin",
+            "postlude_minimum_clears": 0,
+            "postlude_unlock": "",
+            "recruitment_chapter_ids": [
+              "cai:part1:7"
+            ],
+            "recruitment_requirement": "",
+            "support_partner_ids": [
+              "alexandra",
+              "anatolia",
+              "aswan",
+              "benditz",
+              "bertrand",
+              "bonaventure",
+              "buccar",
+              "cai",
+              "catania",
+              "centurio",
+              "creek",
+              "dadao",
+              "dante",
+              "diego",
+              "dietrich",
+              "eshmel",
+              "esmeralda",
+              "fabio",
+              "fianna",
+              "gaitz",
+              "goliath",
+              "guzran",
+              "hong-hua",
+              "inyoni",
+              "io",
+              "jasmine",
+              "jester",
+              "kiroc",
+              "klapka",
+              "leda",
+              "lilian",
+              "loretta",
+              "ludia",
+              "lysander",
+              "majide",
+              "mikaela",
+              "mu",
+              "nathan",
+              "nezha",
+              "ninae",
+              "noctula",
+              "nuzzuo",
+              "nydine",
+              "olympia",
+              "orchel",
+              "peppe",
+              "peter",
+              "seteth",
+              "sha-lan",
+              "simon",
+              "sirocco",
+              "sofia",
+              "tahonia",
+              "talimun",
+              "theodora",
+              "tialla",
+              "tobias",
+              "troy",
+              "ultand",
+              "ursula",
+              "yang-jie",
+              "zarcone"
+            ]
+          }
+        ],
+        "id": "halvin"
+      },
+      {
+        "characters": [
+          {
+            "affinity": "",
+            "draft_slot_id": "",
+            "free": false,
+            "id": "ultand",
+            "is_lord": false,
+            "name": "Ultand",
+            "postlude_minimum_clears": 0,
+            "postlude_unlock": "",
+            "recruitment_chapter_ids": [
+              "cai:part1:6"
+            ],
+            "recruitment_requirement": "",
+            "support_partner_ids": [
+              "alexandra",
+              "anatolia",
+              "aswan",
+              "benditz",
+              "bertrand",
+              "bonaventure",
+              "buccar",
+              "cai",
+              "catania",
+              "centurio",
+              "creek",
+              "dadao",
+              "dante",
+              "diego",
+              "dietrich",
+              "eshmel",
+              "esmeralda",
+              "fabio",
+              "fianna",
+              "gaitz",
+              "goliath",
+              "guzran",
+              "halvin",
+              "hong-hua",
+              "inyoni",
+              "io",
+              "jasmine",
+              "jester",
+              "kiroc",
+              "klapka",
+              "leda",
+              "lilian",
+              "loretta",
+              "ludia",
+              "lysander",
+              "majide",
+              "mikaela",
+              "mu",
+              "nathan",
+              "nezha",
+              "ninae",
+              "noctula",
+              "nuzzuo",
+              "nydine",
+              "olympia",
+              "orchel",
+              "peppe",
+              "peter",
+              "seteth",
+              "sha-lan",
+              "simon",
+              "sirocco",
+              "sofia",
+              "tahonia",
+              "talimun",
+              "theodora",
+              "tialla",
+              "tobias",
+              "troy",
+              "ursula",
+              "yang-jie",
+              "zarcone"
+            ]
+          }
+        ],
+        "id": "ultand"
+      }
+    ],
+    "engage": null,
+    "fates": null,
+    "fortunes_weave": {
+      "avatar_gender": "f",
+      "budget": {
+        "chapter_turns": [
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            2,
+            0,
+            0
+          ],
+          [
+            3,
+            24,
+            32
+          ],
+          [
+            4,
+            19,
+            24
+          ],
+          [
+            5,
+            95,
+            104
+          ],
+          [
+            6,
+            113,
+            120
+          ],
+          [
+            7,
+            90,
+            120
+          ],
+          [
+            8,
+            2,
+            172
+          ],
+          [
+            9,
+            2,
+            32
+          ],
+          [
+            10,
+            2,
+            120
+          ],
+          [
+            11,
+            2,
+            28
+          ],
+          [
+            12,
+            2,
+            92
+          ]
+        ],
+        "completed_quest_ids": [
+          "q-004",
+          "q-005",
+          "q-006",
+          "q-007",
+          "q-008",
+          "q-009",
+          "q-010",
+          "q-011",
+          "q-012",
+          "q-013",
+          "q-014",
+          "q-015",
+          "q-017",
+          "q-018",
+          "q-019",
+          "q-020",
+          "q-021",
+          "q-022",
+          "q-023",
+          "q-024",
+          "q-025",
+          "q-026",
+          "q-027",
+          "q-028",
+          "q-029",
+          "q-030",
+          "q-031",
+          "q-032",
+          "q-035",
+          "q-036",
+          "q-037",
+          "q-038",
+          "q-039",
+          "q-040",
+          "q-044",
+          "q-045",
+          "q-046",
+          "q-048",
+          "q-049",
+          "q-050",
+          "q-051",
+          "q-052",
+          "q-053",
+          "q-056",
+          "q-057",
+          "q-058",
+          "q-060",
+          "q-061",
+          "q-062",
+          "q-063",
+          "q-064",
+          "q-071",
+          "q-076",
+          "q-077",
+          "q-078",
+          "q-092",
+          "q-093",
+          "q-094",
+          "q-095",
+          "q-096",
+          "q-097",
+          "q-098",
+          "q-099",
+          "q-100",
+          "q-101",
+          "q-102",
+          "q-103",
+          "q-104",
+          "q-105",
+          "q-107"
+        ],
+        "conditional_requirements": [
+          "Confirm meal ingredients and support gain.",
+          "Confirm quest 'A Bouquet of Eternal Love' travel, timing and prerequisites in game.",
+          "Confirm quest 'A Peculiar Message' travel, timing and prerequisites in game.",
+          "Confirm quest 'Cleaning an Abandoned House' travel, timing and prerequisites in game.",
+          "Confirm quest 'Fish Are Gross' travel, timing and prerequisites in game.",
+          "Confirm quest 'Furious Vengeance' travel, timing and prerequisites in game.",
+          "Confirm quest 'Helping a Bug Hater' travel, timing and prerequisites in game.",
+          "Confirm quest 'Hidden Memories' travel, timing and prerequisites in game.",
+          "Confirm quest 'Lost Hair Clip' travel, timing and prerequisites in game.",
+          "Confirm quest 'Lost Temple Cat' travel, timing and prerequisites in game.",
+          "Confirm quest 'Request to Capture Orniuses' travel, timing and prerequisites in game.",
+          "Confirm quest 'The Artisans of Megaira' travel, timing and prerequisites in game.",
+          "Confirm quest 'The Fabled Sunset' travel, timing and prerequisites in game.",
+          "Confirm quest 'The Missing Granddaughter' travel, timing and prerequisites in game.",
+          "Confirm quest 'Trouble at the Gate' travel, timing and prerequisites in game.",
+          "Confirm quest 'Vegetables for Saramis Guests' travel, timing and prerequisites in game.",
+          "Confirm temple audience availability during this chapter.",
+          "Obtain 10 dates from Western desert oasis markets; Cai: Huge, Hairy Beasts (2 Dates), then cultivate; Baina Oasis (30G)",
+          "Obtain a liked gift for halvin within the allocated 300G.",
+          "Prior shared quest completion is assumed unless supplied explicitly."
+        ],
+        "gold_remaining": 133450,
+        "inventory": [
+          [
+            "baal-pike",
+            3
+          ],
+          [
+            "black-magic-manual",
+            1
+          ],
+          [
+            "black-sand-steel",
+            1
+          ],
+          [
+            "cadam",
+            2
+          ],
+          [
+            "candy-crystals",
+            1
+          ],
+          [
+            "concoction",
+            1
+          ],
+          [
+            "crimson-ghosh",
+            1
+          ],
+          [
+            "cullet",
+            2
+          ],
+          [
+            "dates",
+            2
+          ],
+          [
+            "desert-millet",
+            1
+          ],
+          [
+            "dew-of-peace",
+            1
+          ],
+          [
+            "dew-of-protection",
+            1
+          ],
+          [
+            "eastern-black-silk",
+            1
+          ],
+          [
+            "elixir",
+            1
+          ],
+          [
+            "flower-painting",
+            1
+          ],
+          [
+            "flying-manual",
+            1
+          ],
+          [
+            "fodlan-tea",
+            1
+          ],
+          [
+            "ginji",
+            1
+          ],
+          [
+            "heavy-armor-manual",
+            1
+          ],
+          [
+            "iron-axe",
+            1
+          ],
+          [
+            "jyoppa",
+            5
+          ],
+          [
+            "linking-rock",
+            1
+          ],
+          [
+            "lucky-coin",
+            1
+          ],
+          [
+            "luxury-weapon-crate",
+            1
+          ],
+          [
+            "mane-ornament",
+            1
+          ],
+          [
+            "melara",
+            3
+          ],
+          [
+            "morfis-almanac",
+            1
+          ],
+          [
+            "orders-staff",
+            1
+          ],
+          [
+            "pickled-bulbs",
+            1
+          ],
+          [
+            "pongo",
+            2
+          ],
+          [
+            "redflicker",
+            2
+          ],
+          [
+            "riding-manual",
+            1
+          ],
+          [
+            "sand-boar-meat",
+            1
+          ],
+          [
+            "saraminian-sweets",
+            1
+          ],
+          [
+            "sea-star-stone",
+            1
+          ],
+          [
+            "shem-yam",
+            3
+          ],
+          [
+            "smithing-stone",
+            1
+          ],
+          [
+            "southern-ghosh",
+            1
+          ],
+          [
+            "sunstone",
+            2
+          ],
+          [
+            "tempest-bow",
+            1
+          ],
+          [
+            "thunderstone",
+            2
+          ],
+          [
+            "torment-grass",
+            2
+          ],
+          [
+            "vulnerary",
+            3
+          ],
+          [
+            "white-magic-manual",
+            2
+          ],
+          [
+            "wooden-sword",
+            1
+          ],
+          [
+            "wun-fruit",
+            2
+          ],
+          [
+            "yarc-meat",
+            2
+          ]
+        ],
+        "renown_points": 12040,
+        "schedule": [
+          {
+            "action": "Previous story battle Renown",
+            "chapter": 2,
+            "character_ids": [],
+            "conditional": false,
+            "date": "",
+            "gold_delta": 0,
+            "item_deltas": [],
+            "location": "",
+            "renown_delta": 500,
+            "support_deltas": [],
+            "turn": 0,
+            "turns_used": 0
+          },
+          {
+            "action": "Prior quest reward: Welcome to the Item Shop",
+            "chapter": 2,
+            "character_ids": [],
+            "conditional": true,
+            "date": "",
+            "gold_delta": 0,
+            "item_deltas": [
+              [
+                "vulnerary",
+                1
+              ]
+            ],
+            "location": "",
+            "renown_delta": 0,
+            "support_deltas": [],
+            "turn": 0,
+            "turns_used": 0
+          },
+          {
+            "action": "Prior quest reward: Swing by the Armory",
+            "chapter": 2,
+            "character_ids": [],
+            "conditional": true,
+            "date": "",
+            "gold_delta": 0,
+            "item_deltas": [
+              [
+                "wooden-sword",
+                1
+              ]
+            ],
+            "location": "",
+            "renown_delta": 0,
+            "support_deltas": [],
+            "turn": 0,
+            "turns_used": 0
+          },
+          {
+            "action": "Previous story battle Renown",
+            "chapter": 3,
+            "character_ids": [],
+            "conditional": false,
+            "date": "",
+            "gold_delta": 0,
+            "item_deltas": [],
+            "location": "",
+            "renown_delta": 500,
+            "support_deltas": [],
+            "turn": 0,
+            "turns_used": 0
+          },
+          {
+            "action": "Prior quest reward: Awaiting You at the Inn",
+            "chapter": 3,
+            "character_ids": [],
+            "conditional": true,
+            "date": "",
+            "gold_delta": 0,
+            "item_deltas": [
+              [
+                "sand-boar-meat",
+                1
+              ]
+            ],
+            "location": "",
+            "renown_delta": 10,
+            "support_deltas": [],
+            "turn": 0,
+            "turns_used": 0
+          },
+          {
+            "action": "Prior quest reward: Gifts of the Marketplace!",
+            "chapter": 3,
+            "character_ids": [],
+            "conditional": true,
+            "date": "",
+            "gold_delta": 0,
+            "item_deltas": [
+              [
+                "southern-ghosh",
+                1
+              ]
+            ],
+            "location": "",
+            "renown_delta": 10,
+            "support_deltas": [],
+            "turn": 0,
+            "turns_used": 0
+          },
+          {
+            "action": "Prior quest reward: Jester's Request: Bale Lacerators",
+            "chapter": 3,
+            "character_ids": [],
+            "conditional": true,
+            "date": "",
+            "gold_delta": 0,
+            "item_deltas": [],
+            "location": "",
+            "renown_delta": 0,
+            "support_deltas": [],
+            "turn": 0,
+            "turns_used": 0
+          },
+          {
+            "action": "Prior quest reward: Jester's Request: Corpse-Gaol Dunanzo",
+            "chapter": 3,
+            "character_ids": [],
+            "conditional": true,
+            "date": "",
+            "gold_delta": 0,
+            "item_deltas": [],
+            "location": "",
+            "renown_delta": 0,
+            "support_deltas": [],
+            "turn": 0,
+            "turns_used": 0
+          },
+          {
+            "action": "Prior quest reward: Jester's Request: Underworld Wanderers",
+            "chapter": 3,
+            "character_ids": [],
+            "conditional": true,
+            "date": "",
+            "gold_delta": 0,
+            "item_deltas": [],
+            "location": "",
+            "renown_delta": 0,
+            "support_deltas": [],
+            "turn": 0,
+            "turns_used": 0
+          },
+          {
+            "action": "Complete quest: Lost Hair Clip",
+            "chapter": 3,
+            "character_ids": [],
+            "conditional": true,
+            "date": "",
+            "gold_delta": 550,
+            "item_deltas": [],
+            "location": "Niraga Mine",
+            "renown_delta": 100,
+            "support_deltas": [],
+            "turn": 0,
+            "turns_used": 8
+          },
+          {
+            "action": "Complete quest: Furious Vengeance",
+            "chapter": 3,
+            "character_ids": [],
+            "conditional": true,
+            "date": "",
+            "gold_delta": 550,
+            "item_deltas": [],
+            "location": "Dagsion; City Streets; Rolling Breeze Hill",
+            "renown_delta": 130,
+            "support_deltas": [],
+            "turn": 8,
+            "turns_used": 8
+          },
+          {
+            "action": "Complete quest: The Fabled Sunset",
+            "chapter": 3,
+            "character_ids": [],
+            "conditional": true,
+            "date": "",
+            "gold_delta": 550,
+            "item_deltas": [],
+            "location": "Dagsion; City Streets; Magnus Plateau",
+            "renown_delta": 130,
+            "support_deltas": [],
+            "turn": 16,
+            "turns_used": 8
+          },
+          {
+            "action": "Previous story battle Renown",
+            "chapter": 4,
+            "character_ids": [],
+            "conditional": false,
+            "date": "1449-03-01T12:00",
+            "gold_delta": 0,
+            "item_deltas": [],
+            "location": "",
+            "renown_delta": 500,
+            "support_deltas": [],
+            "turn": 0,
+            "turns_used": 0
+          },
+          {
+            "action": "Prior quest reward: Valeri's Eight Fangs",
+            "chapter": 4,
+            "character_ids": [],
+            "conditional": true,
+            "date": "1449-03-01T12:00",
+            "gold_delta": 600,
+            "item_deltas": [
+              [
+                "yarc-meat",
+                2
+              ]
+            ],
+            "location": "",
+            "renown_delta": 30,
+            "support_deltas": [],
+            "turn": 0,
+            "turns_used": 0
+          },
+          {
+            "action": "Prior quest reward: Granada's Thieves",
+            "chapter": 4,
+            "character_ids": [],
+            "conditional": true,
+            "date": "1449-03-01T12:00",
+            "gold_delta": 600,
+            "item_deltas": [
+              [
+                "baal-pike",
+                3
+              ]
+            ],
+            "location": "",
+            "renown_delta": 30,
+            "support_deltas": [],
+            "turn": 0,
+            "turns_used": 0
+          },
+          {
+            "action": "Prior quest reward: Searching for Smithing Stones",
+            "chapter": 4,
+            "character_ids": [],
+            "conditional": true,
+            "date": "1449-03-01T12:00",
+            "gold_delta": 600,
+            "item_deltas": [],
+            "location": "",
+            "renown_delta": 30,
+            "support_deltas": [],
+            "turn": 0,
+            "turns_used": 0
+          },
+          {
+            "action": "Prior quest reward: Knowing More about Him",
+            "chapter": 4,
+            "character_ids": [],
+            "conditional": true,
+            "date": "1449-03-01T12:00",
+            "gold_delta": 600,
+            "item_deltas": [
+              [
+                "mane-ornament",
+                1
+              ]
+            ],
+            "location": "",
+            "renown_delta": 30,
+            "support_deltas": [],
+            "turn": 0,
+            "turns_used": 0
+          },
+          {
+            "action": "Prior quest reward: The Fabled Insect Pearl",
+            "chapter": 4,
+            "character_ids": [],
+            "conditional": true,
+            "date": "1449-03-01T12:00",
+            "gold_delta": 5000,
+            "item_deltas": [],
+            "location": "",
+            "renown_delta": 30,
+            "support_deltas": [],
+            "turn": 0,
+            "turns_used": 0
+          },
+          {
+            "action": "Prior quest reward: Stolen Viewership",
+            "chapter": 4,
+            "character_ids": [],
+            "conditional": true,
+            "date": "1449-03-01T12:00",
+            "gold_delta": 1000,
+            "item_deltas": [
+              [
+                "vulnerary",
+                1
+              ]
+            ],
+            "location": "",
+            "renown_delta": 30,
+            "support_deltas": [],
+            "turn": 0,
+            "turns_used": 0
+          },
+          {
+            "action": "Prior quest reward: Stolen Knowledge",
+            "chapter": 4,
+            "character_ids": [],
+            "conditional": true,
+            "date": "1449-03-01T12:00",
+            "gold_delta": 500,
+            "item_deltas": [
+              [
+                "vulnerary",
+                1
+              ]
+            ],
+            "location": "",
+            "renown_delta": 30,
+            "support_deltas": [],
+            "turn": 0,
+            "turns_used": 0
+          },
+          {
+            "action": "Complete quest: Cleaning an Abandoned House",
+            "chapter": 4,
+            "character_ids": [],
+            "conditional": true,
+            "date": "1449-03-01T12:00",
+            "gold_delta": 1500,
+            "item_deltas": [],
+            "location": "Dagsion; Stable; Forsaken Lakehouse",
+            "renown_delta": 130,
+            "support_deltas": [],
+            "turn": 0,
+            "turns_used": 8
+          },
+          {
+            "action": "Complete quest: The Missing Granddaughter",
+            "chapter": 4,
+            "character_ids": [],
+            "conditional": true,
+            "date": "1449-03-03T12:00",
+            "gold_delta": 1500,
+            "item_deltas": [],
+            "location": "Dagsion; Arena",
+            "renown_delta": 100,
+            "support_deltas": [],
+            "turn": 8,
+            "turns_used": 8
+          },
+          {
+            "action": "Temple audiences",
+            "chapter": 4,
+            "character_ids": [],
+            "conditional": true,
+            "date": "1449-03-05T12:00",
+            "gold_delta": 0,
+            "item_deltas": [],
+            "location": "",
+            "renown_delta": 200,
+            "support_deltas": [],
+            "turn": 16,
+            "turns_used": 2
+          },
+          {
+            "action": "Present liked gift",
+            "chapter": 4,
+            "character_ids": [
+              "halvin"
+            ],
+            "conditional": true,
+            "date": "1449-03-06T00:00",
+            "gold_delta": -300,
+            "item_deltas": [],
+            "location": "Dagsion",
+            "renown_delta": 0,
+            "support_deltas": [
+              [
+                "halvin",
+                65
+              ]
+            ],
+            "turn": 18,
+            "turns_used": 0
+          },
+          {
+            "action": "Share meal",
+            "chapter": 4,
+            "character_ids": [
+              "halvin"
+            ],
+            "conditional": true,
+            "date": "1449-03-06T00:00",
+            "gold_delta": -200,
+            "item_deltas": [],
+            "location": "Dagsion",
+            "renown_delta": 0,
+            "support_deltas": [
+              [
+                "halvin",
+                40
+              ]
+            ],
+            "turn": 18,
+            "turns_used": 1
+          },
+          {
+            "action": "Previous story battle Renown",
+            "chapter": 5,
+            "character_ids": [],
+            "conditional": false,
+            "date": "1449-03-15T12:00",
+            "gold_delta": 0,
+            "item_deltas": [],
+            "location": "",
+            "renown_delta": 500,
+            "support_deltas": [],
+            "turn": 0,
+            "turns_used": 0
+          },
+          {
+            "action": "Prior quest reward: Find Fellowship at the Temples",
+            "chapter": 5,
+            "character_ids": [],
+            "conditional": true,
+            "date": "1449-03-15T12:00",
+            "gold_delta": 0,
+            "item_deltas": [
+              [
+                "ginji",
+                1
+              ]
+            ],
+            "location": "",
+            "renown_delta": 10,
+            "support_deltas": [],
+            "turn": 0,
+            "turns_used": 0
+          },
+          {
+            "action": "Prior quest reward: Behelda Axes",
+            "chapter": 5,
+            "character_ids": [],
+            "conditional": true,
+            "date": "1449-03-15T12:00",
+            "gold_delta": 1000,
+            "item_deltas": [
+              [
+                "desert-millet",
+                1
+              ],
+              [
+                "shem-yam",
+                1
+              ]
+            ],
+            "location": "",
+            "renown_delta": 50,
+            "support_deltas": [],
+            "turn": 0,
+            "turns_used": 0
+          },
+          {
+            "action": "Prior quest reward: Sinister Sacrifices",
+            "chapter": 5,
+            "character_ids": [],
+            "conditional": true,
+            "date": "1449-03-15T12:00",
+            "gold_delta": 1000,
+            "item_deltas": [
+              [
+                "black-magic-manual",
+                1
+              ]
+            ],
+            "location": "",
+            "renown_delta": 50,
+            "support_deltas": [],
+            "turn": 0,
+            "turns_used": 0
+          },
+          {
+            "action": "Prior quest reward: Petals of Encouragement",
+            "chapter": 5,
+            "character_ids": [],
+            "conditional": true,
+            "date": "1449-03-15T12:00",
+            "gold_delta": 800,
+            "item_deltas": [
+              [
+                "linking-rock",
+                1
+              ]
+            ],
+            "location": "",
+            "renown_delta": 50,
+            "support_deltas": [],
+            "turn": 0,
+            "turns_used": 0
+          },
+          {
+            "action": "Prior quest reward: Monster in the Night",
+            "chapter": 5,
+            "character_ids": [],
+            "conditional": true,
+            "date": "1449-03-15T12:00",
+            "gold_delta": 1500,
+            "item_deltas": [],
+            "location": "",
+            "renown_delta": 100,
+            "support_deltas": [],
+            "turn": 0,
+            "turns_used": 0
+          },
+          {
+            "action": "Prior quest reward: More Fabled Insect Pearls",
+            "chapter": 5,
+            "character_ids": [],
+            "conditional": true,
+            "date": "1449-03-15T12:00",
+            "gold_delta": 8000,
+            "item_deltas": [
+              [
+                "wun-fruit",
+                2
+              ],
+              [
+                "pongo",
+                2
+              ]
+            ],
+            "location": "",
+            "renown_delta": 30,
+            "support_deltas": [],
+            "turn": 0,
+            "turns_used": 0
+          },
+          {
+            "action": "Prior quest reward: Fate of the Expedition",
+            "chapter": 5,
+            "character_ids": [],
+            "conditional": true,
+            "date": "1449-03-15T12:00",
+            "gold_delta": 0,
+            "item_deltas": [
+              [
+                "lucky-coin",
+                1
+              ]
+            ],
+            "location": "",
+            "renown_delta": 30,
+            "support_deltas": [],
+            "turn": 0,
+            "turns_used": 0
+          },
+          {
+            "action": "Prior quest reward: Primal Crystal",
+            "chapter": 5,
+            "character_ids": [],
+            "conditional": true,
+            "date": "1449-03-15T12:00",
+            "gold_delta": 0,
+            "item_deltas": [
+              [
+                "orders-staff",
+                1
+              ]
+            ],
+            "location": "",
+            "renown_delta": 30,
+            "support_deltas": [],
+            "turn": 0,
+            "turns_used": 0
+          },
+          {
+            "action": "Complete quest: Request to Capture Orniuses",
+            "chapter": 5,
+            "character_ids": [],
+            "conditional": true,
+            "date": "1449-03-15T12:00",
+            "gold_delta": 2000,
+            "item_deltas": [],
+            "location": "Dagsion; Stable; Elissa Pass",
+            "renown_delta": 200,
+            "support_deltas": [],
+            "turn": 0,
+            "turns_used": 8
+          },
+          {
+            "action": "Complete quest: Hidden Memories",
+            "chapter": 5,
+            "character_ids": [],
+            "conditional": true,
+            "date": "1449-03-17T12:00",
+            "gold_delta": 2000,
+            "item_deltas": [],
+            "location": "Dagsion; Collapsed Fort",
+            "renown_delta": 100,
+            "support_deltas": [],
+            "turn": 8,
+            "turns_used": 8
+          },
+          {
+            "action": "Complete quest: A Peculiar Message",
+            "chapter": 5,
+            "character_ids": [],
+            "conditional": true,
+            "date": "1449-03-19T12:00",
+            "gold_delta": 2000,
+            "item_deltas": [],
+            "location": "Dagsion; Arena",
+            "renown_delta": 180,
+            "support_deltas": [],
+            "turn": 16,
+            "turns_used": 8
+          },
+          {
+            "action": "Temple audiences",
+            "chapter": 5,
+            "character_ids": [],
+            "conditional": true,
+            "date": "1449-03-21T12:00",
+            "gold_delta": 0,
+            "item_deltas": [],
+            "location": "",
+            "renown_delta": 200,
+            "support_deltas": [],
+            "turn": 24,
+            "turns_used": 2
+          },
+          {
+            "action": "Present liked gift",
+            "chapter": 5,
+            "character_ids": [
+              "halvin"
+            ],
+            "conditional": true,
+            "date": "1449-03-22T00:00",
+            "gold_delta": -300,
+            "item_deltas": [],
+            "location": "Dagsion",
+            "renown_delta": 0,
+            "support_deltas": [
+              [
+                "halvin",
+                65
+              ]
+            ],
+            "turn": 26,
+            "turns_used": 0
+          },
+          {
+            "action": "Share meal",
+            "chapter": 5,
+            "character_ids": [
+              "halvin"
+            ],
+            "conditional": true,
+            "date": "1449-03-22T00:00",
+            "gold_delta": -200,
+            "item_deltas": [],
+            "location": "Dagsion",
+            "renown_delta": 0,
+            "support_deltas": [
+              [
+                "halvin",
+                52
+              ]
+            ],
+            "turn": 26,
+            "turns_used": 1
+          },
+          {
+            "action": "Present liked gift",
+            "chapter": 5,
+            "character_ids": [
+              "halvin"
+            ],
+            "conditional": true,
+            "date": "1449-03-25T00:00",
+            "gold_delta": -300,
+            "item_deltas": [],
+            "location": "Dagsion",
+            "renown_delta": 0,
+            "support_deltas": [
+              [
+                "halvin",
+                65
+              ]
+            ],
+            "turn": 38,
+            "turns_used": 0
+          },
+          {
+            "action": "Share meal",
+            "chapter": 5,
+            "character_ids": [
+              "halvin"
+            ],
+            "conditional": true,
+            "date": "1449-03-25T00:00",
+            "gold_delta": -200,
+            "item_deltas": [],
+            "location": "Dagsion",
+            "renown_delta": 0,
+            "support_deltas": [
+              [
+                "halvin",
+                52
+              ]
+            ],
+            "turn": 38,
+            "turns_used": 1
+          },
+          {
+            "action": "Present liked gift",
+            "chapter": 5,
+            "character_ids": [
+              "halvin"
+            ],
+            "conditional": true,
+            "date": "1449-04-01T00:00",
+            "gold_delta": -300,
+            "item_deltas": [],
+            "location": "Dagsion",
+            "renown_delta": 0,
+            "support_deltas": [
+              [
+                "halvin",
+                65
+              ]
+            ],
+            "turn": 66,
+            "turns_used": 0
+          },
+          {
+            "action": "Share meal",
+            "chapter": 5,
+            "character_ids": [
+              "halvin"
+            ],
+            "conditional": true,
+            "date": "1449-04-01T00:00",
+            "gold_delta": -200,
+            "item_deltas": [],
+            "location": "Dagsion",
+            "renown_delta": 0,
+            "support_deltas": [
+              [
+                "halvin",
+                52
+              ]
+            ],
+            "turn": 66,
+            "turns_used": 1
+          },
+          {
+            "action": "Present liked gift",
+            "chapter": 5,
+            "character_ids": [
+              "halvin"
+            ],
+            "conditional": true,
+            "date": "1449-04-08T00:00",
+            "gold_delta": -300,
+            "item_deltas": [],
+            "location": "Dagsion",
+            "renown_delta": 0,
+            "support_deltas": [
+              [
+                "halvin",
+                65
+              ]
+            ],
+            "turn": 94,
+            "turns_used": 0
+          },
+          {
+            "action": "Share meal",
+            "chapter": 5,
+            "character_ids": [
+              "halvin"
+            ],
+            "conditional": true,
+            "date": "1449-04-08T00:00",
+            "gold_delta": -200,
+            "item_deltas": [],
+            "location": "Dagsion",
+            "renown_delta": 0,
+            "support_deltas": [
+              [
+                "halvin",
+                52
+              ]
+            ],
+            "turn": 94,
+            "turns_used": 1
+          },
+          {
+            "action": "Purchase beginner-license",
+            "chapter": 5,
+            "character_ids": [
+              "cai"
+            ],
+            "conditional": false,
+            "date": "1449-04-08T06:00",
+            "gold_delta": -300,
+            "item_deltas": [
+              [
+                "beginner-license",
+                1
+              ]
+            ],
+            "location": "Dagsion",
+            "renown_delta": 0,
+            "support_deltas": [],
+            "turn": 95,
+            "turns_used": 0
+          },
+          {
+            "action": "Certify ornius-rider",
+            "chapter": 5,
+            "character_ids": [
+              "cai"
+            ],
+            "conditional": false,
+            "date": "1449-04-08T06:00",
+            "gold_delta": 0,
+            "item_deltas": [
+              [
+                "beginner-license",
+                -1
+              ]
+            ],
+            "location": "",
+            "renown_delta": 0,
+            "support_deltas": [],
+            "turn": 95,
+            "turns_used": 0
+          },
+          {
+            "action": "Purchase beginner-license",
+            "chapter": 5,
+            "character_ids": [
+              "peter"
+            ],
+            "conditional": false,
+            "date": "1449-04-08T06:00",
+            "gold_delta": -300,
+            "item_deltas": [
+              [
+                "beginner-license",
+                1
+              ]
+            ],
+            "location": "Dagsion",
+            "renown_delta": 0,
+            "support_deltas": [],
+            "turn": 95,
+            "turns_used": 0
+          },
+          {
+            "action": "Certify soldier",
+            "chapter": 5,
+            "character_ids": [
+              "peter"
+            ],
+            "conditional": false,
+            "date": "1449-04-08T06:00",
+            "gold_delta": 0,
+            "item_deltas": [
+              [
+                "beginner-license",
+                -1
+              ]
+            ],
+            "location": "",
+            "renown_delta": 0,
+            "support_deltas": [],
+            "turn": 95,
+            "turns_used": 0
+          },
+          {
+            "action": "Previous story battle Renown",
+            "chapter": 6,
+            "character_ids": [],
+            "conditional": false,
+            "date": "",
+            "gold_delta": 0,
+            "item_deltas": [],
+            "location": "",
+            "renown_delta": 500,
+            "support_deltas": [],
+            "turn": 0,
+            "turns_used": 0
+          },
+          {
+            "action": "Prior quest reward: Energy Nuts",
+            "chapter": 6,
+            "character_ids": [],
+            "conditional": true,
+            "date": "",
+            "gold_delta": 2000,
+            "item_deltas": [
+              [
+                "fodlan-tea",
+                1
+              ]
+            ],
+            "location": "",
+            "renown_delta": 50,
+            "support_deltas": [],
+            "turn": 0,
+            "turns_used": 0
+          },
+          {
+            "action": "Prior quest reward: Soil Survey",
+            "chapter": 6,
+            "character_ids": [],
+            "conditional": true,
+            "date": "",
+            "gold_delta": 2000,
+            "item_deltas": [],
+            "location": "",
+            "renown_delta": 50,
+            "support_deltas": [],
+            "turn": 0,
+            "turns_used": 0
+          },
+          {
+            "action": "Prior quest reward: Ever Employed a Blacksmith?",
+            "chapter": 6,
+            "character_ids": [],
+            "conditional": true,
+            "date": "",
+            "gold_delta": 0,
+            "item_deltas": [
+              [
+                "smithing-stone",
+                1
+              ]
+            ],
+            "location": "",
+            "renown_delta": 10,
+            "support_deltas": [],
+            "turn": 0,
+            "turns_used": 0
+          },
+          {
+            "action": "Prior quest reward: Defeat Aguiño's Thieves",
+            "chapter": 6,
+            "character_ids": [],
+            "conditional": true,
+            "date": "",
+            "gold_delta": 2000,
+            "item_deltas": [
+              [
+                "jyoppa",
+                5
+              ]
+            ],
+            "location": "",
+            "renown_delta": 30,
+            "support_deltas": [],
+            "turn": 0,
+            "turns_used": 0
+          },
+          {
+            "action": "Prior quest reward: A Taste of Nostalgia",
+            "chapter": 6,
+            "character_ids": [],
+            "conditional": true,
+            "date": "",
+            "gold_delta": 3000,
+            "item_deltas": [
+              [
+                "sunstone",
+                2
+              ]
+            ],
+            "location": "",
+            "renown_delta": 80,
+            "support_deltas": [],
+            "turn": 0,
+            "turns_used": 0
+          },
+          {
+            "action": "Prior quest reward: Ludia's Request",
+            "chapter": 6,
+            "character_ids": [],
+            "conditional": true,
+            "date": "",
+            "gold_delta": 0,
+            "item_deltas": [],
+            "location": "",
+            "renown_delta": 0,
+            "support_deltas": [],
+            "turn": 0,
+            "turns_used": 0
+          },
+          {
+            "action": "Complete quest: A Bouquet of Eternal Love",
+            "chapter": 6,
+            "character_ids": [],
+            "conditional": true,
+            "date": "",
+            "gold_delta": 2500,
+            "item_deltas": [],
+            "location": "Dagsion; Wodan Pass",
+            "renown_delta": 130,
+            "support_deltas": [],
+            "turn": 0,
+            "turns_used": 8
+          },
+          {
+            "action": "Complete quest: Lost Temple Cat",
+            "chapter": 6,
+            "character_ids": [],
+            "conditional": true,
+            "date": "",
+            "gold_delta": 2500,
+            "item_deltas": [],
+            "location": "Dagsion; Smyrnos's Branch Temple; Arena",
+            "renown_delta": 130,
+            "support_deltas": [],
+            "turn": 8,
+            "turns_used": 8
+          },
+          {
+            "action": "Complete quest: Helping a Bug Hater",
+            "chapter": 6,
+            "character_ids": [],
+            "conditional": true,
+            "date": "",
+            "gold_delta": 2500,
+            "item_deltas": [],
+            "location": "Dagsion; Klytius Plains",
+            "renown_delta": 100,
+            "support_deltas": [],
+            "turn": 16,
+            "turns_used": 8
+          },
+          {
+            "action": "Complete quest: Vegetables for Saramis Guests",
+            "chapter": 6,
+            "character_ids": [],
+            "conditional": true,
+            "date": "",
+            "gold_delta": 2500,
+            "item_deltas": [],
+            "location": "Gaura Grassland",
+            "renown_delta": 200,
+            "support_deltas": [],
+            "turn": 24,
+            "turns_used": 8
+          },
+          {
+            "action": "Temple audiences",
+            "chapter": 6,
+            "character_ids": [],
+            "conditional": true,
+            "date": "",
+            "gold_delta": 0,
+            "item_deltas": [],
+            "location": "",
+            "renown_delta": 200,
+            "support_deltas": [],
+            "turn": 32,
+            "turns_used": 2
+          },
+          {
+            "action": "Present liked gift",
+            "chapter": 6,
+            "character_ids": [
+              "halvin"
+            ],
+            "conditional": true,
+            "date": "",
+            "gold_delta": -300,
+            "item_deltas": [],
+            "location": "Dagsion",
+            "renown_delta": 0,
+            "support_deltas": [
+              [
+                "halvin",
+                65
+              ]
+            ],
+            "turn": 34,
+            "turns_used": 0
+          },
+          {
+            "action": "Share meal",
+            "chapter": 6,
+            "character_ids": [
+              "halvin"
+            ],
+            "conditional": true,
+            "date": "",
+            "gold_delta": -200,
+            "item_deltas": [],
+            "location": "Dagsion",
+            "renown_delta": 0,
+            "support_deltas": [
+              [
+                "halvin",
+                52
+              ]
+            ],
+            "turn": 34,
+            "turns_used": 1
+          },
+          {
+            "action": "Present liked gift",
+            "chapter": 6,
+            "character_ids": [
+              "halvin"
+            ],
+            "conditional": true,
+            "date": "",
+            "gold_delta": -300,
+            "item_deltas": [],
+            "location": "Dagsion",
+            "renown_delta": 0,
+            "support_deltas": [
+              [
+                "halvin",
+                65
+              ]
+            ],
+            "turn": 56,
+            "turns_used": 0
+          },
+          {
+            "action": "Share meal",
+            "chapter": 6,
+            "character_ids": [
+              "halvin"
+            ],
+            "conditional": true,
+            "date": "",
+            "gold_delta": -200,
+            "item_deltas": [],
+            "location": "Dagsion",
+            "renown_delta": 0,
+            "support_deltas": [
+              [
+                "halvin",
+                52
+              ]
+            ],
+            "turn": 56,
+            "turns_used": 1
+          },
+          {
+            "action": "Present liked gift",
+            "chapter": 6,
+            "character_ids": [
+              "halvin"
+            ],
+            "conditional": true,
+            "date": "",
+            "gold_delta": -300,
+            "item_deltas": [],
+            "location": "Dagsion",
+            "renown_delta": 0,
+            "support_deltas": [
+              [
+                "halvin",
+                65
+              ]
+            ],
+            "turn": 84,
+            "turns_used": 0
+          },
+          {
+            "action": "Share meal",
+            "chapter": 6,
+            "character_ids": [
+              "halvin"
+            ],
+            "conditional": true,
+            "date": "",
+            "gold_delta": -200,
+            "item_deltas": [],
+            "location": "Dagsion",
+            "renown_delta": 0,
+            "support_deltas": [
+              [
+                "halvin",
+                52
+              ]
+            ],
+            "turn": 84,
+            "turns_used": 1
+          },
+          {
+            "action": "Present liked gift",
+            "chapter": 6,
+            "character_ids": [
+              "halvin"
+            ],
+            "conditional": true,
+            "date": "",
+            "gold_delta": -300,
+            "item_deltas": [],
+            "location": "Dagsion",
+            "renown_delta": 0,
+            "support_deltas": [
+              [
+                "halvin",
+                65
+              ]
+            ],
+            "turn": 112,
+            "turns_used": 0
+          },
+          {
+            "action": "Share meal",
+            "chapter": 6,
+            "character_ids": [
+              "halvin"
+            ],
+            "conditional": true,
+            "date": "",
+            "gold_delta": -200,
+            "item_deltas": [],
+            "location": "Dagsion",
+            "renown_delta": 0,
+            "support_deltas": [
+              [
+                "halvin",
+                52
+              ]
+            ],
+            "turn": 112,
+            "turns_used": 1
+          },
+          {
+            "action": "Purchase specialty-license",
+            "chapter": 6,
+            "character_ids": [
+              "cai"
+            ],
+            "conditional": false,
+            "date": "",
+            "gold_delta": -500,
+            "item_deltas": [
+              [
+                "specialty-license",
+                1
+              ]
+            ],
+            "location": "Dagsion",
+            "renown_delta": 0,
+            "support_deltas": [],
+            "turn": 113,
+            "turns_used": 0
+          },
+          {
+            "action": "Certify armored-ornius-rider",
+            "chapter": 6,
+            "character_ids": [
+              "cai"
+            ],
+            "conditional": false,
+            "date": "",
+            "gold_delta": 0,
+            "item_deltas": [
+              [
+                "specialty-license",
+                -1
+              ]
+            ],
+            "location": "",
+            "renown_delta": 0,
+            "support_deltas": [],
+            "turn": 113,
+            "turns_used": 0
+          },
+          {
+            "action": "Purchase specialty-license",
+            "chapter": 6,
+            "character_ids": [
+              "guzran"
+            ],
+            "conditional": false,
+            "date": "",
+            "gold_delta": -500,
+            "item_deltas": [
+              [
+                "specialty-license",
+                1
+              ]
+            ],
+            "location": "Dagsion",
+            "renown_delta": 0,
+            "support_deltas": [],
+            "turn": 113,
+            "turns_used": 0
+          },
+          {
+            "action": "Certify brigand",
+            "chapter": 6,
+            "character_ids": [
+              "guzran"
+            ],
+            "conditional": false,
+            "date": "",
+            "gold_delta": 0,
+            "item_deltas": [
+              [
+                "specialty-license",
+                -1
+              ]
+            ],
+            "location": "",
+            "renown_delta": 0,
+            "support_deltas": [],
+            "turn": 113,
+            "turns_used": 0
+          },
+          {
+            "action": "Purchase specialty-license",
+            "chapter": 6,
+            "character_ids": [
+              "peter"
+            ],
+            "conditional": false,
+            "date": "",
+            "gold_delta": -500,
+            "item_deltas": [
+              [
+                "specialty-license",
+                1
+              ]
+            ],
+            "location": "Dagsion",
+            "renown_delta": 0,
+            "support_deltas": [],
+            "turn": 113,
+            "turns_used": 0
+          },
+          {
+            "action": "Certify archer",
+            "chapter": 6,
+            "character_ids": [
+              "peter"
+            ],
+            "conditional": false,
+            "date": "",
+            "gold_delta": 0,
+            "item_deltas": [
+              [
+                "specialty-license",
+                -1
+              ]
+            ],
+            "location": "",
+            "renown_delta": 0,
+            "support_deltas": [],
+            "turn": 113,
+            "turns_used": 0
+          },
+          {
+            "action": "Previous story battle Renown",
+            "chapter": 7,
+            "character_ids": [],
+            "conditional": false,
+            "date": "1449-06-09T12:00",
+            "gold_delta": 0,
+            "item_deltas": [],
+            "location": "",
+            "renown_delta": 500,
+            "support_deltas": [],
+            "turn": 0,
+            "turns_used": 0
+          },
+          {
+            "action": "Prior quest reward: A Screeching, Strange Shadow",
+            "chapter": 7,
+            "character_ids": [],
+            "conditional": true,
+            "date": "1449-06-09T12:00",
+            "gold_delta": 1000,
+            "item_deltas": [
+              [
+                "black-sand-steel",
+                1
+              ]
+            ],
+            "location": "",
+            "renown_delta": 80,
+            "support_deltas": [],
+            "turn": 0,
+            "turns_used": 0
+          },
+          {
+            "action": "Prior quest reward: A Sword of Deadly Renown",
+            "chapter": 7,
+            "character_ids": [],
+            "conditional": true,
+            "date": "1449-06-09T12:00",
+            "gold_delta": 4000,
+            "item_deltas": [
+              [
+                "iron-axe",
+                1
+              ]
+            ],
+            "location": "",
+            "renown_delta": 30,
+            "support_deltas": [],
+            "turn": 0,
+            "turns_used": 0
+          },
+          {
+            "action": "Prior quest reward: A Challenge",
+            "chapter": 7,
+            "character_ids": [],
+            "conditional": true,
+            "date": "1449-06-09T12:00",
+            "gold_delta": 1000,
+            "item_deltas": [],
+            "location": "",
+            "renown_delta": 50,
+            "support_deltas": [],
+            "turn": 0,
+            "turns_used": 0
+          },
+          {
+            "action": "Prior quest reward: A Taste from Home",
+            "chapter": 7,
+            "character_ids": [],
+            "conditional": true,
+            "date": "1449-06-09T12:00",
+            "gold_delta": 2000,
+            "item_deltas": [
+              [
+                "pickled-bulbs",
+                1
+              ]
+            ],
+            "location": "",
+            "renown_delta": 50,
+            "support_deltas": [],
+            "turn": 0,
+            "turns_used": 0
+          },
+          {
+            "action": "Prior quest reward: Rare Stone Hunting",
+            "chapter": 7,
+            "character_ids": [],
+            "conditional": true,
+            "date": "1449-06-09T12:00",
+            "gold_delta": 0,
+            "item_deltas": [
+              [
+                "tempest-bow",
+                1
+              ]
+            ],
+            "location": "",
+            "renown_delta": 80,
+            "support_deltas": [],
+            "turn": 0,
+            "turns_used": 0
+          },
+          {
+            "action": "Prior quest reward: Legacy of a Legendary Sculptor",
+            "chapter": 7,
+            "character_ids": [],
+            "conditional": true,
+            "date": "1449-06-09T12:00",
+            "gold_delta": 5000,
+            "item_deltas": [
+              [
+                "riding-manual",
+                1
+              ],
+              [
+                "heavy-armor-manual",
+                1
+              ],
+              [
+                "flying-manual",
+                1
+              ]
+            ],
+            "location": "",
+            "renown_delta": 100,
+            "support_deltas": [],
+            "turn": 0,
+            "turns_used": 0
+          },
+          {
+            "action": "Complete quest: The Artisans of Megaira",
+            "chapter": 7,
+            "character_ids": [],
+            "conditional": true,
+            "date": "1449-06-09T12:00",
+            "gold_delta": 5000,
+            "item_deltas": [],
+            "location": "Dagsion; Megaira",
+            "renown_delta": 130,
+            "support_deltas": [],
+            "turn": 0,
+            "turns_used": 8
+          },
+          {
+            "action": "Complete quest: Trouble at the Gate",
+            "chapter": 7,
+            "character_ids": [],
+            "conditional": true,
+            "date": "1449-06-11T12:00",
+            "gold_delta": 3000,
+            "item_deltas": [],
+            "location": "Dagsion; City Streets; Hugo Stronghold",
+            "renown_delta": 100,
+            "support_deltas": [],
+            "turn": 8,
+            "turns_used": 8
+          },
+          {
+            "action": "Complete quest: Fish Are Gross",
+            "chapter": 7,
+            "character_ids": [],
+            "conditional": true,
+            "date": "1449-06-13T12:00",
+            "gold_delta": 3000,
+            "item_deltas": [],
+            "location": "Dagsion; Fina Reef",
+            "renown_delta": 180,
+            "support_deltas": [],
+            "turn": 16,
+            "turns_used": 8
+          },
+          {
+            "action": "Temple audiences",
+            "chapter": 7,
+            "character_ids": [],
+            "conditional": true,
+            "date": "1449-06-15T12:00",
+            "gold_delta": 0,
+            "item_deltas": [],
+            "location": "",
+            "renown_delta": 200,
+            "support_deltas": [],
+            "turn": 24,
+            "turns_used": 2
+          },
+          {
+            "action": "Present liked gift",
+            "chapter": 7,
+            "character_ids": [
+              "halvin"
+            ],
+            "conditional": true,
+            "date": "1449-06-16T00:00",
+            "gold_delta": -300,
+            "item_deltas": [],
+            "location": "Dagsion",
+            "renown_delta": 0,
+            "support_deltas": [
+              [
+                "halvin",
+                65
+              ]
+            ],
+            "turn": 26,
+            "turns_used": 0
+          },
+          {
+            "action": "Share meal",
+            "chapter": 7,
+            "character_ids": [
+              "halvin"
+            ],
+            "conditional": true,
+            "date": "1449-06-16T00:00",
+            "gold_delta": -200,
+            "item_deltas": [],
+            "location": "Dagsion",
+            "renown_delta": 0,
+            "support_deltas": [
+              [
+                "halvin",
+                52
+              ]
+            ],
+            "turn": 26,
+            "turns_used": 1
+          },
+          {
+            "action": "Present liked gift",
+            "chapter": 7,
+            "character_ids": [
+              "halvin"
+            ],
+            "conditional": true,
+            "date": "1449-06-17T00:00",
+            "gold_delta": -300,
+            "item_deltas": [],
+            "location": "Dagsion",
+            "renown_delta": 0,
+            "support_deltas": [
+              [
+                "halvin",
+                65
+              ]
+            ],
+            "turn": 30,
+            "turns_used": 0
+          },
+          {
+            "action": "Share meal",
+            "chapter": 7,
+            "character_ids": [
+              "halvin"
+            ],
+            "conditional": true,
+            "date": "1449-06-17T00:00",
+            "gold_delta": -200,
+            "item_deltas": [],
+            "location": "Dagsion",
+            "renown_delta": 0,
+            "support_deltas": [
+              [
+                "halvin",
+                52
+              ]
+            ],
+            "turn": 30,
+            "turns_used": 1
+          },
+          {
+            "action": "Present liked gift",
+            "chapter": 7,
+            "character_ids": [
+              "halvin"
+            ],
+            "conditional": true,
+            "date": "1449-06-24T00:00",
+            "gold_delta": -300,
+            "item_deltas": [],
+            "location": "Dagsion",
+            "renown_delta": 0,
+            "support_deltas": [
+              [
+                "halvin",
+                65
+              ]
+            ],
+            "turn": 58,
+            "turns_used": 0
+          },
+          {
+            "action": "Share meal",
+            "chapter": 7,
+            "character_ids": [
+              "halvin"
+            ],
+            "conditional": true,
+            "date": "1449-06-24T00:00",
+            "gold_delta": -200,
+            "item_deltas": [],
+            "location": "Dagsion",
+            "renown_delta": 0,
+            "support_deltas": [
+              [
+                "halvin",
+                52
+              ]
+            ],
+            "turn": 58,
+            "turns_used": 1
+          },
+          {
+            "action": "Present liked gift",
+            "chapter": 7,
+            "character_ids": [
+              "halvin"
+            ],
+            "conditional": true,
+            "date": "1449-07-01T00:00",
+            "gold_delta": -300,
+            "item_deltas": [],
+            "location": "Dagsion",
+            "renown_delta": 0,
+            "support_deltas": [
+              [
+                "halvin",
+                65
+              ]
+            ],
+            "turn": 86,
+            "turns_used": 0
+          },
+          {
+            "action": "Obtain dates",
+            "chapter": 7,
+            "character_ids": [
+              "halvin"
+            ],
+            "conditional": true,
+            "date": "1449-07-01T00:00",
+            "gold_delta": 0,
+            "item_deltas": [
+              [
+                "dates",
+                10
+              ]
+            ],
+            "location": "Western desert oasis markets; Cai: Huge, Hairy Beasts (2 Dates), then cultivate; Baina Oasis (30G)",
+            "renown_delta": 0,
+            "support_deltas": [],
+            "turn": 86,
+            "turns_used": 4
+          },
+          {
+            "action": "Recruit halvin",
+            "chapter": 7,
+            "character_ids": [
+              "halvin"
+            ],
+            "conditional": false,
+            "date": "1449-07-02T00:00",
+            "gold_delta": 0,
+            "item_deltas": [
+              [
+                "dates",
+                -10
+              ]
+            ],
+            "location": "Dagsion",
+            "renown_delta": 0,
+            "support_deltas": [],
+            "turn": 90,
+            "turns_used": 0
+          },
+          {
+            "action": "Purchase specialty-license",
+            "chapter": 7,
+            "character_ids": [
+              "halvin"
+            ],
+            "conditional": false,
+            "date": "1449-07-02T00:00",
+            "gold_delta": -500,
+            "item_deltas": [
+              [
+                "specialty-license",
+                1
+              ]
+            ],
+            "location": "Dagsion",
+            "renown_delta": 0,
+            "support_deltas": [],
+            "turn": 90,
+            "turns_used": 0
+          },
+          {
+            "action": "Certify charioteer",
+            "chapter": 7,
+            "character_ids": [
+              "halvin"
+            ],
+            "conditional": false,
+            "date": "1449-07-02T00:00",
+            "gold_delta": 0,
+            "item_deltas": [
+              [
+                "specialty-license",
+                -1
+              ]
+            ],
+            "location": "",
+            "renown_delta": 0,
+            "support_deltas": [],
+            "turn": 90,
+            "turns_used": 0
+          },
+          {
+            "action": "Previous story battle Renown",
+            "chapter": 8,
+            "character_ids": [],
+            "conditional": false,
+            "date": "1449-07-20T12:00",
+            "gold_delta": 0,
+            "item_deltas": [],
+            "location": "",
+            "renown_delta": 500,
+            "support_deltas": [],
+            "turn": 0,
+            "turns_used": 0
+          },
+          {
+            "action": "Prior quest reward: Huge, Hairy Beasts",
+            "chapter": 8,
+            "character_ids": [],
+            "conditional": true,
+            "date": "1449-07-20T12:00",
+            "gold_delta": 1500,
+            "item_deltas": [
+              [
+                "cadam",
+                2
+              ],
+              [
+                "dates",
+                2
+              ]
+            ],
+            "location": "",
+            "renown_delta": 80,
+            "support_deltas": [],
+            "turn": 0,
+            "turns_used": 0
+          },
+          {
+            "action": "Prior quest reward: Blight-Louse Extermination Request",
+            "chapter": 8,
+            "character_ids": [],
+            "conditional": true,
+            "date": "1449-07-20T12:00",
+            "gold_delta": 2500,
+            "item_deltas": [],
+            "location": "",
+            "renown_delta": 50,
+            "support_deltas": [],
+            "turn": 0,
+            "turns_used": 0
+          },
+          {
+            "action": "Prior quest reward: Purloined Spellcaster's Tools",
+            "chapter": 8,
+            "character_ids": [],
+            "conditional": true,
+            "date": "1449-07-20T12:00",
+            "gold_delta": 1500,
+            "item_deltas": [
+              [
+                "white-magic-manual",
+                1
+              ]
+            ],
+            "location": "",
+            "renown_delta": 80,
+            "support_deltas": [],
+            "turn": 0,
+            "turns_used": 0
+          },
+          {
+            "action": "Prior quest reward: Garum, Garum, Garum!",
+            "chapter": 8,
+            "character_ids": [],
+            "conditional": true,
+            "date": "1449-07-20T12:00",
+            "gold_delta": 8000,
+            "item_deltas": [
+              [
+                "concoction",
+                1
+              ]
+            ],
+            "location": "",
+            "renown_delta": 100,
+            "support_deltas": [],
+            "turn": 0,
+            "turns_used": 0
+          },
+          {
+            "action": "Temple audiences",
+            "chapter": 8,
+            "character_ids": [],
+            "conditional": true,
+            "date": "1449-07-20T12:00",
+            "gold_delta": 0,
+            "item_deltas": [],
+            "location": "",
+            "renown_delta": 200,
+            "support_deltas": [],
+            "turn": 0,
+            "turns_used": 2
+          },
+          {
+            "action": "Previous story battle Renown",
+            "chapter": 9,
+            "character_ids": [],
+            "conditional": false,
+            "date": "",
+            "gold_delta": 0,
+            "item_deltas": [],
+            "location": "",
+            "renown_delta": 500,
+            "support_deltas": [],
+            "turn": 0,
+            "turns_used": 0
+          },
+          {
+            "action": "Prior quest reward: Another Challenge",
+            "chapter": 9,
+            "character_ids": [],
+            "conditional": true,
+            "date": "",
+            "gold_delta": 2000,
+            "item_deltas": [],
+            "location": "",
+            "renown_delta": 50,
+            "support_deltas": [],
+            "turn": 0,
+            "turns_used": 0
+          },
+          {
+            "action": "Prior quest reward: Spellcasters in the Forest",
+            "chapter": 9,
+            "character_ids": [],
+            "conditional": true,
+            "date": "",
+            "gold_delta": 4000,
+            "item_deltas": [
+              [
+                "melara",
+                3
+              ]
+            ],
+            "location": "",
+            "renown_delta": 50,
+            "support_deltas": [],
+            "turn": 0,
+            "turns_used": 0
+          },
+          {
+            "action": "Prior quest reward: Something a God Eats",
+            "chapter": 9,
+            "character_ids": [],
+            "conditional": true,
+            "date": "",
+            "gold_delta": 6000,
+            "item_deltas": [
+              [
+                "eastern-black-silk",
+                1
+              ]
+            ],
+            "location": "",
+            "renown_delta": 50,
+            "support_deltas": [],
+            "turn": 0,
+            "turns_used": 0
+          },
+          {
+            "action": "Prior quest reward: Even More Fabled Insect Pearls",
+            "chapter": 9,
+            "character_ids": [],
+            "conditional": true,
+            "date": "",
+            "gold_delta": 10000,
+            "item_deltas": [
+              [
+                "thunderstone",
+                2
+              ]
+            ],
+            "location": "",
+            "renown_delta": 50,
+            "support_deltas": [],
+            "turn": 0,
+            "turns_used": 0
+          },
+          {
+            "action": "Prior quest reward: Missing Customer",
+            "chapter": 9,
+            "character_ids": [],
+            "conditional": true,
+            "date": "",
+            "gold_delta": 0,
+            "item_deltas": [
+              [
+                "crimson-ghosh",
+                1
+              ]
+            ],
+            "location": "",
+            "renown_delta": 50,
+            "support_deltas": [],
+            "turn": 0,
+            "turns_used": 0
+          },
+          {
+            "action": "Temple audiences",
+            "chapter": 9,
+            "character_ids": [],
+            "conditional": true,
+            "date": "",
+            "gold_delta": 0,
+            "item_deltas": [],
+            "location": "",
+            "renown_delta": 200,
+            "support_deltas": [],
+            "turn": 0,
+            "turns_used": 2
+          },
+          {
+            "action": "Previous story battle Renown",
+            "chapter": 10,
+            "character_ids": [],
+            "conditional": false,
+            "date": "1449-09-15T12:00",
+            "gold_delta": 0,
+            "item_deltas": [],
+            "location": "",
+            "renown_delta": 500,
+            "support_deltas": [],
+            "turn": 0,
+            "turns_used": 0
+          },
+          {
+            "action": "Prior quest reward: Skeletons in the Ruins",
+            "chapter": 10,
+            "character_ids": [],
+            "conditional": true,
+            "date": "1449-09-15T12:00",
+            "gold_delta": 2000,
+            "item_deltas": [
+              [
+                "elixir",
+                1
+              ]
+            ],
+            "location": "",
+            "renown_delta": 50,
+            "support_deltas": [],
+            "turn": 0,
+            "turns_used": 0
+          },
+          {
+            "action": "Prior quest reward: Attack of the Huge Birds",
+            "chapter": 10,
+            "character_ids": [],
+            "conditional": true,
+            "date": "1449-09-15T12:00",
+            "gold_delta": 3000,
+            "item_deltas": [
+              [
+                "shem-yam",
+                2
+              ],
+              [
+                "redflicker",
+                2
+              ]
+            ],
+            "location": "",
+            "renown_delta": 80,
+            "support_deltas": [],
+            "turn": 0,
+            "turns_used": 0
+          },
+          {
+            "action": "Prior quest reward: One Last Challenge",
+            "chapter": 10,
+            "character_ids": [],
+            "conditional": true,
+            "date": "1449-09-15T12:00",
+            "gold_delta": 3000,
+            "item_deltas": [
+              [
+                "cullet",
+                2
+              ]
+            ],
+            "location": "",
+            "renown_delta": 80,
+            "support_deltas": [],
+            "turn": 0,
+            "turns_used": 0
+          },
+          {
+            "action": "Prior quest reward: Its Name Is Da Mina",
+            "chapter": 10,
+            "character_ids": [],
+            "conditional": true,
+            "date": "1449-09-15T12:00",
+            "gold_delta": 20000,
+            "item_deltas": [
+              [
+                "torment-grass",
+                2
+              ]
+            ],
+            "location": "",
+            "renown_delta": 100,
+            "support_deltas": [],
+            "turn": 0,
+            "turns_used": 0
+          },
+          {
+            "action": "Temple audiences",
+            "chapter": 10,
+            "character_ids": [],
+            "conditional": true,
+            "date": "1449-09-15T12:00",
+            "gold_delta": 0,
+            "item_deltas": [],
+            "location": "",
+            "renown_delta": 200,
+            "support_deltas": [],
+            "turn": 0,
+            "turns_used": 2
+          },
+          {
+            "action": "Purchase advanced-license",
+            "chapter": 10,
+            "character_ids": [
+              "cai"
+            ],
+            "conditional": false,
+            "date": "1449-09-16T00:00",
+            "gold_delta": -3000,
+            "item_deltas": [
+              [
+                "advanced-license",
+                1
+              ]
+            ],
+            "location": "Dagsion",
+            "renown_delta": 0,
+            "support_deltas": [],
+            "turn": 2,
+            "turns_used": 0
+          },
+          {
+            "action": "Certify bardinger",
+            "chapter": 10,
+            "character_ids": [
+              "cai"
+            ],
+            "conditional": false,
+            "date": "1449-09-16T00:00",
+            "gold_delta": 0,
+            "item_deltas": [
+              [
+                "advanced-license",
+                -1
+              ]
+            ],
+            "location": "",
+            "renown_delta": 0,
+            "support_deltas": [],
+            "turn": 2,
+            "turns_used": 0
+          },
+          {
+            "action": "Purchase advanced-license",
+            "chapter": 10,
+            "character_ids": [
+              "guzran"
+            ],
+            "conditional": false,
+            "date": "1449-09-16T00:00",
+            "gold_delta": -3000,
+            "item_deltas": [
+              [
+                "advanced-license",
+                1
+              ]
+            ],
+            "location": "Dagsion",
+            "renown_delta": 0,
+            "support_deltas": [],
+            "turn": 2,
+            "turns_used": 0
+          },
+          {
+            "action": "Certify warrior",
+            "chapter": 10,
+            "character_ids": [
+              "guzran"
+            ],
+            "conditional": false,
+            "date": "1449-09-16T00:00",
+            "gold_delta": 0,
+            "item_deltas": [
+              [
+                "advanced-license",
+                -1
+              ]
+            ],
+            "location": "",
+            "renown_delta": 0,
+            "support_deltas": [],
+            "turn": 2,
+            "turns_used": 0
+          },
+          {
+            "action": "Previous story battle Renown",
+            "chapter": 11,
+            "character_ids": [],
+            "conditional": false,
+            "date": "",
+            "gold_delta": 0,
+            "item_deltas": [],
+            "location": "",
+            "renown_delta": 500,
+            "support_deltas": [],
+            "turn": 0,
+            "turns_used": 0
+          },
+          {
+            "action": "Prior quest reward: Secret Sparkle",
+            "chapter": 11,
+            "character_ids": [],
+            "conditional": true,
+            "date": "",
+            "gold_delta": 3000,
+            "item_deltas": [
+              [
+                "dew-of-protection",
+                1
+              ]
+            ],
+            "location": "",
+            "renown_delta": 80,
+            "support_deltas": [],
+            "turn": 0,
+            "turns_used": 0
+          },
+          {
+            "action": "Prior quest reward: Defeat the Rampaging Golems",
+            "chapter": 11,
+            "character_ids": [],
+            "conditional": true,
+            "date": "",
+            "gold_delta": 2000,
+            "item_deltas": [
+              [
+                "sea-star-stone",
+                1
+              ]
+            ],
+            "location": "",
+            "renown_delta": 80,
+            "support_deltas": [],
+            "turn": 0,
+            "turns_used": 0
+          },
+          {
+            "action": "Prior quest reward: Can't Go Home",
+            "chapter": 11,
+            "character_ids": [],
+            "conditional": true,
+            "date": "",
+            "gold_delta": 0,
+            "item_deltas": [
+              [
+                "dew-of-peace",
+                1
+              ]
+            ],
+            "location": "",
+            "renown_delta": 100,
+            "support_deltas": [],
+            "turn": 0,
+            "turns_used": 0
+          },
+          {
+            "action": "Temple audiences",
+            "chapter": 11,
+            "character_ids": [],
+            "conditional": true,
+            "date": "",
+            "gold_delta": 0,
+            "item_deltas": [],
+            "location": "",
+            "renown_delta": 200,
+            "support_deltas": [],
+            "turn": 0,
+            "turns_used": 2
+          },
+          {
+            "action": "Purchase advanced-license",
+            "chapter": 11,
+            "character_ids": [
+              "halvin"
+            ],
+            "conditional": false,
+            "date": "",
+            "gold_delta": -3000,
+            "item_deltas": [
+              [
+                "advanced-license",
+                1
+              ]
+            ],
+            "location": "Dagsion",
+            "renown_delta": 0,
+            "support_deltas": [],
+            "turn": 2,
+            "turns_used": 0
+          },
+          {
+            "action": "Certify sniper",
+            "chapter": 11,
+            "character_ids": [
+              "halvin"
+            ],
+            "conditional": false,
+            "date": "",
+            "gold_delta": 0,
+            "item_deltas": [
+              [
+                "advanced-license",
+                -1
+              ]
+            ],
+            "location": "",
+            "renown_delta": 0,
+            "support_deltas": [],
+            "turn": 2,
+            "turns_used": 0
+          },
+          {
+            "action": "Previous story battle Renown",
+            "chapter": 12,
+            "character_ids": [],
+            "conditional": false,
+            "date": "1449-11-04T12:00",
+            "gold_delta": 0,
+            "item_deltas": [],
+            "location": "",
+            "renown_delta": 500,
+            "support_deltas": [],
+            "turn": 0,
+            "turns_used": 0
+          },
+          {
+            "action": "Prior quest reward: Gold-Coin Chase",
+            "chapter": 12,
+            "character_ids": [],
+            "conditional": true,
+            "date": "1449-11-04T12:00",
+            "gold_delta": 2000,
+            "item_deltas": [
+              [
+                "luxury-weapon-crate",
+                1
+              ]
+            ],
+            "location": "",
+            "renown_delta": 80,
+            "support_deltas": [],
+            "turn": 0,
+            "turns_used": 0
+          },
+          {
+            "action": "Prior quest reward: Stolen Star Observations",
+            "chapter": 12,
+            "character_ids": [],
+            "conditional": true,
+            "date": "1449-11-04T12:00",
+            "gold_delta": 3000,
+            "item_deltas": [
+              [
+                "white-magic-manual",
+                1
+              ]
+            ],
+            "location": "",
+            "renown_delta": 50,
+            "support_deltas": [],
+            "turn": 0,
+            "turns_used": 0
+          },
+          {
+            "action": "Prior quest reward: The Hunt for Gisco's Treasure",
+            "chapter": 12,
+            "character_ids": [],
+            "conditional": true,
+            "date": "1449-11-04T12:00",
+            "gold_delta": 5000,
+            "item_deltas": [
+              [
+                "morfis-almanac",
+                1
+              ]
+            ],
+            "location": "",
+            "renown_delta": 80,
+            "support_deltas": [],
+            "turn": 0,
+            "turns_used": 0
+          },
+          {
+            "action": "Prior quest reward: Can't Stay Home",
+            "chapter": 12,
+            "character_ids": [],
+            "conditional": true,
+            "date": "1449-11-04T12:00",
+            "gold_delta": 1000,
+            "item_deltas": [
+              [
+                "candy-crystals",
+                1
+              ]
+            ],
+            "location": "",
+            "renown_delta": 50,
+            "support_deltas": [],
+            "turn": 0,
+            "turns_used": 0
+          },
+          {
+            "action": "Prior quest reward: The Divine Sovereign's Secret",
+            "chapter": 12,
+            "character_ids": [],
+            "conditional": true,
+            "date": "1449-11-04T12:00",
+            "gold_delta": 0,
+            "item_deltas": [
+              [
+                "flower-painting",
+                1
+              ],
+              [
+                "saraminian-sweets",
+                1
+              ]
+            ],
+            "location": "",
+            "renown_delta": 120,
+            "support_deltas": [],
+            "turn": 0,
+            "turns_used": 0
+          },
+          {
+            "action": "Temple audiences",
+            "chapter": 12,
+            "character_ids": [],
+            "conditional": true,
+            "date": "1449-11-04T12:00",
+            "gold_delta": 0,
+            "item_deltas": [],
+            "location": "",
+            "renown_delta": 200,
+            "support_deltas": [],
+            "turn": 0,
+            "turns_used": 2
+          },
+          {
+            "action": "Purchase advanced-license",
+            "chapter": 12,
+            "character_ids": [
+              "peter"
+            ],
+            "conditional": false,
+            "date": "1449-11-05T00:00",
+            "gold_delta": -3000,
+            "item_deltas": [
+              [
+                "advanced-license",
+                1
+              ]
+            ],
+            "location": "Dagsion",
+            "renown_delta": 0,
+            "support_deltas": [],
+            "turn": 2,
+            "turns_used": 0
+          },
+          {
+            "action": "Certify warrior",
+            "chapter": 12,
+            "character_ids": [
+              "peter"
+            ],
+            "conditional": false,
+            "date": "1449-11-05T00:00",
+            "gold_delta": 0,
+            "item_deltas": [
+              [
+                "advanced-license",
+                -1
+              ]
+            ],
+            "location": "",
+            "renown_delta": 0,
+            "support_deltas": [],
+            "turn": 2,
+            "turns_used": 0
+          }
+        ],
+        "verified": false
+      },
+      "class_paths": [
+        {
+          "character_id": "cai",
+          "final_class_id": "bardinger",
+          "learnset": [
+            {
+              "kind": "combat-art",
+              "name": "Wrath Strike",
+              "rank": "D",
+              "skill": "sword"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Chop",
+              "rank": "C",
+              "skill": "sword"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Skysplit",
+              "rank": "B",
+              "skill": "sword"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Windsweep",
+              "rank": "A",
+              "skill": "sword"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Tempest Spear",
+              "rank": "D",
+              "skill": "spear"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Defending Spear",
+              "rank": "C",
+              "skill": "spear"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Holy Spear",
+              "rank": "B",
+              "skill": "spear"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Raging Tempest",
+              "rank": "A",
+              "skill": "spear"
+            },
+            {
+              "kind": "spell",
+              "name": "Heal",
+              "rank": "D",
+              "skill": "white-magic"
+            },
+            {
+              "kind": "spell",
+              "name": "Nosferatu",
+              "rank": "C",
+              "skill": "white-magic"
+            },
+            {
+              "kind": "spell",
+              "name": "Seraphim",
+              "rank": "B",
+              "skill": "white-magic"
+            },
+            {
+              "kind": "spell",
+              "name": "Recover",
+              "rank": "A",
+              "skill": "white-magic"
+            },
+            {
+              "kind": "spell",
+              "name": "Warp",
+              "rank": "S",
+              "skill": "white-magic"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Spike",
+              "rank": "D",
+              "skill": "axe"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Magic Throw",
+              "rank": "C",
+              "skill": "axe"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Guard Spike",
+              "rank": "B",
+              "skill": "axe"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Triple Spike",
+              "rank": "A",
+              "skill": "axe"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Curved Shot",
+              "rank": "D",
+              "skill": "bow"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Breakaway Shot",
+              "rank": "C",
+              "skill": "bow"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Mighty Shot",
+              "rank": "B",
+              "skill": "bow"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Spirit Bow",
+              "rank": "A",
+              "skill": "bow"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Mighty Fist",
+              "rank": "D",
+              "skill": "gauntlet"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Fading Blow",
+              "rank": "C",
+              "skill": "gauntlet"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Spirit Fist",
+              "rank": "B",
+              "skill": "gauntlet"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Spirit Blow",
+              "rank": "A",
+              "skill": "gauntlet"
+            },
+            {
+              "kind": "spell",
+              "name": "Fire",
+              "rank": "D",
+              "skill": "black-magic"
+            },
+            {
+              "kind": "spell",
+              "name": "Thunder",
+              "rank": "C",
+              "skill": "black-magic"
+            },
+            {
+              "kind": "spell",
+              "name": "Bolganone",
+              "rank": "B",
+              "skill": "black-magic"
+            },
+            {
+              "kind": "spell",
+              "name": "Thoron",
+              "rank": "A",
+              "skill": "black-magic"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Defense Stance",
+              "rank": "D",
+              "skill": "heavy-armor"
+            }
+          ],
+          "recruitment_class_id": "commoner",
+          "role": "Cavalry",
+          "skill_targets": [
+            {
+              "rank": "C",
+              "skill": "riding"
+            },
+            {
+              "rank": "C",
+              "skill": "spear"
+            },
+            {
+              "rank": "B",
+              "skill": "sword"
+            }
+          ],
+          "source_campaigns": [],
+          "steps": [
+            {
+              "certification_item": "beginner-license",
+              "class_id": "ornius-rider",
+              "earliest_chapter": 5,
+              "gold": 300,
+              "planned_chapter": 5,
+              "quest_ids": [],
+              "recommended_level": 5,
+              "requirements": [
+                {
+                  "rank": "E+",
+                  "skill": "riding"
+                },
+                {
+                  "rank": "D",
+                  "skill": "spear"
+                }
+              ]
+            },
+            {
+              "certification_item": "specialty-license",
+              "class_id": "armored-ornius-rider",
+              "earliest_chapter": 6,
+              "gold": 500,
+              "planned_chapter": 6,
+              "quest_ids": [],
+              "recommended_level": 20,
+              "requirements": [
+                {
+                  "rank": "D",
+                  "skill": "riding"
+                },
+                {
+                  "rank": "C",
+                  "skill": "spear"
+                }
+              ]
+            },
+            {
+              "certification_item": "advanced-license",
+              "class_id": "bardinger",
+              "earliest_chapter": 10,
+              "gold": 3000,
+              "planned_chapter": 10,
+              "quest_ids": [],
+              "recommended_level": 35,
+              "requirements": [
+                {
+                  "rank": "C",
+                  "skill": "riding"
+                },
+                {
+                  "rank": "B",
+                  "skill": "sword"
+                }
+              ]
+            }
+          ],
+          "strengths": [
+            "sword",
+            "spear",
+            "white-magic",
+            "riding"
+          ],
+          "support_type": "Cavalry",
+          "weaknesses": [
+            "bow",
+            "flying"
+          ],
+          "weapon_types": [
+            "sword",
+            "spear",
+            "axe",
+            "riding"
+          ]
+        },
+        {
+          "character_id": "guzran",
+          "final_class_id": "warrior",
+          "learnset": [
+            {
+              "kind": "combat-art",
+              "name": "Wrath Strike",
+              "rank": "D",
+              "skill": "sword"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Grounder",
+              "rank": "C",
+              "skill": "sword"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Blaze Blow",
+              "rank": "B",
+              "skill": "sword"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Twin Blades",
+              "rank": "A",
+              "skill": "sword"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Mighty Fist",
+              "rank": "D",
+              "skill": "gauntlet"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Beatdown",
+              "rank": "C",
+              "skill": "gauntlet"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Battle Rush",
+              "rank": "B",
+              "skill": "gauntlet"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Spirit Blow",
+              "rank": "A",
+              "skill": "gauntlet"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Tempest Spear",
+              "rank": "D",
+              "skill": "spear"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Jab",
+              "rank": "C",
+              "skill": "spear"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Protective Storm",
+              "rank": "B",
+              "skill": "spear"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Raging Tempest",
+              "rank": "A",
+              "skill": "spear"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Spike",
+              "rank": "D",
+              "skill": "axe"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Hurl",
+              "rank": "C",
+              "skill": "axe"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Riot",
+              "rank": "B",
+              "skill": "axe"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Power Spike",
+              "rank": "A",
+              "skill": "axe"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Curved Shot",
+              "rank": "D",
+              "skill": "bow"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Breakaway Shot",
+              "rank": "C",
+              "skill": "bow"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Spiral Shot",
+              "rank": "B",
+              "skill": "bow"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Leaden Draw",
+              "rank": "A",
+              "skill": "bow"
+            },
+            {
+              "kind": "spell",
+              "name": "Fire",
+              "rank": "D",
+              "skill": "black-magic"
+            },
+            {
+              "kind": "spell",
+              "name": "Thunder",
+              "rank": "C",
+              "skill": "black-magic"
+            },
+            {
+              "kind": "spell",
+              "name": "Bolganone",
+              "rank": "B",
+              "skill": "black-magic"
+            },
+            {
+              "kind": "spell",
+              "name": "Thoron",
+              "rank": "A",
+              "skill": "black-magic"
+            },
+            {
+              "kind": "spell",
+              "name": "Laia",
+              "rank": "D",
+              "skill": "white-magic"
+            },
+            {
+              "kind": "spell",
+              "name": "Nosferatu",
+              "rank": "C",
+              "skill": "white-magic"
+            },
+            {
+              "kind": "spell",
+              "name": "Emergis",
+              "rank": "B",
+              "skill": "white-magic"
+            },
+            {
+              "kind": "spell",
+              "name": "Recover",
+              "rank": "A",
+              "skill": "white-magic"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Lend Strength",
+              "rank": "C",
+              "skill": "authority"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Lend Strength+",
+              "rank": "A",
+              "skill": "authority"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Lend Strength++",
+              "rank": "S",
+              "skill": "authority"
+            }
+          ],
+          "recruitment_class_id": "gladiator",
+          "role": "Infantry",
+          "skill_targets": [
+            {
+              "rank": "B",
+              "skill": "sword"
+            }
+          ],
+          "source_campaigns": [],
+          "steps": [
+            {
+              "certification_item": "specialty-license",
+              "class_id": "brigand",
+              "earliest_chapter": 6,
+              "gold": 500,
+              "planned_chapter": 6,
+              "quest_ids": [],
+              "recommended_level": 20,
+              "requirements": [
+                {
+                  "rank": "C",
+                  "skill": "sword"
+                }
+              ]
+            },
+            {
+              "certification_item": "advanced-license",
+              "class_id": "warrior",
+              "earliest_chapter": 10,
+              "gold": 3000,
+              "planned_chapter": 10,
+              "quest_ids": [],
+              "recommended_level": 35,
+              "requirements": [
+                {
+                  "rank": "B",
+                  "skill": "sword"
+                }
+              ]
+            }
+          ],
+          "strengths": [
+            "sword",
+            "gauntlet",
+            "infantry"
+          ],
+          "support_type": "Offense",
+          "weaknesses": [
+            "black-magic",
+            "white-magic"
+          ],
+          "weapon_types": [
+            "sword",
+            "axe",
+            "gauntlet",
+            "infantry"
+          ]
+        },
+        {
+          "character_id": "halvin",
+          "final_class_id": "sniper",
+          "learnset": [
+            {
+              "kind": "combat-art",
+              "name": "Warning Shot",
+              "rank": "D",
+              "skill": "bow"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Leg Shot",
+              "rank": "C",
+              "skill": "bow"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Mighty Shot",
+              "rank": "B",
+              "skill": "bow"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Twin-Shot Flow",
+              "rank": "A",
+              "skill": "bow"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Sunder",
+              "rank": "D",
+              "skill": "sword"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Rend Armor",
+              "rank": "C",
+              "skill": "sword"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Skysplit",
+              "rank": "B",
+              "skill": "sword"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Windsweep",
+              "rank": "A",
+              "skill": "sword"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Gale Spear",
+              "rank": "D",
+              "skill": "spear"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Stinger",
+              "rank": "C",
+              "skill": "spear"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Double Throw",
+              "rank": "B",
+              "skill": "spear"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Knightkneel",
+              "rank": "A",
+              "skill": "spear"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Half Spike",
+              "rank": "D",
+              "skill": "axe"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Hurl",
+              "rank": "C",
+              "skill": "axe"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Double Attack",
+              "rank": "B",
+              "skill": "axe"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Triple Spike",
+              "rank": "A",
+              "skill": "axe"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Cautious Blow",
+              "rank": "D",
+              "skill": "gauntlet"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Feint",
+              "rank": "C",
+              "skill": "gauntlet"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Fading Assault",
+              "rank": "B",
+              "skill": "gauntlet"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Power Combo",
+              "rank": "A",
+              "skill": "gauntlet"
+            },
+            {
+              "kind": "spell",
+              "name": "Fire",
+              "rank": "D",
+              "skill": "black-magic"
+            },
+            {
+              "kind": "spell",
+              "name": "Blizzard",
+              "rank": "C",
+              "skill": "black-magic"
+            },
+            {
+              "kind": "spell",
+              "name": "Bolganone",
+              "rank": "B",
+              "skill": "black-magic"
+            },
+            {
+              "kind": "spell",
+              "name": "Ice Blade",
+              "rank": "A",
+              "skill": "black-magic"
+            },
+            {
+              "kind": "spell",
+              "name": "Heal",
+              "rank": "D",
+              "skill": "white-magic"
+            },
+            {
+              "kind": "spell",
+              "name": "Restore",
+              "rank": "C",
+              "skill": "white-magic"
+            },
+            {
+              "kind": "spell",
+              "name": "Resquia",
+              "rank": "B",
+              "skill": "white-magic"
+            },
+            {
+              "kind": "spell",
+              "name": "Berserk",
+              "rank": "A",
+              "skill": "white-magic"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Swap",
+              "rank": "C",
+              "skill": "authority"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Lend Dexterity",
+              "rank": "B",
+              "skill": "authority"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Lend Dexterity+",
+              "rank": "A",
+              "skill": "authority"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Lend Dexterity+ +",
+              "rank": "S",
+              "skill": "authority"
+            }
+          ],
+          "recruitment_class_id": "hunter",
+          "role": "Infantry",
+          "skill_targets": [
+            {
+              "rank": "B",
+              "skill": "bow"
+            },
+            {
+              "rank": "D",
+              "skill": "riding"
+            }
+          ],
+          "source_campaigns": [],
+          "steps": [
+            {
+              "certification_item": "specialty-license",
+              "class_id": "charioteer",
+              "earliest_chapter": 6,
+              "gold": 500,
+              "planned_chapter": 7,
+              "quest_ids": [],
+              "recommended_level": 20,
+              "requirements": [
+                {
+                  "rank": "D",
+                  "skill": "riding"
+                },
+                {
+                  "rank": "C",
+                  "skill": "bow"
+                }
+              ]
+            },
+            {
+              "certification_item": "advanced-license",
+              "class_id": "sniper",
+              "earliest_chapter": 10,
+              "gold": 3000,
+              "planned_chapter": 11,
+              "quest_ids": [],
+              "recommended_level": 35,
+              "requirements": [
+                {
+                  "rank": "B",
+                  "skill": "bow"
+                }
+              ]
+            }
+          ],
+          "strengths": [
+            "bow",
+            "riding"
+          ],
+          "support_type": "Support",
+          "weaknesses": [
+            "axe"
+          ],
+          "weapon_types": [
+            "bow",
+            "infantry"
+          ]
+        },
+        {
+          "character_id": "peter",
+          "final_class_id": "warrior",
+          "learnset": [
+            {
+              "kind": "combat-art",
+              "name": "Curved Shot",
+              "rank": "D",
+              "skill": "bow"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Vital Shot",
+              "rank": "D",
+              "skill": "bow"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Encloser",
+              "rank": "C",
+              "skill": "bow"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Spiral Shot",
+              "rank": "B",
+              "skill": "bow"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Leaden Draw",
+              "rank": "A",
+              "skill": "bow"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Sunder",
+              "rank": "D",
+              "skill": "sword"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Rend Armor",
+              "rank": "C",
+              "skill": "sword"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Flash Blow",
+              "rank": "B",
+              "skill": "sword"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Single Sunder",
+              "rank": "A",
+              "skill": "sword"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Tempest Spear",
+              "rank": "D",
+              "skill": "spear"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Quick Thrust",
+              "rank": "C",
+              "skill": "spear"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Double Throw",
+              "rank": "B",
+              "skill": "spear"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Yawning Throw",
+              "rank": "A",
+              "skill": "spear"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Smash",
+              "rank": "D",
+              "skill": "axe"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Hurl",
+              "rank": "C",
+              "skill": "axe"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Double Attack",
+              "rank": "B",
+              "skill": "axe"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Power Throw",
+              "rank": "A",
+              "skill": "axe"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Deal Death",
+              "rank": "D",
+              "skill": "gauntlet"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Fading Blow",
+              "rank": "C",
+              "skill": "gauntlet"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Jack Hit",
+              "rank": "B",
+              "skill": "gauntlet"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Assassin's Fist",
+              "rank": "A",
+              "skill": "gauntlet"
+            },
+            {
+              "kind": "spell",
+              "name": "Wind",
+              "rank": "D",
+              "skill": "black-magic"
+            },
+            {
+              "kind": "spell",
+              "name": "Blizzard",
+              "rank": "C",
+              "skill": "black-magic"
+            },
+            {
+              "kind": "spell",
+              "name": "Cutting Gale",
+              "rank": "B",
+              "skill": "black-magic"
+            },
+            {
+              "kind": "spell",
+              "name": "Ice Blade",
+              "rank": "A",
+              "skill": "black-magic"
+            },
+            {
+              "kind": "spell",
+              "name": "Laia",
+              "rank": "D",
+              "skill": "white-magic"
+            },
+            {
+              "kind": "spell",
+              "name": "Restore",
+              "rank": "C",
+              "skill": "white-magic"
+            },
+            {
+              "kind": "spell",
+              "name": "Freeze",
+              "rank": "B",
+              "skill": "white-magic"
+            },
+            {
+              "kind": "spell",
+              "name": "Physic",
+              "rank": "A",
+              "skill": "white-magic"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Swap",
+              "rank": "D",
+              "skill": "authority"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Lend Dexterity",
+              "rank": "C",
+              "skill": "authority"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Lend Dexterity+",
+              "rank": "A",
+              "skill": "authority"
+            }
+          ],
+          "recruitment_class_id": "commoner",
+          "role": "Infantry",
+          "skill_targets": [
+            {
+              "rank": "C",
+              "skill": "bow"
+            },
+            {
+              "rank": "D",
+              "skill": "spear"
+            },
+            {
+              "rank": "B",
+              "skill": "sword"
+            }
+          ],
+          "source_campaigns": [],
+          "steps": [
+            {
+              "certification_item": "beginner-license",
+              "class_id": "soldier",
+              "earliest_chapter": 5,
+              "gold": 300,
+              "planned_chapter": 5,
+              "quest_ids": [],
+              "recommended_level": 5,
+              "requirements": [
+                {
+                  "rank": "D",
+                  "skill": "spear"
+                }
+              ]
+            },
+            {
+              "certification_item": "specialty-license",
+              "class_id": "archer",
+              "earliest_chapter": 6,
+              "gold": 500,
+              "planned_chapter": 6,
+              "quest_ids": [],
+              "recommended_level": 20,
+              "requirements": [
+                {
+                  "rank": "C",
+                  "skill": "bow"
+                }
+              ]
+            },
+            {
+              "certification_item": "advanced-license",
+              "class_id": "warrior",
+              "earliest_chapter": 10,
+              "gold": 3000,
+              "planned_chapter": 12,
+              "quest_ids": [],
+              "recommended_level": 35,
+              "requirements": [
+                {
+                  "rank": "B",
+                  "skill": "sword"
+                }
+              ]
+            }
+          ],
+          "strengths": [
+            "bow",
+            "infantry"
+          ],
+          "support_type": "Offense",
+          "weaknesses": [
+            "heavy-armor"
+          ],
+          "weapon_types": [
+            "sword",
+            "axe",
+            "gauntlet",
+            "infantry"
+          ]
+        },
+        {
+          "character_id": "tialla",
+          "final_class_id": "commoner",
+          "learnset": [
+            {
+              "kind": "spell",
+              "name": "Fire",
+              "rank": "D",
+              "skill": "black-magic"
+            },
+            {
+              "kind": "spell",
+              "name": "Wind",
+              "rank": "C",
+              "skill": "black-magic"
+            },
+            {
+              "kind": "spell",
+              "name": "Bolganone",
+              "rank": "B",
+              "skill": "black-magic"
+            },
+            {
+              "kind": "spell",
+              "name": "Cutting Gale",
+              "rank": "A",
+              "skill": "black-magic"
+            },
+            {
+              "kind": "spell",
+              "name": "Excalibur",
+              "rank": "S",
+              "skill": "black-magic"
+            },
+            {
+              "kind": "spell",
+              "name": "Heal",
+              "rank": "D",
+              "skill": "white-magic"
+            },
+            {
+              "kind": "spell",
+              "name": "Physic",
+              "rank": "C",
+              "skill": "white-magic"
+            },
+            {
+              "kind": "spell",
+              "name": "Recover",
+              "rank": "B",
+              "skill": "white-magic"
+            },
+            {
+              "kind": "spell",
+              "name": "Seraphim",
+              "rank": "A",
+              "skill": "white-magic"
+            },
+            {
+              "kind": "spell",
+              "name": "Aura",
+              "rank": "S",
+              "skill": "white-magic"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Lend Strength",
+              "rank": "D",
+              "skill": "authority"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Lend Defense",
+              "rank": "D+",
+              "skill": "authority"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Lend Magic",
+              "rank": "C",
+              "skill": "authority"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Lend Strength+",
+              "rank": "B",
+              "skill": "authority"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Lend Defense+",
+              "rank": "B+",
+              "skill": "authority"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Lend Magic +",
+              "rank": "A",
+              "skill": "authority"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Lend Magic ++",
+              "rank": "S",
+              "skill": "authority"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Wrath Strike",
+              "rank": "D",
+              "skill": "sword"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Finesse Blade",
+              "rank": "C",
+              "skill": "sword"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Hexblade",
+              "rank": "B",
+              "skill": "sword"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Greater Hexblade",
+              "rank": "A",
+              "skill": "sword"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Flowing Spear",
+              "rank": "D",
+              "skill": "spear"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Protective Spear",
+              "rank": "C",
+              "skill": "spear"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Sword Breaker",
+              "rank": "B",
+              "skill": "spear"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Frozen-Spear Slice",
+              "rank": "A",
+              "skill": "spear"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Half Spike",
+              "rank": "D",
+              "skill": "axe"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Careful Attack",
+              "rank": "C",
+              "skill": "axe"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Spear Buster",
+              "rank": "B",
+              "skill": "axe"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Lightning Axe",
+              "rank": "A",
+              "skill": "axe"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Warning Shot",
+              "rank": "D",
+              "skill": "bow"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Snipe",
+              "rank": "C",
+              "skill": "bow"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Magic Arrow",
+              "rank": "B",
+              "skill": "bow"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Ward Arrow",
+              "rank": "A",
+              "skill": "bow"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Cautious Blow",
+              "rank": "D",
+              "skill": "gauntlet"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Curtail Magic",
+              "rank": "C",
+              "skill": "gauntlet"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Mystic Blow",
+              "rank": "B",
+              "skill": "gauntlet"
+            },
+            {
+              "kind": "combat-art",
+              "name": "One-Two Punch",
+              "rank": "A",
+              "skill": "gauntlet"
+            }
+          ],
+          "recruitment_class_id": "commoner",
+          "role": "—",
+          "skill_targets": [],
+          "source_campaigns": [],
+          "steps": [],
+          "strengths": [
+            "black-magic",
+            "white-magic",
+            "authority"
+          ],
+          "support_type": "",
+          "weaknesses": [
+            "sword"
+          ],
+          "weapon_types": [
+            "sword",
+            "spear",
+            "axe",
+            "bow",
+            "gauntlet",
+            "white-magic",
+            "black-magic",
+            "infantry"
+          ]
+        },
+        {
+          "character_id": "ultand",
+          "final_class_id": "diviner",
+          "learnset": [
+            {
+              "kind": "combat-art",
+              "name": "Tempest Spear",
+              "rank": "D",
+              "skill": "spear"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Defending Spear",
+              "rank": "C",
+              "skill": "spear"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Vanguard Spear",
+              "rank": "B",
+              "skill": "spear"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Brilliant Strike",
+              "rank": "A",
+              "skill": "spear"
+            },
+            {
+              "kind": "spell",
+              "name": "Heal",
+              "rank": "D",
+              "skill": "white-magic"
+            },
+            {
+              "kind": "spell",
+              "name": "Seraphim",
+              "rank": "C",
+              "skill": "white-magic"
+            },
+            {
+              "kind": "spell",
+              "name": "Emergis",
+              "rank": "B",
+              "skill": "white-magic"
+            },
+            {
+              "kind": "spell",
+              "name": "Ward",
+              "rank": "A",
+              "skill": "white-magic"
+            },
+            {
+              "kind": "spell",
+              "name": "Aura",
+              "rank": "S",
+              "skill": "white-magic"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Wrath Strike",
+              "rank": "D",
+              "skill": "sword"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Grounder",
+              "rank": "C",
+              "skill": "sword"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Ripple Slash",
+              "rank": "B",
+              "skill": "sword"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Furious Strike",
+              "rank": "A",
+              "skill": "sword"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Spike",
+              "rank": "D",
+              "skill": "axe"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Discerning Blow",
+              "rank": "C",
+              "skill": "axe"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Devilwind Flurry",
+              "rank": "B",
+              "skill": "axe"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Focused Strike",
+              "rank": "A",
+              "skill": "axe"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Curved Shot",
+              "rank": "D",
+              "skill": "bow"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Leg Shot",
+              "rank": "C",
+              "skill": "bow"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Magic Arrow",
+              "rank": "B",
+              "skill": "bow"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Spirit Bow",
+              "rank": "A",
+              "skill": "bow"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Mighty Fist",
+              "rank": "D",
+              "skill": "gauntlet"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Feint",
+              "rank": "C",
+              "skill": "gauntlet"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Spirit Fist",
+              "rank": "B",
+              "skill": "gauntlet"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Saving Fist",
+              "rank": "A",
+              "skill": "gauntlet"
+            },
+            {
+              "kind": "spell",
+              "name": "Fire",
+              "rank": "D",
+              "skill": "black-magic"
+            },
+            {
+              "kind": "spell",
+              "name": "Wind",
+              "rank": "C",
+              "skill": "black-magic"
+            },
+            {
+              "kind": "spell",
+              "name": "Bolganone",
+              "rank": "B",
+              "skill": "black-magic"
+            },
+            {
+              "kind": "spell",
+              "name": "Cutting Gale",
+              "rank": "A",
+              "skill": "black-magic"
+            },
+            {
+              "kind": "combat-art",
+              "name": "Patch-Up Stance",
+              "rank": "S",
+              "skill": "authority"
+            }
+          ],
+          "recruitment_class_id": "diviner",
+          "role": "Infantry",
+          "skill_targets": [],
+          "source_campaigns": [],
+          "steps": [],
+          "strengths": [
+            "spear",
+            "white-magic",
+            "flying"
+          ],
+          "support_type": "Magic",
+          "weaknesses": [
+            "sword"
+          ],
+          "weapon_types": [
+            "sword",
+            "axe",
+            "gauntlet",
+            "black-magic",
+            "white-magic",
+            "infantry"
+          ]
+        }
+      ],
+      "completed_routes": [
+        "cai",
+        "dietrich",
+        "leda",
+        "theodora"
+      ],
+      "recruitments": [
+        {
+          "character_id": "cai",
+          "date_precision": "chapter",
+          "deadline": "1449-11-27",
+          "dialogue_choices": [],
+          "earliest_recruitment_chapter": 1,
+          "earliest_recruitment_date": "",
+          "first_contact_chapter": 1,
+          "first_contact_date": "",
+          "gold": 0,
+          "items": [],
+          "method": "lord",
+          "planned_chapter": 1,
+          "planned_date": "",
+          "quest_ids": [],
+          "renown_level": 0,
+          "requirement": "",
+          "support_level": 0
+        },
+        {
+          "character_id": "guzran",
+          "date_precision": "month",
+          "deadline": "1449-11-27",
+          "dialogue_choices": [],
+          "earliest_recruitment_chapter": 3,
+          "earliest_recruitment_date": "1449-02",
+          "first_contact_chapter": 3,
+          "first_contact_date": "1449-02",
+          "gold": 0,
+          "items": [],
+          "method": "tutorial",
+          "planned_chapter": 3,
+          "planned_date": "",
+          "quest_ids": [],
+          "renown_level": 2,
+          "requirement": "",
+          "support_level": 1
+        },
+        {
+          "character_id": "halvin",
+          "date_precision": "day",
+          "deadline": "1449-11-27",
+          "dialogue_choices": [],
+          "earliest_recruitment_chapter": 4,
+          "earliest_recruitment_date": "",
+          "first_contact_chapter": 4,
+          "first_contact_date": "",
+          "gold": 0,
+          "items": [
+            {
+              "conditional": true,
+              "item_id": "dates",
+              "locations": [
+                "Western desert oasis markets",
+                "Cai: Huge, Hairy Beasts (2 Dates), then cultivate",
+                "Baina Oasis (30G)"
+              ],
+              "quantity": 10
+            }
+          ],
+          "method": "optional",
+          "planned_chapter": 7,
+          "planned_date": "1449-07-02T00:00",
+          "quest_ids": [],
+          "renown_level": 5,
+          "requirement": "",
+          "support_level": 3
+        },
+        {
+          "character_id": "peter",
+          "date_precision": "chapter",
+          "deadline": "1449-11-27",
+          "dialogue_choices": [],
+          "earliest_recruitment_chapter": 1,
+          "earliest_recruitment_date": "",
+          "first_contact_chapter": 1,
+          "first_contact_date": "",
+          "gold": 0,
+          "items": [],
+          "method": "auto",
+          "planned_chapter": 1,
+          "planned_date": "",
+          "quest_ids": [],
+          "renown_level": 0,
+          "requirement": "",
+          "support_level": 0
+        },
+        {
+          "character_id": "tialla",
+          "date_precision": "chapter",
+          "deadline": "1449-11-27",
+          "dialogue_choices": [],
+          "earliest_recruitment_chapter": 1,
+          "earliest_recruitment_date": "",
+          "first_contact_chapter": 1,
+          "first_contact_date": "",
+          "gold": 0,
+          "items": [],
+          "method": "auto",
+          "planned_chapter": 1,
+          "planned_date": "",
+          "quest_ids": [],
+          "renown_level": 0,
+          "requirement": "",
+          "support_level": 0
+        },
+        {
+          "character_id": "ultand",
+          "date_precision": "chapter",
+          "deadline": "1449-11-27",
+          "dialogue_choices": [],
+          "earliest_recruitment_chapter": 6,
+          "earliest_recruitment_date": "",
+          "first_contact_chapter": 6,
+          "first_contact_date": "",
+          "gold": 0,
+          "items": [],
+          "method": "auto",
+          "planned_chapter": 6,
+          "planned_date": "",
+          "quest_ids": [],
+          "renown_level": 0,
+          "requirement": "",
+          "support_level": 0
+        }
+      ],
+      "required_quest_ids": [],
+      "support_partners": [
+        [
+          "cai",
+          [
+            "peter",
+            "tialla",
+            "ultand"
+          ]
+        ],
+        [
+          "guzran",
+          []
+        ],
+        [
+          "halvin",
+          []
+        ],
+        [
+          "peter",
+          [
+            "cai",
+            "tialla",
+            "ultand"
+          ]
+        ],
+        [
+          "tialla",
+          [
+            "cai",
+            "peter",
+            "ultand"
+          ]
+        ],
+        [
+          "ultand",
+          [
+            "cai",
+            "peter",
+            "tialla"
+          ]
+        ]
+      ]
+    },
+    "free": [],
+    "game_id": "fe18",
+    "include_lyn": false,
+    "include_postlude": false,
+    "innate_supports": [],
+    "postlude_unlocks": [],
+    "prologue_casualties": null,
+    "required_chapters": [],
+    "routes": [],
+    "supports": [
+      {
+        "affinities": [
+          "",
+          ""
+        ],
+        "affinity": 1,
+        "bonuses": [
+          {
+            "attack": 0,
+            "avoid": 0,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 0
+          },
+          {
+            "attack": 0,
+            "avoid": 0,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 0
+          },
+          {
+            "attack": 0,
+            "avoid": 0,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 0
+          }
+        ],
+        "chapter_requirements": null,
+        "character_ids": [
+          "cai",
+          "guzran"
+        ],
+        "conversation_conditions": [],
+        "conversation_ranks": [],
+        "directional": false,
+        "maximum_rank": "",
+        "pair_bonus": {
+          "attack_speed": 0,
+          "avoid": 0,
+          "critical": 0,
+          "critical_avoid": 0,
+          "hit": 0,
+          "magical_attack": 0,
+          "magical_defense": 0,
+          "physical_attack": 0,
+          "physical_defense": 0
+        },
+        "point_requirements": [
+          400,
+          1400,
+          2400,
+          3200
+        ],
+        "starting_points": 0,
+        "starting_rank": "",
+        "support_types": [
+          "Cavalry",
+          "Offense"
+        ]
+      },
+      {
+        "affinities": [
+          "",
+          ""
+        ],
+        "affinity": 1,
+        "bonuses": [
+          {
+            "attack": 0,
+            "avoid": 0,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 0
+          },
+          {
+            "attack": 0,
+            "avoid": 0,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 0
+          },
+          {
+            "attack": 0,
+            "avoid": 0,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 0
+          }
+        ],
+        "chapter_requirements": null,
+        "character_ids": [
+          "cai",
+          "halvin"
+        ],
+        "conversation_conditions": [],
+        "conversation_ranks": [],
+        "directional": false,
+        "maximum_rank": "",
+        "pair_bonus": {
+          "attack_speed": 0,
+          "avoid": 0,
+          "critical": 0,
+          "critical_avoid": 0,
+          "hit": 0,
+          "magical_attack": 0,
+          "magical_defense": 0,
+          "physical_attack": 0,
+          "physical_defense": 0
+        },
+        "point_requirements": [
+          400,
+          1400,
+          2400,
+          3200
+        ],
+        "starting_points": 0,
+        "starting_rank": "",
+        "support_types": [
+          "Cavalry",
+          "Support"
+        ]
+      },
+      {
+        "affinities": [
+          "",
+          ""
+        ],
+        "affinity": 3,
+        "bonuses": [
+          {
+            "attack": 0,
+            "avoid": 0,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 0
+          },
+          {
+            "attack": 0,
+            "avoid": 0,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 0
+          },
+          {
+            "attack": 0,
+            "avoid": 0,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 0
+          }
+        ],
+        "chapter_requirements": null,
+        "character_ids": [
+          "cai",
+          "peter"
+        ],
+        "conversation_conditions": [
+          [
+            "A",
+            "",
+            "From Part 1 Chapter 3 through Part 2",
+            "Cai ’s story; both characters recruited"
+          ],
+          [
+            "C",
+            "Cai",
+            "Parts 1 and 2",
+            "Both characters recruited"
+          ],
+          [
+            "B",
+            "Cai",
+            "Parts 1 and 2",
+            "Both characters recruited"
+          ],
+          [
+            "A",
+            "Cai",
+            "From Part 1 Chapter 3 through Part 2",
+            "Both characters recruited"
+          ]
+        ],
+        "conversation_ranks": [
+          "C",
+          "B",
+          "A"
+        ],
+        "directional": false,
+        "maximum_rank": "A",
+        "pair_bonus": {
+          "attack_speed": 0,
+          "avoid": 5,
+          "critical": 0,
+          "critical_avoid": 0,
+          "hit": 0,
+          "magical_attack": 0,
+          "magical_defense": 0,
+          "physical_attack": 0,
+          "physical_defense": 0
+        },
+        "point_requirements": [
+          400,
+          1400,
+          2400,
+          3200
+        ],
+        "starting_points": 0,
+        "starting_rank": "",
+        "support_types": [
+          "Cavalry",
+          "Offense"
+        ]
+      },
+      {
+        "affinities": [
+          "",
+          ""
+        ],
+        "affinity": 3,
+        "bonuses": [
+          {
+            "attack": 0,
+            "avoid": 0,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 0
+          },
+          {
+            "attack": 0,
+            "avoid": 0,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 0
+          },
+          {
+            "attack": 0,
+            "avoid": 0,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 0
+          }
+        ],
+        "chapter_requirements": null,
+        "character_ids": [
+          "cai",
+          "tialla"
+        ],
+        "conversation_conditions": [
+          [
+            "A",
+            "",
+            "From Part 1 Chapter 12 through Part 2",
+            "Cai ’s story; both characters recruited"
+          ],
+          [
+            "C",
+            "Cai",
+            "Parts 1 and 2",
+            "Both characters recruited"
+          ],
+          [
+            "B",
+            "Cai",
+            "From Part 1 Chapter 3 through Part 2",
+            "Both characters recruited"
+          ],
+          [
+            "A",
+            "Cai",
+            "From Part 1 Chapter 12 through Part 2",
+            "Both characters recruited"
+          ]
+        ],
+        "conversation_ranks": [
+          "C",
+          "B",
+          "A"
+        ],
+        "directional": false,
+        "maximum_rank": "A",
+        "pair_bonus": {
+          "attack_speed": 1,
+          "avoid": 0,
+          "critical": 0,
+          "critical_avoid": 0,
+          "hit": 0,
+          "magical_attack": 0,
+          "magical_defense": 0,
+          "physical_attack": 0,
+          "physical_defense": 0
+        },
+        "point_requirements": [
+          400,
+          1400,
+          2400,
+          3200
+        ],
+        "starting_points": 0,
+        "starting_rank": "",
+        "support_types": [
+          "Cavalry",
+          ""
+        ]
+      },
+      {
+        "affinities": [
+          "",
+          ""
+        ],
+        "affinity": 2,
+        "bonuses": [
+          {
+            "attack": 0,
+            "avoid": 0,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 0
+          },
+          {
+            "attack": 0,
+            "avoid": 0,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 0
+          },
+          {
+            "attack": 0,
+            "avoid": 0,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 0
+          }
+        ],
+        "chapter_requirements": null,
+        "character_ids": [
+          "cai",
+          "ultand"
+        ],
+        "conversation_conditions": [
+          [
+            "A",
+            "",
+            "From Part 1 Chapter 10; Part 1 only",
+            "Cai ’s story; both characters recruited"
+          ],
+          [
+            "A",
+            "Cai",
+            "From Part 1 Chapter 10; Part 1 only",
+            "Both characters recruited"
+          ]
+        ],
+        "conversation_ranks": [
+          "C",
+          "B",
+          "A"
+        ],
+        "directional": false,
+        "maximum_rank": "A",
+        "pair_bonus": {
+          "attack_speed": 0,
+          "avoid": 0,
+          "critical": 5,
+          "critical_avoid": 0,
+          "hit": 0,
+          "magical_attack": 0,
+          "magical_defense": 0,
+          "physical_attack": 0,
+          "physical_defense": 0
+        },
+        "point_requirements": [
+          400,
+          1400,
+          2400,
+          3200
+        ],
+        "starting_points": 0,
+        "starting_rank": "",
+        "support_types": [
+          "Cavalry",
+          "Magic"
+        ]
+      },
+      {
+        "affinities": [
+          "",
+          ""
+        ],
+        "affinity": 1,
+        "bonuses": [
+          {
+            "attack": 0,
+            "avoid": 0,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 0
+          },
+          {
+            "attack": 0,
+            "avoid": 0,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 0
+          },
+          {
+            "attack": 0,
+            "avoid": 0,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 0
+          }
+        ],
+        "chapter_requirements": null,
+        "character_ids": [
+          "guzran",
+          "halvin"
+        ],
+        "conversation_conditions": [],
+        "conversation_ranks": [],
+        "directional": false,
+        "maximum_rank": "",
+        "pair_bonus": {
+          "attack_speed": 0,
+          "avoid": 0,
+          "critical": 0,
+          "critical_avoid": 0,
+          "hit": 0,
+          "magical_attack": 0,
+          "magical_defense": 0,
+          "physical_attack": 0,
+          "physical_defense": 0
+        },
+        "point_requirements": [
+          400,
+          1400,
+          2400,
+          3200
+        ],
+        "starting_points": 0,
+        "starting_rank": "",
+        "support_types": [
+          "Offense",
+          "Support"
+        ]
+      },
+      {
+        "affinities": [
+          "",
+          ""
+        ],
+        "affinity": 1,
+        "bonuses": [
+          {
+            "attack": 0,
+            "avoid": 0,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 0
+          },
+          {
+            "attack": 0,
+            "avoid": 0,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 0
+          },
+          {
+            "attack": 0,
+            "avoid": 0,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 0
+          }
+        ],
+        "chapter_requirements": null,
+        "character_ids": [
+          "guzran",
+          "peter"
+        ],
+        "conversation_conditions": [],
+        "conversation_ranks": [],
+        "directional": false,
+        "maximum_rank": "",
+        "pair_bonus": {
+          "attack_speed": 0,
+          "avoid": 0,
+          "critical": 0,
+          "critical_avoid": 0,
+          "hit": 0,
+          "magical_attack": 0,
+          "magical_defense": 0,
+          "physical_attack": 0,
+          "physical_defense": 0
+        },
+        "point_requirements": [
+          400,
+          1400,
+          2400,
+          3200
+        ],
+        "starting_points": 0,
+        "starting_rank": "",
+        "support_types": [
+          "Offense",
+          "Offense"
+        ]
+      },
+      {
+        "affinities": [
+          "",
+          ""
+        ],
+        "affinity": 1,
+        "bonuses": [
+          {
+            "attack": 0,
+            "avoid": 0,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 0
+          },
+          {
+            "attack": 0,
+            "avoid": 0,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 0
+          },
+          {
+            "attack": 0,
+            "avoid": 0,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 0
+          }
+        ],
+        "chapter_requirements": null,
+        "character_ids": [
+          "guzran",
+          "tialla"
+        ],
+        "conversation_conditions": [],
+        "conversation_ranks": [],
+        "directional": false,
+        "maximum_rank": "",
+        "pair_bonus": {
+          "attack_speed": 0,
+          "avoid": 0,
+          "critical": 0,
+          "critical_avoid": 0,
+          "hit": 0,
+          "magical_attack": 0,
+          "magical_defense": 0,
+          "physical_attack": 0,
+          "physical_defense": 0
+        },
+        "point_requirements": [
+          400,
+          1400,
+          2400,
+          3200
+        ],
+        "starting_points": 0,
+        "starting_rank": "",
+        "support_types": [
+          "Offense",
+          ""
+        ]
+      },
+      {
+        "affinities": [
+          "",
+          ""
+        ],
+        "affinity": 1,
+        "bonuses": [
+          {
+            "attack": 0,
+            "avoid": 0,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 0
+          },
+          {
+            "attack": 0,
+            "avoid": 0,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 0
+          },
+          {
+            "attack": 0,
+            "avoid": 0,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 0
+          }
+        ],
+        "chapter_requirements": null,
+        "character_ids": [
+          "guzran",
+          "ultand"
+        ],
+        "conversation_conditions": [],
+        "conversation_ranks": [],
+        "directional": false,
+        "maximum_rank": "",
+        "pair_bonus": {
+          "attack_speed": 0,
+          "avoid": 0,
+          "critical": 0,
+          "critical_avoid": 0,
+          "hit": 0,
+          "magical_attack": 0,
+          "magical_defense": 0,
+          "physical_attack": 0,
+          "physical_defense": 0
+        },
+        "point_requirements": [
+          400,
+          1400,
+          2400,
+          3200
+        ],
+        "starting_points": 0,
+        "starting_rank": "",
+        "support_types": [
+          "Offense",
+          "Magic"
+        ]
+      },
+      {
+        "affinities": [
+          "",
+          ""
+        ],
+        "affinity": 1,
+        "bonuses": [
+          {
+            "attack": 0,
+            "avoid": 0,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 0
+          },
+          {
+            "attack": 0,
+            "avoid": 0,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 0
+          },
+          {
+            "attack": 0,
+            "avoid": 0,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 0
+          }
+        ],
+        "chapter_requirements": null,
+        "character_ids": [
+          "halvin",
+          "peter"
+        ],
+        "conversation_conditions": [],
+        "conversation_ranks": [],
+        "directional": false,
+        "maximum_rank": "",
+        "pair_bonus": {
+          "attack_speed": 0,
+          "avoid": 0,
+          "critical": 0,
+          "critical_avoid": 0,
+          "hit": 0,
+          "magical_attack": 0,
+          "magical_defense": 0,
+          "physical_attack": 0,
+          "physical_defense": 0
+        },
+        "point_requirements": [
+          400,
+          1400,
+          2400,
+          3200
+        ],
+        "starting_points": 0,
+        "starting_rank": "",
+        "support_types": [
+          "Support",
+          "Offense"
+        ]
+      },
+      {
+        "affinities": [
+          "",
+          ""
+        ],
+        "affinity": 1,
+        "bonuses": [
+          {
+            "attack": 0,
+            "avoid": 0,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 0
+          },
+          {
+            "attack": 0,
+            "avoid": 0,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 0
+          },
+          {
+            "attack": 0,
+            "avoid": 0,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 0
+          }
+        ],
+        "chapter_requirements": null,
+        "character_ids": [
+          "halvin",
+          "tialla"
+        ],
+        "conversation_conditions": [],
+        "conversation_ranks": [],
+        "directional": false,
+        "maximum_rank": "",
+        "pair_bonus": {
+          "attack_speed": 0,
+          "avoid": 0,
+          "critical": 0,
+          "critical_avoid": 0,
+          "hit": 0,
+          "magical_attack": 0,
+          "magical_defense": 0,
+          "physical_attack": 0,
+          "physical_defense": 0
+        },
+        "point_requirements": [
+          400,
+          1400,
+          2400,
+          3200
+        ],
+        "starting_points": 0,
+        "starting_rank": "",
+        "support_types": [
+          "Support",
+          ""
+        ]
+      },
+      {
+        "affinities": [
+          "",
+          ""
+        ],
+        "affinity": 1,
+        "bonuses": [
+          {
+            "attack": 0,
+            "avoid": 0,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 0
+          },
+          {
+            "attack": 0,
+            "avoid": 0,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 0
+          },
+          {
+            "attack": 0,
+            "avoid": 0,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 0
+          }
+        ],
+        "chapter_requirements": null,
+        "character_ids": [
+          "halvin",
+          "ultand"
+        ],
+        "conversation_conditions": [],
+        "conversation_ranks": [],
+        "directional": false,
+        "maximum_rank": "",
+        "pair_bonus": {
+          "attack_speed": 0,
+          "avoid": 0,
+          "critical": 0,
+          "critical_avoid": 0,
+          "hit": 0,
+          "magical_attack": 0,
+          "magical_defense": 0,
+          "physical_attack": 0,
+          "physical_defense": 0
+        },
+        "point_requirements": [
+          400,
+          1400,
+          2400,
+          3200
+        ],
+        "starting_points": 0,
+        "starting_rank": "",
+        "support_types": [
+          "Support",
+          "Magic"
+        ]
+      },
+      {
+        "affinities": [
+          "",
+          ""
+        ],
+        "affinity": 3,
+        "bonuses": [
+          {
+            "attack": 0,
+            "avoid": 0,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 0
+          },
+          {
+            "attack": 0,
+            "avoid": 0,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 0
+          },
+          {
+            "attack": 0,
+            "avoid": 0,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 0
+          }
+        ],
+        "chapter_requirements": null,
+        "character_ids": [
+          "peter",
+          "tialla"
+        ],
+        "conversation_conditions": [
+          [
+            "A",
+            "",
+            "Part 1 only",
+            "Both characters recruited; watch Peter – Ultand B first"
+          ]
+        ],
+        "conversation_ranks": [
+          "C",
+          "B",
+          "A"
+        ],
+        "directional": false,
+        "maximum_rank": "A",
+        "pair_bonus": {
+          "attack_speed": 1,
+          "avoid": 0,
+          "critical": 0,
+          "critical_avoid": 0,
+          "hit": 0,
+          "magical_attack": 0,
+          "magical_defense": 0,
+          "physical_attack": 0,
+          "physical_defense": 0
+        },
+        "point_requirements": [
+          400,
+          1400,
+          2400,
+          3200
+        ],
+        "starting_points": 0,
+        "starting_rank": "",
+        "support_types": [
+          "Offense",
+          ""
+        ]
+      },
+      {
+        "affinities": [
+          "",
+          ""
+        ],
+        "affinity": 2,
+        "bonuses": [
+          {
+            "attack": 0,
+            "avoid": 0,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 0
+          },
+          {
+            "attack": 0,
+            "avoid": 0,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 0
+          },
+          {
+            "attack": 0,
+            "avoid": 0,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 0
+          }
+        ],
+        "chapter_requirements": null,
+        "character_ids": [
+          "peter",
+          "ultand"
+        ],
+        "conversation_conditions": [
+          [
+            "A",
+            "",
+            "Part 1 only",
+            ""
+          ]
+        ],
+        "conversation_ranks": [
+          "C",
+          "B",
+          "A"
+        ],
+        "directional": false,
+        "maximum_rank": "A",
+        "pair_bonus": {
+          "attack_speed": 0,
+          "avoid": 5,
+          "critical": 0,
+          "critical_avoid": 0,
+          "hit": 0,
+          "magical_attack": 0,
+          "magical_defense": 0,
+          "physical_attack": 0,
+          "physical_defense": 0
+        },
+        "point_requirements": [
+          400,
+          1400,
+          2400,
+          3200
+        ],
+        "starting_points": 0,
+        "starting_rank": "",
+        "support_types": [
+          "Offense",
+          "Magic"
+        ]
+      },
+      {
+        "affinities": [
+          "",
+          ""
+        ],
+        "affinity": 2,
+        "bonuses": [
+          {
+            "attack": 0,
+            "avoid": 0,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 0
+          },
+          {
+            "attack": 0,
+            "avoid": 0,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 0
+          },
+          {
+            "attack": 0,
+            "avoid": 0,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 0
+          }
+        ],
+        "chapter_requirements": null,
+        "character_ids": [
+          "tialla",
+          "ultand"
+        ],
+        "conversation_conditions": [
+          [
+            "A",
+            "",
+            "Parts 1 and 2",
+            ""
+          ]
+        ],
+        "conversation_ranks": [
+          "C",
+          "B",
+          "A"
+        ],
+        "directional": false,
+        "maximum_rank": "A",
+        "pair_bonus": {
+          "attack_speed": 0,
+          "avoid": 0,
+          "critical": 0,
+          "critical_avoid": 0,
+          "hit": 0,
+          "magical_attack": 0,
+          "magical_defense": 1,
+          "physical_attack": 0,
+          "physical_defense": 0
+        },
+        "point_requirements": [
+          400,
+          1400,
+          2400,
+          3200
+        ],
+        "starting_points": 0,
+        "starting_rank": "",
+        "support_types": [
+          "",
+          "Magic"
+        ]
+      }
+    ],
+    "three_houses": null,
+    "tower": null,
+    "valentia": null
+  },
+  "summary": {
+    "character_ids": [
+      "cai",
+      "guzran",
+      "peter",
+      "tialla",
+      "halvin",
+      "ultand"
+    ],
+    "covered_chapter_ids": [
+      "cai:part1:1",
+      "cai:part1:2",
+      "cai:part1:3",
+      "cai:part1:4",
+      "cai:part1:5",
+      "cai:part1:6",
+      "cai:part1:7",
+      "cai:part1:8",
+      "cai:part1:9",
+      "cai:part1:10",
+      "cai:part1:11",
+      "cai:part1:12",
+      "cai:part2:1",
+      "cai:part2:2",
+      "cai:part2:3",
+      "cai:part2:4",
+      "cai:part2:5",
+      "cai:part2:6"
+    ],
+    "drafted_names": [
+      "Cai",
+      "Guzran",
+      "Peter",
+      "Tialla",
+      "Halvin",
+      "Ultand"
+    ],
+    "free_names": [],
+    "required_route_ids": [],
+    "team_size": 6,
+    "tower_size": null
+  }
+}
