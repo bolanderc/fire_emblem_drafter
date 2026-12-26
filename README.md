@@ -1,6 +1,6 @@
 # Fire Emblem Drafter
 
-A Python library for generating legal Fire Emblem teams, finding compatible support pairings, and reporting required routes and map coverage. Version 0.10.0 supports The Blazing Blade (FE7), The Sacred Stones (FE8), Path of Radiance (FE9), Radiant Dawn (FE10), Shadow Dragon (FE11), Awakening (FE13), Fates (FE14), Echoes: Shadows of Valentia (FE15), Three Houses (FE16), and Engage (FE17).
+A Python library for generating legal Fire Emblem teams, finding compatible support pairings, and reporting required routes and map coverage. Version 0.11.0 supports The Blazing Blade (FE7), The Sacred Stones (FE8), Path of Radiance (FE9), Radiant Dawn (FE10), Shadow Dragon (FE11), Awakening (FE13), Fates (FE14), Echoes: Shadows of Valentia (FE15), Three Houses (FE16), Engage (FE17), and Fortune’s Weave (FE18).
 
 ## Installation
 
@@ -57,6 +57,7 @@ Each game has a frozen options dataclass inheriting `BaseDraftOptions`, which co
 | `FE11Options` | `randomize_classes`, `include_gaidens` |
 | `FE13Options` | `include_children`, `avatar_gender`, `parent_draft_policy`, `required_marriages`, `randomize_classes`, `include_spotpass_paralogues`, `include_dlc_classes` |
 | `FE14Options` | `include_children`, `avatar_gender`, `avatar_talent`, `avatar_boon`, `avatar_bane`, `lord_scope`, `parent_draft_policy`, `required_marriages`, `required_friendships`, `randomize_classes`, `include_partner_seals`, `include_friendship_seals`, `owned_campaign_count`, `include_dlc_classes`, `include_dlc_anna` |
+| `FE18Options` | `campaign_pool`, `require_auto_recruits`, `require_recruit_supports`, `randomize_classes`, `include_limited_classes`, `fresh_start`, `avatar_gender`, starting resources, completed routes and quests, prior rosters and drafts |
 | `FE17Options` | `randomize_emblems`, `randomize_classes`, `include_dlc_emblems`, `include_xenologue_recruits`, `include_xenologue_classes`, `xenologue_cleared_after_chapter` |
 | `FE16Options` | `campaign_pool`, `avatar_gender`, `randomize_classes`, `randomize_dancer`, `dancer_character_id`, `include_ashen_wolves`, `include_dlc_anna`, `include_dlc_classes`, `cindered_shadows_cleared_chapters` |
 | `FE15Options` | `alm_team_size`, `celica_team_size`, `include_postlude`, `thabes_size`, `randomize_classes`, `pitchfork_count`, `allow_dread_fighter_loop`, `include_overclasses`, `include_dlc_supports` |
@@ -65,7 +66,7 @@ Import the matching options type from `fire_emblem_drafter` and pass it to `draf
 
 | Option | Behavior |
 | --- | --- |
-| `campaign` | FE7: `lyn`, `eliwood`, `hector`. FE8: `eirika`, `ephraim`, `creature-campaign`. FE9: `story`, `trial-maps`. FE10: `story`. FE11: `normal`, `hard`. FE13: `story`. FE14: `birthright`, `conquest`, `revelation`. FE15: `story`, `act6`. FE16: `crimson-flower`, `silver-snow`, `azure-moon`, `verdant-wind`, `cindered-shadows`, `random`. FE17: `story` |
+| `campaign` | FE7: `lyn`, `eliwood`, `hector`. FE8: `eirika`, `ephraim`, `creature-campaign`. FE9: `story`, `trial-maps`. FE10: `story`. FE11: `normal`, `hard`. FE13: `story`. FE14: `birthright`, `conquest`, `revelation`. FE15: `story`, `act6`. FE16: `crimson-flower`, `silver-snow`, `azure-moon`, `verdant-wind`, `cindered-shadows`, `random`. FE17: `story`. FE18: `cai`, `dietrich`, `theodora`, `leda`, `salvation`, `random` |
 | `team_size` | Number of counted draft slots |
 | `include_lyn` | Include Lyn's story before a main campaign |
 | `include_postlude` | Include Creature Campaign after FE8, Trial Maps after FE9, or Act 6 after FE15's story |
@@ -84,7 +85,7 @@ Import the matching options type from `fire_emblem_drafter` and pass it to `draf
 | `new_game_plus` | FE10: permit Pelleas and Lehran after loading Clear Data (default `False`) |
 | `transferred_a_supports` | FE10: tuple of FE9 A-support character ID pairs (default empty) |
 | `include_gaidens` | FE11: permit feasible gaiden recruits (default `False`) |
-| `randomize_classes` | FE8: choose legal promotion paths. FE9: choose promotion weapon types. FE11: assign tier-legal reclasses. FE13: choose legal base/special classes and promotions. FE16: select legal final classes and development paths. FE17: select legal final classes using assigned Emblems (default `False`) |
+| `randomize_classes` | FE8: choose legal promotion paths. FE9: choose promotion weapon types. FE11: assign tier-legal reclasses. FE13: choose legal base/special classes and promotions. FE16: select legal final classes and development paths. FE17: select legal final classes using assigned Emblems. FE18: select final classes and certification paths (default `False`) |
 | `include_children` | FE13: permit optional child recruits; Lucina remains available (default `True`) |
 | `avatar_gender` | FE13, FE14, FE16: `male`, `female`, or `random` (default) |
 | `parent_draft_policy` | FE13: `any` (default), `fixed`, or `both` |
@@ -649,3 +650,43 @@ See [CHANGELOG.md](CHANGELOG.md) for release history.
 - [Serenes Forest Emblem acquisition](https://serenesforest.net/engage/emblems/how-to-obtain/), [paralogues](https://serenesforest.net/engage/miscellaneous/paralogues/), [class weapon data](https://serenesforest.net/engage/classes/other-data/), and [item shop stock](https://serenesforest.net/engage/somniel/item-shop/).
 - [Serenes Forest support list](https://serenesforest.net/engage/characters/support-list/) and [directional support bonuses](https://serenesforest.net/engage/characters/support-bonus/).
 - [Fire Emblem Wiki chapter list](https://fireemblemwiki.org/wiki/List_of_chapters_in_Fire_Emblem_Engage), [proficiencies](https://fireemblemwiki.org/wiki/Proficiency), [DLC content](https://fireemblemwiki.org/wiki/Downloadable_content_in_Fire_Emblem_Engage), and [Chapter 22](https://fireemblemwiki.org/wiki/The_Fell_%26_the_Divine).
+
+
+## Fortune's Weave
+
+The four Flame Lord campaigns cover Parts I and II. Salvation is a separate Part III campaign. Seeded random campaign selection considers the four Flame Lords, optionally narrowed through `campaign_pool`. A forced automatic or mandatory tutorial recruit consumes one team slot. Required lords follow the shared lord-counting option.
+
+```python
+from fire_emblem_drafter import FE18, FE18Options, draft
+
+result = draft(FE18, FE18Options(
+    "random", 8, seed=42,
+    require_lords=True,
+    require_auto_recruits=True,
+    require_recruit_supports=True,
+    randomize_classes=True,
+))
+
+for recruit in result.fortunes_weave.recruitments:
+    print(recruit.character_id, recruit.first_contact_date,
+          recruit.planned_chapter, recruit.planned_date, recruit.items)
+
+salvation = draft(FE18, FE18Options(
+    "salvation", 8, prior_drafts=(result,),
+    randomize_classes=True, include_limited_classes=True, seed=42,
+))
+```
+
+- `require_recruit_supports` requires at least one reachable support conversation with another drafted character or required free lord for each optional recruit. Ordinary combat bonds and conversation ranks are reported separately.
+- `randomize_classes` returns a final class, development steps, certification ranks, class role and personal learnset. `include_limited_classes` permits the Dancer and Divine classes where available, with unique final assignments.
+- The default assumes prior completion of the four Flame Lord routes and shared quests. `fresh_start=True` removes those assumptions. Explicit `starting_gold`, `starting_inventory`, `starting_support_points`, `starting_renown_points`, `completed_quests` and `completed_routes` can describe an actual save.
+- Salvation supports independent prior route rosters via `prior_recruits` or earlier results via `prior_drafts`. Resources for Salvation are assumed available independently of earlier results.
+- First-contact dates use the published day or month when available. Planned dates are derived from documented free-action calendars. Unknown dates are left blank and identifiable via `date_precision`.
+- `budget` reports scheduled expenses, rewards, free turns, remaining resources and conditional acquisitions. Travel duration, gift/meal gains, some quest prerequisites and the Salvation calendar dates remain approximate. Learnsets for Peppe, Klapka and Anna are partial. A conditional budget is marked `verified=False` and supplies the assumptions to check during play. The solver uses seeded bounded roster sampling and conservative scheduling; it may reject a draft that is achievable with a different schedule.
+- Coverage includes mandatory story battles and prerequisite quest battles for selected recruits and certifications. Required recruitment interactions may be performed by undrafted units.
+
+### FE18 data sources
+
+- [Anna's Notebook](https://annasnotebook.net/en/) — route walkthroughs and calendars, character profiles, support conversations, classes, quests and shop inventories.
+
+Cross-game chapter coverage and draft semantics will be reviewed in [issue #29](https://github.com/bolanderc/fire_emblem_drafter/issues/29).

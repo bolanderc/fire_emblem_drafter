@@ -2,6 +2,17 @@
 
 ## [Unreleased]
 
+## [0.11.0] - 2026-12-26
+
+### Added
+
+- Fortune's Weave (FE18), four Flame Lord campaigns, standalone Salvation and seeded random route selection.
+- Optional forced automatic/tutorial recruits and reachable conversation partners, required-map coverage, recruitment requirements, dates and item sources.
+- Canonical and randomized class development, certification ranks, personal learnsets and unique limited final classes.
+- Shared resource scheduling with conditional acquisition and travel assumptions, fresh-start configuration and prior draft imports for Salvation.
+- Seven fixed-seed snapshots, game-specific regression tests and installed-package CI coverage.
+- Cross-game drafting consistency follow-up in issue #29.
+
 ## [0.10.0] - 2026-12-26
 
 ### Added

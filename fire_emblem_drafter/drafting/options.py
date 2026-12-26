@@ -1,7 +1,10 @@
 from dataclasses import dataclass, field, fields
-from typing import Mapping, Optional, Tuple, Union
+from typing import TYPE_CHECKING, Mapping, Optional, Tuple, Union
 
 from ..models import Game
+
+if TYPE_CHECKING:
+    from .result import DraftResult
 
 
 @dataclass(frozen=True)
@@ -122,6 +125,25 @@ class FE17Options(BaseDraftOptions):
 
 
 @dataclass(frozen=True)
+class FE18Options(BaseDraftOptions):
+    campaign_pool: Optional[Tuple[str, ...]] = None
+    require_auto_recruits: bool = False
+    require_recruit_supports: bool = False
+    randomize_classes: bool = False
+    include_limited_classes: bool = False
+    fresh_start: bool = False
+    avatar_gender: str = "random"
+    starting_gold: int = 0
+    starting_inventory: Mapping[str, int] = field(default_factory=dict)
+    starting_support_points: Mapping[str, int] = field(default_factory=dict)
+    starting_renown_points: int = 0
+    completed_quests: Optional[Tuple[str, ...]] = None
+    completed_routes: Optional[Tuple[str, ...]] = None
+    prior_recruits: Optional[Mapping[str, Tuple[str, ...]]] = None
+    prior_drafts: Tuple["DraftResult", ...] = ()
+
+
+@dataclass(frozen=True)
 class DraftOptions:
     """Compatibility options accepted by all games, with the original field order."""
 
@@ -160,6 +182,7 @@ _GAME_OPTIONS = {
     "fe15": FE15Options,
     "fe16": FE16Options,
     "fe17": FE17Options,
+    "fe18": FE18Options,
 }
 
 DraftOptionsInput = Union[BaseDraftOptions, DraftOptions]
@@ -168,7 +191,7 @@ DraftOptionsInput = Union[BaseDraftOptions, DraftOptions]
 def normalize_options(game: Game, options: DraftOptionsInput) -> DraftOptionsInput:
     """Validate the shared input and adapt legacy calls at the API boundary."""
     if options.campaign not in game.campaigns and not (
-        game.id == "fe16" and isinstance(options, FE16Options) and options.campaign == "random"
+        game.id in ("fe16", "fe18") and isinstance(options, (FE16Options, FE18Options)) and options.campaign == "random"
     ):
         raise ValueError(f"Unknown campaign: {options.campaign}")
     if isinstance(options.team_size, bool) or not isinstance(options.team_size, int) or options.team_size < 0:
@@ -218,8 +241,8 @@ def _validate_legacy_options(game: Game, options: DraftOptions) -> None:
         return
     if options.include_gaidens:
         raise ValueError("Shadow Dragon options require FE11")
-    if options.randomize_classes and game.id not in ("fe8", "fe9", "fe13", "fe14", "fe15", "fe16", "fe17"):
-        raise ValueError("Class randomization requires FE8, FE9, FE11, FE13, FE14, FE15, FE16 or FE17")
+    if options.randomize_classes and game.id not in ("fe8", "fe9", "fe13", "fe14", "fe15", "fe16", "fe17", "fe18"):
+        raise ValueError("Class randomization requires FE8, FE9, FE11, FE13, FE14, FE15, FE16, FE17 or FE18")
     if game.id == "fe10":
         if options.include_lyn or options.include_postlude:
             raise ValueError("Radiant Dawn has one story campaign and no prelude or postlude")
