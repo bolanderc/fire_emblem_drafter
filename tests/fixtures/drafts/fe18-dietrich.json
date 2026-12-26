@@ -4667,6 +4667,27 @@
             "turns_used": 1
           },
           {
+            "action": "Purchase specialty-license",
+            "chapter": 6,
+            "character_ids": [
+              "dietrich"
+            ],
+            "conditional": false,
+            "date": "1449-05-27T18:00",
+            "gold_delta": -500,
+            "item_deltas": [
+              [
+                "specialty-license",
+                1
+              ]
+            ],
+            "location": "Dagsion",
+            "renown_delta": 0,
+            "support_deltas": [],
+            "turn": 93,
+            "turns_used": 0
+          },
+          {
             "action": "Certify armored-knight",
             "chapter": 6,
             "character_ids": [
@@ -5680,27 +5701,6 @@
             "date": "",
             "gold_delta": -3000,
             "item_deltas": [],
-            "location": "Dagsion",
-            "renown_delta": 0,
-            "support_deltas": [],
-            "turn": 34,
-            "turns_used": 0
-          },
-          {
-            "action": "Purchase specialty-license",
-            "chapter": 8,
-            "character_ids": [
-              "fianna"
-            ],
-            "conditional": false,
-            "date": "",
-            "gold_delta": -500,
-            "item_deltas": [
-              [
-                "specialty-license",
-                1
-              ]
-            ],
             "location": "Dagsion",
             "renown_delta": 0,
             "support_deltas": [],
@@ -8098,6 +8098,7 @@
           "method": "lord",
           "planned_chapter": 1,
           "planned_date": "",
+          "quest_deadlines": [],
           "quest_ids": [],
           "renown_level": 0,
           "requirement": "",
@@ -8117,6 +8118,7 @@
           "method": "optional",
           "planned_chapter": 8,
           "planned_date": "",
+          "quest_deadlines": [],
           "quest_ids": [],
           "renown_level": 7,
           "requirement": "",
@@ -8136,6 +8138,20 @@
           "method": "optional",
           "planned_chapter": 7,
           "planned_date": "1449-06-10T18:00",
+          "quest_deadlines": [
+            [
+              "q-076",
+              "1449-11-27"
+            ],
+            [
+              "q-077",
+              "1449-11-27"
+            ],
+            [
+              "q-078",
+              "1449-11-27"
+            ]
+          ],
           "quest_ids": [
             "q-076",
             "q-077",
@@ -8181,6 +8197,7 @@
           "method": "optional",
           "planned_chapter": 9,
           "planned_date": "",
+          "quest_deadlines": [],
           "quest_ids": [],
           "renown_level": 9,
           "requirement": "",
@@ -8224,6 +8241,7 @@
           "method": "optional",
           "planned_chapter": 7,
           "planned_date": "1449-06-11T18:00",
+          "quest_deadlines": [],
           "quest_ids": [],
           "renown_level": 6,
           "requirement": "",
@@ -8232,7 +8250,7 @@
         {
           "character_id": "sha-lan",
           "date_precision": "day",
-          "deadline": "1449-10-14",
+          "deadline": "1449-11-27",
           "dialogue_choices": [
             "All right",
             "Saramis",
@@ -8248,6 +8266,12 @@
           "method": "optional",
           "planned_chapter": 11,
           "planned_date": "1449-10-08T00:00",
+          "quest_deadlines": [
+            [
+              "para-anatolia",
+              "1449-10-14"
+            ]
+          ],
           "quest_ids": [
             "para-anatolia"
           ],

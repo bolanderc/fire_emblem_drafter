@@ -53,13 +53,13 @@ def recruitment_details(route, row, chapter, turn):
     date = action_date(route, chapter, turn)
     items = list(row.items)
     items.extend(QUEST_ITEMS[q] for q in row.quests if q in QUEST_ITEMS)
-    quest_deadlines = [QUESTS[q][2][route][1] for q in row.quests if q in QUESTS and route in QUESTS[q][2]
-                       and QUESTS[q][2][route][1]]
-    deadline = min(quest_deadlines) if quest_deadlines else DEADLINES.get(route, {}).get(12, "") if route in ROUTES else ""
+    quest_deadlines = tuple((q, QUESTS[q][2][route][1]) for q in row.quests if q in QUESTS and route in QUESTS[q][2]
+                            and QUESTS[q][2][route][1])
+    deadline = DEADLINES.get(route, {}).get(12, "") if route in ROUTES and row.earliest <= 12 else ""
     return FortuneRecruitment(row.unit, row.method, row.contact, first, row.earliest,
                               first if row.contact == row.earliest else "", chapter, date, deadline,
                               row.renown, row.support, row.gold, tuple(item_requirement(*item) for item in items),
-                              row.quests, row.choices, row.requirement, "day" if date else "month" if first else "chapter")
+                              row.quests, row.choices, row.requirement, "day" if date else "month" if first else "chapter", quest_deadlines)
 
 
 def solve_route(game, options, rng, route):

@@ -70,10 +70,23 @@ class Ledger:
                 minimum = min(minimum, balance)
         return balance if minimum is None else minimum
 
+    def available_item(self, item, chapter):
+        balance = self.initial_items[item]
+        minimum = None
+        for action in sorted(self.actions, key=lambda row: (row.chapter, row.turn)):
+            if action.chapter > chapter and minimum is None:
+                minimum = balance
+            balance += dict(action.item_deltas).get(item, 0)
+            if action.chapter > chapter:
+                minimum = min(minimum, balance)
+        return balance if minimum is None else minimum
+
     def action(self, chapter, action, units=(), location="", gold=0, renown=0, items=(), support=(),
                turns=0, conditional="", at=0):
         turn = max(self.used[chapter], at)
         if (turns or at) and chapter <= len(self.limit) and turn + turns > self.capacity(chapter):
+            return False
+        if any(self.available_item(item, chapter) + quantity < 0 for item, quantity in items):
             return False
         if self.available_gold(chapter) + gold < 0:
             if not self.assumed:
@@ -82,8 +95,6 @@ class Ledger:
             self.gold += funding
             self.actions.append(FortuneScheduleAction(chapter, turn, "", "Assumed Part III funding",
                                                        gold_delta=funding, conditional=True))
-        if any(self.items[item] + quantity < 0 for item, quantity in items):
-            return False
         self.gold += gold
         self.renown += renown
         self.items.update(dict(items))
@@ -129,7 +140,7 @@ class Ledger:
                     yield index, price, available
 
     def acquire(self, item, amount, chapter, unit="", conditional=True):
-        missing = max(0, amount - self.items[item])
+        missing = max(0, amount - self.available_item(item, chapter))
         for index, price, available in self.stock(item, chapter):
             quantity = min(missing, available, self.available_gold(chapter) // price if not self.assumed else missing)
             if quantity and self.action(chapter, f"Purchase {item}", (unit,) if unit else (), "Dagsion",

@@ -1,5 +1,6 @@
 import unittest
 from dataclasses import replace
+from collections import Counter
 
 from fire_emblem_drafter import FE18, FE18Options, draft
 from fire_emblem_drafter.games.fe18.budget import DIVINE_ITEMS, Ledger
@@ -83,6 +84,24 @@ class FortuneDraftTests(unittest.TestCase):
                                         require_chapter_coverage=False, seed=42))
         self.assertFalse(result.coverage_feasible)
 
+    def test_all_snapshot_resource_timelines(self):
+        from tests.test_snapshots import CASES
+        for name, game, options in CASES:
+            if game != FE18:
+                continue
+            with self.subTest(case=name):
+                budget = draft(game, options).fortunes_weave.budget
+                gold = options.starting_gold
+                inventory = Counter(options.starting_inventory)
+                for action in budget.schedule:
+                    gold += action.gold_delta
+                    inventory.update(dict(action.item_deltas))
+                    self.assertGreaterEqual(gold, 0, action)
+                    self.assertTrue(all(amount >= 0 for amount in inventory.values()), action)
+                self.assertEqual(gold, budget.gold_remaining)
+                self.assertEqual({k: v for k, v in inventory.items() if v}, dict(budget.inventory))
+                self.assertTrue(all(used <= capacity for _, used, capacity in budget.chapter_turns))
+
     def test_calendar_and_ledger(self):
         self.assertEqual(action_date("cai", 4, TURNS["cai"][3])[:10], "1449-03-07")
         self.assertEqual(action_date("cai", 1, 0), "")
@@ -94,6 +113,9 @@ class FortuneDraftTests(unittest.TestCase):
         self.assertFalse(ledger.action(4, "too much", gold=-10000))
         self.assertFalse(ledger.action(4, "too long", turns=1000))
         self.assertTrue(ledger.action(4, "certify", items=(("beginner-license", -2),)))
+        self.assertTrue(ledger.action(6, "future reward", items=(("specialty-license", 1),)))
+        self.assertFalse(ledger.action(5, "premature certification", items=(("specialty-license", -1),)))
+        self.assertTrue(ledger.action(6, "certify", items=(("specialty-license", -1),)))
         self.assertEqual(ledger.finish().gold_remaining, 1400)
 
 

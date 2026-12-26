@@ -6358,6 +6358,7 @@
           "method": "auto",
           "planned_chapter": 1,
           "planned_date": "",
+          "quest_deadlines": [],
           "quest_ids": [],
           "renown_level": 0,
           "requirement": "",
@@ -6366,7 +6367,7 @@
         {
           "character_id": "fabio",
           "date_precision": "day",
-          "deadline": "1449-10-29",
+          "deadline": "1449-11-27",
           "dialogue_choices": [],
           "earliest_recruitment_chapter": 12,
           "earliest_recruitment_date": "",
@@ -6377,6 +6378,12 @@
           "method": "optional",
           "planned_chapter": 12,
           "planned_date": "1449-11-08T00:00",
+          "quest_deadlines": [
+            [
+              "para-dietrich",
+              "1449-10-29"
+            ]
+          ],
           "quest_ids": [
             "para-dietrich"
           ],
@@ -6398,6 +6405,7 @@
           "method": "optional",
           "planned_chapter": 7,
           "planned_date": "",
+          "quest_deadlines": [],
           "quest_ids": [],
           "renown_level": 4,
           "requirement": "",
@@ -6417,6 +6425,12 @@
           "method": "optional",
           "planned_chapter": 7,
           "planned_date": "",
+          "quest_deadlines": [
+            [
+              "q-071",
+              "1449-11-27"
+            ]
+          ],
           "quest_ids": [
             "q-071"
           ],
@@ -6438,6 +6452,7 @@
           "method": "auto",
           "planned_chapter": 3,
           "planned_date": "",
+          "quest_deadlines": [],
           "quest_ids": [],
           "renown_level": 0,
           "requirement": "",

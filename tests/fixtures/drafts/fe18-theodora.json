@@ -3516,6 +3516,27 @@
             "turns_used": 1
           },
           {
+            "action": "Purchase specialty-license",
+            "chapter": 6,
+            "character_ids": [
+              "sofia"
+            ],
+            "conditional": false,
+            "date": "",
+            "gold_delta": -500,
+            "item_deltas": [
+              [
+                "specialty-license",
+                1
+              ]
+            ],
+            "location": "Dagsion",
+            "renown_delta": 0,
+            "support_deltas": [],
+            "turn": 114,
+            "turns_used": 0
+          },
+          {
             "action": "Certify myrmidon",
             "chapter": 6,
             "character_ids": [
@@ -4664,27 +4685,6 @@
             "date": "",
             "gold_delta": 0,
             "item_deltas": [],
-            "location": "Dagsion",
-            "renown_delta": 0,
-            "support_deltas": [],
-            "turn": 38,
-            "turns_used": 0
-          },
-          {
-            "action": "Purchase specialty-license",
-            "chapter": 8,
-            "character_ids": [
-              "goliath"
-            ],
-            "conditional": false,
-            "date": "",
-            "gold_delta": -500,
-            "item_deltas": [
-              [
-                "specialty-license",
-                1
-              ]
-            ],
             "location": "Dagsion",
             "renown_delta": 0,
             "support_deltas": [],
@@ -6909,6 +6909,7 @@
           "method": "optional",
           "planned_chapter": 7,
           "planned_date": "1449-05-28T00:00",
+          "quest_deadlines": [],
           "quest_ids": [],
           "renown_level": 5,
           "requirement": "",
@@ -6938,6 +6939,7 @@
           "method": "optional",
           "planned_chapter": 8,
           "planned_date": "",
+          "quest_deadlines": [],
           "quest_ids": [],
           "renown_level": 9,
           "requirement": "",
@@ -6957,6 +6959,7 @@
           "method": "optional",
           "planned_chapter": 9,
           "planned_date": "",
+          "quest_deadlines": [],
           "quest_ids": [],
           "renown_level": 10,
           "requirement": "",
@@ -6978,6 +6981,7 @@
           "method": "optional",
           "planned_chapter": 8,
           "planned_date": "",
+          "quest_deadlines": [],
           "quest_ids": [],
           "renown_level": 8,
           "requirement": "",
@@ -6997,6 +7001,7 @@
           "method": "tutorial",
           "planned_chapter": 5,
           "planned_date": "1449-03-08T12:00",
+          "quest_deadlines": [],
           "quest_ids": [],
           "renown_level": 2,
           "requirement": "",
@@ -7016,6 +7021,7 @@
           "method": "lord",
           "planned_chapter": 1,
           "planned_date": "",
+          "quest_deadlines": [],
           "quest_ids": [],
           "renown_level": 0,
           "requirement": "",

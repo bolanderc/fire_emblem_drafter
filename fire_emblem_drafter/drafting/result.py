@@ -397,6 +397,7 @@ class FortuneRecruitment:
     dialogue_choices: Tuple[str, ...] = ()
     requirement: str = ""
     date_precision: str = "chapter"
+    quest_deadlines: Tuple[Tuple[str, str], ...] = ()
 
 
 @dataclass(frozen=True)
