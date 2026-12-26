@@ -2,6 +2,16 @@
 
 ## [Unreleased]
 
+## [0.10.0] - 2026-12-26
+
+### Added
+
+- Engage (FE17), with 36 base-game and five optional Fell Xenologue characters, story recruitment and required-map coverage.
+- Seeded permanent Emblem ownership with balanced assignments across the drafted team, temporary ring loss and recovery, forced pairings and optional DLC Bracelets.
+- Canonical and randomized class paths constrained by owned Emblems' timed weapon proficiencies, level requirements and shared seal supply; optional Enchanter and Mage Cannoneer.
+- 231 support pairs with directional bonuses and point requirements, plus Pact Ring choices.
+- Six fixed-seed Engage snapshots, class legality and ring availability regressions, and installed-package CI checks.
+
 ## [0.9.0] - 2026-12-23
 
 ### Added
