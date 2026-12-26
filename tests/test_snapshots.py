@@ -6,7 +6,7 @@ import unittest
 from dataclasses import asdict
 from pathlib import Path
 
-from fire_emblem_drafter import FE7, FE8, FE9, FE10, FE11, FE13, FE14, FE15, FE16, FE17, DraftOptions, FE13Options, FE14Options, FE15Options, FE16Options, FE17Options, draft
+from fire_emblem_drafter import FE7, FE8, FE9, FE10, FE11, FE13, FE14, FE15, FE16, FE17, FE18, DraftOptions, FE13Options, FE14Options, FE15Options, FE16Options, FE17Options, FE18Options, draft
 
 
 FIXTURE_DIR = Path(__file__).parent / "fixtures" / "drafts"
@@ -145,6 +145,13 @@ CASES = (
     ("fe17-xenologue", FE17, FE17Options("story", 16, randomize_classes=True, include_dlc_emblems=True,
         include_xenologue_recruits=True, include_xenologue_classes=True, xenologue_cleared_after_chapter=12,
         required_characters=("nel", "rafal", "zelestia", "gregory", "madeline"), seed=42)),
+    ("fe18-cai", FE18, FE18Options("cai", 6, require_auto_recruits=True, require_lords=True, seed=42)),
+    ("fe18-dietrich", FE18, FE18Options("dietrich", 6, require_lords=True, seed=42)),
+    ("fe18-theodora", FE18, FE18Options("theodora", 6, randomize_classes=True, seed=42)),
+    ("fe18-leda", FE18, FE18Options("leda", 7, require_auto_recruits=True, require_recruit_supports=True, seed=42)),
+    ("fe18-salvation", FE18, FE18Options("salvation", 10, randomize_classes=True, include_limited_classes=True, seed=42)),
+    ("fe18-random", FE18, FE18Options("random", 5, campaign_pool=("cai", "leda"), seed=42)),
+    ("fe18-fresh", FE18, FE18Options("cai", 3, fresh_start=True, required_characters=("cai", "peter", "tialla"), seed=42)),
 )
 
 

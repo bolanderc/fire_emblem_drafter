@@ -371,6 +371,103 @@ class EngageDetails:
 
 
 @dataclass(frozen=True)
+class FortuneItemRequirement:
+    item_id: str
+    quantity: int
+    locations: Tuple[str, ...] = ()
+    conditional: bool = False
+
+
+@dataclass(frozen=True)
+class FortuneRecruitment:
+    character_id: str
+    method: str
+    first_contact_chapter: int
+    first_contact_date: str
+    earliest_recruitment_chapter: int
+    earliest_recruitment_date: str
+    planned_chapter: int
+    planned_date: str
+    deadline: str
+    renown_level: int = 0
+    support_level: int = 0
+    gold: int = 0
+    items: Tuple[FortuneItemRequirement, ...] = ()
+    quest_ids: Tuple[str, ...] = ()
+    dialogue_choices: Tuple[str, ...] = ()
+    requirement: str = ""
+    date_precision: str = "chapter"
+    quest_deadlines: Tuple[Tuple[str, str], ...] = ()
+
+
+@dataclass(frozen=True)
+class FortuneClassStep:
+    class_id: str
+    recommended_level: int
+    requirements: Tuple[SkillRank, ...]
+    certification_item: str
+    earliest_chapter: int
+    planned_chapter: int
+    gold: int = 0
+    quest_ids: Tuple[str, ...] = ()
+
+
+@dataclass(frozen=True)
+class FortuneClassPath:
+    character_id: str
+    recruitment_class_id: str
+    final_class_id: str
+    role: str
+    support_type: str
+    steps: Tuple[FortuneClassStep, ...]
+    skill_targets: Tuple[SkillRank, ...]
+    strengths: Tuple[str, ...] = ()
+    weaknesses: Tuple[str, ...] = ()
+    learnset: Tuple[SkillLearnsetEntry, ...] = ()
+    weapon_types: Tuple[str, ...] = ()
+    source_campaigns: Tuple[str, ...] = ()
+
+
+@dataclass(frozen=True)
+class FortuneScheduleAction:
+    chapter: int
+    turn: int
+    date: str
+    action: str
+    character_ids: Tuple[str, ...] = ()
+    location: str = ""
+    gold_delta: int = 0
+    renown_delta: int = 0
+    item_deltas: Tuple[Tuple[str, int], ...] = ()
+    support_deltas: Tuple[Tuple[str, int], ...] = ()
+    turns_used: int = 0
+    conditional: bool = False
+
+
+@dataclass(frozen=True)
+class FortuneBudget:
+    schedule: Tuple[FortuneScheduleAction, ...]
+    gold_remaining: int
+    renown_points: int
+    inventory: Tuple[Tuple[str, int], ...]
+    chapter_turns: Tuple[Tuple[int, int, int], ...]
+    completed_quest_ids: Tuple[str, ...] = ()
+    conditional_requirements: Tuple[str, ...] = ()
+    verified: bool = True
+
+
+@dataclass(frozen=True)
+class FortuneDetails:
+    recruitments: Tuple[FortuneRecruitment, ...]
+    class_paths: Tuple[FortuneClassPath, ...]
+    budget: FortuneBudget
+    avatar_gender: str
+    completed_routes: Tuple[str, ...] = ()
+    support_partners: Tuple[Tuple[str, Tuple[str, ...]], ...] = ()
+    required_quest_ids: Tuple[str, ...] = ()
+
+
+@dataclass(frozen=True)
 class DraftResult:
     game_id: str
     campaign: str
@@ -393,6 +490,7 @@ class DraftResult:
     valentia: Optional[ValentiaDetails] = None
     three_houses: Optional[ThreeHousesDetails] = None
     engage: Optional[EngageDetails] = None
+    fortunes_weave: Optional[FortuneDetails] = None
 
     @property
     def team_size(self) -> int:

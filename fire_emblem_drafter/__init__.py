@@ -45,3 +45,10 @@ from .drafting import (FE17Options, EngageDetails, EngageRecruitment, EngageEmbl
 
 __all__ += ["FE17", "FE17Options", "EngageSupport", "EngageDetails", "EngageRecruitment", "EngageEmblem",
             "EngageScriptedPairing", "EngageProficiency", "EngageClassStep", "EngageClassPath", "EngageUnlock"]
+
+from .games.fe18 import FE18, FortuneSupport
+from .drafting import (FE18Options, FortuneDetails, FortuneRecruitment, FortuneItemRequirement, FortuneClassStep,
+                       FortuneClassPath, FortuneBudget, FortuneScheduleAction)
+
+__all__ += ["FE18", "FE18Options", "FortuneSupport", "FortuneDetails", "FortuneRecruitment", "FortuneItemRequirement",
+            "FortuneClassStep", "FortuneClassPath", "FortuneBudget", "FortuneScheduleAction"]

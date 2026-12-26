@@ -3,7 +3,7 @@ from dataclasses import fields, replace
 
 from fire_emblem_drafter import (
     BaseDraftOptions, DraftOptions, FE7, FE7Options, FE8, FE8Options,
-    FE9, FE9Options, FE10, FE10Options, FE11, FE11Options, FE13, FE13Options, FE14, FE14Options, FE15, FE15Options, FE16, FE16Options, FE17, FE17Options, draft,
+    FE9, FE9Options, FE10, FE10Options, FE11, FE11Options, FE13, FE13Options, FE14, FE14Options, FE15, FE15Options, FE16, FE16Options, FE17, FE17Options, FE18, FE18Options, draft,
 )
 from fire_emblem_drafter.models import Game
 from tests.test_snapshots import CASES
@@ -11,7 +11,7 @@ from tests.test_snapshots import CASES
 
 GAME_OPTIONS = {
     FE7.id: FE7Options, FE8.id: FE8Options, FE9.id: FE9Options,
-    FE10.id: FE10Options, FE11.id: FE11Options, FE13.id: FE13Options, FE14.id: FE14Options, FE15.id: FE15Options, FE16.id: FE16Options, FE17.id: FE17Options,
+    FE10.id: FE10Options, FE11.id: FE11Options, FE13.id: FE13Options, FE14.id: FE14Options, FE15.id: FE15Options, FE16.id: FE16Options, FE17.id: FE17Options, FE18.id: FE18Options,
 }
 
 
@@ -37,6 +37,10 @@ class GameOptionsTests(unittest.TestCase):
                           "randomize_classes", "include_partner_seals", "include_friendship_seals",
                           "owned_campaign_count", "include_dlc_classes", "include_dlc_anna",
                           "avatar_boon", "avatar_bane"},
+            FE18Options: {"campaign_pool", "require_auto_recruits", "require_recruit_supports", "randomize_classes",
+                          "include_limited_classes", "fresh_start", "avatar_gender", "starting_gold", "starting_inventory",
+                          "starting_support_points", "starting_renown_points", "completed_quests", "completed_routes",
+                          "prior_recruits", "prior_drafts"},
             FE17Options: {"randomize_emblems", "randomize_classes", "include_dlc_emblems", "include_xenologue_recruits",
                           "include_xenologue_classes", "xenologue_cleared_after_chapter"},
             FE16Options: {"campaign_pool", "avatar_gender", "randomize_classes", "randomize_dancer",
