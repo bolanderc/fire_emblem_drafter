@@ -6,7 +6,7 @@ import unittest
 from dataclasses import asdict
 from pathlib import Path
 
-from fire_emblem_drafter import FE7, FE8, FE9, FE10, FE11, FE13, FE14, FE15, FE16, DraftOptions, FE13Options, FE14Options, FE15Options, FE16Options, draft
+from fire_emblem_drafter import FE7, FE8, FE9, FE10, FE11, FE13, FE14, FE15, FE16, FE17, DraftOptions, FE13Options, FE14Options, FE15Options, FE16Options, FE17Options, draft
 
 
 FIXTURE_DIR = Path(__file__).parent / "fixtures" / "drafts"
@@ -136,6 +136,15 @@ CASES = (
         required_characters=("yuri", "hapi", "anna"), dancer_character_id="felix", seed=42)),
     ("fe16-partial-dlc", FE16, FE16Options("verdant-wind", 12, include_ashen_wolves=True,
         cindered_shadows_cleared_chapters=4, required_characters=("balthus", "constance"), seed=42)),
+    ("fe17-story", FE17, FE17Options("story", 12, required_characters=("jean", "anna"), seed=42)),
+    ("fe17-emblems", FE17, FE17Options("story", 12, randomize_emblems=True, seed=42)),
+    ("fe17-small-team", FE17, FE17Options("story", 5, randomize_emblems=True, seed=42)),
+    ("fe17-class-randomized", FE17, FE17Options("story", 12, randomize_classes=True, seed=42)),
+    ("fe17-bracelets", FE17, FE17Options("story", 12, randomize_emblems=True, include_dlc_emblems=True,
+        require_lords=True, lords_count_toward_size=False, seed=42)),
+    ("fe17-xenologue", FE17, FE17Options("story", 16, randomize_classes=True, include_dlc_emblems=True,
+        include_xenologue_recruits=True, include_xenologue_classes=True, xenologue_cleared_after_chapter=12,
+        required_characters=("nel", "rafal", "zelestia", "gregory", "madeline"), seed=42)),
 )
 
 

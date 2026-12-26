@@ -3,7 +3,7 @@ from dataclasses import fields, replace
 
 from fire_emblem_drafter import (
     BaseDraftOptions, DraftOptions, FE7, FE7Options, FE8, FE8Options,
-    FE9, FE9Options, FE10, FE10Options, FE11, FE11Options, FE13, FE13Options, FE14, FE14Options, FE15, FE15Options, FE16, FE16Options, draft,
+    FE9, FE9Options, FE10, FE10Options, FE11, FE11Options, FE13, FE13Options, FE14, FE14Options, FE15, FE15Options, FE16, FE16Options, FE17, FE17Options, draft,
 )
 from fire_emblem_drafter.models import Game
 from tests.test_snapshots import CASES
@@ -11,7 +11,7 @@ from tests.test_snapshots import CASES
 
 GAME_OPTIONS = {
     FE7.id: FE7Options, FE8.id: FE8Options, FE9.id: FE9Options,
-    FE10.id: FE10Options, FE11.id: FE11Options, FE13.id: FE13Options, FE14.id: FE14Options, FE15.id: FE15Options, FE16.id: FE16Options,
+    FE10.id: FE10Options, FE11.id: FE11Options, FE13.id: FE13Options, FE14.id: FE14Options, FE15.id: FE15Options, FE16.id: FE16Options, FE17.id: FE17Options,
 }
 
 
@@ -37,6 +37,8 @@ class GameOptionsTests(unittest.TestCase):
                           "randomize_classes", "include_partner_seals", "include_friendship_seals",
                           "owned_campaign_count", "include_dlc_classes", "include_dlc_anna",
                           "avatar_boon", "avatar_bane"},
+            FE17Options: {"randomize_emblems", "randomize_classes", "include_dlc_emblems", "include_xenologue_recruits",
+                          "include_xenologue_classes", "xenologue_cleared_after_chapter"},
             FE16Options: {"campaign_pool", "avatar_gender", "randomize_classes", "randomize_dancer",
                           "dancer_character_id", "include_ashen_wolves", "include_dlc_anna", "include_dlc_classes",
                           "cindered_shadows_cleared_chapters"},
@@ -63,7 +65,7 @@ class GameOptionsTests(unittest.TestCase):
 
     def test_base_options_use_game_defaults(self):
         for game, campaign in ((FE7, "hector"), (FE8, "eirika"), (FE9, "story"),
-                               (FE10, "story"), (FE11, "hard"), (FE13, "story"), (FE14, "birthright"), (FE15, "story"), (FE16, "azure-moon")):
+                               (FE10, "story"), (FE11, "hard"), (FE13, "story"), (FE14, "birthright"), (FE15, "story"), (FE16, "azure-moon"), (FE17, "story")):
             with self.subTest(game=game.id):
                 common = BaseDraftOptions(campaign, 12, seed=42)
                 default = GAME_OPTIONS[game.id](campaign, 12, seed=42)
