@@ -43,6 +43,7 @@ class Ledger:
         self.used = Counter()
         self.purchases = Counter()
         self.completed = set()
+        self.completed_at = {}
         self.conditional = set()
         self.prior = set(options.completed_quests or ())
         self.assumed = route == "salvation"
@@ -163,9 +164,13 @@ class Ledger:
                                            "bronze-axe": 500, "pure-water": 500, "hingosh": 1500}.get(item, 0),
                            turns=4 if chapter <= len(self.limit) else 0, conditional=note)
 
+    def complete(self, quest, chapter):
+        self.completed.add(quest)
+        self.completed_at[quest] = chapter
+
     def quest(self, quest, chapter):
-        if quest in self.completed:
-            return True
+        if quest in self.completed_at:
+            return self.completed_at[quest] <= chapter
         if quest == "q-089" and not self.quest("q-079", chapter):
             return False
         row = QUESTS.get(quest)
@@ -189,7 +194,7 @@ class Ledger:
         if quest in self.prior:
             if self.action(chapter, f"Prior quest reward: {name}", gold=gold, renown=renown, items=rewards,
                            conditional="Prior shared quest completion is assumed unless supplied explicitly."):
-                self.completed.add(quest)
+                self.complete(quest, chapter)
                 return True
         requirements = Counter(dict(deliveries))
         if quest in QUEST_ITEMS:
@@ -202,12 +207,18 @@ class Ledger:
         for item, qty in requirements.items():
             if not self.acquire(item, qty, chapter):
                 return False
+        if date and timed:
+            # A known completion deadline applies after travel and gathering,
+            # not merely when the outing begins.
+            finish_date = action_date(self.route, chapter, self.used[chapter] + travel)
+            if finish_date and finish_date[:10] > date:
+                return False
         deltas = Counter(dict(rewards))
         deltas.subtract(requirements)
         if self.action(chapter, f"Complete quest: {name}", location="; ".join(locations), gold=gold,
                        renown=renown, items=tuple(deltas.items()), turns=travel,
                        conditional=f"Confirm quest '{name}' travel, timing and prerequisites in game."):
-            self.completed.add(quest)
+            self.complete(quest, chapter)
             return True
         return False
 
@@ -215,7 +226,8 @@ class Ledger:
         return FortuneBudget(tuple(sorted(self.actions, key=lambda row: (row.chapter, row.turn))), self.gold,
                              self.renown, tuple(sorted((key, value) for key, value in self.items.items() if value)),
                              tuple((chapter, self.used[chapter], cap) for chapter, cap in enumerate(self.limit, 1)),
-                             tuple(sorted(self.completed)), tuple(sorted(self.conditional)), not self.conditional)
+                             tuple(sorted(self.completed)), tuple(sorted(self.conditional)), not self.conditional,
+                             tuple(sorted(self.completed_at.items())))
 
 
 def plan_recruitments(route, recruits, selected, options):

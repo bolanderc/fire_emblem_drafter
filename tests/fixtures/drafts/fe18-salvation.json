@@ -2168,6 +2168,24 @@
         ],
         "gold_remaining": 0,
         "inventory": [],
+        "quest_completion_chapters": [
+          [
+            "diadem-keys",
+            4
+          ],
+          [
+            "q-084",
+            2
+          ],
+          [
+            "q-085",
+            2
+          ],
+          [
+            "q-087",
+            2
+          ]
+        ],
         "renown_points": 0,
         "schedule": [
           {
