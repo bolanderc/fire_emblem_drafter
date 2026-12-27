@@ -469,6 +469,7 @@ class FortuneBudget:
     completed_quest_ids: Tuple[str, ...] = ()
     conditional_requirements: Tuple[str, ...] = ()
     verified: bool = True
+    quest_completion_chapters: Tuple[Tuple[str, int], ...] = ()
 
 
 @dataclass(frozen=True)

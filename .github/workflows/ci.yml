@@ -33,6 +33,9 @@ jobs:
         run: |
           python -m coverage xml --fail-under=0
           python -m coverage report
+          for module in drafting/contract.py drafting/engine.py games/fe18/budget.py games/fe18/classes.py games/fe18/drafting.py games/fe18/supports.py; do
+            python -m coverage report --include="*/$module" --fail-under=90
+          done
       - name: Upload coverage report
         if: always()
         uses: actions/upload-artifact@v4
@@ -62,3 +65,65 @@ jobs:
           python -c "from fire_emblem_drafter import FE17, FE17Options, draft; result = draft(FE17, FE17Options('story', 5, randomize_classes=True, seed=42)); assert result.team_size == 5 and result.coverage_feasible and len(result.engage.emblems) == 12 and len(result.engage.class_paths) == 5"
           python -c "from fire_emblem_drafter import FE18, FE18Options, draft; result = draft(FE18, FE18Options('random', 8, require_auto_recruits=True, require_lords=True, seed=42)); assert result.team_size == 8 and result.coverage_feasible and len(result.fortunes_weave.class_paths) == 8"
           python -c "from fire_emblem_drafter import FE10, FE10Options, draft; result = draft(FE10, FE10Options('story', 15, excluded_characters=('micaiah',), seed=42)); row = next(r for r in result.chapter_coverage if r.chapter.number == '1-9'); assert result.coverage_feasible and row.scripted_free_character_ids == ('micaiah', 'black-knight') and not row.coverage_required"
+
+  stress:
+    name: Seeded stress (${{ matrix.games }})
+    runs-on: ubuntu-22.04
+    if: github.event_name == 'pull_request' || github.ref == 'refs/heads/main' || startsWith(github.ref, 'refs/tags/v')
+    strategy:
+      fail-fast: false
+      matrix:
+        games: ['fe7,fe8,fe9,fe10,fe11', 'fe13,fe14', 'fe15,fe16,fe17', 'fe18']
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - name: Verify seeded drafts
+        env:
+          PYTHONHASHSEED: '41'
+          FE_DRAFTER_STRESS_SEEDS: '80'
+          FE_DRAFTER_STRESS_GAMES: ${{ matrix.games }}
+        run: python -m unittest tests.test_release_matrix.ReleaseStressTests -v
+
+  build:
+    name: Build source and wheel distributions
+    runs-on: ubuntu-22.04
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - run: python -m pip install build
+      - run: python -m build --outdir dist
+      - uses: actions/upload-artifact@v4
+        with:
+          name: distribution
+          path: dist/
+          if-no-files-found: error
+
+  distribution:
+    name: Install ${{ matrix.os }}, Python ${{ matrix.python-version }}
+    needs: build
+    runs-on: ${{ matrix.os }}
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-22.04, windows-latest]
+        python-version: ['3.8', '3.12', '3.15']
+        include:
+          - {os: ubuntu-22.04, python-version: '3.9'}
+          - {os: ubuntu-22.04, python-version: '3.10'}
+          - {os: ubuntu-22.04, python-version: '3.11'}
+          - {os: ubuntu-22.04, python-version: '3.13'}
+          - {os: ubuntu-22.04, python-version: '3.14'}
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-python@v6
+        with:
+          python-version: ${{ matrix.python-version }}
+      - uses: actions/download-artifact@v4
+        with:
+          name: distribution
+          path: ${{ runner.temp }}/dist
+      - run: python tests/verify_distribution.py "${{ runner.temp }}/dist"
