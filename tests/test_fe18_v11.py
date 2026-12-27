@@ -1,9 +1,11 @@
 """Source-derived regressions for the expanded Fortune's Weave planner."""
 import unittest
 from dataclasses import replace
+from unittest.mock import patch
 
 from fire_emblem_drafter import FE18, FE18Options, draft
-from fire_emblem_drafter.games.fe18.budget import Ledger
+from fire_emblem_drafter.games.fe18.budget import Ledger, plan_recruitments
+from fire_emblem_drafter.games.fe18.game import route_recruits
 from fire_emblem_drafter.games.fe18.calendar import TURNS, action_date, contact_turn, fit_turn, windows
 from fire_emblem_drafter.games.fe18.gift_data import GIFT_CHOICES
 from fire_emblem_drafter.games.fe18.recruit_support import gift_points, meal_points, meal_price, pair_affinity
@@ -109,3 +111,77 @@ class UpdatedFortuneDataTests(unittest.TestCase):
         self.assertTrue(ledger.audiences)
         self.assertTrue(all(row.turns_used == 0 for row in ledger.actions))
         self.assertLessEqual(ledger.renown, 10800)
+
+    def test_quest_transactions_and_deferred_acceptance(self):
+        ledger = Ledger("cai", FE18Options("cai", 1, fresh_start=True, starting_gold=1000))
+        with patch("fire_emblem_drafter.games.fe18.budget.outing", return_value=(1000, 0)):
+            self.assertFalse(ledger.quest("para-anna", 10))
+        self.assertIn("para-anna", ledger.accepted)
+        self.assertFalse(ledger.completed)
+        self.assertEqual(ledger.gold, 1000)
+        with patch("fire_emblem_drafter.games.fe18.budget.outing", return_value=(0, 0)):
+            self.assertTrue(ledger.quest("para-anna", 10))
+        self.assertEqual(sum(row.action.startswith("Accept quest:") for row in ledger.actions), 1)
+        self.assertEqual(ledger.gold, 21000)
+        ledger = Ledger("cai", FE18Options("cai", 1, fresh_start=True))
+        before = ledger.finish()
+        with patch("fire_emblem_drafter.games.fe18.budget.outing", return_value=(3, 100)):
+            self.assertFalse(ledger.quest("q-093", 3))
+        self.assertEqual(ledger.finish(), before)
+        self.assertTrue(ledger.action(3, "Starting funds", gold=100))
+        with patch("fire_emblem_drafter.games.fe18.budget.outing", return_value=(3, 100)):
+            self.assertTrue(ledger.quest("q-093", 3))
+        self.assertEqual(ledger.gold, 550)
+        self.assertTrue(any(row.action.startswith("Carriage fares:") for row in ledger.actions))
+
+    def test_restoration_materials_and_repeat_requests(self):
+        options = FE18Options("salvation", 1, starting_gold=100000,
+                              starting_inventory={"jyoppa": 1, "almamet": 1, "dagdan-aegis": 1})
+        ledger = Ledger("salvation", options)
+        with patch("fire_emblem_drafter.games.fe18.budget.outing", return_value=(0, 0)):
+            self.assertTrue(ledger.quest("q-086", 4))
+            self.assertTrue(ledger.quest("q-084", 4))
+        self.assertEqual(ledger.items["jyoppa"], 0)
+        self.assertEqual(ledger.items["almamet"], 0)
+        self.assertEqual(ledger.items["dagdan-aegis"], 0)
+        self.assertEqual(sum(row.action == "Restore Jurah's Temple" for row in ledger.actions), 1)
+        self.assertTrue(any("Fimbulvetr Night" in row.action for row in ledger.actions))
+        self.assertEqual(ledger.relief, 200)
+        ledger = Ledger("salvation", options)
+        before = ledger.finish()
+        with patch("fire_emblem_drafter.games.fe18.budget.outing", return_value=(1000, 0)):
+            self.assertFalse(ledger.quest("q-086", 4))
+        self.assertEqual(ledger.finish(), before)
+
+    def test_graph_gathering_and_missing_source(self):
+        ledger = Ledger("cai", FE18Options("cai", 1, starting_gold=10000, item_purchase_discount=30))
+        self.assertTrue(ledger.acquire("beginner-license", 1, 4, conditional=False))
+        self.assertEqual(ledger.gold, 9790)
+        with patch("fire_emblem_drafter.games.fe18.budget.outing", return_value=(3, 100)):
+            self.assertTrue(ledger.acquire("kothar-gar", 1, 5, "candidate"))
+        self.assertEqual(ledger.gold, 9690)
+        self.assertEqual(ledger.used[5], 3)
+        self.assertTrue(any("graph-based travel" in note for note in ledger.finish().conditional_requirements))
+        with patch("fire_emblem_drafter.games.fe18.budget.outing", return_value=None):
+            self.assertTrue(ledger.acquire("paradise-fish", 1, 6, "candidate"))
+        self.assertEqual(ledger.used[6], 4)
+        self.assertFalse(ledger.acquire("unknown-material", 1, 6))
+        self.assertTrue(ledger.give_gift("unknown-unit", 6, 4))
+        self.assertEqual(ledger.points["unknown-unit"], 65)
+
+    def test_meal_allowances_and_midweek_recruit_contact(self):
+        recruits = route_recruits("cai")
+        unit = replace(recruits["nydine"], contact=4, month=3, date="03-02", earliest=4,
+                       support=3, renown=1, gold=0, items=(), quests=())
+        options = FE18Options("cai", 2, starting_gold=100000, starting_renown_points=8000)
+        plan = plan_recruitments("cai", {"cai": recruits["cai"], "nydine": unit}, {"cai", "nydine"}, options)
+        self.assertIsNotNone(plan)
+        ledger, planned, _ = plan
+        meals = [row for row in ledger.actions if row.action == "Share meal" and "nydine" in row.character_ids]
+        self.assertTrue(meals)
+        self.assertTrue(all(row.turns_used == 0 for row in meals))
+        self.assertTrue(all(row.date[:10] >= "1449-03-02" for row in meals))
+        self.assertTrue(any(sum(row.chapter == chapter and row.turn == turn for row in meals) >= 2
+                            for chapter, turn in {(row.chapter, row.turn) for row in meals}))
+        self.assertGreaterEqual(ledger.points["nydine"], 1400)
+        self.assertIn("nydine", planned)

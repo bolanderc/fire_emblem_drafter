@@ -261,6 +261,7 @@
             "ludia",
             "lysander",
             "majide",
+            "mikaela",
             "mu",
             "nezha",
             "ninae",
@@ -269,6 +270,7 @@
             "olympia",
             "peter",
             "seteth",
+            "simon",
             "sirocco",
             "sofia",
             "ultand",
@@ -293,8 +295,10 @@
         "usable_character_ids": [
           "buccar",
           "catania",
+          "mikaela",
           "mu",
           "olympia",
+          "simon",
           "sirocco"
         ]
       },
@@ -1781,6 +1785,7 @@
             "ludia",
             "lysander",
             "majide",
+            "mikaela",
             "mu",
             "nezha",
             "ninae",
@@ -1789,6 +1794,7 @@
             "olympia",
             "peter",
             "seteth",
+            "simon",
             "sirocco",
             "sofia",
             "ultand",
@@ -1813,8 +1819,10 @@
         "usable_character_ids": [
           "buccar",
           "catania",
+          "mikaela",
           "mu",
           "olympia",
+          "simon",
           "sirocco"
         ]
       },
@@ -3475,7 +3483,7 @@
             "postlude_minimum_clears": 0,
             "postlude_unlock": "",
             "recruitment_chapter_ids": [
-              "leda:part1:7"
+              "leda:part1:6"
             ],
             "recruitment_requirement": "",
             "support_partner_ids": [
@@ -3558,7 +3566,7 @@
             "postlude_minimum_clears": 0,
             "postlude_unlock": "",
             "recruitment_chapter_ids": [
-              "leda:part1:7"
+              "leda:part1:6"
             ],
             "recruitment_requirement": "",
             "support_partner_ids": [
@@ -3713,12 +3721,12 @@
           ],
           [
             6,
-            70,
+            42,
             76
           ],
           [
             7,
-            102,
+            18,
             120
           ],
           [
@@ -3834,7 +3842,7 @@
           "Obtain sharp-fishhook for simon at the documented price; confirm stock.",
           "Prior shared quest completion is assumed unless supplied explicitly."
         ],
-        "gold_remaining": 132560,
+        "gold_remaining": 131840,
         "inventory": [
           [
             "baal-pike",
@@ -4812,6 +4820,60 @@
             "turns_used": 0
           },
           {
+            "action": "Share meal",
+            "chapter": 4,
+            "character_ids": [
+              "mikaela",
+              "simon"
+            ],
+            "conditional": false,
+            "date": "1449-04-01T12:00",
+            "gold_delta": -150,
+            "item_deltas": [],
+            "location": "Dagsion",
+            "relief_delta": 0,
+            "renown_delta": 0,
+            "support_deltas": [
+              [
+                "mikaela",
+                40
+              ],
+              [
+                "simon",
+                40
+              ]
+            ],
+            "turn": 46,
+            "turns_used": 0
+          },
+          {
+            "action": "Share meal",
+            "chapter": 4,
+            "character_ids": [
+              "mikaela",
+              "simon"
+            ],
+            "conditional": false,
+            "date": "1449-04-01T12:00",
+            "gold_delta": -150,
+            "item_deltas": [],
+            "location": "Dagsion",
+            "relief_delta": 0,
+            "renown_delta": 0,
+            "support_deltas": [
+              [
+                "mikaela",
+                40
+              ],
+              [
+                "simon",
+                40
+              ]
+            ],
+            "turn": 46,
+            "turns_used": 0
+          },
+          {
             "action": "Mars audience (Renown 2)",
             "chapter": 4,
             "character_ids": [],
@@ -5284,6 +5346,60 @@
             "turns_used": 0
           },
           {
+            "action": "Share meal",
+            "chapter": 5,
+            "character_ids": [
+              "mikaela",
+              "simon"
+            ],
+            "conditional": false,
+            "date": "1449-04-16T12:00",
+            "gold_delta": -300,
+            "item_deltas": [],
+            "location": "Dagsion",
+            "relief_delta": 0,
+            "renown_delta": 0,
+            "support_deltas": [
+              [
+                "mikaela",
+                52
+              ],
+              [
+                "simon",
+                52
+              ]
+            ],
+            "turn": 36,
+            "turns_used": 0
+          },
+          {
+            "action": "Share meal",
+            "chapter": 5,
+            "character_ids": [
+              "mikaela",
+              "simon"
+            ],
+            "conditional": false,
+            "date": "1449-04-16T12:00",
+            "gold_delta": -300,
+            "item_deltas": [],
+            "location": "Dagsion",
+            "relief_delta": 0,
+            "renown_delta": 0,
+            "support_deltas": [
+              [
+                "mikaela",
+                52
+              ],
+              [
+                "simon",
+                52
+              ]
+            ],
+            "turn": 36,
+            "turns_used": 0
+          },
+          {
             "action": "Present liked gift: coffee-pastries",
             "chapter": 5,
             "character_ids": [
@@ -5355,6 +5471,60 @@
             "turns_used": 0
           },
           {
+            "action": "Share meal",
+            "chapter": 5,
+            "character_ids": [
+              "mikaela",
+              "simon"
+            ],
+            "conditional": false,
+            "date": "1449-04-22T00:00",
+            "gold_delta": -150,
+            "item_deltas": [],
+            "location": "Dagsion",
+            "relief_delta": 0,
+            "renown_delta": 0,
+            "support_deltas": [
+              [
+                "mikaela",
+                52
+              ],
+              [
+                "simon",
+                52
+              ]
+            ],
+            "turn": 58,
+            "turns_used": 0
+          },
+          {
+            "action": "Share meal",
+            "chapter": 5,
+            "character_ids": [
+              "mikaela",
+              "simon"
+            ],
+            "conditional": false,
+            "date": "1449-04-22T00:00",
+            "gold_delta": -150,
+            "item_deltas": [],
+            "location": "Dagsion",
+            "relief_delta": 0,
+            "renown_delta": 0,
+            "support_deltas": [
+              [
+                "mikaela",
+                52
+              ],
+              [
+                "simon",
+                52
+              ]
+            ],
+            "turn": 58,
+            "turns_used": 0
+          },
+          {
             "action": "Present liked gift: coffee-pastries",
             "chapter": 5,
             "character_ids": [
@@ -5393,6 +5563,60 @@
               [
                 "simon",
                 65
+              ]
+            ],
+            "turn": 86,
+            "turns_used": 0
+          },
+          {
+            "action": "Share meal",
+            "chapter": 5,
+            "character_ids": [
+              "mikaela",
+              "simon"
+            ],
+            "conditional": false,
+            "date": "1449-04-29T00:00",
+            "gold_delta": -150,
+            "item_deltas": [],
+            "location": "Dagsion",
+            "relief_delta": 0,
+            "renown_delta": 0,
+            "support_deltas": [
+              [
+                "mikaela",
+                52
+              ],
+              [
+                "simon",
+                52
+              ]
+            ],
+            "turn": 86,
+            "turns_used": 0
+          },
+          {
+            "action": "Share meal",
+            "chapter": 5,
+            "character_ids": [
+              "mikaela",
+              "simon"
+            ],
+            "conditional": false,
+            "date": "1449-04-29T00:00",
+            "gold_delta": -150,
+            "item_deltas": [],
+            "location": "Dagsion",
+            "relief_delta": 0,
+            "renown_delta": 0,
+            "support_deltas": [
+              [
+                "mikaela",
+                52
+              ],
+              [
+                "simon",
+                52
               ]
             ],
             "turn": 86,
@@ -5464,6 +5688,60 @@
               [
                 "simon",
                 65
+              ]
+            ],
+            "turn": 114,
+            "turns_used": 0
+          },
+          {
+            "action": "Share meal",
+            "chapter": 5,
+            "character_ids": [
+              "mikaela",
+              "simon"
+            ],
+            "conditional": false,
+            "date": "1449-05-06T00:00",
+            "gold_delta": -150,
+            "item_deltas": [],
+            "location": "Dagsion",
+            "relief_delta": 0,
+            "renown_delta": 0,
+            "support_deltas": [
+              [
+                "mikaela",
+                52
+              ],
+              [
+                "simon",
+                52
+              ]
+            ],
+            "turn": 114,
+            "turns_used": 0
+          },
+          {
+            "action": "Share meal",
+            "chapter": 5,
+            "character_ids": [
+              "mikaela",
+              "simon"
+            ],
+            "conditional": false,
+            "date": "1449-05-06T00:00",
+            "gold_delta": -150,
+            "item_deltas": [],
+            "location": "Dagsion",
+            "relief_delta": 0,
+            "renown_delta": 0,
+            "support_deltas": [
+              [
+                "mikaela",
+                52
+              ],
+              [
+                "simon",
+                52
               ]
             ],
             "turn": 114,
@@ -5858,6 +6136,60 @@
             "turns_used": 0
           },
           {
+            "action": "Share meal",
+            "chapter": 6,
+            "character_ids": [
+              "mikaela",
+              "simon"
+            ],
+            "conditional": false,
+            "date": "1449-05-15T00:00",
+            "gold_delta": -300,
+            "item_deltas": [],
+            "location": "Dagsion",
+            "relief_delta": 0,
+            "renown_delta": 0,
+            "support_deltas": [
+              [
+                "mikaela",
+                52
+              ],
+              [
+                "simon",
+                52
+              ]
+            ],
+            "turn": 22,
+            "turns_used": 0
+          },
+          {
+            "action": "Share meal",
+            "chapter": 6,
+            "character_ids": [
+              "mikaela",
+              "simon"
+            ],
+            "conditional": false,
+            "date": "1449-05-15T00:00",
+            "gold_delta": -300,
+            "item_deltas": [],
+            "location": "Dagsion",
+            "relief_delta": 0,
+            "renown_delta": 0,
+            "support_deltas": [
+              [
+                "mikaela",
+                52
+              ],
+              [
+                "simon",
+                52
+              ]
+            ],
+            "turn": 22,
+            "turns_used": 0
+          },
+          {
             "action": "Mars audience (Renown 6)",
             "chapter": 6,
             "character_ids": [],
@@ -5989,74 +6321,37 @@
             "turns_used": 0
           },
           {
-            "action": "Present liked gift: coffee-pastries",
+            "action": "Recruit mikaela",
             "chapter": 6,
             "character_ids": [
               "mikaela"
             ],
-            "conditional": true,
-            "date": "1449-05-27T00:00",
-            "gold_delta": -30,
+            "conditional": false,
+            "date": "1449-05-20T00:00",
+            "gold_delta": -3000,
             "item_deltas": [],
             "location": "Dagsion",
             "relief_delta": 0,
             "renown_delta": 0,
-            "support_deltas": [
-              [
-                "mikaela",
-                65
-              ]
-            ],
-            "turn": 70,
+            "support_deltas": [],
+            "turn": 42,
             "turns_used": 0
           },
           {
-            "action": "Present liked gift: sharp-fishhook",
+            "action": "Recruit simon",
             "chapter": 6,
             "character_ids": [
-              "simon"
-            ],
-            "conditional": true,
-            "date": "1449-05-27T00:00",
-            "gold_delta": -100,
-            "item_deltas": [],
-            "location": "Dagsion",
-            "relief_delta": 0,
-            "renown_delta": 0,
-            "support_deltas": [
-              [
-                "simon",
-                65
-              ]
-            ],
-            "turn": 70,
-            "turns_used": 0
-          },
-          {
-            "action": "Share meal",
-            "chapter": 6,
-            "character_ids": [
-              "mikaela",
               "simon"
             ],
             "conditional": false,
-            "date": "1449-05-27T00:00",
-            "gold_delta": -150,
+            "date": "1449-05-20T00:00",
+            "gold_delta": -500,
             "item_deltas": [],
             "location": "Dagsion",
             "relief_delta": 0,
             "renown_delta": 0,
-            "support_deltas": [
-              [
-                "mikaela",
-                52
-              ],
-              [
-                "simon",
-                52
-              ]
-            ],
-            "turn": 70,
+            "support_deltas": [],
+            "turn": 42,
             "turns_used": 0
           },
           {
@@ -6066,7 +6361,7 @@
               "buccar"
             ],
             "conditional": false,
-            "date": "1449-05-27T00:00",
+            "date": "1449-05-20T00:00",
             "gold_delta": -500,
             "item_deltas": [
               [
@@ -6078,7 +6373,7 @@
             "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [],
-            "turn": 70,
+            "turn": 42,
             "turns_used": 0
           },
           {
@@ -6088,7 +6383,7 @@
               "buccar"
             ],
             "conditional": false,
-            "date": "1449-05-27T00:00",
+            "date": "1449-05-20T00:00",
             "gold_delta": 0,
             "item_deltas": [
               [
@@ -6100,7 +6395,7 @@
             "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [],
-            "turn": 70,
+            "turn": 42,
             "turns_used": 0
           },
           {
@@ -6110,7 +6405,7 @@
               "catania"
             ],
             "conditional": false,
-            "date": "1449-05-27T00:00",
+            "date": "1449-05-20T00:00",
             "gold_delta": -500,
             "item_deltas": [
               [
@@ -6122,7 +6417,7 @@
             "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [],
-            "turn": 70,
+            "turn": 42,
             "turns_used": 0
           },
           {
@@ -6132,7 +6427,7 @@
               "catania"
             ],
             "conditional": false,
-            "date": "1449-05-27T00:00",
+            "date": "1449-05-20T00:00",
             "gold_delta": 0,
             "item_deltas": [
               [
@@ -6144,17 +6439,17 @@
             "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [],
-            "turn": 70,
+            "turn": 42,
             "turns_used": 0
           },
           {
             "action": "Purchase specialty-license",
             "chapter": 6,
             "character_ids": [
-              "mu"
+              "mikaela"
             ],
             "conditional": false,
-            "date": "1449-05-27T00:00",
+            "date": "1449-05-20T00:00",
             "gold_delta": -500,
             "item_deltas": [
               [
@@ -6166,17 +6461,17 @@
             "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [],
-            "turn": 70,
+            "turn": 42,
             "turns_used": 0
           },
           {
-            "action": "Certify brigand",
+            "action": "Certify priest",
             "chapter": 6,
             "character_ids": [
-              "mu"
+              "mikaela"
             ],
             "conditional": false,
-            "date": "1449-05-27T00:00",
+            "date": "1449-05-20T00:00",
             "gold_delta": 0,
             "item_deltas": [
               [
@@ -6188,7 +6483,7 @@
             "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [],
-            "turn": 70,
+            "turn": 42,
             "turns_used": 0
           },
           {
@@ -6384,77 +6679,6 @@
             "turns_used": 10
           },
           {
-            "action": "Present liked gift: coffee-pastries",
-            "chapter": 7,
-            "character_ids": [
-              "mikaela"
-            ],
-            "conditional": true,
-            "date": "1449-06-01T00:00",
-            "gold_delta": -30,
-            "item_deltas": [],
-            "location": "Dagsion",
-            "relief_delta": 0,
-            "renown_delta": 0,
-            "support_deltas": [
-              [
-                "mikaela",
-                65
-              ]
-            ],
-            "turn": 10,
-            "turns_used": 0
-          },
-          {
-            "action": "Present liked gift: sharp-fishhook",
-            "chapter": 7,
-            "character_ids": [
-              "simon"
-            ],
-            "conditional": true,
-            "date": "1449-06-01T00:00",
-            "gold_delta": -100,
-            "item_deltas": [],
-            "location": "Dagsion",
-            "relief_delta": 0,
-            "renown_delta": 0,
-            "support_deltas": [
-              [
-                "simon",
-                65
-              ]
-            ],
-            "turn": 10,
-            "turns_used": 0
-          },
-          {
-            "action": "Share meal",
-            "chapter": 7,
-            "character_ids": [
-              "mikaela",
-              "simon"
-            ],
-            "conditional": false,
-            "date": "1449-06-01T00:00",
-            "gold_delta": -300,
-            "item_deltas": [],
-            "location": "Dagsion",
-            "relief_delta": 0,
-            "renown_delta": 0,
-            "support_deltas": [
-              [
-                "mikaela",
-                52
-              ],
-              [
-                "simon",
-                52
-              ]
-            ],
-            "turn": 10,
-            "turns_used": 0
-          },
-          {
             "action": "Kalla audience (Renown 8)",
             "chapter": 7,
             "character_ids": [],
@@ -6467,77 +6691,6 @@
             "renown_delta": 50,
             "support_deltas": [],
             "turn": 10,
-            "turns_used": 0
-          },
-          {
-            "action": "Present liked gift: coffee-pastries",
-            "chapter": 7,
-            "character_ids": [
-              "mikaela"
-            ],
-            "conditional": true,
-            "date": "1449-06-03T00:00",
-            "gold_delta": -30,
-            "item_deltas": [],
-            "location": "Dagsion",
-            "relief_delta": 0,
-            "renown_delta": 0,
-            "support_deltas": [
-              [
-                "mikaela",
-                65
-              ]
-            ],
-            "turn": 18,
-            "turns_used": 0
-          },
-          {
-            "action": "Present liked gift: sharp-fishhook",
-            "chapter": 7,
-            "character_ids": [
-              "simon"
-            ],
-            "conditional": true,
-            "date": "1449-06-03T00:00",
-            "gold_delta": -100,
-            "item_deltas": [],
-            "location": "Dagsion",
-            "relief_delta": 0,
-            "renown_delta": 0,
-            "support_deltas": [
-              [
-                "simon",
-                65
-              ]
-            ],
-            "turn": 18,
-            "turns_used": 0
-          },
-          {
-            "action": "Share meal",
-            "chapter": 7,
-            "character_ids": [
-              "mikaela",
-              "simon"
-            ],
-            "conditional": false,
-            "date": "1449-06-03T00:00",
-            "gold_delta": -150,
-            "item_deltas": [],
-            "location": "Dagsion",
-            "relief_delta": 0,
-            "renown_delta": 0,
-            "support_deltas": [
-              [
-                "mikaela",
-                52
-              ],
-              [
-                "simon",
-                52
-              ]
-            ],
-            "turn": 18,
             "turns_used": 0
           },
           {
@@ -6586,233 +6739,13 @@
             "turns_used": 0
           },
           {
-            "action": "Present liked gift: coffee-pastries",
-            "chapter": 7,
-            "character_ids": [
-              "mikaela"
-            ],
-            "conditional": true,
-            "date": "1449-06-10T00:00",
-            "gold_delta": -30,
-            "item_deltas": [],
-            "location": "Dagsion",
-            "relief_delta": 0,
-            "renown_delta": 0,
-            "support_deltas": [
-              [
-                "mikaela",
-                65
-              ]
-            ],
-            "turn": 46,
-            "turns_used": 0
-          },
-          {
-            "action": "Present liked gift: sharp-fishhook",
-            "chapter": 7,
-            "character_ids": [
-              "simon"
-            ],
-            "conditional": true,
-            "date": "1449-06-10T00:00",
-            "gold_delta": -100,
-            "item_deltas": [],
-            "location": "Dagsion",
-            "relief_delta": 0,
-            "renown_delta": 0,
-            "support_deltas": [
-              [
-                "simon",
-                65
-              ]
-            ],
-            "turn": 46,
-            "turns_used": 0
-          },
-          {
-            "action": "Share meal",
-            "chapter": 7,
-            "character_ids": [
-              "mikaela",
-              "simon"
-            ],
-            "conditional": false,
-            "date": "1449-06-10T00:00",
-            "gold_delta": -150,
-            "item_deltas": [],
-            "location": "Dagsion",
-            "relief_delta": 0,
-            "renown_delta": 0,
-            "support_deltas": [
-              [
-                "mikaela",
-                52
-              ],
-              [
-                "simon",
-                52
-              ]
-            ],
-            "turn": 46,
-            "turns_used": 0
-          },
-          {
-            "action": "Present liked gift: coffee-pastries",
-            "chapter": 7,
-            "character_ids": [
-              "mikaela"
-            ],
-            "conditional": true,
-            "date": "1449-06-17T00:00",
-            "gold_delta": -30,
-            "item_deltas": [],
-            "location": "Dagsion",
-            "relief_delta": 0,
-            "renown_delta": 0,
-            "support_deltas": [
-              [
-                "mikaela",
-                65
-              ]
-            ],
-            "turn": 74,
-            "turns_used": 0
-          },
-          {
-            "action": "Present liked gift: sharp-fishhook",
-            "chapter": 7,
-            "character_ids": [
-              "simon"
-            ],
-            "conditional": true,
-            "date": "1449-06-17T00:00",
-            "gold_delta": -100,
-            "item_deltas": [],
-            "location": "Dagsion",
-            "relief_delta": 0,
-            "renown_delta": 0,
-            "support_deltas": [
-              [
-                "simon",
-                65
-              ]
-            ],
-            "turn": 74,
-            "turns_used": 0
-          },
-          {
-            "action": "Share meal",
-            "chapter": 7,
-            "character_ids": [
-              "mikaela",
-              "simon"
-            ],
-            "conditional": false,
-            "date": "1449-06-17T00:00",
-            "gold_delta": -150,
-            "item_deltas": [],
-            "location": "Dagsion",
-            "relief_delta": 0,
-            "renown_delta": 0,
-            "support_deltas": [
-              [
-                "mikaela",
-                52
-              ],
-              [
-                "simon",
-                52
-              ]
-            ],
-            "turn": 74,
-            "turns_used": 0
-          },
-          {
-            "action": "Present liked gift: coffee-pastries",
-            "chapter": 7,
-            "character_ids": [
-              "mikaela"
-            ],
-            "conditional": true,
-            "date": "1449-06-24T00:00",
-            "gold_delta": -30,
-            "item_deltas": [],
-            "location": "Dagsion",
-            "relief_delta": 0,
-            "renown_delta": 0,
-            "support_deltas": [
-              [
-                "mikaela",
-                65
-              ]
-            ],
-            "turn": 102,
-            "turns_used": 0
-          },
-          {
-            "action": "Present liked gift: sharp-fishhook",
-            "chapter": 7,
-            "character_ids": [
-              "simon"
-            ],
-            "conditional": true,
-            "date": "1449-06-24T00:00",
-            "gold_delta": -100,
-            "item_deltas": [],
-            "location": "Dagsion",
-            "relief_delta": 0,
-            "renown_delta": 0,
-            "support_deltas": [
-              [
-                "simon",
-                65
-              ]
-            ],
-            "turn": 102,
-            "turns_used": 0
-          },
-          {
-            "action": "Recruit mikaela",
-            "chapter": 7,
-            "character_ids": [
-              "mikaela"
-            ],
-            "conditional": false,
-            "date": "1449-06-24T00:00",
-            "gold_delta": -3000,
-            "item_deltas": [],
-            "location": "Dagsion",
-            "relief_delta": 0,
-            "renown_delta": 0,
-            "support_deltas": [],
-            "turn": 102,
-            "turns_used": 0
-          },
-          {
-            "action": "Recruit simon",
-            "chapter": 7,
-            "character_ids": [
-              "simon"
-            ],
-            "conditional": false,
-            "date": "1449-06-24T00:00",
-            "gold_delta": -500,
-            "item_deltas": [],
-            "location": "Dagsion",
-            "relief_delta": 0,
-            "renown_delta": 0,
-            "support_deltas": [],
-            "turn": 102,
-            "turns_used": 0
-          },
-          {
             "action": "Purchase specialty-license",
             "chapter": 7,
             "character_ids": [
-              "mikaela"
+              "mu"
             ],
             "conditional": false,
-            "date": "1449-06-24T00:00",
+            "date": "1449-06-03T00:00",
             "gold_delta": -500,
             "item_deltas": [
               [
@@ -6824,17 +6757,17 @@
             "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [],
-            "turn": 102,
+            "turn": 18,
             "turns_used": 0
           },
           {
-            "action": "Certify priest",
+            "action": "Certify brigand",
             "chapter": 7,
             "character_ids": [
-              "mikaela"
+              "mu"
             ],
             "conditional": false,
-            "date": "1449-06-24T00:00",
+            "date": "1449-06-03T00:00",
             "gold_delta": 0,
             "item_deltas": [
               [
@@ -6846,7 +6779,7 @@
             "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [],
-            "turn": 102,
+            "turn": 18,
             "turns_used": 0
           },
           {
@@ -8370,7 +8303,7 @@
               "class_id": "priest",
               "earliest_chapter": 6,
               "gold": 500,
-              "planned_chapter": 7,
+              "planned_chapter": 6,
               "quest_ids": [],
               "recommended_level": 20,
               "requirements": [
@@ -8636,7 +8569,7 @@
               "class_id": "brigand",
               "earliest_chapter": 6,
               "gold": 500,
-              "planned_chapter": 6,
+              "planned_chapter": 7,
               "quest_ids": [],
               "recommended_level": 20,
               "requirements": [
@@ -9405,8 +9338,8 @@
           "gold": 3000,
           "items": [],
           "method": "optional",
-          "planned_chapter": 7,
-          "planned_date": "1449-06-24T00:00",
+          "planned_chapter": 6,
+          "planned_date": "1449-05-20T00:00",
           "quest_acceptance_windows": [],
           "quest_deadlines": [],
           "quest_ids": [],
@@ -9470,8 +9403,8 @@
           "gold": 500,
           "items": [],
           "method": "optional",
-          "planned_chapter": 7,
-          "planned_date": "1449-06-24T00:00",
+          "planned_chapter": 6,
+          "planned_date": "1449-05-20T00:00",
           "quest_acceptance_windows": [],
           "quest_deadlines": [],
           "quest_ids": [],

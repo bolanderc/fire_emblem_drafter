@@ -247,6 +247,7 @@
             "fianna",
             "goliath",
             "guzran",
+            "halvin",
             "io",
             "jasmine",
             "jester",
@@ -291,6 +292,7 @@
         "usable_character_ids": [
           "cai",
           "guzran",
+          "halvin",
           "peter",
           "tialla",
           "ultand"
@@ -1659,6 +1661,7 @@
             "fianna",
             "goliath",
             "guzran",
+            "halvin",
             "io",
             "jasmine",
             "jester",
@@ -1703,6 +1706,7 @@
         "usable_character_ids": [
           "cai",
           "guzran",
+          "halvin",
           "peter",
           "tialla",
           "ultand"
@@ -3592,7 +3596,7 @@
             "postlude_minimum_clears": 0,
             "postlude_unlock": "",
             "recruitment_chapter_ids": [
-              "cai:part1:7"
+              "cai:part1:6"
             ],
             "recruitment_requirement": "",
             "support_partner_ids": [
@@ -3822,12 +3826,12 @@
           ],
           [
             6,
-            118,
+            72,
             120
           ],
           [
             7,
-            84,
+            50,
             120
           ],
           [
@@ -3948,7 +3952,7 @@
           "Obtain simple-pastries for halvin at the documented price; confirm stock.",
           "Prior shared quest completion is assumed unless supplied explicitly."
         ],
-        "gold_remaining": 136360,
+        "gold_remaining": 135340,
         "inventory": [
           [
             "baal-pike",
@@ -4844,6 +4848,50 @@
             "turns_used": 0
           },
           {
+            "action": "Share meal",
+            "chapter": 4,
+            "character_ids": [
+              "halvin"
+            ],
+            "conditional": false,
+            "date": "1449-03-03T06:00",
+            "gold_delta": -300,
+            "item_deltas": [],
+            "location": "Dagsion",
+            "relief_delta": 0,
+            "renown_delta": 0,
+            "support_deltas": [
+              [
+                "halvin",
+                40
+              ]
+            ],
+            "turn": 7,
+            "turns_used": 0
+          },
+          {
+            "action": "Share meal",
+            "chapter": 4,
+            "character_ids": [
+              "halvin"
+            ],
+            "conditional": false,
+            "date": "1449-03-03T06:00",
+            "gold_delta": -300,
+            "item_deltas": [],
+            "location": "Dagsion",
+            "relief_delta": 0,
+            "renown_delta": 0,
+            "support_deltas": [
+              [
+                "halvin",
+                40
+              ]
+            ],
+            "turn": 7,
+            "turns_used": 0
+          },
+          {
             "action": "Present liked gift: simple-pastries",
             "chapter": 4,
             "character_ids": [
@@ -4860,6 +4908,50 @@
               [
                 "halvin",
                 65
+              ]
+            ],
+            "turn": 10,
+            "turns_used": 0
+          },
+          {
+            "action": "Share meal",
+            "chapter": 4,
+            "character_ids": [
+              "halvin"
+            ],
+            "conditional": false,
+            "date": "1449-03-04T00:00",
+            "gold_delta": -150,
+            "item_deltas": [],
+            "location": "Dagsion",
+            "relief_delta": 0,
+            "renown_delta": 0,
+            "support_deltas": [
+              [
+                "halvin",
+                40
+              ]
+            ],
+            "turn": 10,
+            "turns_used": 0
+          },
+          {
+            "action": "Share meal",
+            "chapter": 4,
+            "character_ids": [
+              "halvin"
+            ],
+            "conditional": false,
+            "date": "1449-03-04T00:00",
+            "gold_delta": -150,
+            "item_deltas": [],
+            "location": "Dagsion",
+            "relief_delta": 0,
+            "renown_delta": 0,
+            "support_deltas": [
+              [
+                "halvin",
+                40
               ]
             ],
             "turn": 10,
@@ -5215,6 +5307,50 @@
             "turns_used": 0
           },
           {
+            "action": "Share meal",
+            "chapter": 5,
+            "character_ids": [
+              "halvin"
+            ],
+            "conditional": false,
+            "date": "1449-03-19T00:00",
+            "gold_delta": -300,
+            "item_deltas": [],
+            "location": "Dagsion",
+            "relief_delta": 0,
+            "renown_delta": 0,
+            "support_deltas": [
+              [
+                "halvin",
+                52
+              ]
+            ],
+            "turn": 14,
+            "turns_used": 0
+          },
+          {
+            "action": "Share meal",
+            "chapter": 5,
+            "character_ids": [
+              "halvin"
+            ],
+            "conditional": false,
+            "date": "1449-03-19T00:00",
+            "gold_delta": -300,
+            "item_deltas": [],
+            "location": "Dagsion",
+            "relief_delta": 0,
+            "renown_delta": 0,
+            "support_deltas": [
+              [
+                "halvin",
+                52
+              ]
+            ],
+            "turn": 14,
+            "turns_used": 0
+          },
+          {
             "action": "Mars audience (Renown 4)",
             "chapter": 5,
             "character_ids": [],
@@ -5319,6 +5455,50 @@
             "turns_used": 0
           },
           {
+            "action": "Share meal",
+            "chapter": 5,
+            "character_ids": [
+              "halvin"
+            ],
+            "conditional": false,
+            "date": "1449-03-25T00:00",
+            "gold_delta": -150,
+            "item_deltas": [],
+            "location": "Dagsion",
+            "relief_delta": 0,
+            "renown_delta": 0,
+            "support_deltas": [
+              [
+                "halvin",
+                52
+              ]
+            ],
+            "turn": 38,
+            "turns_used": 0
+          },
+          {
+            "action": "Share meal",
+            "chapter": 5,
+            "character_ids": [
+              "halvin"
+            ],
+            "conditional": false,
+            "date": "1449-03-25T00:00",
+            "gold_delta": -150,
+            "item_deltas": [],
+            "location": "Dagsion",
+            "relief_delta": 0,
+            "renown_delta": 0,
+            "support_deltas": [
+              [
+                "halvin",
+                52
+              ]
+            ],
+            "turn": 38,
+            "turns_used": 0
+          },
+          {
             "action": "Present liked gift: simple-pastries",
             "chapter": 5,
             "character_ids": [
@@ -5363,6 +5543,50 @@
             "turns_used": 0
           },
           {
+            "action": "Share meal",
+            "chapter": 5,
+            "character_ids": [
+              "halvin"
+            ],
+            "conditional": false,
+            "date": "1449-04-01T00:00",
+            "gold_delta": -150,
+            "item_deltas": [],
+            "location": "Dagsion",
+            "relief_delta": 0,
+            "renown_delta": 0,
+            "support_deltas": [
+              [
+                "halvin",
+                52
+              ]
+            ],
+            "turn": 66,
+            "turns_used": 0
+          },
+          {
+            "action": "Share meal",
+            "chapter": 5,
+            "character_ids": [
+              "halvin"
+            ],
+            "conditional": false,
+            "date": "1449-04-01T00:00",
+            "gold_delta": -150,
+            "item_deltas": [],
+            "location": "Dagsion",
+            "relief_delta": 0,
+            "renown_delta": 0,
+            "support_deltas": [
+              [
+                "halvin",
+                52
+              ]
+            ],
+            "turn": 66,
+            "turns_used": 0
+          },
+          {
             "action": "Present liked gift: simple-pastries",
             "chapter": 5,
             "character_ids": [
@@ -5379,6 +5603,50 @@
               [
                 "halvin",
                 65
+              ]
+            ],
+            "turn": 94,
+            "turns_used": 0
+          },
+          {
+            "action": "Share meal",
+            "chapter": 5,
+            "character_ids": [
+              "halvin"
+            ],
+            "conditional": false,
+            "date": "1449-04-08T00:00",
+            "gold_delta": -150,
+            "item_deltas": [],
+            "location": "Dagsion",
+            "relief_delta": 0,
+            "renown_delta": 0,
+            "support_deltas": [
+              [
+                "halvin",
+                52
+              ]
+            ],
+            "turn": 94,
+            "turns_used": 0
+          },
+          {
+            "action": "Share meal",
+            "chapter": 5,
+            "character_ids": [
+              "halvin"
+            ],
+            "conditional": false,
+            "date": "1449-04-08T00:00",
+            "gold_delta": -150,
+            "item_deltas": [],
+            "location": "Dagsion",
+            "relief_delta": 0,
+            "renown_delta": 0,
+            "support_deltas": [
+              [
+                "halvin",
+                52
               ]
             ],
             "turn": 94,
@@ -5724,6 +5992,28 @@
             "turns_used": 0
           },
           {
+            "action": "Share meal",
+            "chapter": 6,
+            "character_ids": [
+              "halvin"
+            ],
+            "conditional": false,
+            "date": "1449-04-27T00:00",
+            "gold_delta": -300,
+            "item_deltas": [],
+            "location": "Dagsion",
+            "relief_delta": 0,
+            "renown_delta": 0,
+            "support_deltas": [
+              [
+                "halvin",
+                52
+              ]
+            ],
+            "turn": 26,
+            "turns_used": 0
+          },
+          {
             "action": "Kalla audience (Renown 6)",
             "chapter": 6,
             "character_ids": [],
@@ -5736,50 +6026,6 @@
             "renown_delta": 50,
             "support_deltas": [],
             "turn": 26,
-            "turns_used": 0
-          },
-          {
-            "action": "Present liked gift: simple-pastries",
-            "chapter": 6,
-            "character_ids": [
-              "halvin"
-            ],
-            "conditional": true,
-            "date": "1449-04-29T00:00",
-            "gold_delta": -30,
-            "item_deltas": [],
-            "location": "Dagsion",
-            "relief_delta": 0,
-            "renown_delta": 0,
-            "support_deltas": [
-              [
-                "halvin",
-                65
-              ]
-            ],
-            "turn": 34,
-            "turns_used": 0
-          },
-          {
-            "action": "Share meal",
-            "chapter": 6,
-            "character_ids": [
-              "halvin"
-            ],
-            "conditional": false,
-            "date": "1449-04-29T00:00",
-            "gold_delta": -150,
-            "item_deltas": [],
-            "location": "Dagsion",
-            "relief_delta": 0,
-            "renown_delta": 0,
-            "support_deltas": [
-              [
-                "halvin",
-                52
-              ]
-            ],
-            "turn": 34,
             "turns_used": 0
           },
           {
@@ -5828,135 +6074,47 @@
             "turns_used": 0
           },
           {
-            "action": "Present liked gift: simple-pastries",
+            "action": "Obtain dates",
             "chapter": 6,
             "character_ids": [
               "halvin"
             ],
             "conditional": true,
-            "date": "1449-05-06T00:00",
-            "gold_delta": -30,
-            "item_deltas": [],
-            "location": "Dagsion",
-            "relief_delta": 0,
-            "renown_delta": 0,
-            "support_deltas": [
+            "date": "1449-04-29T00:00",
+            "gold_delta": 0,
+            "item_deltas": [
               [
-                "halvin",
-                65
+                "dates",
+                10
               ]
             ],
-            "turn": 62,
-            "turns_used": 0
+            "location": "Western desert oasis markets; Cai: Huge, Hairy Beasts (2 Dates), then cultivate; Baina Oasis (30G)",
+            "relief_delta": 0,
+            "renown_delta": 0,
+            "support_deltas": [],
+            "turn": 34,
+            "turns_used": 38
           },
           {
-            "action": "Share meal",
+            "action": "Recruit halvin",
             "chapter": 6,
             "character_ids": [
               "halvin"
             ],
             "conditional": false,
-            "date": "1449-05-06T00:00",
-            "gold_delta": -150,
-            "item_deltas": [],
+            "date": "1449-05-08T12:00",
+            "gold_delta": 0,
+            "item_deltas": [
+              [
+                "dates",
+                -10
+              ]
+            ],
             "location": "Dagsion",
             "relief_delta": 0,
             "renown_delta": 0,
-            "support_deltas": [
-              [
-                "halvin",
-                52
-              ]
-            ],
-            "turn": 62,
-            "turns_used": 0
-          },
-          {
-            "action": "Present liked gift: simple-pastries",
-            "chapter": 6,
-            "character_ids": [
-              "halvin"
-            ],
-            "conditional": true,
-            "date": "1449-05-13T00:00",
-            "gold_delta": -30,
-            "item_deltas": [],
-            "location": "Dagsion",
-            "relief_delta": 0,
-            "renown_delta": 0,
-            "support_deltas": [
-              [
-                "halvin",
-                65
-              ]
-            ],
-            "turn": 90,
-            "turns_used": 0
-          },
-          {
-            "action": "Share meal",
-            "chapter": 6,
-            "character_ids": [
-              "halvin"
-            ],
-            "conditional": false,
-            "date": "1449-05-13T00:00",
-            "gold_delta": -150,
-            "item_deltas": [],
-            "location": "Dagsion",
-            "relief_delta": 0,
-            "renown_delta": 0,
-            "support_deltas": [
-              [
-                "halvin",
-                52
-              ]
-            ],
-            "turn": 90,
-            "turns_used": 0
-          },
-          {
-            "action": "Present liked gift: simple-pastries",
-            "chapter": 6,
-            "character_ids": [
-              "halvin"
-            ],
-            "conditional": true,
-            "date": "1449-05-20T00:00",
-            "gold_delta": -30,
-            "item_deltas": [],
-            "location": "Dagsion",
-            "relief_delta": 0,
-            "renown_delta": 0,
-            "support_deltas": [
-              [
-                "halvin",
-                65
-              ]
-            ],
-            "turn": 118,
-            "turns_used": 0
-          },
-          {
-            "action": "Share meal",
-            "chapter": 6,
-            "character_ids": [
-              "halvin"
-            ],
-            "conditional": false,
-            "date": "1449-05-20T00:00",
-            "gold_delta": -150,
-            "item_deltas": [],
-            "location": "Dagsion",
-            "relief_delta": 0,
-            "renown_delta": 0,
-            "support_deltas": [
-              [
-                "halvin",
-                52
-              ]
-            ],
-            "turn": 118,
+            "support_deltas": [],
+            "turn": 72,
             "turns_used": 0
           },
           {
@@ -5966,7 +6124,7 @@
               "cai"
             ],
             "conditional": false,
-            "date": "1449-05-20T00:00",
+            "date": "1449-05-08T12:00",
             "gold_delta": -500,
             "item_deltas": [
               [
@@ -5978,7 +6136,7 @@
             "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [],
-            "turn": 118,
+            "turn": 72,
             "turns_used": 0
           },
           {
@@ -5988,7 +6146,7 @@
               "cai"
             ],
             "conditional": false,
-            "date": "1449-05-20T00:00",
+            "date": "1449-05-08T12:00",
             "gold_delta": 0,
             "item_deltas": [
               [
@@ -6000,7 +6158,7 @@
             "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [],
-            "turn": 118,
+            "turn": 72,
             "turns_used": 0
           },
           {
@@ -6010,7 +6168,7 @@
               "guzran"
             ],
             "conditional": false,
-            "date": "1449-05-20T00:00",
+            "date": "1449-05-08T12:00",
             "gold_delta": -500,
             "item_deltas": [
               [
@@ -6022,7 +6180,7 @@
             "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [],
-            "turn": 118,
+            "turn": 72,
             "turns_used": 0
           },
           {
@@ -6032,7 +6190,7 @@
               "guzran"
             ],
             "conditional": false,
-            "date": "1449-05-20T00:00",
+            "date": "1449-05-08T12:00",
             "gold_delta": 0,
             "item_deltas": [
               [
@@ -6044,17 +6202,17 @@
             "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [],
-            "turn": 118,
+            "turn": 72,
             "turns_used": 0
           },
           {
             "action": "Purchase specialty-license",
             "chapter": 6,
             "character_ids": [
-              "peter"
+              "halvin"
             ],
             "conditional": false,
-            "date": "1449-05-20T00:00",
+            "date": "1449-05-08T12:00",
             "gold_delta": -500,
             "item_deltas": [
               [
@@ -6066,17 +6224,17 @@
             "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [],
-            "turn": 118,
+            "turn": 72,
             "turns_used": 0
           },
           {
-            "action": "Certify archer",
+            "action": "Certify charioteer",
             "chapter": 6,
             "character_ids": [
-              "peter"
+              "halvin"
             ],
             "conditional": false,
-            "date": "1449-05-20T00:00",
+            "date": "1449-05-08T12:00",
             "gold_delta": 0,
             "item_deltas": [
               [
@@ -6088,7 +6246,7 @@
             "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [],
-            "turn": 118,
+            "turn": 72,
             "turns_used": 0
           },
           {
@@ -6275,50 +6433,6 @@
             "turns_used": 12
           },
           {
-            "action": "Present liked gift: simple-pastries",
-            "chapter": 7,
-            "character_ids": [
-              "halvin"
-            ],
-            "conditional": true,
-            "date": "1449-06-19T06:00",
-            "gold_delta": -30,
-            "item_deltas": [],
-            "location": "Dagsion",
-            "relief_delta": 0,
-            "renown_delta": 0,
-            "support_deltas": [
-              [
-                "halvin",
-                65
-              ]
-            ],
-            "turn": 39,
-            "turns_used": 0
-          },
-          {
-            "action": "Share meal",
-            "chapter": 7,
-            "character_ids": [
-              "halvin"
-            ],
-            "conditional": false,
-            "date": "1449-06-19T06:00",
-            "gold_delta": -300,
-            "item_deltas": [],
-            "location": "Dagsion",
-            "relief_delta": 0,
-            "renown_delta": 0,
-            "support_deltas": [
-              [
-                "halvin",
-                52
-              ]
-            ],
-            "turn": 39,
-            "turns_used": 0
-          },
-          {
             "action": "Mars audience (Renown 8)",
             "chapter": 7,
             "character_ids": [],
@@ -6379,79 +6493,13 @@
             "turns_used": 0
           },
           {
-            "action": "Present liked gift: simple-pastries",
-            "chapter": 7,
-            "character_ids": [
-              "halvin"
-            ],
-            "conditional": true,
-            "date": "1449-06-24T00:00",
-            "gold_delta": -30,
-            "item_deltas": [],
-            "location": "Dagsion",
-            "relief_delta": 0,
-            "renown_delta": 0,
-            "support_deltas": [
-              [
-                "halvin",
-                65
-              ]
-            ],
-            "turn": 58,
-            "turns_used": 0
-          },
-          {
-            "action": "Obtain dates",
-            "chapter": 7,
-            "character_ids": [
-              "halvin"
-            ],
-            "conditional": true,
-            "date": "1449-06-24T00:00",
-            "gold_delta": -600,
-            "item_deltas": [
-              [
-                "dates",
-                10
-              ]
-            ],
-            "location": "Western desert oasis markets; Cai: Huge, Hairy Beasts (2 Dates), then cultivate; Baina Oasis (30G)",
-            "relief_delta": 0,
-            "renown_delta": 0,
-            "support_deltas": [],
-            "turn": 58,
-            "turns_used": 26
-          },
-          {
-            "action": "Recruit halvin",
-            "chapter": 7,
-            "character_ids": [
-              "halvin"
-            ],
-            "conditional": false,
-            "date": "1449-06-30T12:00",
-            "gold_delta": 0,
-            "item_deltas": [
-              [
-                "dates",
-                -10
-              ]
-            ],
-            "location": "Dagsion",
-            "relief_delta": 0,
-            "renown_delta": 0,
-            "support_deltas": [],
-            "turn": 84,
-            "turns_used": 0
-          },
-          {
             "action": "Purchase specialty-license",
             "chapter": 7,
             "character_ids": [
-              "halvin"
+              "peter"
             ],
             "conditional": false,
-            "date": "1449-06-30T12:00",
+            "date": "1449-06-22T00:00",
             "gold_delta": -500,
             "item_deltas": [
               [
@@ -6463,17 +6511,17 @@
             "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [],
-            "turn": 84,
+            "turn": 50,
             "turns_used": 0
           },
           {
-            "action": "Certify charioteer",
+            "action": "Certify archer",
             "chapter": 7,
             "character_ids": [
-              "halvin"
+              "peter"
             ],
             "conditional": false,
-            "date": "1449-06-30T12:00",
+            "date": "1449-06-22T00:00",
             "gold_delta": 0,
             "item_deltas": [
               [
@@ -6485,7 +6533,7 @@
             "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [],
-            "turn": 84,
+            "turn": 50,
             "turns_used": 0
           },
           {
@@ -8029,7 +8077,7 @@
               "class_id": "charioteer",
               "earliest_chapter": 6,
               "gold": 500,
-              "planned_chapter": 7,
+              "planned_chapter": 6,
               "quest_ids": [],
               "recommended_level": 20,
               "requirements": [
@@ -8307,7 +8355,7 @@
               "class_id": "archer",
               "earliest_chapter": 6,
               "gold": 500,
-              "planned_chapter": 6,
+              "planned_chapter": 7,
               "quest_ids": [],
               "recommended_level": 20,
               "requirements": [
@@ -8881,8 +8929,8 @@
             }
           ],
           "method": "optional",
-          "planned_chapter": 7,
-          "planned_date": "1449-06-30T12:00",
+          "planned_chapter": 6,
+          "planned_date": "1449-05-08T12:00",
           "quest_acceptance_windows": [],
           "quest_deadlines": [],
           "quest_ids": [],

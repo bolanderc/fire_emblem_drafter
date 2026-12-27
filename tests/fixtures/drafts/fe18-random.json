@@ -3386,12 +3386,12 @@
           ],
           [
             6,
-            70,
+            56,
             76
           ],
           [
             7,
-            116,
+            66,
             120
           ],
           [
@@ -3523,7 +3523,7 @@
           "Obtain secret-ghosh for zarcone at the documented price; confirm stock.",
           "Prior shared quest completion is assumed unless supplied explicitly."
         ],
-        "gold_remaining": 143980,
+        "gold_remaining": 142960,
         "inventory": [
           [
             "baal-pike",
@@ -3961,7 +3961,7 @@
           ],
           [
             "q-067",
-            7
+            6
           ],
           [
             "q-071",
@@ -4484,28 +4484,6 @@
             "turns_used": 0
           },
           {
-            "action": "Present liked gift: fragrant-pastries",
-            "chapter": 4,
-            "character_ids": [
-              "dadao"
-            ],
-            "conditional": true,
-            "date": "1449-04-01T12:00",
-            "gold_delta": -30,
-            "item_deltas": [],
-            "location": "Dagsion",
-            "relief_delta": 0,
-            "renown_delta": 0,
-            "support_deltas": [
-              [
-                "dadao",
-                65
-              ]
-            ],
-            "turn": 46,
-            "turns_used": 0
-          },
-          {
             "action": "Present liked gift: secret-ghosh",
             "chapter": 4,
             "character_ids": [
@@ -4521,6 +4499,28 @@
             "support_deltas": [
               [
                 "zarcone",
+                65
+              ]
+            ],
+            "turn": 46,
+            "turns_used": 0
+          },
+          {
+            "action": "Present liked gift: fragrant-pastries",
+            "chapter": 4,
+            "character_ids": [
+              "dadao"
+            ],
+            "conditional": true,
+            "date": "1449-04-01T12:00",
+            "gold_delta": -30,
+            "item_deltas": [],
+            "location": "Dagsion",
+            "relief_delta": 0,
+            "renown_delta": 0,
+            "support_deltas": [
+              [
+                "dadao",
                 65
               ]
             ],
@@ -4558,6 +4558,7 @@
             "action": "Share meal",
             "chapter": 4,
             "character_ids": [
+              "peter",
               "zarcone"
             ],
             "conditional": false,
@@ -4569,7 +4570,38 @@
             "renown_delta": 0,
             "support_deltas": [
               [
+                "peter",
+                40
+              ],
+              [
                 "zarcone",
+                40
+              ]
+            ],
+            "turn": 46,
+            "turns_used": 0
+          },
+          {
+            "action": "Share meal",
+            "chapter": 4,
+            "character_ids": [
+              "peter",
+              "dadao"
+            ],
+            "conditional": false,
+            "date": "1449-04-01T12:00",
+            "gold_delta": -150,
+            "item_deltas": [],
+            "location": "Dagsion",
+            "relief_delta": 0,
+            "renown_delta": 0,
+            "support_deltas": [
+              [
+                "peter",
+                40
+              ],
+              [
+                "dadao",
                 40
               ]
             ],
@@ -4981,28 +5013,6 @@
             "action": "Present liked gift: fragrant-pastries",
             "chapter": 5,
             "character_ids": [
-              "peter"
-            ],
-            "conditional": true,
-            "date": "1449-04-16T12:00",
-            "gold_delta": -30,
-            "item_deltas": [],
-            "location": "Dagsion",
-            "relief_delta": 0,
-            "renown_delta": 0,
-            "support_deltas": [
-              [
-                "peter",
-                65
-              ]
-            ],
-            "turn": 36,
-            "turns_used": 0
-          },
-          {
-            "action": "Present liked gift: fragrant-pastries",
-            "chapter": 5,
-            "character_ids": [
               "dadao"
             ],
             "conditional": true,
@@ -5015,6 +5025,28 @@
             "support_deltas": [
               [
                 "dadao",
+                65
+              ]
+            ],
+            "turn": 36,
+            "turns_used": 0
+          },
+          {
+            "action": "Present liked gift: fragrant-pastries",
+            "chapter": 5,
+            "character_ids": [
+              "peter"
+            ],
+            "conditional": true,
+            "date": "1449-04-16T12:00",
+            "gold_delta": -30,
+            "item_deltas": [],
+            "location": "Dagsion",
+            "relief_delta": 0,
+            "renown_delta": 0,
+            "support_deltas": [
+              [
+                "peter",
                 65
               ]
             ],
@@ -5038,6 +5070,33 @@
               [
                 "zarcone",
                 65
+              ]
+            ],
+            "turn": 36,
+            "turns_used": 0
+          },
+          {
+            "action": "Share meal",
+            "chapter": 5,
+            "character_ids": [
+              "peter",
+              "zarcone"
+            ],
+            "conditional": false,
+            "date": "1449-04-16T12:00",
+            "gold_delta": -300,
+            "item_deltas": [],
+            "location": "Dagsion",
+            "relief_delta": 0,
+            "renown_delta": 0,
+            "support_deltas": [
+              [
+                "peter",
+                52
+              ],
+              [
+                "zarcone",
+                52
               ]
             ],
             "turn": 36,
@@ -5074,6 +5133,7 @@
             "action": "Share meal",
             "chapter": 5,
             "character_ids": [
+              "peter",
               "zarcone"
             ],
             "conditional": false,
@@ -5085,33 +5145,15 @@
             "renown_delta": 0,
             "support_deltas": [
               [
+                "peter",
+                52
+              ],
+              [
                 "zarcone",
                 52
               ]
             ],
             "turn": 36,
-            "turns_used": 0
-          },
-          {
-            "action": "Present liked gift: fragrant-pastries",
-            "chapter": 5,
-            "character_ids": [
-              "peter"
-            ],
-            "conditional": true,
-            "date": "1449-04-22T00:00",
-            "gold_delta": -30,
-            "item_deltas": [],
-            "location": "Dagsion",
-            "relief_delta": 0,
-            "renown_delta": 0,
-            "support_deltas": [
-              [
-                "peter",
-                65
-              ]
-            ],
-            "turn": 58,
             "turns_used": 0
           },
           {
@@ -5130,6 +5172,28 @@
             "support_deltas": [
               [
                 "dadao",
+                65
+              ]
+            ],
+            "turn": 58,
+            "turns_used": 0
+          },
+          {
+            "action": "Present liked gift: fragrant-pastries",
+            "chapter": 5,
+            "character_ids": [
+              "peter"
+            ],
+            "conditional": true,
+            "date": "1449-04-22T00:00",
+            "gold_delta": -30,
+            "item_deltas": [],
+            "location": "Dagsion",
+            "relief_delta": 0,
+            "renown_delta": 0,
+            "support_deltas": [
+              [
+                "peter",
                 65
               ]
             ],
@@ -5189,6 +5253,7 @@
             "action": "Share meal",
             "chapter": 5,
             "character_ids": [
+              "peter",
               "zarcone"
             ],
             "conditional": false,
@@ -5200,7 +5265,38 @@
             "renown_delta": 0,
             "support_deltas": [
               [
+                "peter",
+                52
+              ],
+              [
                 "zarcone",
+                52
+              ]
+            ],
+            "turn": 58,
+            "turns_used": 0
+          },
+          {
+            "action": "Share meal",
+            "chapter": 5,
+            "character_ids": [
+              "peter",
+              "dadao"
+            ],
+            "conditional": false,
+            "date": "1449-04-22T00:00",
+            "gold_delta": -150,
+            "item_deltas": [],
+            "location": "Dagsion",
+            "relief_delta": 0,
+            "renown_delta": 0,
+            "support_deltas": [
+              [
+                "peter",
+                52
+              ],
+              [
+                "dadao",
                 52
               ]
             ],
@@ -5230,28 +5326,6 @@
             "turns_used": 0
           },
           {
-            "action": "Present liked gift: fragrant-pastries",
-            "chapter": 5,
-            "character_ids": [
-              "dadao"
-            ],
-            "conditional": true,
-            "date": "1449-04-29T00:00",
-            "gold_delta": -30,
-            "item_deltas": [],
-            "location": "Dagsion",
-            "relief_delta": 0,
-            "renown_delta": 0,
-            "support_deltas": [
-              [
-                "dadao",
-                65
-              ]
-            ],
-            "turn": 86,
-            "turns_used": 0
-          },
-          {
             "action": "Present liked gift: secret-ghosh",
             "chapter": 5,
             "character_ids": [
@@ -5274,14 +5348,36 @@
             "turns_used": 0
           },
           {
+            "action": "Present liked gift: coffee-pastries",
+            "chapter": 5,
+            "character_ids": [
+              "kiroc"
+            ],
+            "conditional": true,
+            "date": "1449-05-01T00:00",
+            "gold_delta": -30,
+            "item_deltas": [],
+            "location": "Dagsion",
+            "relief_delta": 0,
+            "renown_delta": 0,
+            "support_deltas": [
+              [
+                "kiroc",
+                65
+              ]
+            ],
+            "turn": 94,
+            "turns_used": 0
+          },
+          {
             "action": "Share meal",
             "chapter": 5,
             "character_ids": [
               "peter"
             ],
             "conditional": false,
-            "date": "1449-04-29T00:00",
-            "gold_delta": -150,
+            "date": "1449-05-01T00:00",
+            "gold_delta": -300,
             "item_deltas": [],
             "location": "Dagsion",
             "relief_delta": 0,
@@ -5292,7 +5388,51 @@
                 52
               ]
             ],
-            "turn": 86,
+            "turn": 94,
+            "turns_used": 0
+          },
+          {
+            "action": "Share meal",
+            "chapter": 5,
+            "character_ids": [
+              "peter"
+            ],
+            "conditional": false,
+            "date": "1449-05-01T00:00",
+            "gold_delta": -300,
+            "item_deltas": [],
+            "location": "Dagsion",
+            "relief_delta": 0,
+            "renown_delta": 0,
+            "support_deltas": [
+              [
+                "peter",
+                52
+              ]
+            ],
+            "turn": 94,
+            "turns_used": 0
+          },
+          {
+            "action": "Share meal",
+            "chapter": 5,
+            "character_ids": [
+              "peter"
+            ],
+            "conditional": false,
+            "date": "1449-05-01T00:00",
+            "gold_delta": -300,
+            "item_deltas": [],
+            "location": "Dagsion",
+            "relief_delta": 0,
+            "renown_delta": 0,
+            "support_deltas": [
+              [
+                "peter",
+                52
+              ]
+            ],
+            "turn": 94,
             "turns_used": 0
           },
           {
@@ -5318,22 +5458,44 @@
             "turns_used": 0
           },
           {
-            "action": "Present liked gift: coffee-pastries",
+            "action": "Share meal",
             "chapter": 5,
             "character_ids": [
-              "kiroc"
+              "peter"
             ],
-            "conditional": true,
+            "conditional": false,
             "date": "1449-05-06T00:00",
-            "gold_delta": -30,
+            "gold_delta": -150,
             "item_deltas": [],
             "location": "Dagsion",
             "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [
               [
-                "kiroc",
-                65
+                "peter",
+                52
+              ]
+            ],
+            "turn": 114,
+            "turns_used": 0
+          },
+          {
+            "action": "Share meal",
+            "chapter": 5,
+            "character_ids": [
+              "peter"
+            ],
+            "conditional": false,
+            "date": "1449-05-06T00:00",
+            "gold_delta": -150,
+            "item_deltas": [],
+            "location": "Dagsion",
+            "relief_delta": 0,
+            "renown_delta": 0,
+            "support_deltas": [
+              [
+                "peter",
+                52
               ]
             ],
             "turn": 114,
@@ -5669,6 +5831,50 @@
             "turns_used": 0
           },
           {
+            "action": "Share meal",
+            "chapter": 6,
+            "character_ids": [
+              "peter"
+            ],
+            "conditional": false,
+            "date": "1449-05-15T00:00",
+            "gold_delta": -300,
+            "item_deltas": [],
+            "location": "Dagsion",
+            "relief_delta": 0,
+            "renown_delta": 0,
+            "support_deltas": [
+              [
+                "peter",
+                52
+              ]
+            ],
+            "turn": 22,
+            "turns_used": 0
+          },
+          {
+            "action": "Share meal",
+            "chapter": 6,
+            "character_ids": [
+              "peter"
+            ],
+            "conditional": false,
+            "date": "1449-05-15T00:00",
+            "gold_delta": -300,
+            "item_deltas": [],
+            "location": "Dagsion",
+            "relief_delta": 0,
+            "renown_delta": 0,
+            "support_deltas": [
+              [
+                "peter",
+                52
+              ]
+            ],
+            "turn": 22,
+            "turns_used": 0
+          },
+          {
             "action": "Mars audience (Renown 6)",
             "chapter": 6,
             "character_ids": [],
@@ -5773,48 +5979,59 @@
             "turns_used": 0
           },
           {
-            "action": "Present liked gift: fragrant-pastries",
+            "action": "Obtain rare-ginji",
             "chapter": 6,
-            "character_ids": [
-              "peter"
-            ],
+            "character_ids": [],
             "conditional": true,
-            "date": "1449-05-27T00:00",
-            "gold_delta": -30,
-            "item_deltas": [],
-            "location": "Dagsion",
-            "relief_delta": 0,
-            "renown_delta": 0,
-            "support_deltas": [
+            "date": "1449-05-20T00:00",
+            "gold_delta": 0,
+            "item_deltas": [
               [
-                "peter",
-                65
+                "rare-ginji",
+                1
               ]
             ],
-            "turn": 70,
+            "location": "Mount Aegina after accepting Peter's Request",
+            "relief_delta": 0,
+            "renown_delta": 0,
+            "support_deltas": [],
+            "turn": 42,
+            "turns_used": 4
+          },
+          {
+            "action": "Carriage fares: Peter's Request",
+            "chapter": 6,
+            "character_ids": [],
+            "conditional": true,
+            "date": "1449-05-21T00:00",
+            "gold_delta": -600,
+            "item_deltas": [],
+            "location": "Mount Aegina",
+            "relief_delta": 0,
+            "renown_delta": 0,
+            "support_deltas": [],
+            "turn": 46,
             "turns_used": 0
           },
           {
-            "action": "Share meal",
+            "action": "Complete quest: Peter's Request",
             "chapter": 6,
-            "character_ids": [
-              "peter"
-            ],
-            "conditional": false,
-            "date": "1449-05-27T00:00",
-            "gold_delta": -150,
-            "item_deltas": [],
-            "location": "Dagsion",
-            "relief_delta": 0,
-            "renown_delta": 0,
-            "support_deltas": [
+            "character_ids": [],
+            "conditional": true,
+            "date": "1449-05-21T00:00",
+            "gold_delta": 0,
+            "item_deltas": [
               [
-                "peter",
-                52
+                "rare-ginji",
+                -1
               ]
             ],
-            "turn": 70,
-            "turns_used": 0
+            "location": "Mount Aegina",
+            "relief_delta": 0,
+            "renown_delta": 0,
+            "support_deltas": [],
+            "turn": 46,
+            "turns_used": 10
           },
           {
             "action": "Purchase pure-water",
@@ -5823,7 +6040,7 @@
               "kiroc"
             ],
             "conditional": false,
-            "date": "1449-05-27T00:00",
+            "date": "1449-05-23T12:00",
             "gold_delta": -1500,
             "item_deltas": [
               [
@@ -5835,7 +6052,7 @@
             "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [],
-            "turn": 70,
+            "turn": 56,
             "turns_used": 0
           },
           {
@@ -5845,7 +6062,7 @@
               "kiroc"
             ],
             "conditional": false,
-            "date": "1449-05-27T00:00",
+            "date": "1449-05-23T12:00",
             "gold_delta": 0,
             "item_deltas": [
               [
@@ -5857,7 +6074,7 @@
             "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [],
-            "turn": 70,
+            "turn": 56,
             "turns_used": 0
           },
           {
@@ -5867,7 +6084,7 @@
               "dadao"
             ],
             "conditional": false,
-            "date": "1449-05-27T00:00",
+            "date": "1449-05-23T12:00",
             "gold_delta": -500,
             "item_deltas": [
               [
@@ -5879,7 +6096,7 @@
             "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [],
-            "turn": 70,
+            "turn": 56,
             "turns_used": 0
           },
           {
@@ -5889,7 +6106,7 @@
               "dadao"
             ],
             "conditional": false,
-            "date": "1449-05-27T00:00",
+            "date": "1449-05-23T12:00",
             "gold_delta": 0,
             "item_deltas": [
               [
@@ -5901,7 +6118,7 @@
             "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [],
-            "turn": 70,
+            "turn": 56,
             "turns_used": 0
           },
           {
@@ -5911,7 +6128,7 @@
               "kiroc"
             ],
             "conditional": false,
-            "date": "1449-05-27T00:00",
+            "date": "1449-05-23T12:00",
             "gold_delta": -500,
             "item_deltas": [
               [
@@ -5923,7 +6140,7 @@
             "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [],
-            "turn": 70,
+            "turn": 56,
             "turns_used": 0
           },
           {
@@ -5933,7 +6150,7 @@
               "kiroc"
             ],
             "conditional": false,
-            "date": "1449-05-27T00:00",
+            "date": "1449-05-23T12:00",
             "gold_delta": 0,
             "item_deltas": [
               [
@@ -5945,7 +6162,7 @@
             "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [],
-            "turn": 70,
+            "turn": 56,
             "turns_used": 0
           },
           {
@@ -5955,7 +6172,7 @@
               "mu"
             ],
             "conditional": false,
-            "date": "1449-05-27T00:00",
+            "date": "1449-05-23T12:00",
             "gold_delta": -500,
             "item_deltas": [
               [
@@ -5967,7 +6184,7 @@
             "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [],
-            "turn": 70,
+            "turn": 56,
             "turns_used": 0
           },
           {
@@ -5977,7 +6194,7 @@
               "mu"
             ],
             "conditional": false,
-            "date": "1449-05-27T00:00",
+            "date": "1449-05-23T12:00",
             "gold_delta": 0,
             "item_deltas": [
               [
@@ -5989,7 +6206,7 @@
             "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [],
-            "turn": 70,
+            "turn": 56,
             "turns_used": 0
           },
           {
@@ -6278,50 +6495,6 @@
             "turns_used": 20
           },
           {
-            "action": "Present liked gift: fragrant-pastries",
-            "chapter": 7,
-            "character_ids": [
-              "peter"
-            ],
-            "conditional": true,
-            "date": "1449-06-11T00:00",
-            "gold_delta": -30,
-            "item_deltas": [],
-            "location": "Dagsion",
-            "relief_delta": 0,
-            "renown_delta": 0,
-            "support_deltas": [
-              [
-                "peter",
-                65
-              ]
-            ],
-            "turn": 50,
-            "turns_used": 0
-          },
-          {
-            "action": "Share meal",
-            "chapter": 7,
-            "character_ids": [
-              "peter"
-            ],
-            "conditional": false,
-            "date": "1449-06-11T00:00",
-            "gold_delta": -300,
-            "item_deltas": [],
-            "location": "Dagsion",
-            "relief_delta": 0,
-            "renown_delta": 0,
-            "support_deltas": [
-              [
-                "peter",
-                52
-              ]
-            ],
-            "turn": 50,
-            "turns_used": 0
-          },
-          {
             "action": "Mars audience (Renown 8)",
             "chapter": 7,
             "character_ids": [],
@@ -6380,149 +6553,6 @@
             "support_deltas": [],
             "turn": 66,
             "turns_used": 0
-          },
-          {
-            "action": "Present liked gift: fragrant-pastries",
-            "chapter": 7,
-            "character_ids": [
-              "peter"
-            ],
-            "conditional": true,
-            "date": "1449-06-17T00:00",
-            "gold_delta": -30,
-            "item_deltas": [],
-            "location": "Dagsion",
-            "relief_delta": 0,
-            "renown_delta": 0,
-            "support_deltas": [
-              [
-                "peter",
-                65
-              ]
-            ],
-            "turn": 74,
-            "turns_used": 0
-          },
-          {
-            "action": "Share meal",
-            "chapter": 7,
-            "character_ids": [
-              "peter"
-            ],
-            "conditional": false,
-            "date": "1449-06-17T00:00",
-            "gold_delta": -150,
-            "item_deltas": [],
-            "location": "Dagsion",
-            "relief_delta": 0,
-            "renown_delta": 0,
-            "support_deltas": [
-              [
-                "peter",
-                52
-              ]
-            ],
-            "turn": 74,
-            "turns_used": 0
-          },
-          {
-            "action": "Present liked gift: fragrant-pastries",
-            "chapter": 7,
-            "character_ids": [
-              "peter"
-            ],
-            "conditional": true,
-            "date": "1449-06-24T00:00",
-            "gold_delta": -30,
-            "item_deltas": [],
-            "location": "Dagsion",
-            "relief_delta": 0,
-            "renown_delta": 0,
-            "support_deltas": [
-              [
-                "peter",
-                65
-              ]
-            ],
-            "turn": 102,
-            "turns_used": 0
-          },
-          {
-            "action": "Share meal",
-            "chapter": 7,
-            "character_ids": [
-              "peter"
-            ],
-            "conditional": false,
-            "date": "1449-06-24T00:00",
-            "gold_delta": -150,
-            "item_deltas": [],
-            "location": "Dagsion",
-            "relief_delta": 0,
-            "renown_delta": 0,
-            "support_deltas": [
-              [
-                "peter",
-                52
-              ]
-            ],
-            "turn": 102,
-            "turns_used": 0
-          },
-          {
-            "action": "Obtain rare-ginji",
-            "chapter": 7,
-            "character_ids": [],
-            "conditional": true,
-            "date": "1449-06-24T00:00",
-            "gold_delta": 0,
-            "item_deltas": [
-              [
-                "rare-ginji",
-                1
-              ]
-            ],
-            "location": "Mount Aegina after accepting Peter's Request",
-            "relief_delta": 0,
-            "renown_delta": 0,
-            "support_deltas": [],
-            "turn": 102,
-            "turns_used": 4
-          },
-          {
-            "action": "Carriage fares: Peter's Request",
-            "chapter": 7,
-            "character_ids": [],
-            "conditional": true,
-            "date": "1449-06-25T00:00",
-            "gold_delta": -600,
-            "item_deltas": [],
-            "location": "Mount Aegina",
-            "relief_delta": 0,
-            "renown_delta": 0,
-            "support_deltas": [],
-            "turn": 106,
-            "turns_used": 0
-          },
-          {
-            "action": "Complete quest: Peter's Request",
-            "chapter": 7,
-            "character_ids": [],
-            "conditional": true,
-            "date": "1449-06-25T00:00",
-            "gold_delta": 0,
-            "item_deltas": [
-              [
-                "rare-ginji",
-                -1
-              ]
-            ],
-            "location": "Mount Aegina",
-            "relief_delta": 0,
-            "renown_delta": 0,
-            "support_deltas": [],
-            "turn": 106,
-            "turns_used": 10
           },
           {
             "action": "Previous story battle Renown",
@@ -6682,50 +6712,6 @@
             "support_deltas": [],
             "turn": 10,
             "turns_used": 10
-          },
-          {
-            "action": "Present liked gift: fragrant-pastries",
-            "chapter": 8,
-            "character_ids": [
-              "peter"
-            ],
-            "conditional": true,
-            "date": "1449-07-05T12:00",
-            "gold_delta": -30,
-            "item_deltas": [],
-            "location": "Dagsion",
-            "relief_delta": 0,
-            "renown_delta": 0,
-            "support_deltas": [
-              [
-                "peter",
-                65
-              ]
-            ],
-            "turn": 20,
-            "turns_used": 0
-          },
-          {
-            "action": "Share meal",
-            "chapter": 8,
-            "character_ids": [
-              "peter"
-            ],
-            "conditional": false,
-            "date": "1449-07-05T12:00",
-            "gold_delta": -300,
-            "item_deltas": [],
-            "location": "Dagsion",
-            "relief_delta": 0,
-            "renown_delta": 0,
-            "support_deltas": [
-              [
-                "peter",
-                60
-              ]
-            ],
-            "turn": 20,
-            "turns_used": 0
           },
           {
             "action": "Jurah audience (Renown 9)",
@@ -8850,7 +8836,7 @@
           ],
           "method": "optional",
           "planned_chapter": 6,
-          "planned_date": "1449-05-27T00:00",
+          "planned_date": "1449-05-23T12:00",
           "quest_acceptance_windows": [],
           "quest_deadlines": [],
           "quest_ids": [],

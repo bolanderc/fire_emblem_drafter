@@ -4182,7 +4182,7 @@
           ],
           [
             7,
-            46,
+            18,
             64
           ],
           [
@@ -4306,7 +4306,7 @@
           "Obtain garum for sha-lan at the documented price; confirm stock.",
           "Prior shared quest completion is assumed unless supplied explicitly."
         ],
-        "gold_remaining": 169120,
+        "gold_remaining": 170030,
         "inventory": [
           [
             "baal-pike",
@@ -5414,8 +5414,8 @@
             "action": "Share meal",
             "chapter": 4,
             "character_ids": [
-              "fianna",
-              "jester"
+              "sha-lan",
+              "fianna"
             ],
             "conditional": false,
             "date": "1449-04-01T00:00",
@@ -5425,13 +5425,13 @@
             "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [
+              [
+                "sha-lan",
+                40
+              ],
               [
                 "fianna",
                 40
-              ],
-              [
-                "jester",
-                40
               ]
             ],
             "turn": 18,
@@ -5441,8 +5441,8 @@
             "action": "Share meal",
             "chapter": 4,
             "character_ids": [
-              "loretta",
-              "lysander"
+              "jester",
+              "loretta"
             ],
             "conditional": false,
             "date": "1449-04-01T00:00",
@@ -5453,11 +5453,11 @@
             "renown_delta": 0,
             "support_deltas": [
               [
-                "loretta",
+                "jester",
                 40
               ],
               [
-                "lysander",
+                "loretta",
                 40
               ]
             ],
@@ -5468,6 +5468,7 @@
             "action": "Share meal",
             "chapter": 4,
             "character_ids": [
+              "lysander",
               "sha-lan"
             ],
             "conditional": false,
@@ -5478,6 +5479,10 @@
             "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [
+              [
+                "lysander",
+                40
+              ],
               [
                 "sha-lan",
                 40
@@ -5654,7 +5659,8 @@
             "action": "Share meal",
             "chapter": 4,
             "character_ids": [
-              "sha-lan"
+              "sha-lan",
+              "fianna"
             ],
             "conditional": false,
             "date": "1449-04-08T00:00",
@@ -5666,6 +5672,10 @@
             "support_deltas": [
               [
                 "sha-lan",
+                40
+              ],
+              [
+                "fianna",
                 40
               ]
             ],
@@ -5974,6 +5984,60 @@
             "action": "Share meal",
             "chapter": 5,
             "character_ids": [
+              "jester",
+              "loretta"
+            ],
+            "conditional": false,
+            "date": "1449-04-16T00:00",
+            "gold_delta": -300,
+            "item_deltas": [],
+            "location": "Dagsion",
+            "relief_delta": 0,
+            "renown_delta": 0,
+            "support_deltas": [
+              [
+                "jester",
+                40
+              ],
+              [
+                "loretta",
+                40
+              ]
+            ],
+            "turn": 18,
+            "turns_used": 0
+          },
+          {
+            "action": "Share meal",
+            "chapter": 5,
+            "character_ids": [
+              "lysander",
+              "sha-lan"
+            ],
+            "conditional": false,
+            "date": "1449-04-16T00:00",
+            "gold_delta": -300,
+            "item_deltas": [],
+            "location": "Dagsion",
+            "relief_delta": 0,
+            "renown_delta": 0,
+            "support_deltas": [
+              [
+                "lysander",
+                40
+              ],
+              [
+                "sha-lan",
+                40
+              ]
+            ],
+            "turn": 18,
+            "turns_used": 0
+          },
+          {
+            "action": "Share meal",
+            "chapter": 5,
+            "character_ids": [
               "fianna",
               "jester"
             ],
@@ -5991,55 +6055,6 @@
               ],
               [
                 "jester",
-                40
-              ]
-            ],
-            "turn": 18,
-            "turns_used": 0
-          },
-          {
-            "action": "Share meal",
-            "chapter": 5,
-            "character_ids": [
-              "loretta",
-              "lysander"
-            ],
-            "conditional": false,
-            "date": "1449-04-16T00:00",
-            "gold_delta": -300,
-            "item_deltas": [],
-            "location": "Dagsion",
-            "relief_delta": 0,
-            "renown_delta": 0,
-            "support_deltas": [
-              [
-                "loretta",
-                40
-              ],
-              [
-                "lysander",
-                40
-              ]
-            ],
-            "turn": 18,
-            "turns_used": 0
-          },
-          {
-            "action": "Share meal",
-            "chapter": 5,
-            "character_ids": [
-              "sha-lan"
-            ],
-            "conditional": false,
-            "date": "1449-04-16T00:00",
-            "gold_delta": -300,
-            "item_deltas": [],
-            "location": "Dagsion",
-            "relief_delta": 0,
-            "renown_delta": 0,
-            "support_deltas": [
-              [
-                "sha-lan",
                 40
               ]
             ],
@@ -6220,33 +6235,6 @@
             "action": "Share meal",
             "chapter": 5,
             "character_ids": [
-              "fianna",
-              "jester"
-            ],
-            "conditional": false,
-            "date": "1449-04-22T00:00",
-            "gold_delta": -150,
-            "item_deltas": [],
-            "location": "Dagsion",
-            "relief_delta": 0,
-            "renown_delta": 0,
-            "support_deltas": [
-              [
-                "fianna",
-                40
-              ],
-              [
-                "jester",
-                40
-              ]
-            ],
-            "turn": 42,
-            "turns_used": 0
-          },
-          {
-            "action": "Share meal",
-            "chapter": 5,
-            "character_ids": [
               "loretta",
               "lysander"
             ],
@@ -6274,7 +6262,8 @@
             "action": "Share meal",
             "chapter": 5,
             "character_ids": [
-              "sha-lan"
+              "sha-lan",
+              "fianna"
             ],
             "conditional": false,
             "date": "1449-04-22T00:00",
@@ -6286,6 +6275,37 @@
             "support_deltas": [
               [
                 "sha-lan",
+                40
+              ],
+              [
+                "fianna",
+                40
+              ]
+            ],
+            "turn": 42,
+            "turns_used": 0
+          },
+          {
+            "action": "Share meal",
+            "chapter": 5,
+            "character_ids": [
+              "jester",
+              "loretta"
+            ],
+            "conditional": false,
+            "date": "1449-04-22T00:00",
+            "gold_delta": -150,
+            "item_deltas": [],
+            "location": "Dagsion",
+            "relief_delta": 0,
+            "renown_delta": 0,
+            "support_deltas": [
+              [
+                "jester",
+                40
+              ],
+              [
+                "loretta",
                 40
               ]
             ],
@@ -6406,6 +6426,33 @@
             "action": "Share meal",
             "chapter": 5,
             "character_ids": [
+              "lysander",
+              "sha-lan"
+            ],
+            "conditional": false,
+            "date": "1449-04-29T00:00",
+            "gold_delta": -150,
+            "item_deltas": [],
+            "location": "Dagsion",
+            "relief_delta": 0,
+            "renown_delta": 0,
+            "support_deltas": [
+              [
+                "lysander",
+                40
+              ],
+              [
+                "sha-lan",
+                40
+              ]
+            ],
+            "turn": 70,
+            "turns_used": 0
+          },
+          {
+            "action": "Share meal",
+            "chapter": 5,
+            "character_ids": [
               "fianna",
               "jester"
             ],
@@ -6450,28 +6497,6 @@
               ],
               [
                 "lysander",
-                40
-              ]
-            ],
-            "turn": 70,
-            "turns_used": 0
-          },
-          {
-            "action": "Share meal",
-            "chapter": 5,
-            "character_ids": [
-              "sha-lan"
-            ],
-            "conditional": false,
-            "date": "1449-04-29T00:00",
-            "gold_delta": -150,
-            "item_deltas": [],
-            "location": "Dagsion",
-            "relief_delta": 0,
-            "renown_delta": 0,
-            "support_deltas": [
-              [
-                "sha-lan",
                 40
               ]
             ],
@@ -6791,8 +6816,8 @@
             "action": "Share meal",
             "chapter": 6,
             "character_ids": [
-              "fianna",
-              "jester"
+              "sha-lan",
+              "fianna"
             ],
             "conditional": false,
             "date": "1449-05-11T12:00",
@@ -6802,13 +6827,13 @@
             "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [
+              [
+                "sha-lan",
+                52
+              ],
               [
                 "fianna",
                 52
-              ],
-              [
-                "jester",
-                52
               ]
             ],
             "turn": 28,
@@ -6818,8 +6843,8 @@
             "action": "Share meal",
             "chapter": 6,
             "character_ids": [
-              "loretta",
-              "lysander"
+              "jester",
+              "loretta"
             ],
             "conditional": false,
             "date": "1449-05-11T12:00",
@@ -6830,11 +6855,11 @@
             "renown_delta": 0,
             "support_deltas": [
               [
-                "loretta",
+                "jester",
                 52
               ],
               [
-                "lysander",
+                "loretta",
                 52
               ]
             ],
@@ -6845,6 +6870,7 @@
             "action": "Share meal",
             "chapter": 6,
             "character_ids": [
+              "lysander",
               "sha-lan"
             ],
             "conditional": false,
@@ -6855,6 +6881,10 @@
             "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [
+              [
+                "lysander",
+                52
+              ],
               [
                 "sha-lan",
                 52
@@ -7031,7 +7061,8 @@
             "action": "Share meal",
             "chapter": 6,
             "character_ids": [
-              "sha-lan"
+              "sha-lan",
+              "fianna"
             ],
             "conditional": false,
             "date": "1449-05-13T00:00",
@@ -7043,6 +7074,10 @@
             "support_deltas": [
               [
                 "sha-lan",
+                52
+              ],
+              [
+                "fianna",
                 52
               ]
             ],
@@ -7163,6 +7198,60 @@
             "action": "Share meal",
             "chapter": 6,
             "character_ids": [
+              "jester",
+              "loretta"
+            ],
+            "conditional": false,
+            "date": "1449-05-20T00:00",
+            "gold_delta": -150,
+            "item_deltas": [],
+            "location": "Dagsion",
+            "relief_delta": 0,
+            "renown_delta": 0,
+            "support_deltas": [
+              [
+                "jester",
+                52
+              ],
+              [
+                "loretta",
+                52
+              ]
+            ],
+            "turn": 62,
+            "turns_used": 0
+          },
+          {
+            "action": "Share meal",
+            "chapter": 6,
+            "character_ids": [
+              "lysander",
+              "sha-lan"
+            ],
+            "conditional": false,
+            "date": "1449-05-20T00:00",
+            "gold_delta": -150,
+            "item_deltas": [],
+            "location": "Dagsion",
+            "relief_delta": 0,
+            "renown_delta": 0,
+            "support_deltas": [
+              [
+                "lysander",
+                52
+              ],
+              [
+                "sha-lan",
+                52
+              ]
+            ],
+            "turn": 62,
+            "turns_used": 0
+          },
+          {
+            "action": "Share meal",
+            "chapter": 6,
+            "character_ids": [
               "fianna",
               "jester"
             ],
@@ -7180,55 +7269,6 @@
               ],
               [
                 "jester",
-                52
-              ]
-            ],
-            "turn": 62,
-            "turns_used": 0
-          },
-          {
-            "action": "Share meal",
-            "chapter": 6,
-            "character_ids": [
-              "loretta",
-              "lysander"
-            ],
-            "conditional": false,
-            "date": "1449-05-20T00:00",
-            "gold_delta": -150,
-            "item_deltas": [],
-            "location": "Dagsion",
-            "relief_delta": 0,
-            "renown_delta": 0,
-            "support_deltas": [
-              [
-                "loretta",
-                52
-              ],
-              [
-                "lysander",
-                52
-              ]
-            ],
-            "turn": 62,
-            "turns_used": 0
-          },
-          {
-            "action": "Share meal",
-            "chapter": 6,
-            "character_ids": [
-              "sha-lan"
-            ],
-            "conditional": false,
-            "date": "1449-05-20T00:00",
-            "gold_delta": -150,
-            "item_deltas": [],
-            "location": "Dagsion",
-            "relief_delta": 0,
-            "renown_delta": 0,
-            "support_deltas": [
-              [
-                "sha-lan",
                 52
               ]
             ],
@@ -7349,33 +7389,6 @@
             "action": "Share meal",
             "chapter": 6,
             "character_ids": [
-              "fianna",
-              "jester"
-            ],
-            "conditional": false,
-            "date": "1449-05-27T00:00",
-            "gold_delta": -150,
-            "item_deltas": [],
-            "location": "Dagsion",
-            "relief_delta": 0,
-            "renown_delta": 0,
-            "support_deltas": [
-              [
-                "fianna",
-                52
-              ],
-              [
-                "jester",
-                52
-              ]
-            ],
-            "turn": 90,
-            "turns_used": 0
-          },
-          {
-            "action": "Share meal",
-            "chapter": 6,
-            "character_ids": [
               "loretta",
               "lysander"
             ],
@@ -7403,7 +7416,8 @@
             "action": "Share meal",
             "chapter": 6,
             "character_ids": [
-              "sha-lan"
+              "sha-lan",
+              "fianna"
             ],
             "conditional": false,
             "date": "1449-05-27T00:00",
@@ -7415,6 +7429,37 @@
             "support_deltas": [
               [
                 "sha-lan",
+                52
+              ],
+              [
+                "fianna",
+                52
+              ]
+            ],
+            "turn": 90,
+            "turns_used": 0
+          },
+          {
+            "action": "Share meal",
+            "chapter": 6,
+            "character_ids": [
+              "jester",
+              "loretta"
+            ],
+            "conditional": false,
+            "date": "1449-05-27T00:00",
+            "gold_delta": -150,
+            "item_deltas": [],
+            "location": "Dagsion",
+            "relief_delta": 0,
+            "renown_delta": 0,
+            "support_deltas": [
+              [
+                "jester",
+                52
+              ],
+              [
+                "loretta",
                 52
               ]
             ],
@@ -7737,6 +7782,33 @@
             "action": "Share meal",
             "chapter": 7,
             "character_ids": [
+              "lysander",
+              "sha-lan"
+            ],
+            "conditional": false,
+            "date": "1449-05-30T12:00",
+            "gold_delta": -300,
+            "item_deltas": [],
+            "location": "Dagsion",
+            "relief_delta": 0,
+            "renown_delta": 0,
+            "support_deltas": [
+              [
+                "lysander",
+                52
+              ],
+              [
+                "sha-lan",
+                52
+              ]
+            ],
+            "turn": 0,
+            "turns_used": 0
+          },
+          {
+            "action": "Share meal",
+            "chapter": 7,
+            "character_ids": [
               "fianna",
               "jester"
             ],
@@ -7781,28 +7853,6 @@
               ],
               [
                 "lysander",
-                52
-              ]
-            ],
-            "turn": 0,
-            "turns_used": 0
-          },
-          {
-            "action": "Share meal",
-            "chapter": 7,
-            "character_ids": [
-              "sha-lan"
-            ],
-            "conditional": false,
-            "date": "1449-05-30T12:00",
-            "gold_delta": -300,
-            "item_deltas": [],
-            "location": "Dagsion",
-            "relief_delta": 0,
-            "renown_delta": 0,
-            "support_deltas": [
-              [
-                "sha-lan",
                 52
               ]
             ],
@@ -7968,8 +8018,8 @@
             "action": "Share meal",
             "chapter": 7,
             "character_ids": [
-              "fianna",
-              "jester"
+              "sha-lan",
+              "fianna"
             ],
             "conditional": false,
             "date": "1449-06-03T00:00",
@@ -7979,13 +8029,13 @@
             "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [
+              [
+                "sha-lan",
+                52
+              ],
               [
                 "fianna",
                 52
-              ],
-              [
-                "jester",
-                52
               ]
             ],
             "turn": 14,
@@ -7995,8 +8045,8 @@
             "action": "Share meal",
             "chapter": 7,
             "character_ids": [
-              "loretta",
-              "lysander"
+              "jester",
+              "loretta"
             ],
             "conditional": false,
             "date": "1449-06-03T00:00",
@@ -8007,11 +8057,11 @@
             "renown_delta": 0,
             "support_deltas": [
               [
-                "loretta",
+                "jester",
                 52
               ],
               [
-                "lysander",
+                "loretta",
                 52
               ]
             ],
@@ -8022,6 +8072,7 @@
             "action": "Share meal",
             "chapter": 7,
             "character_ids": [
+              "lysander",
               "sha-lan"
             ],
             "conditional": false,
@@ -8032,6 +8083,10 @@
             "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [
+              [
+                "lysander",
+                52
+              ],
               [
                 "sha-lan",
                 52
@@ -8056,204 +8111,18 @@
             "turns_used": 0
           },
           {
-            "action": "Present liked gift: coffee-pastries",
-            "chapter": 7,
-            "character_ids": [
-              "fianna"
-            ],
-            "conditional": true,
-            "date": "1449-06-10T00:00",
-            "gold_delta": -30,
-            "item_deltas": [],
-            "location": "Dagsion",
-            "relief_delta": 0,
-            "renown_delta": 0,
-            "support_deltas": [
-              [
-                "fianna",
-                65
-              ]
-            ],
-            "turn": 42,
-            "turns_used": 0
-          },
-          {
-            "action": "Present liked gift: garum",
-            "chapter": 7,
-            "character_ids": [
-              "jester"
-            ],
-            "conditional": true,
-            "date": "1449-06-10T00:00",
-            "gold_delta": -50,
-            "item_deltas": [],
-            "location": "Dagsion",
-            "relief_delta": 0,
-            "renown_delta": 0,
-            "support_deltas": [
-              [
-                "jester",
-                65
-              ]
-            ],
-            "turn": 42,
-            "turns_used": 0
-          },
-          {
-            "action": "Present liked gift: coffee-pastries",
-            "chapter": 7,
-            "character_ids": [
-              "loretta"
-            ],
-            "conditional": true,
-            "date": "1449-06-10T00:00",
-            "gold_delta": -30,
-            "item_deltas": [],
-            "location": "Dagsion",
-            "relief_delta": 0,
-            "renown_delta": 0,
-            "support_deltas": [
-              [
-                "loretta",
-                65
-              ]
-            ],
-            "turn": 42,
-            "turns_used": 0
-          },
-          {
-            "action": "Present liked gift",
-            "chapter": 7,
-            "character_ids": [
-              "lysander"
-            ],
-            "conditional": true,
-            "date": "1449-06-10T00:00",
-            "gold_delta": -300,
-            "item_deltas": [],
-            "location": "Dagsion",
-            "relief_delta": 0,
-            "renown_delta": 0,
-            "support_deltas": [
-              [
-                "lysander",
-                65
-              ]
-            ],
-            "turn": 42,
-            "turns_used": 0
-          },
-          {
-            "action": "Present liked gift: garum",
-            "chapter": 7,
-            "character_ids": [
-              "sha-lan"
-            ],
-            "conditional": true,
-            "date": "1449-06-10T00:00",
-            "gold_delta": -50,
-            "item_deltas": [],
-            "location": "Dagsion",
-            "relief_delta": 0,
-            "renown_delta": 0,
-            "support_deltas": [
-              [
-                "sha-lan",
-                65
-              ]
-            ],
-            "turn": 42,
-            "turns_used": 0
-          },
-          {
-            "action": "Share meal",
-            "chapter": 7,
-            "character_ids": [
-              "fianna",
-              "jester"
-            ],
-            "conditional": false,
-            "date": "1449-06-10T00:00",
-            "gold_delta": -150,
-            "item_deltas": [],
-            "location": "Dagsion",
-            "relief_delta": 0,
-            "renown_delta": 0,
-            "support_deltas": [
-              [
-                "fianna",
-                52
-              ],
-              [
-                "jester",
-                52
-              ]
-            ],
-            "turn": 42,
-            "turns_used": 0
-          },
-          {
-            "action": "Share meal",
-            "chapter": 7,
-            "character_ids": [
-              "loretta",
-              "lysander"
-            ],
-            "conditional": false,
-            "date": "1449-06-10T00:00",
-            "gold_delta": -150,
-            "item_deltas": [],
-            "location": "Dagsion",
-            "relief_delta": 0,
-            "renown_delta": 0,
-            "support_deltas": [
-              [
-                "loretta",
-                52
-              ],
-              [
-                "lysander",
-                52
-              ]
-            ],
-            "turn": 42,
-            "turns_used": 0
-          },
-          {
-            "action": "Share meal",
-            "chapter": 7,
-            "character_ids": [
-              "sha-lan"
-            ],
-            "conditional": false,
-            "date": "1449-06-10T00:00",
-            "gold_delta": -150,
-            "item_deltas": [],
-            "location": "Dagsion",
-            "relief_delta": 0,
-            "renown_delta": 0,
-            "support_deltas": [
-              [
-                "sha-lan",
-                52
-              ]
-            ],
-            "turn": 42,
-            "turns_used": 0
-          },
-          {
             "action": "Prior quest reward: Jester's Request: Bale Lacerators",
             "chapter": 7,
             "character_ids": [],
             "conditional": true,
-            "date": "1449-06-10T00:00",
+            "date": "1449-06-03T00:00",
             "gold_delta": 0,
             "item_deltas": [],
             "location": "",
             "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [],
-            "turn": 42,
+            "turn": 14,
             "turns_used": 0
           },
           {
@@ -8261,14 +8130,14 @@
             "chapter": 7,
             "character_ids": [],
             "conditional": true,
-            "date": "1449-06-10T00:00",
+            "date": "1449-06-03T00:00",
             "gold_delta": 0,
             "item_deltas": [],
             "location": "",
             "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [],
-            "turn": 42,
+            "turn": 14,
             "turns_used": 0
           },
           {
@@ -8276,14 +8145,14 @@
             "chapter": 7,
             "character_ids": [],
             "conditional": true,
-            "date": "1449-06-10T00:00",
+            "date": "1449-06-03T00:00",
             "gold_delta": 0,
             "item_deltas": [],
             "location": "",
             "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [],
-            "turn": 42,
+            "turn": 14,
             "turns_used": 0
           },
           {
@@ -8293,14 +8162,14 @@
               "jester"
             ],
             "conditional": false,
-            "date": "1449-06-10T00:00",
+            "date": "1449-06-03T00:00",
             "gold_delta": 0,
             "item_deltas": [],
             "location": "Dagsion",
             "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [],
-            "turn": 42,
+            "turn": 14,
             "turns_used": 0
           },
           {
@@ -8310,7 +8179,7 @@
               "lysander"
             ],
             "conditional": false,
-            "date": "1449-06-10T00:00",
+            "date": "1449-06-03T00:00",
             "gold_delta": -1500,
             "item_deltas": [
               [
@@ -8322,7 +8191,7 @@
             "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [],
-            "turn": 42,
+            "turn": 14,
             "turns_used": 0
           },
           {
@@ -8332,7 +8201,7 @@
               "lysander"
             ],
             "conditional": true,
-            "date": "1449-06-10T00:00",
+            "date": "1449-06-03T00:00",
             "gold_delta": -6000,
             "item_deltas": [
               [
@@ -8344,7 +8213,7 @@
             "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [],
-            "turn": 42,
+            "turn": 14,
             "turns_used": 4
           },
           {
@@ -8354,7 +8223,7 @@
               "lysander"
             ],
             "conditional": false,
-            "date": "1449-06-11T00:00",
+            "date": "1449-06-04T00:00",
             "gold_delta": 0,
             "item_deltas": [
               [
@@ -8366,7 +8235,7 @@
             "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [],
-            "turn": 46,
+            "turn": 18,
             "turns_used": 0
           },
           {
@@ -8376,7 +8245,7 @@
               "jester"
             ],
             "conditional": false,
-            "date": "1449-06-11T00:00",
+            "date": "1449-06-04T00:00",
             "gold_delta": -500,
             "item_deltas": [
               [
@@ -8388,7 +8257,7 @@
             "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [],
-            "turn": 46,
+            "turn": 18,
             "turns_used": 0
           },
           {
@@ -8398,7 +8267,7 @@
               "jester"
             ],
             "conditional": false,
-            "date": "1449-06-11T00:00",
+            "date": "1449-06-04T00:00",
             "gold_delta": 0,
             "item_deltas": [
               [
@@ -8410,7 +8279,7 @@
             "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [],
-            "turn": 46,
+            "turn": 18,
             "turns_used": 0
           },
           {
@@ -11322,7 +11191,7 @@
           "items": [],
           "method": "optional",
           "planned_chapter": 7,
-          "planned_date": "1449-06-10T00:00",
+          "planned_date": "1449-06-03T00:00",
           "quest_acceptance_windows": [],
           "quest_deadlines": [
             [
@@ -11427,7 +11296,7 @@
           ],
           "method": "optional",
           "planned_chapter": 7,
-          "planned_date": "1449-06-11T00:00",
+          "planned_date": "1449-06-04T00:00",
           "quest_acceptance_windows": [],
           "quest_deadlines": [],
           "quest_ids": [],

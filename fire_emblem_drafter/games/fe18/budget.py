@@ -232,8 +232,6 @@ class Ledger:
         return False
 
     def _quest(self, quest, chapter):
-        if quest in self.completed_at:
-            return self.completed_at[quest] <= chapter
         if not all(self.quest(prereq, chapter) for prereq in PREREQUISITES.get(quest, ())):
             return False
         row = QUESTS.get(quest)
@@ -334,8 +332,7 @@ class Ledger:
                            items=((material, -1),), turns=travel + 4,
                            conditional="Confirm restoration material source, travel and four-turn rebuilding period."):
             return False
-        if not self.action(chapter, "Restoration reward: " + temple, location=temple, gold=5000):
-            return False
+        self.action(chapter, "Restoration reward: " + temple, location=temple, gold=5000)
         self.restored.add(temple)
         return True
 
@@ -420,21 +417,27 @@ def plan_recruitments(route, recruits, selected, options):
                 end = resets[index + 1] if index + 1 < len(resets) else ledger.capacity(chapter)
                 if ledger.used[chapter] >= end:
                     continue
-                eligible = [row for row in pending if row.unit not in planned and
-                            (row.contact < chapter or contact_turn(route, chapter, row.month, row.date) <= turn)]
-                for row in eligible:
+                eligible = [(row, contact_turn(route, chapter, row.month, row.date) if row.contact == chapter else 0)
+                            for row in pending if row.unit not in planned]
+                eligible = [(row, contact) for row, contact in eligible if contact < end]
+                for row, contact in sorted(eligible, key=lambda value: (value[1], value[0].unit)):
                     if ledger.points[row.unit] < SUPPORT_POINTS[row.support]:
-                        ledger.give_gift(row.unit, chapter, turn)
-                needing = [row for row in eligible if 0 < ledger.points[row.unit] < SUPPORT_POINTS[row.support]]
-                for index in range(0, min(len(needing), 6 if renown_level(ledger.renown) >= 3 else 4), 2):
-                    units = tuple(row.unit for row in needing[index:index + 2])
-                    if ledger.used[chapter] >= end:
+                        ledger.give_gift(row.unit, chapter, max(turn, contact))
+                dishes = 3 if renown_level(ledger.renown_at(chapter)) >= 3 else 2
+                for _ in range(dishes):
+                    needing = [(row, contact) for row, contact in eligible
+                               if 0 < ledger.points[row.unit] < SUPPORT_POINTS[row.support]]
+                    if not needing:
                         break
-                    at = max(turn, ledger.used[chapter])
-                    ledger.action(chapter, "Share meal", units, "Dagsion",
-                                  gold=-meal_price(action_date(route, chapter, at), route, ledger.dining_discount),
-                                  support=tuple((u, meal_points("dislike", "dislike", renown_level(ledger.renown_at(chapter)),
-                                                               pair_affinity(route, u))) for u in units), at=turn)
+                    needing.sort(key=lambda value: (ledger.points[value[0].unit] - SUPPORT_POINTS[value[0].support],
+                                                    value[0].earliest, value[0].unit))
+                    units = tuple(row.unit for row, _ in needing[:2])
+                    at = max(turn, ledger.used[chapter], *(contact for _, contact in needing[:2]))
+                    if not ledger.action(chapter, "Share meal", units, "Dagsion",
+                                         gold=-meal_price(action_date(route, chapter, at), route, ledger.dining_discount),
+                                         support=tuple((u, meal_points("dislike", "dislike", renown_level(ledger.renown_at(chapter)),
+                                                                      pair_affinity(route, u))) for u in units), at=at):
+                        break
                 if chapter >= 4:
                     ledger.temple_audiences(chapter, turn, end)
         for q in sorted(required_quests - ledger.completed):
