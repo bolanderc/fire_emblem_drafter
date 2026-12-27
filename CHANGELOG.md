@@ -2,6 +2,21 @@
 
 ## [Unreleased]
 
+## [1.0.0] - 2026-12-26
+
+### Added
+
+- A release matrix for every supported campaign and shared-option combinations, 2,240 seeded stress drafts, and exhaustive small-game solver reference checks.
+- Executable documentation, clean wheel and source distribution installation checks, and cross-platform Python compatibility CI.
+- A 95% combined coverage gate and 90% minimum for individual critical solver modules.
+- Quest completion chapters in Fortune’s Weave budget reports.
+
+### Fixed
+
+- Require a simultaneous support and route witness when a draft has mutually exclusive routes.
+- Prevent a Fortune’s Weave class certification from using a quest or key scheduled for a later chapter; report prerequisite battles at their planned completion chapter.
+- Provide the imports needed to execute the standalone README examples.
+
 ## [0.12.0] - 2026-12-26
 
 ### Added

@@ -1,6 +1,6 @@
 # Fire Emblem Drafter
 
-A Python library for generating legal Fire Emblem teams, finding compatible support pairings, and reporting required routes and map coverage. Version 0.12.0 supports The Blazing Blade (FE7), The Sacred Stones (FE8), Path of Radiance (FE9), Radiant Dawn (FE10), Shadow Dragon (FE11), Awakening (FE13), Fates (FE14), Echoes: Shadows of Valentia (FE15), Three Houses (FE16), Engage (FE17), and Fortune’s Weave (FE18).
+A Python library for generating legal Fire Emblem teams, finding compatible support pairings, and reporting required routes and map coverage. Version 1.0.0 supports The Blazing Blade (FE7), The Sacred Stones (FE8), Path of Radiance (FE9), Radiant Dawn (FE10), Shadow Dragon (FE11), Awakening (FE13), Fates (FE14), Echoes: Shadows of Valentia (FE15), Three Houses (FE16), Engage (FE17), and Fortune’s Weave (FE18).
 
 ## Installation
 
@@ -109,6 +109,8 @@ Scripted free encounters are Lyn's prologue; Ike's prologue; Radiant Dawn 1-9 (M
 The lord policy distinguishes explicitly required lords from randomly selected ones. A lord explicitly required by the player or through `require_lords` is free when `lords_count_toward_size=False`. Existing optional Tower party counting rules continue to apply.
 
 ```python
+from fire_emblem_drafter import FE10, FE10Options, draft
+
 result = draft(FE10, FE10Options(
     "story", 15, excluded_characters=("micaiah",), seed=42,
 ))
@@ -159,6 +161,8 @@ assert result.coverage_feasible
 The shared roster search considers additional partner selections and alternate rosters when an initial draw cannot meet the constraints. The bounded search raises `DraftSearchExhausted` (a `ValueError` subclass) when it reaches its limit without establishing feasibility. FE18 resource scheduling continues to report conditional estimates where exact in-game schedules remain unverified.
 
 ```python
+from fire_emblem_drafter import FE18, FE18Options, draft
+
 result = draft(FE18, FE18Options(
     "random", 8, campaign_pool=("cai", "leda"),
     require_retainers=True, require_recruit_supports=True, seed=42,
@@ -570,9 +574,11 @@ python -m coverage report
 python -m coverage xml
 ```
 
-The coverage configuration measures the production `fire_emblem_drafter` package and requires at least 90% combined coverage. CI applies the same gate on Python 3.8 and 3.12 and uploads a coverage XML report for each version.
+The coverage configuration measures the production `fire_emblem_drafter` package and requires at least 95% combined coverage. CI also requires at least 90% in each of the common contract, draft engine and Fortune’s Weave budget, class, drafting and support modules. The Python 3.8 and 3.12 jobs upload a coverage XML report.
 
 The 69 fixed-seed JSON snapshots under `tests/fixtures/drafts/` capture all supported campaigns, optional game modes and representative special rules. Each contains its draft options, the complete structured result, and derived summary values. CI compares them using two different Python hash seeds and verifies that legacy options produce identical results to matching game-specific options.
+
+The release stress gate checks 80 seeds per campaign (2,240 drafts), including shared option interactions, coverage scopes, class legality, support eligibility, and resource invariants. The test suite also compares small solver problems against exhaustive reference solutions. CI installs both the wheel and source distribution independently on Linux and Windows and runs the Python examples in this README against each installation.
 
 Run the snapshot checks alone with:
 

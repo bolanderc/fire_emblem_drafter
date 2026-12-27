@@ -190,7 +190,8 @@ def _solve_contract(game, options, retainers, explicit_required):
                 first_error = error
             # Some game-specific prerequisites only become known after
             # selecting the roster or its class paths.
-            if retries < 8 and ("recruitment-critical paralogues" in str(error)
+            if retries < 8 and (isinstance(error, DraftSearchExhausted)
+                                or "recruitment-critical paralogues" in str(error)
                                 or "covers required paralogues" in str(error)
                                 or "satisfies chapter coverage" in str(error)):
                 pending.append((replace(attempt, seed=rng.randrange(2**32)), retries + 1))
