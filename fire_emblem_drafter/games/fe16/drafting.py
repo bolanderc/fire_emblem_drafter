@@ -4,6 +4,7 @@ import random
 from dataclasses import replace
 
 from ...drafting.coverage import covering_slots
+from ...drafting.contract import map_required
 from ...drafting.engine import _slot_ids
 from ...drafting.result import ChapterCoverage, DraftEntry, DraftResult, RouteResult, ThreeHousesDetails, ThreeHousesParalogue
 from .classes import class_path
@@ -37,8 +38,8 @@ def _dancer_eligible(unit, recruits):
 
 def _paralogues(campaign, selected, recruits):
     if campaign == CINDERED:
-        return (), ()
-    details, required_chapters = [], []
+        return (), (), ()
+    details, required_chapters, optional_chapters = [], [], []
     # Flayn is temporarily recruited in the academy even in Crimson Flower.
     # Undrafted focus units can meet optional recruitment prerequisites.
     for slug, name, routes, earliest, latest, focus, either, prerequisite in PARALOGUES:
@@ -62,12 +63,13 @@ def _paralogues(campaign, selected, recruits):
         required = slug == "war-for-the-weak" and "dedue" in selected
         chapter = paralogue_chapter(campaign, slug, name, earliest, latest, recruits)
         details.append(ThreeHousesParalogue(chapter.id, earliest, latest, focus, either, required, prerequisite, unlocked, additional))
+        optional_chapters.append(chapter)
         if required:
             required_chapters.append(chapter)
-    return tuple(details), tuple(required_chapters)
+    return tuple(details), tuple(required_chapters), tuple(optional_chapters)
 
 
-def _draft_campaign(game, options, required, excluded, gender):
+def _draft_campaign(game, options, required, excluded, gender, explicit_required):
     campaign = options.campaign
     if campaign == CINDERED and (options.randomize_dancer or options.dancer_character_id or options.include_ashen_wolves
                                  or options.include_dlc_classes or options.include_dlc_anna):
@@ -87,12 +89,13 @@ def _draft_campaign(game, options, required, excluded, gender):
         required.add(dancer)
     else:
         dancer = ""
-    free = required & lords if not options.lords_count_toward_size else set()
+    free = (required if options.require_lords else _slot_ids(game, explicit_required)) & lords if not options.lords_count_toward_size else set()
     if not required <= candidates or len(required - free) > options.team_size or options.team_size > len(candidates - free):
         raise ValueError("No legal team satisfies the size and recruitment requirements")
     rng = random.Random(options.seed)
     chapters = story_chapters(campaign, recruits)
-    requirements = [set(chapter.available_character_ids) & candidates for chapter in chapters] if options.require_chapter_coverage else []
+    requirements = [set(chapter.available_character_ids) & candidates for chapter in chapters
+                    if map_required("fe16", chapter, options)] if options.require_chapter_coverage else []
     budget = options.team_size - len(required - free)
     covered = covering_slots(requirements, required, budget, rng)
     if covered is None:
@@ -121,11 +124,9 @@ def _draft_campaign(game, options, required, excluded, gender):
         assignment, path = class_path(unit, gender, options, rng, dancer, recruit.recruitment_classes[0][2])
         assignments.append(assignment)
         class_paths.append(path)
-    paralogues, required_chapters = _paralogues(campaign, selected, recruits)
+    paralogues, required_chapters, optional_chapters = _paralogues(campaign, selected, recruits)
     coverage = tuple(ChapterCoverage(chapter, tuple(sorted(selected & set(chapter.available_character_ids))))
-                     for chapter in chapters + required_chapters)
-    if options.require_chapter_coverage and not all(item.covered for item in coverage):
-        raise ValueError("No legal team covers recruitment-critical paralogues")
+                     for chapter in chapters + optional_chapters)
     supports, s_partners = drafted_supports(game, campaign, selected, recruits, gender)
     routes, route_requirements = (), ()
     if campaign in BLACK_EAGLES.campaigns:
@@ -134,11 +135,11 @@ def _draft_campaign(game, options, required, excluded, gender):
         route_requirements = (choice.requirement,)
     details = ThreeHousesDetails(gender, tuple(recruitments), tuple(class_paths), paralogues, s_partners, dancer, route_requirements)
     return DraftResult(game.id, campaign, False, tuple(drafted), tuple(free_entries), supports, routes, required_chapters,
-                       coverage, coverage_feasible=all(item.covered for item in coverage), class_assignments=tuple(assignments),
+                       coverage, coverage_feasible=all(item.covered for item in coverage if map_required("fe16", item.chapter, options, {c.id for c in required_chapters})), class_assignments=tuple(assignments),
                        three_houses=details)
 
 
-def draft_three_houses(game, options):
+def draft_three_houses(game, options, explicit_required=()):
     _validate(options, game)
     required = _slot_ids(game, options.required_characters)
     excluded = _slot_ids(game, options.excluded_characters)
@@ -150,13 +151,13 @@ def draft_three_houses(game, options):
     rng = random.Random(options.seed)
     gender = rng.choice(("male", "female")) if options.avatar_gender == "random" else options.avatar_gender
     if options.campaign != "random":
-        return _draft_campaign(game, options, required, excluded, gender)
+        return _draft_campaign(game, options, required, excluded, gender, explicit_required)
     pool = sorted(set(options.campaign_pool or STORY_CAMPAIGNS))
     rng.shuffle(pool)
     failures = []
     for campaign in pool:
         try:
-            return _draft_campaign(game, replace(options, campaign=campaign, campaign_pool=None), required, excluded, gender)
+            return _draft_campaign(game, replace(options, campaign=campaign, campaign_pool=None), required, excluded, gender, explicit_required)
         except ValueError as error:
             failures.append(f"{campaign}: {error}")
     raise ValueError("No compatible Three Houses campaign: " + "; ".join(failures))

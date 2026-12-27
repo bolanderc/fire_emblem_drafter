@@ -1,6 +1,8 @@
 {
   "options": {
     "campaign": "story",
+    "campaign_pool": null,
+    "coverage_scope": "required",
     "excluded_characters": [],
     "include_dlc_emblems": true,
     "include_xenologue_classes": false,
@@ -10,6 +12,8 @@
     "randomize_emblems": true,
     "require_chapter_coverage": true,
     "require_lords": true,
+    "require_recruit_supports": false,
+    "require_retainers": false,
     "required_characters": [],
     "route_choices": {},
     "seed": 42,
@@ -37,6 +41,11 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "exempt",
+        "coverage_required": false,
+        "scripted_free_character_ids": [
+          "alear"
+        ],
         "usable_character_ids": [
           "alear"
         ]
@@ -59,6 +68,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "alear"
         ]
@@ -83,6 +95,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "alear"
         ]
@@ -110,6 +125,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "alear",
           "alfred",
@@ -142,6 +160,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "alear",
           "alfred",
@@ -175,6 +196,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "alear",
           "alfred",
@@ -210,6 +234,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "alear",
           "alfred",
@@ -249,6 +276,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "alear",
           "alfred",
@@ -291,6 +321,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "alear",
           "alfred",
@@ -335,6 +368,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "alear",
           "alfred",
@@ -380,6 +416,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "alear",
           "alfred",
@@ -428,6 +467,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "alear",
           "alfred",
@@ -480,6 +522,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "alear",
           "alfred",
@@ -535,6 +580,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "alear",
           "alfred",
@@ -590,6 +638,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "alear",
           "alfred",
@@ -647,6 +698,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "alear",
           "alfred",
@@ -707,6 +761,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "alear",
           "alfred",
@@ -767,6 +824,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "alear",
           "alfred",
@@ -828,6 +888,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "alear",
           "alfred",
@@ -891,6 +954,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "alear",
           "alfred",
@@ -955,6 +1021,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "alear",
           "alfred",
@@ -1020,6 +1089,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "alear",
           "alfred",
@@ -1087,6 +1159,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "alear",
           "alfred",
@@ -1155,6 +1230,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "alear",
           "alfred",
@@ -1223,6 +1301,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "alear",
           "alfred",
@@ -1291,6 +1372,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "alear",
           "alfred",
@@ -1359,6 +1443,904 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
+        "usable_character_ids": [
+          "alear",
+          "alfred",
+          "amber",
+          "anna",
+          "boucheron",
+          "chloe",
+          "hortensia",
+          "jade",
+          "lindon",
+          "mauvier",
+          "saphir",
+          "veyle",
+          "zelkov"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "alear",
+            "vander",
+            "clanne",
+            "framme",
+            "alfred",
+            "boucheron",
+            "etie",
+            "celine",
+            "chloe",
+            "louis",
+            "jean"
+          ],
+          "campaign": "story",
+          "free_guest_character_ids": [],
+          "id": "story:paralogue:budding-talent",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "Budding Talent",
+          "number": "6+",
+          "optional": true,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "coverage_reason": "optional",
+        "coverage_required": false,
+        "scripted_free_character_ids": [],
+        "usable_character_ids": [
+          "alear",
+          "alfred",
+          "boucheron",
+          "chloe"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "alear",
+            "vander",
+            "clanne",
+            "framme",
+            "alfred",
+            "boucheron",
+            "etie",
+            "celine",
+            "chloe",
+            "louis",
+            "jean",
+            "yunaka",
+            "anna"
+          ],
+          "campaign": "story",
+          "free_guest_character_ids": [],
+          "id": "story:paralogue:mysterious-merchant",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "Mysterious Merchant",
+          "number": "7+",
+          "optional": true,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "coverage_reason": "prerequisite",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
+        "usable_character_ids": [
+          "alear",
+          "alfred",
+          "anna",
+          "boucheron",
+          "chloe"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "alear",
+            "vander",
+            "clanne",
+            "framme",
+            "alfred",
+            "boucheron",
+            "etie",
+            "celine",
+            "chloe",
+            "louis",
+            "jean",
+            "yunaka",
+            "alcryst",
+            "anna",
+            "citrinne",
+            "lapis",
+            "amber",
+            "diamant",
+            "jade",
+            "ivy",
+            "kagetsu",
+            "zelkov"
+          ],
+          "campaign": "story",
+          "free_guest_character_ids": [],
+          "id": "story:paralogue:the-exalt",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "The Exalt",
+          "number": "12+",
+          "optional": true,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "coverage_reason": "optional",
+        "coverage_required": false,
+        "scripted_free_character_ids": [],
+        "usable_character_ids": [
+          "alear",
+          "alfred",
+          "amber",
+          "anna",
+          "boucheron",
+          "chloe",
+          "jade",
+          "zelkov"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "alear",
+            "vander",
+            "clanne",
+            "framme",
+            "alfred",
+            "boucheron",
+            "etie",
+            "celine",
+            "chloe",
+            "louis",
+            "jean",
+            "yunaka",
+            "alcryst",
+            "anna",
+            "citrinne",
+            "lapis",
+            "amber",
+            "diamant",
+            "jade",
+            "ivy",
+            "kagetsu",
+            "zelkov",
+            "bunet",
+            "fogado",
+            "pandreo"
+          ],
+          "campaign": "story",
+          "free_guest_character_ids": [],
+          "id": "story:paralogue:the-lady-of-the-plains",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "The Lady of the Plains",
+          "number": "13+",
+          "optional": true,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "coverage_reason": "optional",
+        "coverage_required": false,
+        "scripted_free_character_ids": [],
+        "usable_character_ids": [
+          "alear",
+          "alfred",
+          "amber",
+          "anna",
+          "boucheron",
+          "chloe",
+          "jade",
+          "zelkov"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "alear",
+            "vander",
+            "clanne",
+            "framme",
+            "alfred",
+            "boucheron",
+            "etie",
+            "celine",
+            "chloe",
+            "louis",
+            "jean",
+            "yunaka",
+            "alcryst",
+            "anna",
+            "citrinne",
+            "lapis",
+            "amber",
+            "diamant",
+            "jade",
+            "ivy",
+            "kagetsu",
+            "zelkov",
+            "bunet",
+            "fogado",
+            "pandreo",
+            "merrin",
+            "panette",
+            "timerra"
+          ],
+          "campaign": "story",
+          "free_guest_character_ids": [],
+          "id": "story:paralogue:the-radiant-hero",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "The Radiant Hero",
+          "number": "14+",
+          "optional": true,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "coverage_reason": "optional",
+        "coverage_required": false,
+        "scripted_free_character_ids": [],
+        "usable_character_ids": [
+          "alear",
+          "alfred",
+          "amber",
+          "anna",
+          "boucheron",
+          "chloe",
+          "jade",
+          "zelkov"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "alear",
+            "vander",
+            "clanne",
+            "framme",
+            "alfred",
+            "boucheron",
+            "etie",
+            "celine",
+            "chloe",
+            "louis",
+            "jean",
+            "yunaka",
+            "alcryst",
+            "anna",
+            "citrinne",
+            "lapis",
+            "amber",
+            "diamant",
+            "jade",
+            "ivy",
+            "kagetsu",
+            "zelkov",
+            "bunet",
+            "fogado",
+            "pandreo",
+            "merrin",
+            "panette",
+            "timerra",
+            "hortensia"
+          ],
+          "campaign": "story",
+          "free_guest_character_ids": [],
+          "id": "story:paralogue:the-instructor",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "The Instructor",
+          "number": "15+",
+          "optional": true,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "coverage_reason": "optional",
+        "coverage_required": false,
+        "scripted_free_character_ids": [],
+        "usable_character_ids": [
+          "alear",
+          "alfred",
+          "amber",
+          "anna",
+          "boucheron",
+          "chloe",
+          "hortensia",
+          "jade",
+          "zelkov"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "alear",
+            "vander",
+            "clanne",
+            "framme",
+            "alfred",
+            "boucheron",
+            "etie",
+            "celine",
+            "chloe",
+            "louis",
+            "jean",
+            "yunaka",
+            "alcryst",
+            "anna",
+            "citrinne",
+            "lapis",
+            "amber",
+            "diamant",
+            "jade",
+            "ivy",
+            "kagetsu",
+            "zelkov",
+            "bunet",
+            "fogado",
+            "pandreo",
+            "merrin",
+            "panette",
+            "timerra",
+            "hortensia",
+            "seadall"
+          ],
+          "campaign": "story",
+          "free_guest_character_ids": [],
+          "id": "story:paralogue:the-crux-of-fate",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "The Crux of Fate",
+          "number": "16+",
+          "optional": true,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "coverage_reason": "optional",
+        "coverage_required": false,
+        "scripted_free_character_ids": [],
+        "usable_character_ids": [
+          "alear",
+          "alfred",
+          "amber",
+          "anna",
+          "boucheron",
+          "chloe",
+          "hortensia",
+          "jade",
+          "zelkov"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "alear",
+            "vander",
+            "clanne",
+            "framme",
+            "alfred",
+            "boucheron",
+            "etie",
+            "celine",
+            "chloe",
+            "louis",
+            "jean",
+            "yunaka",
+            "alcryst",
+            "anna",
+            "citrinne",
+            "lapis",
+            "amber",
+            "diamant",
+            "jade",
+            "ivy",
+            "kagetsu",
+            "zelkov",
+            "bunet",
+            "fogado",
+            "pandreo",
+            "merrin",
+            "panette",
+            "timerra",
+            "hortensia",
+            "seadall",
+            "goldmary",
+            "rosado"
+          ],
+          "campaign": "story",
+          "free_guest_character_ids": [],
+          "id": "story:paralogue:the-azure-twin",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "The Azure Twin",
+          "number": "17+",
+          "optional": true,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "coverage_reason": "optional",
+        "coverage_required": false,
+        "scripted_free_character_ids": [],
+        "usable_character_ids": [
+          "alear",
+          "alfred",
+          "amber",
+          "anna",
+          "boucheron",
+          "chloe",
+          "hortensia",
+          "jade",
+          "zelkov"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "alear",
+            "vander",
+            "clanne",
+            "framme",
+            "alfred",
+            "boucheron",
+            "etie",
+            "celine",
+            "chloe",
+            "louis",
+            "jean",
+            "yunaka",
+            "alcryst",
+            "anna",
+            "citrinne",
+            "lapis",
+            "amber",
+            "diamant",
+            "jade",
+            "ivy",
+            "kagetsu",
+            "zelkov",
+            "bunet",
+            "fogado",
+            "pandreo",
+            "merrin",
+            "panette",
+            "timerra",
+            "hortensia",
+            "seadall",
+            "goldmary",
+            "rosado"
+          ],
+          "campaign": "story",
+          "free_guest_character_ids": [],
+          "id": "story:paralogue:the-holy-knight",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "The Holy Knight",
+          "number": "18+",
+          "optional": true,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "coverage_reason": "optional",
+        "coverage_required": false,
+        "scripted_free_character_ids": [],
+        "usable_character_ids": [
+          "alear",
+          "alfred",
+          "amber",
+          "anna",
+          "boucheron",
+          "chloe",
+          "hortensia",
+          "jade",
+          "zelkov"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "alear",
+            "vander",
+            "clanne",
+            "framme",
+            "alfred",
+            "boucheron",
+            "etie",
+            "celine",
+            "chloe",
+            "louis",
+            "jean",
+            "yunaka",
+            "alcryst",
+            "anna",
+            "citrinne",
+            "lapis",
+            "amber",
+            "diamant",
+            "jade",
+            "ivy",
+            "kagetsu",
+            "zelkov",
+            "bunet",
+            "fogado",
+            "pandreo",
+            "merrin",
+            "panette",
+            "timerra",
+            "hortensia",
+            "seadall",
+            "goldmary",
+            "rosado"
+          ],
+          "campaign": "story",
+          "free_guest_character_ids": [],
+          "id": "story:paralogue:the-sage-lord",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "The Sage Lord",
+          "number": "18+",
+          "optional": true,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "coverage_reason": "optional",
+        "coverage_required": false,
+        "scripted_free_character_ids": [],
+        "usable_character_ids": [
+          "alear",
+          "alfred",
+          "amber",
+          "anna",
+          "boucheron",
+          "chloe",
+          "hortensia",
+          "jade",
+          "zelkov"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "alear",
+            "vander",
+            "clanne",
+            "framme",
+            "alfred",
+            "boucheron",
+            "etie",
+            "celine",
+            "chloe",
+            "louis",
+            "jean",
+            "yunaka",
+            "alcryst",
+            "anna",
+            "citrinne",
+            "lapis",
+            "amber",
+            "diamant",
+            "jade",
+            "ivy",
+            "kagetsu",
+            "zelkov",
+            "bunet",
+            "fogado",
+            "pandreo",
+            "merrin",
+            "panette",
+            "timerra",
+            "hortensia",
+            "seadall",
+            "goldmary",
+            "rosado",
+            "lindon",
+            "saphir"
+          ],
+          "campaign": "story",
+          "free_guest_character_ids": [],
+          "id": "story:paralogue:the-dawn-maiden",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "The Dawn Maiden",
+          "number": "20+",
+          "optional": true,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "coverage_reason": "optional",
+        "coverage_required": false,
+        "scripted_free_character_ids": [],
+        "usable_character_ids": [
+          "alear",
+          "alfred",
+          "amber",
+          "anna",
+          "boucheron",
+          "chloe",
+          "hortensia",
+          "jade",
+          "lindon",
+          "saphir",
+          "zelkov"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "alear",
+            "vander",
+            "clanne",
+            "framme",
+            "alfred",
+            "boucheron",
+            "etie",
+            "celine",
+            "chloe",
+            "louis",
+            "jean",
+            "yunaka",
+            "alcryst",
+            "anna",
+            "citrinne",
+            "lapis",
+            "amber",
+            "diamant",
+            "jade",
+            "ivy",
+            "kagetsu",
+            "zelkov",
+            "bunet",
+            "fogado",
+            "pandreo",
+            "merrin",
+            "panette",
+            "timerra",
+            "hortensia",
+            "seadall",
+            "goldmary",
+            "rosado",
+            "lindon",
+            "saphir"
+          ],
+          "campaign": "story",
+          "free_guest_character_ids": [],
+          "id": "story:paralogue:the-young-lion",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "The Young Lion",
+          "number": "20+",
+          "optional": true,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "coverage_reason": "optional",
+        "coverage_required": false,
+        "scripted_free_character_ids": [],
+        "usable_character_ids": [
+          "alear",
+          "alfred",
+          "amber",
+          "anna",
+          "boucheron",
+          "chloe",
+          "hortensia",
+          "jade",
+          "lindon",
+          "saphir",
+          "zelkov"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "alear",
+            "vander",
+            "clanne",
+            "framme",
+            "alfred",
+            "boucheron",
+            "etie",
+            "celine",
+            "chloe",
+            "louis",
+            "jean",
+            "yunaka",
+            "alcryst",
+            "anna",
+            "citrinne",
+            "lapis",
+            "amber",
+            "diamant",
+            "jade",
+            "ivy",
+            "kagetsu",
+            "zelkov",
+            "bunet",
+            "fogado",
+            "pandreo",
+            "merrin",
+            "panette",
+            "timerra",
+            "hortensia",
+            "seadall",
+            "goldmary",
+            "rosado",
+            "lindon",
+            "saphir"
+          ],
+          "campaign": "story",
+          "free_guest_character_ids": [],
+          "id": "story:paralogue:the-caring-princess",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "The Caring Princess",
+          "number": "21+",
+          "optional": true,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "coverage_reason": "optional",
+        "coverage_required": false,
+        "scripted_free_character_ids": [],
+        "usable_character_ids": [
+          "alear",
+          "alfred",
+          "amber",
+          "anna",
+          "boucheron",
+          "chloe",
+          "hortensia",
+          "jade",
+          "lindon",
+          "saphir",
+          "zelkov"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "alear",
+            "vander",
+            "clanne",
+            "framme",
+            "alfred",
+            "boucheron",
+            "etie",
+            "celine",
+            "chloe",
+            "louis",
+            "jean",
+            "yunaka",
+            "alcryst",
+            "anna",
+            "citrinne",
+            "lapis",
+            "amber",
+            "diamant",
+            "jade",
+            "ivy",
+            "kagetsu",
+            "zelkov",
+            "bunet",
+            "fogado",
+            "pandreo",
+            "merrin",
+            "panette",
+            "timerra",
+            "hortensia",
+            "seadall",
+            "goldmary",
+            "rosado",
+            "lindon",
+            "saphir",
+            "mauvier",
+            "veyle"
+          ],
+          "campaign": "story",
+          "free_guest_character_ids": [],
+          "id": "story:paralogue:the-hero-king",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "The Hero-King",
+          "number": "23+",
+          "optional": true,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "coverage_reason": "optional",
+        "coverage_required": false,
+        "scripted_free_character_ids": [],
+        "usable_character_ids": [
+          "alear",
+          "alfred",
+          "amber",
+          "anna",
+          "boucheron",
+          "chloe",
+          "hortensia",
+          "jade",
+          "lindon",
+          "mauvier",
+          "saphir",
+          "veyle",
+          "zelkov"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "alear",
+            "vander",
+            "clanne",
+            "framme",
+            "alfred",
+            "boucheron",
+            "etie",
+            "celine",
+            "chloe",
+            "louis",
+            "jean",
+            "yunaka",
+            "alcryst",
+            "anna",
+            "citrinne",
+            "lapis",
+            "amber",
+            "diamant",
+            "jade",
+            "ivy",
+            "kagetsu",
+            "zelkov",
+            "bunet",
+            "fogado",
+            "pandreo",
+            "merrin",
+            "panette",
+            "timerra",
+            "hortensia",
+            "seadall",
+            "goldmary",
+            "rosado",
+            "lindon",
+            "saphir",
+            "mauvier",
+            "veyle"
+          ],
+          "campaign": "story",
+          "free_guest_character_ids": [],
+          "id": "story:paralogue:the-connector",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "The Connector",
+          "number": "23+",
+          "optional": true,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "coverage_reason": "optional",
+        "coverage_required": false,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "alear",
           "alfred",
@@ -1394,43 +2376,6 @@
           ],
           "campaign": "story",
           "free_guest_character_ids": [],
-          "id": "story:paralogue:mysterious-merchant",
-          "linked_game_ids": [],
-          "minimum_clear_difficulty": "",
-          "name": "Mysterious Merchant",
-          "number": "7+",
-          "optional": true,
-          "requirement": "",
-          "requires_prelude": false,
-          "route_choice_id": null
-        },
-        "usable_character_ids": [
-          "alear",
-          "alfred",
-          "anna",
-          "boucheron",
-          "chloe"
-        ]
-      },
-      {
-        "chapter": {
-          "available_character_ids": [
-            "alear",
-            "vander",
-            "clanne",
-            "framme",
-            "alfred",
-            "boucheron",
-            "etie",
-            "celine",
-            "chloe",
-            "louis",
-            "jean",
-            "yunaka",
-            "anna"
-          ],
-          "campaign": "story",
-          "free_guest_character_ids": [],
           "id": "story:paralogue:the-ancestor",
           "linked_game_ids": [],
           "minimum_clear_difficulty": "",
@@ -1441,6 +2386,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "prerequisite",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "alear",
           "alfred",
@@ -1478,6 +2426,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "prerequisite",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "alear",
           "alfred",
@@ -1515,6 +2466,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "prerequisite",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "alear",
           "alfred",
@@ -1552,6 +2506,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "prerequisite",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "alear",
           "alfred",
@@ -1589,6 +2546,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "prerequisite",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "alear",
           "alfred",
@@ -1626,6 +2586,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "prerequisite",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "alear",
           "alfred",
@@ -2143,6 +3106,135 @@
         ],
         "id": "veyle"
       }
+    ],
+    "eligible_support_partners": [
+      [
+        "alear",
+        [
+          "alfred",
+          "amber",
+          "anna",
+          "boucheron",
+          "chloe",
+          "hortensia",
+          "jade",
+          "lindon",
+          "mauvier",
+          "saphir",
+          "veyle",
+          "zelkov"
+        ]
+      ],
+      [
+        "alfred",
+        [
+          "alear",
+          "amber",
+          "boucheron",
+          "veyle"
+        ]
+      ],
+      [
+        "amber",
+        [
+          "alear",
+          "alfred",
+          "chloe",
+          "jade",
+          "mauvier",
+          "zelkov"
+        ]
+      ],
+      [
+        "anna",
+        [
+          "alear",
+          "hortensia",
+          "mauvier",
+          "zelkov"
+        ]
+      ],
+      [
+        "boucheron",
+        [
+          "alear",
+          "alfred",
+          "lindon",
+          "zelkov"
+        ]
+      ],
+      [
+        "chloe",
+        [
+          "alear",
+          "amber",
+          "hortensia"
+        ]
+      ],
+      [
+        "hortensia",
+        [
+          "alear",
+          "anna",
+          "chloe",
+          "lindon",
+          "veyle"
+        ]
+      ],
+      [
+        "jade",
+        [
+          "alear",
+          "amber",
+          "lindon"
+        ]
+      ],
+      [
+        "lindon",
+        [
+          "alear",
+          "boucheron",
+          "hortensia",
+          "jade",
+          "mauvier",
+          "saphir"
+        ]
+      ],
+      [
+        "mauvier",
+        [
+          "alear",
+          "amber",
+          "anna",
+          "lindon",
+          "veyle"
+        ]
+      ],
+      [
+        "saphir",
+        [
+          "alear",
+          "lindon"
+        ]
+      ],
+      [
+        "veyle",
+        [
+          "alear",
+          "alfred",
+          "hortensia",
+          "mauvier"
+        ]
+      ],
+      [
+        "zelkov",
+        [
+          "alear",
+          "amber",
+          "anna",
+          "boucheron"
+        ]
+      ]
     ],
     "engage": {
       "chapter_22_rule": "Base Emblems are collected in battle as Dark Emblems; permanent loadouts resume in Chapter 23.",
@@ -4130,6 +5222,7 @@
         "route_choice_id": null
       }
     ],
+    "retainer_ids": [],
     "routes": [],
     "supports": [
       {
@@ -7287,7 +8380,21 @@
       "story:24",
       "story:25",
       "story:26",
+      "story:paralogue:budding-talent",
       "story:paralogue:mysterious-merchant",
+      "story:paralogue:the-exalt",
+      "story:paralogue:the-lady-of-the-plains",
+      "story:paralogue:the-radiant-hero",
+      "story:paralogue:the-instructor",
+      "story:paralogue:the-crux-of-fate",
+      "story:paralogue:the-azure-twin",
+      "story:paralogue:the-holy-knight",
+      "story:paralogue:the-sage-lord",
+      "story:paralogue:the-dawn-maiden",
+      "story:paralogue:the-young-lion",
+      "story:paralogue:the-caring-princess",
+      "story:paralogue:the-hero-king",
+      "story:paralogue:the-connector",
       "story:paralogue:the-ancestor",
       "story:paralogue:the-brash-general",
       "story:paralogue:the-lonely-heir",

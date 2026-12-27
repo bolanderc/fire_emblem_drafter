@@ -6,6 +6,7 @@ from dataclasses import replace
 from functools import lru_cache
 
 from ...drafting.engine import _slot_ids
+from ...drafting.contract import map_required
 from ...drafting.options import FE13Options
 from ...drafting.result import (
     AwakeningDetails, ChapterCoverage, ChildParentChoices, ClassAssignment, DraftEntry,
@@ -29,8 +30,8 @@ def _choose_roster(gender, available, eligible, required, free, options, rng):
     size = options.team_size + len(free)
     if len(required) > size or len(eligible) < size:
         return None
-    if options.require_chapter_coverage and not required & LORDS:
-        cores = [required | {unit} for unit in sorted(eligible & LORDS)]
+    if options.require_chapter_coverage and not required & (LORDS | {"lissa", "frederick", "sully", "virion"}):
+        cores = [required | {unit} for unit in sorted(eligible & (LORDS | {"lissa", "frederick", "sully", "virion"}))]
         rng.shuffle(cores)
     else:
         cores = [required]
@@ -147,7 +148,7 @@ def _support_pool(selected, gender, parent_choices, query):
     return tuple(result)
 
 
-def draft_awakening(game, options: FE13Options):
+def draft_awakening(game, options, explicit_required=()):
     if options.avatar_gender not in ("male", "female", "random"):
         raise ValueError("Avatar gender must be male, female or random")
     if options.parent_draft_policy not in ("any", "fixed", "both"):
@@ -170,7 +171,7 @@ def draft_awakening(game, options: FE13Options):
         eligible -= OPTIONAL_CHILDREN
     if not required <= eligible:
         raise ValueError("A required character is unavailable with these Awakening options")
-    free = required & LORDS if not options.lords_count_toward_size else set()
+    free = (required if options.require_lords else _slot_ids(game, explicit_required)) & LORDS if not options.lords_count_toward_size else set()
     if len(required - free) > options.team_size:
         raise ValueError("Team size is smaller than the number of required draft slots")
 
@@ -217,8 +218,10 @@ def draft_awakening(game, options: FE13Options):
                 if assignment.assigned_class_id in DLC_CLASS_MAP}
 
     compatible_maps = {}
-    for witness in witnesses:
-        for number, units in available_maps(witness, options.include_spotpass_paralogues, dlc_maps).items():
+    report_dlc = set(DLC_CLASS_MAP.values()) if options.include_dlc_classes else dlc_maps
+    schedules = [available_maps(witness, options.include_spotpass_paralogues, report_dlc) for witness in witnesses]
+    for schedule in schedules:
+        for number, units in schedule.items():
             compatible_maps.setdefault(number, set()).update(units)
     # Include both selected and any free required lord in coverage, but never
     # a recruit used solely as an undrafted marriage prerequisite.
@@ -239,6 +242,11 @@ def draft_awakening(game, options: FE13Options):
                         options.include_dlc_classes) is None:
             required_maps.add(number)
     required_chapters = tuple(coverage.chapter for coverage in chapter_coverage if coverage.chapter.number in required_maps)
+    required_ids = {chapter.id for chapter in required_chapters}
+    feasible = any(all(selected & schedule.get(chapter.number, set()) for chapter in game.chapters
+                       if map_required(game.id, chapter, options, required_ids)
+                       and (chapter.number in schedule or chapter.id in required_ids))
+                   for schedule in schedules)
     supports = _support_pool(selected, gender, choices, query)
     details = AwakeningDetails(
         gender, options.parent_draft_policy, options.required_marriages,
@@ -250,7 +258,7 @@ def draft_awakening(game, options: FE13Options):
     entries = tuple(DraftEntry(character.id, (character,)) for character in game.characters if character.id in selected)
     return DraftResult(game.id, options.campaign, False, tuple(entry for entry in entries if entry.id not in free),
                        tuple(entry for entry in entries if entry.id in free), supports, (), required_chapters,
-                       chapter_coverage, coverage_feasible=all(coverage.covered for coverage in chapter_coverage),
+                       chapter_coverage, coverage_feasible=feasible,
                        class_assignments=tuple(assignments), awakening=details)
 
 

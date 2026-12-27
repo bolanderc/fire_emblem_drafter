@@ -3,7 +3,9 @@
     "allow_dread_fighter_loop": false,
     "alm_team_size": null,
     "campaign": "act6",
+    "campaign_pool": null,
     "celica_team_size": null,
+    "coverage_scope": "required",
     "excluded_characters": [],
     "include_dlc_supports": false,
     "include_overclasses": false,
@@ -13,6 +15,8 @@
     "randomize_classes": false,
     "require_chapter_coverage": true,
     "require_lords": false,
+    "require_recruit_supports": false,
+    "require_retainers": false,
     "required_characters": [],
     "route_choices": {},
     "seed": 42,
@@ -72,6 +76,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "alm",
           "atlas",
@@ -136,6 +143,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "alm",
           "atlas",
@@ -200,6 +210,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "alm",
           "atlas",
@@ -264,6 +277,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "alm",
           "atlas",
@@ -691,6 +707,78 @@
         "id": "conrad"
       }
     ],
+    "eligible_support_partners": [
+      [
+        "alm",
+        [
+          "celica"
+        ]
+      ],
+      [
+        "atlas",
+        [
+          "celica"
+        ]
+      ],
+      [
+        "boey",
+        [
+          "celica",
+          "mae"
+        ]
+      ],
+      [
+        "celica",
+        [
+          "alm",
+          "atlas",
+          "boey",
+          "conrad",
+          "mae"
+        ]
+      ],
+      [
+        "clive",
+        []
+      ],
+      [
+        "conrad",
+        [
+          "celica"
+        ]
+      ],
+      [
+        "delthea",
+        [
+          "luthier"
+        ]
+      ],
+      [
+        "jesse",
+        []
+      ],
+      [
+        "leon",
+        []
+      ],
+      [
+        "luthier",
+        [
+          "delthea"
+        ]
+      ],
+      [
+        "mae",
+        [
+          "boey",
+          "celica"
+        ]
+      ],
+      [
+        "sonya",
+        []
+      ]
+    ],
     "engage": null,
     "fates": null,
     "fortunes_weave": null,
@@ -702,6 +790,7 @@
     "postlude_unlocks": [],
     "prologue_casualties": null,
     "required_chapters": [],
+    "retainer_ids": [],
     "routes": [
       {
         "compatible_choices": [

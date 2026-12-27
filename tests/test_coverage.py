@@ -13,7 +13,7 @@ class CoverageTests(unittest.TestCase):
             for seed in range(10):
                 with self.subTest(campaign=campaign, prelude=prelude, seed=seed):
                     result = draft(FE7, DraftOptions(campaign, 10, include_lyn=prelude, seed=seed))
-                    self.assertTrue(all(coverage.covered for coverage in result.chapter_coverage))
+                    self.assertTrue(all(coverage.covered for coverage in result.chapter_coverage if coverage.coverage_required))
                     self.assertGreater(len(result.chapter_coverage), 0)
                     map_ids = {coverage.chapter.id for coverage in result.chapter_coverage}
                     self.assertEqual("lyn:7x" in map_ids, campaign == "lyn" or prelude)
@@ -25,13 +25,13 @@ class CoverageTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "covers"):
             draft(FE7, DraftOptions("hector", 1, include_lyn=True))
         result = draft(FE7, DraftOptions("hector", 2, include_lyn=True, required_characters=("lyn", "matthew")))
-        self.assertTrue(all(coverage.covered for coverage in result.chapter_coverage))
+        self.assertTrue(all(coverage.covered for coverage in result.chapter_coverage if coverage.coverage_required))
         self.assertFalse(any("merlinus" in coverage.usable_character_ids for coverage in result.chapter_coverage))
 
     def test_fe7_draft_without_main_lord(self):
         result = draft(FE7, DraftOptions("hector", 1, excluded_characters=("hector",), seed=7))
         self.assertEqual([entry.id for entry in result.drafted], ["matthew"])
-        self.assertTrue(all(coverage.covered for coverage in result.chapter_coverage))
+        self.assertTrue(all(coverage.covered for coverage in result.chapter_coverage if coverage.coverage_required))
         with self.assertRaisesRegex(ValueError, "covers"):
             draft(FE7, DraftOptions("hector", 10, excluded_characters=("hector", "matthew")))
 

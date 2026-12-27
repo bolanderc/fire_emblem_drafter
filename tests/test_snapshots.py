@@ -152,6 +152,13 @@ CASES = (
     ("fe18-salvation", FE18, FE18Options("salvation", 10, randomize_classes=True, include_limited_classes=True, seed=42)),
     ("fe18-random", FE18, FE18Options("random", 5, campaign_pool=("cai", "leda"), seed=42)),
     ("fe18-fresh", FE18, FE18Options("cai", 3, fresh_start=True, required_characters=("cai", "peter", "tialla"), seed=42)),
+    ("fe9-free-prologue", FE9, DraftOptions("story", 10, excluded_characters=("ike",), seed=42)),
+    ("fe10-free-1-9", FE10, DraftOptions("story", 15, excluded_characters=("micaiah",), seed=42)),
+    ("fe11-retainers", FE11, DraftOptions("normal", 12, require_retainers=True, seed=42)),
+    ("fe14-explicit-free-lord", FE14, FE14Options("birthright", 6, required_characters=("corrin",),
+                                               lords_count_toward_size=False, seed=42)),
+    ("fe17-retainers", FE17, FE17Options("story", 6, require_retainers=True, require_recruit_supports=True, seed=42)),
+    ("fe18-retainers", FE18, FE18Options("cai", 6, require_retainers=True, require_recruit_supports=True, seed=42)),
 )
 
 

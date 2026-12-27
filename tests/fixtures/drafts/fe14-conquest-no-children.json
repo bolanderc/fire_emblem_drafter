@@ -5,6 +5,8 @@
     "avatar_gender": "random",
     "avatar_talent": "random",
     "campaign": "conquest",
+    "campaign_pool": null,
+    "coverage_scope": "required",
     "excluded_characters": [],
     "include_children": false,
     "include_dlc_anna": false,
@@ -18,6 +20,8 @@
     "randomize_classes": true,
     "require_chapter_coverage": true,
     "require_lords": true,
+    "require_recruit_supports": false,
+    "require_retainers": false,
     "required_characters": [
       "shura"
     ],
@@ -48,6 +52,11 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "exempt",
+        "coverage_required": false,
+        "scripted_free_character_ids": [
+          "corrin"
+        ],
         "usable_character_ids": [
           "corrin"
         ]
@@ -69,6 +78,11 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "exempt",
+        "coverage_required": false,
+        "scripted_free_character_ids": [
+          "corrin"
+        ],
         "usable_character_ids": [
           "corrin"
         ]
@@ -92,6 +106,11 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "exempt",
+        "coverage_required": false,
+        "scripted_free_character_ids": [
+          "corrin"
+        ],
         "usable_character_ids": [
           "corrin"
         ]
@@ -115,6 +134,11 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "exempt",
+        "coverage_required": false,
+        "scripted_free_character_ids": [
+          "corrin"
+        ],
         "usable_character_ids": [
           "corrin"
         ]
@@ -139,6 +163,11 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "exempt",
+        "coverage_required": false,
+        "scripted_free_character_ids": [
+          "corrin"
+        ],
         "usable_character_ids": [
           "corrin",
           "kaze"
@@ -166,6 +195,11 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "exempt",
+        "coverage_required": false,
+        "scripted_free_character_ids": [
+          "corrin"
+        ],
         "usable_character_ids": [
           "corrin",
           "kaze"
@@ -193,6 +227,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "corrin",
           "elise",
@@ -222,6 +259,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "arthur",
           "corrin",
@@ -256,6 +296,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "arthur",
           "corrin",
@@ -293,6 +336,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "arthur",
           "corrin",
@@ -339,6 +385,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "arthur",
           "beruka",
@@ -387,6 +436,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "arthur",
           "beruka",
@@ -439,6 +491,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "arthur",
           "beruka",
@@ -495,6 +550,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "arthur",
           "benny",
@@ -555,6 +613,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "arthur",
           "benny",
@@ -588,6 +649,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "corrin"
         ]
@@ -644,6 +708,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "arthur",
           "benny",
@@ -713,6 +780,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "arthur",
           "benny",
@@ -783,6 +853,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "arthur",
           "benny",
@@ -853,6 +926,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "arthur",
           "benny",
@@ -924,6 +1000,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "arthur",
           "benny",
@@ -995,6 +1074,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "arthur",
           "benny",
@@ -1066,6 +1148,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "arthur",
           "benny",
@@ -1137,6 +1222,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "arthur",
           "benny",
@@ -1209,6 +1297,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "arthur",
           "benny",
@@ -1281,6 +1372,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "arthur",
           "benny",
@@ -1353,6 +1447,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "arthur",
           "benny",
@@ -1425,6 +1522,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "arthur",
           "benny",
@@ -1497,6 +1597,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "arthur",
           "benny",
@@ -1537,6 +1640,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "prerequisite",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "arthur",
           "corrin",
@@ -1567,6 +1673,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "optional",
+        "coverage_required": false,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "arthur",
           "corrin",
@@ -1622,6 +1731,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "optional",
+        "coverage_required": false,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "arthur",
           "benny",
@@ -1666,6 +1778,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "optional",
+        "coverage_required": false,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "arthur",
           "corrin",
@@ -1704,6 +1819,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "optional",
+        "coverage_required": false,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "arthur",
           "corrin",
@@ -1744,6 +1862,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "optional",
+        "coverage_required": false,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "arthur",
           "beruka",
@@ -1799,6 +1920,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "optional",
+        "coverage_required": false,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "arthur",
           "benny",
@@ -1852,6 +1976,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "optional",
+        "coverage_required": false,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "arthur",
           "benny",
@@ -1902,6 +2029,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "optional",
+        "coverage_required": false,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "arthur",
           "benny",
@@ -1954,6 +2084,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "optional",
+        "coverage_required": false,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "arthur",
           "benny",
@@ -1996,6 +2129,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "optional",
+        "coverage_required": false,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "arthur",
           "corrin",
@@ -2033,6 +2169,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "optional",
+        "coverage_required": false,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "arthur",
           "corrin",
@@ -2077,6 +2216,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "optional",
+        "coverage_required": false,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "arthur",
           "beruka",
@@ -2116,6 +2258,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "optional",
+        "coverage_required": false,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "arthur",
           "corrin",
@@ -2152,6 +2297,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "optional",
+        "coverage_required": false,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "arthur",
           "corrin",
@@ -2214,6 +2362,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "optional",
+        "coverage_required": false,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "arthur",
           "benny",
@@ -2286,6 +2437,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "optional",
+        "coverage_required": false,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "arthur",
           "benny",
@@ -3004,6 +3158,173 @@
         "id": "benny"
       }
     ],
+    "eligible_support_partners": [
+      [
+        "arthur",
+        [
+          "benny",
+          "beruka",
+          "corrin",
+          "effie",
+          "elise",
+          "mozu",
+          "nyx",
+          "selena"
+        ]
+      ],
+      [
+        "benny",
+        [
+          "arthur",
+          "beruka",
+          "corrin",
+          "effie",
+          "elise",
+          "mozu",
+          "nyx",
+          "selena"
+        ]
+      ],
+      [
+        "beruka",
+        [
+          "arthur",
+          "benny",
+          "corrin",
+          "kaze",
+          "leo",
+          "selena",
+          "xander"
+        ]
+      ],
+      [
+        "corrin",
+        [
+          "arthur",
+          "benny",
+          "beruka",
+          "effie",
+          "elise",
+          "kaze",
+          "leo",
+          "mozu",
+          "nyx",
+          "selena",
+          "shura",
+          "xander"
+        ]
+      ],
+      [
+        "effie",
+        [
+          "arthur",
+          "benny",
+          "corrin",
+          "elise",
+          "kaze",
+          "leo",
+          "mozu",
+          "nyx",
+          "xander"
+        ]
+      ],
+      [
+        "elise",
+        [
+          "arthur",
+          "benny",
+          "corrin",
+          "effie",
+          "kaze",
+          "leo",
+          "xander"
+        ]
+      ],
+      [
+        "kaze",
+        [
+          "beruka",
+          "corrin",
+          "effie",
+          "elise",
+          "mozu",
+          "nyx",
+          "selena",
+          "xander"
+        ]
+      ],
+      [
+        "leo",
+        [
+          "beruka",
+          "corrin",
+          "effie",
+          "elise",
+          "mozu",
+          "nyx",
+          "selena",
+          "xander"
+        ]
+      ],
+      [
+        "mozu",
+        [
+          "arthur",
+          "benny",
+          "corrin",
+          "effie",
+          "kaze",
+          "leo",
+          "nyx",
+          "xander"
+        ]
+      ],
+      [
+        "nyx",
+        [
+          "arthur",
+          "benny",
+          "corrin",
+          "effie",
+          "kaze",
+          "leo",
+          "mozu",
+          "xander"
+        ]
+      ],
+      [
+        "selena",
+        [
+          "arthur",
+          "benny",
+          "beruka",
+          "corrin",
+          "kaze",
+          "leo",
+          "xander"
+        ]
+      ],
+      [
+        "shura",
+        [
+          "corrin"
+        ]
+      ],
+      [
+        "xander",
+        [
+          "beruka",
+          "corrin",
+          "effie",
+          "elise",
+          "kaze",
+          "leo",
+          "mozu",
+          "nyx",
+          "selena"
+        ]
+      ]
+    ],
     "engage": null,
     "fates": {
       "avatar_bane": "luck",
@@ -3639,6 +3960,7 @@
         "route_choice_id": null
       }
     ],
+    "retainer_ids": [],
     "routes": [
       {
         "compatible_choices": [

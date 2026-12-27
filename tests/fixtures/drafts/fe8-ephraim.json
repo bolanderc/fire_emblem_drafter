@@ -2,7 +2,9 @@
   "options": {
     "both_routes_cleared": false,
     "campaign": "ephraim",
+    "campaign_pool": null,
     "completed_story_clears": 1,
+    "coverage_scope": "required",
     "difficulty": "normal",
     "excluded_characters": [],
     "include_gaidens": false,
@@ -16,6 +18,8 @@
     "randomize_classes": false,
     "require_chapter_coverage": true,
     "require_lords": false,
+    "require_recruit_supports": false,
+    "require_retainers": false,
     "required_characters": [],
     "route_choices": {},
     "seed": 42,
@@ -45,6 +49,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "seth"
         ]
@@ -69,6 +76,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "seth",
           "gilliam"
@@ -98,6 +108,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "seth",
           "gilliam",
@@ -131,6 +144,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "seth",
           "gilliam",
@@ -167,6 +183,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "seth",
           "gilliam",
@@ -205,6 +224,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "seth",
           "gilliam",
@@ -234,6 +256,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "ephraim"
         ]
@@ -268,6 +293,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "seth",
           "gilliam",
@@ -306,6 +334,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "seth",
           "gilliam",
@@ -347,6 +378,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "seth",
           "gilliam",
@@ -390,6 +424,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "seth",
           "gilliam",
@@ -435,6 +472,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "seth",
           "gilliam",
@@ -483,6 +523,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "seth",
           "gilliam",
@@ -534,6 +577,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "seth",
           "gilliam",
@@ -587,6 +633,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "seth",
           "gilliam",
@@ -642,6 +691,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "seth",
           "gilliam",
@@ -701,6 +753,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "seth",
           "gilliam",
@@ -763,6 +818,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "seth",
           "gilliam",
@@ -826,6 +884,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "seth",
           "gilliam",
@@ -890,6 +951,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "seth",
           "gilliam",
@@ -954,6 +1018,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "seth",
           "gilliam",
@@ -1018,6 +1085,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "seth",
           "gilliam",
@@ -1082,6 +1152,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "seth",
           "gilliam",
@@ -1146,6 +1219,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "seth",
           "gilliam",
@@ -1272,7 +1348,7 @@
         "promotion_weapon_type": ""
       }
     ],
-    "coverage_feasible": null,
+    "coverage_feasible": true,
     "drafted": [
       {
         "characters": [
@@ -1604,6 +1680,91 @@
         "id": "syrene"
       }
     ],
+    "eligible_support_partners": [
+      [
+        "duessel",
+        [
+          "ephraim"
+        ]
+      ],
+      [
+        "ephraim",
+        [
+          "duessel",
+          "larachel"
+        ]
+      ],
+      [
+        "gerik",
+        [
+          "innes",
+          "saleh"
+        ]
+      ],
+      [
+        "gilliam",
+        [
+          "moulder",
+          "neimi",
+          "syrene"
+        ]
+      ],
+      [
+        "innes",
+        [
+          "gerik",
+          "larachel",
+          "vanessa"
+        ]
+      ],
+      [
+        "larachel",
+        [
+          "ephraim",
+          "innes"
+        ]
+      ],
+      [
+        "moulder",
+        [
+          "gilliam",
+          "syrene",
+          "vanessa"
+        ]
+      ],
+      [
+        "neimi",
+        [
+          "gilliam"
+        ]
+      ],
+      [
+        "saleh",
+        [
+          "gerik"
+        ]
+      ],
+      [
+        "seth",
+        []
+      ],
+      [
+        "syrene",
+        [
+          "gilliam",
+          "moulder",
+          "vanessa"
+        ]
+      ],
+      [
+        "vanessa",
+        [
+          "innes",
+          "moulder",
+          "syrene"
+        ]
+      ]
+    ],
     "engage": null,
     "fates": null,
     "fortunes_weave": null,
@@ -1615,6 +1776,7 @@
     "postlude_unlocks": [],
     "prologue_casualties": null,
     "required_chapters": [],
+    "retainer_ids": [],
     "routes": [],
     "supports": [
       {

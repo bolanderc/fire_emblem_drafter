@@ -4,6 +4,7 @@ import random
 from dataclasses import replace
 
 from ...drafting.coverage import covering_slots
+from ...drafting.contract import map_required
 from ...drafting.engine import _slot_ids
 from ...drafting.result import (ChapterCoverage, ClassAssignment, DraftEntry, DraftResult,
                                 EngageDetails, EngageUnlock)
@@ -24,7 +25,7 @@ def _unlocks(recruits, selected, emblems, paths, options):
                 if ring.bond_cap_paralogue_id:
                     required.add(ring.bond_cap_paralogue_id)
     para_rows = PARALOGUES + (DIVINE_PARALOGUES if options.include_dlc_emblems else ())
-    unlocks, required_chapters = [], []
+    unlocks, required_chapters, optional_chapters = [], [], []
     for slug, name, first, emblem in para_rows:
         cid = paralogue_id(slug)
         if slug in ("budding-talent", "mysterious-merchant"):
@@ -39,12 +40,14 @@ def _unlocks(recruits, selected, emblems, paths, options):
             reward = f"Raise {emblem.capitalize()}'s bond cap to 20"
         unavailable = emblem if (slug, name, first, emblem) in PARALOGUES else ""
         unlocks.append(EngageUnlock(cid, first, reward, cid in required, unavailable))
+        chapter = paralogue_chapter(slug, name, first, recruits)
+        optional_chapters.append(chapter)
         if cid in required:
-            required_chapters.append(paralogue_chapter(slug, name, first, recruits))
-    return tuple(unlocks), tuple(required_chapters)
+            required_chapters.append(chapter)
+    return tuple(unlocks), tuple(required_chapters), tuple(optional_chapters)
 
 
-def draft_engage(game, options):
+def draft_engage(game, options, explicit_required=()):
     if options.route_choices:
         raise ValueError("Engage has no route restrictions")
     if type(options.xenologue_cleared_after_chapter) is not int or not 6 <= options.xenologue_cleared_after_chapter <= 25:
@@ -56,13 +59,14 @@ def draft_engage(game, options):
     excluded = _slot_ids(game, options.excluded_characters)
     if options.require_lords:
         required.add("alear")
-    free = {"alear"} & required if not options.lords_count_toward_size else set()
+    free = {"alear"} & (required if options.require_lords else _slot_ids(game, explicit_required)) if not options.lords_count_toward_size else set()
     candidates = set(recruits) - excluded
     if not required <= candidates or len(required - free) > options.team_size or options.team_size > len(candidates - free):
         raise ValueError("No legal Engage team satisfies the size and recruitment requirements")
     rng = random.Random(options.seed)
     chapters = story_chapters(recruits)
-    requirements = [set(chapter.available_character_ids) & candidates for chapter in chapters] if options.require_chapter_coverage else []
+    requirements = [set(chapter.available_character_ids) & candidates for chapter in chapters
+                    if map_required("fe17", chapter, options)] if options.require_chapter_coverage else []
     budget = options.team_size - len(required - free)
     covered = covering_slots(requirements, required, budget, rng)
     if covered is None:
@@ -73,11 +77,9 @@ def draft_engage(game, options):
         emblems = assign_emblems(emblems, selected, recruits, rng)
     paths = schedule_seals(tuple(class_path(recruits[unit], options, emblems, rng, "anna" in selected) for unit in sorted(selected)),
                            options, "anna" in selected)
-    unlocks, required_chapters = _unlocks(recruits, selected, emblems, paths, options)
+    unlocks, required_chapters, optional_chapters = _unlocks(recruits, selected, emblems, paths, options)
     coverage = tuple(ChapterCoverage(chapter, tuple(sorted(selected & set(chapter.available_character_ids))))
-                     for chapter in chapters + required_chapters)
-    if options.require_chapter_coverage and not all(row.covered for row in coverage):
-        raise ValueError("No legal Engage team covers required paralogues")
+                     for chapter in chapters + optional_chapters)
     entries = tuple(DraftEntry(character.id, (replace(character, recruitment_chapter_ids=(recruits[character.id].join_chapter_id,),
                          recruitment_requirement=recruits[character.id].requirement),))
                     for character in game.characters if character.id in selected)
@@ -92,5 +94,5 @@ def draft_engage(game, options):
     return DraftResult(game.id, options.campaign, False,
                        tuple(entry for entry in entries if entry.id not in free),
                        tuple(entry for entry in entries if entry.id in free), supports, (), required_chapters, coverage,
-                       class_assignments=class_assignments, coverage_feasible=all(row.covered for row in coverage),
+                       class_assignments=class_assignments, coverage_feasible=all(row.covered for row in coverage if map_required("fe17", row.chapter, options, {c.id for c in required_chapters})),
                        engage=details)

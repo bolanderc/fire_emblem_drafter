@@ -5,6 +5,8 @@ from typing import Dict, Iterable, List, Tuple
 
 from ..models import Chapter, Character, Game, RouteChoice
 from .coverage import covering_slots
+from .contract import (DraftSearchExhausted, SIDE_CAMPAIGNS, annotate, is_exempt, map_required,
+                       prerequisite_map_ids, retainer_options, unsupported_recruits)
 from .options import DraftOptionsInput, normalize_options
 from .result import ChapterCoverage, DraftEntry, DraftResult, PostludeUnlock, RouteResult
 
@@ -15,7 +17,7 @@ class _Scenario:
     entries: Dict[str, DraftEntry]
     chapters: Tuple[Chapter, ...]
 
-    def coverage_requirements(self, locked_postlude: str, require_coverage: bool) -> List[set]:
+    def coverage_requirements(self, game_id, locked_postlude, options, selected=()) -> List[set]:
         """Return the legal slots for each map that needs coverage."""
         slot_by_character = {
             character.id: slot_id
@@ -23,13 +25,15 @@ class _Scenario:
             for character in entry.characters
             if not character.free
         }
+        prereqs = prerequisite_map_ids((self.entries[slot] for slot in selected), self.chapters)
         return [
             {slot_by_character[character_id] for character_id in chapter.available_character_ids
              if character_id in slot_by_character}
             for chapter in self.chapters
             # Postgame bonus characters are locked initially, so a starter is
             # required even when story chapter coverage is disabled.
-            if require_coverage or chapter.campaign == locked_postlude
+            if (options.require_chapter_coverage and map_required(game_id, chapter, options, prereqs))
+            or chapter.campaign == locked_postlude
         ]
 
 
@@ -129,32 +133,137 @@ def _slot_ids(game: Game, character_ids: Iterable[str]) -> set:
 
 
 def draft(game: Game, options: DraftOptionsInput) -> DraftResult:
-    """Generate a legal roster and report every compatible route choice."""
+    """Generate a roster under the common contract and game-specific mechanics."""
     options = normalize_options(game, options)
+    rng = random.Random(options.seed)
+    if options.campaign == "random":
+        pool = list(options.campaign_pool or tuple(c for c in game.campaigns if c not in SIDE_CAMPAIGNS))
+        if not pool:
+            raise ValueError("Random campaign selection requires an explicit campaign_pool")
+        rng.shuffle(pool)
+    else:
+        pool = [options.campaign]
+    errors = []
+    exhausted = False
+    for campaign in pool:
+        concrete = replace(options, campaign=campaign, campaign_pool=None)
+        variants = list(retainer_options(game, concrete))
+        if len(variants) > 1:
+            rng.shuffle(variants)
+        for variant, retainers in variants:
+            try:
+                return _solve_contract(game, variant, retainers, concrete.required_characters)
+            except DraftSearchExhausted as error:
+                exhausted = True
+                errors.append(str(error))
+            except ValueError as error:
+                errors.append(str(error))
+    if exhausted:
+        raise DraftSearchExhausted("Draft search exhausted: " + "; ".join(dict.fromkeys(errors)))
+    message = "; ".join(dict.fromkeys(errors)) or "No legal draft satisfies the requested options"
+    if options.campaign == "random":
+        message = "No compatible campaign: " + message
+    raise ValueError(message)
+
+
+def _solve_contract(game, options, retainers, explicit_required):
+    # Branch on unresolved roster constraints. The game solver retains
+    # responsibility for recruitment, class and relationship feasibility.
+    pending = [(options, 0)]
+    visited = set()
+    first_error = None
+    search_exhausted = False
+    rng = random.Random(options.seed)
+    limit = 256
+    while pending and len(visited) < limit:
+        attempt, retries = pending.pop()
+        state = (frozenset(attempt.required_characters), frozenset(attempt.excluded_characters), attempt.seed)
+        if state in visited:
+            continue
+        visited.add(state)
+        try:
+            result = annotate(_draft_native(game, attempt, explicit_required), options, retainers)
+        except ValueError as error:
+            if isinstance(error, DraftSearchExhausted):
+                search_exhausted = True
+            if first_error is None:
+                first_error = error
+            # Some game-specific prerequisites only become known after
+            # selecting the roster or its class paths.
+            if retries < 8 and ("recruitment-critical paralogues" in str(error)
+                                or "covers required paralogues" in str(error)
+                                or "satisfies chapter coverage" in str(error)):
+                pending.append((replace(attempt, seed=rng.randrange(2**32)), retries + 1))
+            continue
+        if options.require_chapter_coverage and not result.coverage_feasible:
+            missing = [row for row in result.chapter_coverage if row.coverage_required and not row.covered]
+            if not missing:
+                if retries < 8:
+                    pending.append((replace(attempt, seed=rng.randrange(2**32)), retries + 1))
+                else:
+                    search_exhausted = True
+                continue
+            choices = sorted(set(missing[0].chapter.available_character_ids) - set(attempt.excluded_characters))
+            rng.shuffle(choices)
+            for unit in choices:
+                if unit not in attempt.required_characters:
+                    pending.append((replace(attempt, required_characters=tuple(sorted(set(attempt.required_characters) | {unit}))), 0))
+            # A dynamically required optional map can also be avoided by
+            # changing the choice that made the map necessary.
+            if missing[0].chapter.optional:
+                if retries < 8:
+                    pending.append((replace(attempt, seed=rng.randrange(2**32)), retries + 1))
+                else:
+                    search_exhausted = True
+            continue
+        if not options.require_recruit_supports:
+            return result
+        missing = unsupported_recruits(result, options)
+        if not missing:
+            return result
+        unit = missing[0]
+        required = set(attempt.required_characters)
+        excluded = set(attempt.excluded_characters)
+        candidates = next(c.support_partner_ids for c in game.characters if c.id == unit)
+        if unit not in required:
+            pending.append((replace(attempt, excluded_characters=tuple(sorted(excluded | {unit}))), 0))
+        alternatives = sorted(set(candidates) - excluded - required)
+        rng.shuffle(alternatives)
+        for partner in alternatives:
+            pending.append((replace(attempt, required_characters=tuple(sorted(required | {unit, partner}))), 0))
+    if pending or search_exhausted:
+        raise DraftSearchExhausted("Common roster constraints could not be resolved within the search budget")
+    if first_error is not None and len(visited) == 1:
+        raise first_error
+    raise ValueError("No legal team satisfies the requested coverage and support-partner requirements")
+
+
+def _draft_native(game: Game, options: DraftOptionsInput, explicit_required=()) -> DraftResult:
+    """Dispatch a concrete campaign to its native solver."""
     if game.id == "fe18":
         from ..games.fe18.drafting import draft_fortunes_weave
-        return draft_fortunes_weave(game, options)
+        return draft_fortunes_weave(game, options, explicit_required)
     if game.id == "fe17":
         from ..games.fe17.drafting import draft_engage
-        return draft_engage(game, options)
+        return draft_engage(game, options, explicit_required)
     if game.id == "fe16":
         from ..games.fe16.drafting import draft_three_houses
-        return draft_three_houses(game, options)
+        return draft_three_houses(game, options, explicit_required)
     if game.id == "fe15":
         from ..games.fe15.drafting import draft_valentia
-        return draft_valentia(game, options)
+        return draft_valentia(game, options, explicit_required)
     if game.id == "fe14":
         from ..games.fe14.drafting import draft_fates
-        return draft_fates(game, options)
+        return draft_fates(game, options, explicit_required)
     if game.id == "fe13":
         from ..games.fe13.drafting import draft_awakening
-        return draft_awakening(game, options)
+        return draft_awakening(game, options, explicit_required)
     if game.id == "fe11":
         from ..games.fe11.drafting import draft_shadow_dragon
-        return draft_shadow_dragon(game, options)
+        return draft_shadow_dragon(game, options, explicit_required)
     if game.id == "fe10":
         from ..games.fe10.drafting import draft_radiant_dawn
-        return draft_radiant_dawn(game, options)
+        return draft_radiant_dawn(game, options, explicit_required)
     include_lyn = getattr(options, "include_lyn", False)
     include_postlude = getattr(options, "include_postlude", False)
     campaigns = {options.campaign}
@@ -191,7 +300,7 @@ def draft(game: Game, options: DraftOptionsInput) -> DraftResult:
     free_slots = {character.slot_id for character in campaign_characters if character.free}
     required.update(free_slots)
     if not options.lords_count_toward_size:
-        free_slots.update(required & lord_slots)
+        free_slots.update(required & lord_slots if options.require_lords else _slot_ids(game, explicit_required) & lord_slots)
     if required & excluded:
         raise ValueError("A character cannot be both required and excluded")
     if not required <= campaign_slots.keys():
@@ -226,7 +335,7 @@ def draft(game: Game, options: DraftOptionsInput) -> DraftResult:
     while remaining_scenarios:
         scenario = rng.choice(remaining_scenarios)
         remaining_scenarios.remove(scenario)
-        requirements = scenario.coverage_requirements(locked_postlude, options.require_chapter_coverage)
+        requirements = scenario.coverage_requirements(game.id, locked_postlude, options, required)
         coverage_slots = covering_slots(requirements, required, budget, rng)
         if coverage_slots is not None:
             break
@@ -244,14 +353,17 @@ def draft(game: Game, options: DraftOptionsInput) -> DraftResult:
     free = tuple(entry for key, entry in scenario.entries.items() if key in free_slots)
 
     # A route used while sampling need not be a requirement of the final team.
-    compatible = [
+    legal_scenarios = [
         candidate for candidate in valid_scenarios
         if selected <= candidate.entries.keys()
         and all(candidate.entries[key] == scenario.entries[key] for key in selected)
-        and all(selected & slots for slots in candidate.coverage_requirements(
-            locked_postlude, options.require_chapter_coverage,
-        ))
     ]
+    checked = replace(options, require_chapter_coverage=True)
+    covered_scenarios = [candidate for candidate in legal_scenarios
+                         if all(selected & slots for slots in candidate.coverage_requirements(
+                             game.id, locked_postlude, checked, selected))]
+    feasible = bool(covered_scenarios)
+    compatible = covered_scenarios if options.require_chapter_coverage and feasible else legal_scenarios
     compatible_choice_ids = {choice.id for candidate in compatible for choice in candidate.choices}
     routes = tuple(
         RouteResult(
@@ -274,13 +386,8 @@ def draft(game: Game, options: DraftOptionsInput) -> DraftResult:
         if set(support.character_ids) <= support_ids
         and (not support.campaigns or campaigns.intersection(support.campaigns))
     )
-    required_chapter_ids = set()
-    for entry in drafted + free:
-        for character in entry.characters:
-            joins = [chapter for chapter in game.chapters if chapter.id in character.recruitment_chapter_ids
-                     and chapter.campaign in campaigns]
-            if len(joins) == 1 and joins[0].optional:
-                required_chapter_ids.add(joins[0].id)
+    required_chapter_ids = set().union(*(prerequisite_map_ids(drafted + free, candidate.chapters)
+                                              for candidate in compatible)) if compatible else set()
     required_chapters = tuple(chapter for chapter in game.chapters if chapter.id in required_chapter_ids)
 
     compatible_chapters = {}
@@ -311,5 +418,5 @@ def draft(game: Game, options: DraftOptionsInput) -> DraftResult:
     return DraftResult(
         game.id, options.campaign, include_lyn, drafted, free, supports, routes,
         required_chapters, chapter_coverage, postlude_active, postlude_unlocks, innate_supports,
-        class_assignments=class_assignments,
+        class_assignments=class_assignments, coverage_feasible=feasible,
     )

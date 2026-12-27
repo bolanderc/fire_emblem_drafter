@@ -5,6 +5,7 @@ from collections import defaultdict
 from dataclasses import replace
 from itertools import combinations
 from ...drafting.engine import _slot_ids
+from ...drafting.contract import DraftSearchExhausted, map_required
 from ...drafting.result import (DraftEntry, DraftResult, ChapterCoverage, ClassAssignment, FortuneDetails,
                                 FortuneRecruitment)
 from .budget import plan_recruitments, item_requirement
@@ -62,7 +63,7 @@ def recruitment_details(route, row, chapter, turn):
                               row.quests, row.choices, row.requirement, "day" if date else "month" if first else "chapter", quest_deadlines)
 
 
-def solve_route(game, options, rng, route):
+def solve_route(game, options, rng, route, explicit_required):
     if route == SALVATION:
         records, completed_routes, quests, assume = prior_records(options)
         recruits = salvation_recruits(records, completed_routes, quests, assume)
@@ -76,7 +77,7 @@ def solve_route(game, options, rng, route):
         required |= {unit for unit, row in recruits.items() if row.method == "lord"}
     if options.require_auto_recruits:
         required |= {unit for unit, row in recruits.items() if row.method in ("auto", "tutorial")}
-    free = {unit for unit in required if unit in LORDS and options.require_lords and not options.lords_count_toward_size}
+    free = {unit for unit in (required if options.require_lords else _slot_ids(game, explicit_required)) if unit in LORDS and not options.lords_count_toward_size}
     candidates = set(recruits) - excluded
     if not required <= candidates or len(required - free) > options.team_size or options.team_size > len(candidates - free):
         raise ValueError("No legal Fortune's Weave roster satisfies required characters and team size")
@@ -130,9 +131,13 @@ def solve_route(game, options, rng, route):
         quests = tuple(quest_chapter(route, q, (QUESTS[q][2][route][0] or next((step.planned_chapter for path in paths for step in path.steps if q in step.quest_ids), 12)), recruits, joins)
                        for q in sorted(quest_ids) if QUESTS[q][7] or q.startswith("para-") or q == "q-047")
         chapters = story_chapters(route, recruits, joins)
+        optional = tuple(quest_chapter(route, q, data[2][route][0], recruits, joins)
+                         for q, data in QUESTS.items() if q not in quest_ids and route in data[2]
+                         and data[2][route][0] is not None and (data[7] or q.startswith("para-") or q == "q-047"))
         coverage = tuple(ChapterCoverage(chapter, tuple(sorted(selected & set(chapter.available_character_ids))))
-                         for chapter in chapters + quests)
-        if options.require_chapter_coverage and not all(row.covered for row in coverage):
+                         for chapter in chapters + quests + optional)
+        if options.require_chapter_coverage and not all(row.covered for row in coverage
+               if map_required("fe18", row.chapter, options, {q.id for q in quests})):
             continue
         entries = tuple(DraftEntry(character.id, (replace(character, recruitment_chapter_ids=(chapter_id(route, joins[character.id]),),
                               recruitment_requirement=recruits[character.id].requirement),))
@@ -147,12 +152,13 @@ def solve_route(game, options, rng, route):
                            tuple(e for e in entries if e.id in free), supports, (), quests, coverage,
                            coverage_feasible=all(row.covered for row in coverage), class_assignments=assignments,
                            fortunes_weave=details)
-    raise ValueError(f"No feasible Fortune's Weave draft found for {route} with these constraints")
+    raise DraftSearchExhausted(f"No feasible Fortune's Weave draft found for {route} within the bounded search")
 
 
-def draft_fortunes_weave(game, options):
+def draft_fortunes_weave(game, options, explicit_required=()):
     if options.route_choices:
         raise ValueError("Select a Flame Lord via campaign or campaign_pool")
+    options = replace(options, avatar_gender={"male": "m", "female": "f"}.get(options.avatar_gender, options.avatar_gender))
     if options.avatar_gender not in ("m", "f", "random"):
         raise ValueError("avatar_gender must be m, f or random")
     for value in (options.starting_gold, options.starting_renown_points, *options.starting_inventory.values(),
@@ -173,10 +179,10 @@ def draft_fortunes_weave(game, options):
         rng.shuffle(pool)
         for route in pool:
             try:
-                return solve_route(game, options, rng, route)
+                return solve_route(game, options, rng, route, explicit_required)
             except ValueError:
                 continue
         raise ValueError("No feasible draft in the requested campaign pool")
     if options.campaign_pool is not None:
         raise ValueError("campaign_pool requires campaign=random")
-    return solve_route(game, options, rng, options.campaign)
+    return solve_route(game, options, rng, options.campaign, explicit_required)

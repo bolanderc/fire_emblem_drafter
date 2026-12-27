@@ -2,7 +2,9 @@
   "options": {
     "both_routes_cleared": false,
     "campaign": "ephraim",
+    "campaign_pool": null,
     "completed_story_clears": 1,
+    "coverage_scope": "required",
     "difficulty": "normal",
     "excluded_characters": [],
     "include_gaidens": false,
@@ -16,6 +18,8 @@
     "randomize_classes": false,
     "require_chapter_coverage": true,
     "require_lords": false,
+    "require_recruit_supports": false,
+    "require_retainers": false,
     "required_characters": [],
     "route_choices": {},
     "seed": 42,
@@ -45,6 +49,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "seth"
         ]
@@ -69,6 +76,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "seth",
           "franz",
@@ -99,6 +109,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "seth",
           "franz",
@@ -133,6 +146,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "seth",
           "franz",
@@ -170,6 +186,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "seth",
           "franz",
@@ -209,6 +228,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "seth",
           "franz",
@@ -239,6 +261,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "ephraim",
           "kyle"
@@ -274,6 +299,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "seth",
           "franz",
@@ -313,6 +341,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "seth",
           "franz",
@@ -355,6 +386,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "seth",
           "franz",
@@ -400,6 +434,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "seth",
           "franz",
@@ -448,6 +485,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "seth",
           "franz",
@@ -499,6 +539,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "seth",
           "franz",
@@ -552,6 +595,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "seth",
           "franz",
@@ -607,6 +653,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "seth",
           "franz",
@@ -663,6 +712,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "seth",
           "franz",
@@ -723,6 +775,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "seth",
           "franz",
@@ -784,6 +839,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "seth",
           "franz",
@@ -846,6 +904,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "seth",
           "franz",
@@ -908,6 +969,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "seth",
           "franz",
@@ -970,6 +1034,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "seth",
           "franz",
@@ -1032,6 +1099,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "seth",
           "franz",
@@ -1094,6 +1164,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "seth",
           "franz",
@@ -1156,6 +1229,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "seth",
           "franz",
@@ -1218,6 +1294,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "seth",
           "franz",
@@ -1280,6 +1359,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "seth",
           "franz",
@@ -1342,6 +1424,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "seth",
           "franz",
@@ -1404,6 +1489,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "seth",
           "franz",
@@ -1466,6 +1554,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "seth",
           "franz",
@@ -1528,6 +1619,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "seth",
           "franz",
@@ -1590,6 +1684,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "seth",
           "franz",
@@ -1652,6 +1749,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "seth",
           "franz",
@@ -1714,6 +1814,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "seth",
           "franz",
@@ -1776,6 +1879,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "seth",
           "franz",
@@ -1838,6 +1944,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "seth",
           "franz",
@@ -1900,6 +2009,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "seth",
           "franz",
@@ -1962,6 +2074,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "seth",
           "franz",
@@ -2024,6 +2139,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "seth",
           "franz",
@@ -2086,6 +2204,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "seth",
           "franz",
@@ -2148,6 +2269,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "seth",
           "franz",
@@ -2210,6 +2334,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "seth",
           "franz",
@@ -2272,6 +2399,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "seth",
           "franz",
@@ -2396,7 +2526,7 @@
         "promotion_weapon_type": ""
       }
     ],
-    "coverage_feasible": null,
+    "coverage_feasible": true,
     "drafted": [
       {
         "characters": [
@@ -2712,6 +2842,84 @@
         "id": "selena"
       }
     ],
+    "eligible_support_partners": [
+      [
+        "colm",
+        [
+          "kyle"
+        ]
+      ],
+      [
+        "duessel",
+        [
+          "ephraim"
+        ]
+      ],
+      [
+        "ephraim",
+        [
+          "duessel",
+          "kyle",
+          "tana"
+        ]
+      ],
+      [
+        "franz",
+        [
+          "gilliam",
+          "seth"
+        ]
+      ],
+      [
+        "garcia",
+        [
+          "gilliam",
+          "ross",
+          "seth"
+        ]
+      ],
+      [
+        "gilliam",
+        [
+          "franz",
+          "garcia"
+        ]
+      ],
+      [
+        "ismaire",
+        []
+      ],
+      [
+        "kyle",
+        [
+          "colm",
+          "ephraim"
+        ]
+      ],
+      [
+        "ross",
+        [
+          "garcia"
+        ]
+      ],
+      [
+        "selena",
+        []
+      ],
+      [
+        "seth",
+        [
+          "franz",
+          "garcia"
+        ]
+      ],
+      [
+        "tana",
+        [
+          "ephraim"
+        ]
+      ]
+    ],
     "engage": null,
     "fates": null,
     "fortunes_weave": null,
@@ -2732,6 +2940,7 @@
     ],
     "prologue_casualties": null,
     "required_chapters": [],
+    "retainer_ids": [],
     "routes": [],
     "supports": [
       {

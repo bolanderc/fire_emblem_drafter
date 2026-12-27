@@ -2,7 +2,9 @@
   "options": {
     "both_routes_cleared": false,
     "campaign": "story",
+    "campaign_pool": null,
     "completed_story_clears": 5,
+    "coverage_scope": "required",
     "difficulty": "hard",
     "excluded_characters": [],
     "include_gaidens": false,
@@ -19,6 +21,8 @@
     "randomize_classes": false,
     "require_chapter_coverage": true,
     "require_lords": false,
+    "require_recruit_supports": false,
+    "require_retainers": false,
     "required_characters": [
       "jill",
       "shiharam"
@@ -53,6 +57,11 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "exempt",
+        "coverage_required": false,
+        "scripted_free_character_ids": [
+          "ike"
+        ],
         "usable_character_ids": [
           "ike"
         ]
@@ -77,9 +86,13 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "ike",
-          "oscar"
+          "oscar",
+          "boyd"
         ]
       },
       {
@@ -103,9 +116,13 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "ike",
-          "oscar"
+          "oscar",
+          "boyd"
         ]
       },
       {
@@ -128,6 +145,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "ike",
           "gatrie"
@@ -155,6 +175,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "ike",
           "gatrie",
@@ -185,9 +208,13 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "ike",
           "oscar",
+          "boyd",
           "gatrie",
           "soren"
         ]
@@ -214,9 +241,13 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "ike",
           "oscar",
+          "boyd",
           "soren"
         ]
       },
@@ -245,9 +276,13 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "ike",
           "oscar",
+          "boyd",
           "gatrie",
           "soren"
         ]
@@ -276,9 +311,13 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "ike",
           "oscar",
+          "boyd",
           "soren",
           "ilyana"
         ]
@@ -310,11 +349,16 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "ike",
           "oscar",
+          "boyd",
           "soren",
-          "ilyana"
+          "ilyana",
+          "mist"
         ]
       },
       {
@@ -347,12 +391,16 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "ike",
           "oscar",
+          "boyd",
           "soren",
           "ilyana",
-          "volke"
+          "mist"
         ]
       },
       {
@@ -389,14 +437,16 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "ike",
           "oscar",
+          "boyd",
           "soren",
           "ilyana",
-          "volke",
-          "kieran",
-          "nephenee"
+          "mist"
         ]
       },
       {
@@ -435,14 +485,16 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "ike",
           "oscar",
+          "boyd",
           "soren",
           "ilyana",
-          "volke",
-          "kieran",
-          "nephenee",
+          "mist",
           "jill"
         ]
       },
@@ -484,15 +536,17 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "ike",
           "oscar",
+          "boyd",
           "gatrie",
           "soren",
           "ilyana",
-          "volke",
-          "kieran",
-          "nephenee",
+          "mist",
           "jill"
         ]
       },
@@ -535,15 +589,17 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "ike",
           "oscar",
+          "boyd",
           "gatrie",
           "soren",
           "ilyana",
-          "volke",
-          "kieran",
-          "nephenee",
+          "mist",
           "jill"
         ]
       },
@@ -587,15 +643,17 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "ike",
           "oscar",
+          "boyd",
           "gatrie",
           "soren",
           "ilyana",
-          "volke",
-          "kieran",
-          "nephenee",
+          "mist",
           "jill"
         ]
       },
@@ -642,15 +700,17 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "ike",
           "oscar",
+          "boyd",
           "gatrie",
           "soren",
           "ilyana",
-          "volke",
-          "kieran",
-          "nephenee",
+          "mist",
           "jill"
         ]
       },
@@ -697,15 +757,17 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "ike",
           "oscar",
+          "boyd",
           "gatrie",
           "soren",
           "ilyana",
-          "volke",
-          "kieran",
-          "nephenee",
+          "mist",
           "jill"
         ]
       },
@@ -752,15 +814,17 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "ike",
           "oscar",
+          "boyd",
           "gatrie",
           "soren",
           "ilyana",
-          "volke",
-          "kieran",
-          "nephenee",
+          "mist",
           "jill"
         ]
       },
@@ -807,15 +871,17 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "ike",
           "oscar",
+          "boyd",
           "gatrie",
           "soren",
           "ilyana",
-          "volke",
-          "kieran",
-          "nephenee",
+          "mist",
           "jill"
         ]
       },
@@ -862,15 +928,17 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "ike",
           "oscar",
+          "boyd",
           "gatrie",
           "soren",
           "ilyana",
-          "volke",
-          "kieran",
-          "nephenee",
+          "mist",
           "jill"
         ]
       },
@@ -921,17 +989,19 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "ike",
           "oscar",
+          "boyd",
           "gatrie",
           "soren",
           "ilyana",
-          "volke",
-          "kieran",
-          "nephenee",
+          "mist",
           "jill",
-          "reyson"
+          "janaff"
         ]
       },
       {
@@ -982,17 +1052,19 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "ike",
           "oscar",
+          "boyd",
           "gatrie",
           "soren",
           "ilyana",
-          "volke",
-          "kieran",
-          "nephenee",
+          "mist",
           "jill",
-          "reyson"
+          "janaff"
         ]
       },
       {
@@ -1044,17 +1116,19 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "ike",
           "oscar",
+          "boyd",
           "gatrie",
           "soren",
           "ilyana",
-          "volke",
-          "kieran",
-          "nephenee",
+          "mist",
           "jill",
-          "reyson"
+          "janaff"
         ]
       },
       {
@@ -1107,17 +1181,19 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "ike",
           "oscar",
+          "boyd",
           "gatrie",
           "soren",
           "ilyana",
-          "volke",
-          "kieran",
-          "nephenee",
+          "mist",
           "jill",
-          "reyson"
+          "janaff"
         ]
       },
       {
@@ -1170,17 +1246,19 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "ike",
           "oscar",
+          "boyd",
           "gatrie",
           "soren",
           "ilyana",
-          "volke",
-          "kieran",
-          "nephenee",
+          "mist",
           "jill",
-          "reyson"
+          "janaff"
         ]
       },
       {
@@ -1235,17 +1313,19 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "ike",
           "oscar",
+          "boyd",
           "gatrie",
           "soren",
           "ilyana",
-          "volke",
-          "kieran",
-          "nephenee",
+          "mist",
           "jill",
-          "reyson"
+          "janaff"
         ]
       },
       {
@@ -1302,18 +1382,20 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "ike",
           "oscar",
+          "boyd",
           "gatrie",
           "soren",
           "ilyana",
-          "volke",
-          "kieran",
-          "nephenee",
+          "mist",
           "jill",
-          "reyson",
-          "bastian"
+          "janaff",
+          "lucia"
         ]
       },
       {
@@ -1372,18 +1454,20 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "ike",
           "oscar",
+          "boyd",
           "gatrie",
           "soren",
           "ilyana",
-          "volke",
-          "kieran",
-          "nephenee",
+          "mist",
           "jill",
-          "reyson",
-          "bastian"
+          "janaff",
+          "lucia"
         ]
       },
       {
@@ -1443,18 +1527,21 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "ike",
           "oscar",
+          "boyd",
           "gatrie",
           "soren",
           "ilyana",
-          "volke",
-          "kieran",
-          "nephenee",
+          "mist",
           "jill",
-          "reyson",
-          "bastian"
+          "janaff",
+          "lucia",
+          "elincia"
         ]
       },
       {
@@ -1514,18 +1601,21 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "ike",
           "oscar",
+          "boyd",
           "gatrie",
           "soren",
           "ilyana",
-          "volke",
-          "kieran",
-          "nephenee",
+          "mist",
           "jill",
-          "reyson",
-          "bastian"
+          "janaff",
+          "lucia",
+          "elincia"
         ]
       },
       {
@@ -1546,8 +1636,12 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
-          "ike"
+          "ike",
+          "mist"
         ]
       },
       {
@@ -1608,18 +1702,20 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "ike",
           "oscar",
+          "boyd",
           "gatrie",
           "soren",
           "ilyana",
-          "volke",
-          "kieran",
-          "nephenee",
+          "mist",
           "jill",
-          "reyson",
-          "bastian"
+          "janaff",
+          "lucia"
         ]
       },
       {
@@ -1684,18 +1780,21 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "ike",
           "oscar",
+          "boyd",
           "gatrie",
           "soren",
           "ilyana",
-          "volke",
-          "kieran",
-          "nephenee",
+          "mist",
           "jill",
-          "reyson",
-          "bastian"
+          "janaff",
+          "lucia",
+          "elincia"
         ]
       },
       {
@@ -1759,18 +1858,21 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "ike",
           "oscar",
+          "boyd",
           "gatrie",
           "soren",
           "ilyana",
-          "volke",
-          "kieran",
-          "nephenee",
+          "mist",
           "jill",
-          "reyson",
-          "bastian",
+          "janaff",
+          "lucia",
+          "elincia",
           "shiharam"
         ]
       },
@@ -1835,18 +1937,21 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "ike",
           "oscar",
+          "boyd",
           "gatrie",
           "soren",
           "ilyana",
-          "volke",
-          "kieran",
-          "nephenee",
+          "mist",
           "jill",
-          "reyson",
-          "bastian",
+          "janaff",
+          "lucia",
+          "elincia",
           "shiharam"
         ]
       },
@@ -1911,18 +2016,21 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "ike",
           "oscar",
+          "boyd",
           "gatrie",
           "soren",
           "ilyana",
-          "volke",
-          "kieran",
-          "nephenee",
+          "mist",
           "jill",
-          "reyson",
-          "bastian",
+          "janaff",
+          "lucia",
+          "elincia",
           "shiharam"
         ]
       },
@@ -1990,18 +2098,21 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "ike",
           "oscar",
+          "boyd",
           "gatrie",
           "soren",
           "ilyana",
-          "volke",
-          "kieran",
-          "nephenee",
+          "mist",
           "jill",
-          "reyson",
-          "bastian",
+          "janaff",
+          "lucia",
+          "elincia",
           "shiharam"
         ]
       },
@@ -2068,18 +2179,21 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "ike",
           "oscar",
+          "boyd",
           "gatrie",
           "soren",
           "ilyana",
-          "volke",
-          "kieran",
-          "nephenee",
+          "mist",
           "jill",
-          "reyson",
-          "bastian",
+          "janaff",
+          "lucia",
+          "elincia",
           "shiharam"
         ]
       },
@@ -2146,18 +2260,21 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "ike",
           "oscar",
+          "boyd",
           "gatrie",
           "soren",
           "ilyana",
-          "volke",
-          "kieran",
-          "nephenee",
+          "mist",
           "jill",
-          "reyson",
-          "bastian",
+          "janaff",
+          "lucia",
+          "elincia",
           "shiharam"
         ]
       }
@@ -2179,6 +2296,15 @@
         "earliest_reclass_chapter_id": "",
         "intermediate_class_ids": [],
         "promotion_class_id": "paladin",
+        "promotion_weapon_type": ""
+      },
+      {
+        "assigned_class_id": "fighter",
+        "canon_class_id": "fighter",
+        "character_id": "boyd",
+        "earliest_reclass_chapter_id": "",
+        "intermediate_class_ids": [],
+        "promotion_class_id": "warrior",
         "promotion_weapon_type": ""
       },
       {
@@ -2209,30 +2335,12 @@
         "promotion_weapon_type": ""
       },
       {
-        "assigned_class_id": "thief",
-        "canon_class_id": "thief",
-        "character_id": "volke",
+        "assigned_class_id": "cleric",
+        "canon_class_id": "cleric",
+        "character_id": "mist",
         "earliest_reclass_chapter_id": "",
         "intermediate_class_ids": [],
-        "promotion_class_id": "assassin",
-        "promotion_weapon_type": ""
-      },
-      {
-        "assigned_class_id": "axe-knight",
-        "canon_class_id": "axe-knight",
-        "character_id": "kieran",
-        "earliest_reclass_chapter_id": "",
-        "intermediate_class_ids": [],
-        "promotion_class_id": "paladin",
-        "promotion_weapon_type": ""
-      },
-      {
-        "assigned_class_id": "soldier",
-        "canon_class_id": "soldier",
-        "character_id": "nephenee",
-        "earliest_reclass_chapter_id": "",
-        "intermediate_class_ids": [],
-        "promotion_class_id": "halberdier",
+        "promotion_class_id": "valkyrie",
         "promotion_weapon_type": ""
       },
       {
@@ -2245,18 +2353,27 @@
         "promotion_weapon_type": ""
       },
       {
-        "assigned_class_id": "heron",
-        "canon_class_id": "heron",
-        "character_id": "reyson",
+        "assigned_class_id": "hawk",
+        "canon_class_id": "hawk",
+        "character_id": "janaff",
         "earliest_reclass_chapter_id": "",
         "intermediate_class_ids": [],
         "promotion_class_id": "",
         "promotion_weapon_type": ""
       },
       {
-        "assigned_class_id": "sage",
-        "canon_class_id": "sage",
-        "character_id": "bastian",
+        "assigned_class_id": "swordmaster",
+        "canon_class_id": "swordmaster",
+        "character_id": "lucia",
+        "earliest_reclass_chapter_id": "",
+        "intermediate_class_ids": [],
+        "promotion_class_id": "",
+        "promotion_weapon_type": ""
+      },
+      {
+        "assigned_class_id": "princess-crimea",
+        "canon_class_id": "princess-crimea",
+        "character_id": "elincia",
         "earliest_reclass_chapter_id": "",
         "intermediate_class_ids": [],
         "promotion_class_id": "",
@@ -2272,7 +2389,7 @@
         "promotion_weapon_type": ""
       }
     ],
-    "coverage_feasible": null,
+    "coverage_feasible": true,
     "drafted": [
       {
         "characters": [
@@ -2326,6 +2443,31 @@
           }
         ],
         "id": "oscar"
+      },
+      {
+        "characters": [
+          {
+            "affinity": "fire",
+            "draft_slot_id": "",
+            "free": false,
+            "id": "boyd",
+            "is_lord": false,
+            "name": "Boyd",
+            "postlude_minimum_clears": 0,
+            "postlude_unlock": "",
+            "recruitment_chapter_ids": [
+              "story:1"
+            ],
+            "recruitment_requirement": "",
+            "support_partner_ids": [
+              "mist",
+              "brom",
+              "ulki",
+              "titania"
+            ]
+          }
+        ],
+        "id": "boyd"
       },
       {
         "characters": [
@@ -2405,72 +2547,28 @@
       {
         "characters": [
           {
-            "affinity": "wind",
+            "affinity": "water",
             "draft_slot_id": "",
             "free": false,
-            "id": "volke",
+            "id": "mist",
             "is_lord": false,
-            "name": "Volke",
+            "name": "Mist",
             "postlude_minimum_clears": 0,
             "postlude_unlock": "",
             "recruitment_chapter_ids": [
-              "story:10"
+              "story:9"
             ],
             "recruitment_requirement": "",
             "support_partner_ids": [
-              "bastian"
+              "titania",
+              "boyd",
+              "rolf",
+              "mordecai",
+              "jill"
             ]
           }
         ],
-        "id": "volke"
-      },
-      {
-        "characters": [
-          {
-            "affinity": "wind",
-            "draft_slot_id": "",
-            "free": false,
-            "id": "kieran",
-            "is_lord": false,
-            "name": "Kieran",
-            "postlude_minimum_clears": 0,
-            "postlude_unlock": "",
-            "recruitment_chapter_ids": [
-              "story:11"
-            ],
-            "recruitment_requirement": "",
-            "support_partner_ids": [
-              "marcia",
-              "oscar",
-              "rhys"
-            ]
-          }
-        ],
-        "id": "kieran"
-      },
-      {
-        "characters": [
-          {
-            "affinity": "wind",
-            "draft_slot_id": "",
-            "free": false,
-            "id": "nephenee",
-            "is_lord": false,
-            "name": "Nephenee",
-            "postlude_minimum_clears": 0,
-            "postlude_unlock": "",
-            "recruitment_chapter_ids": [
-              "story:11"
-            ],
-            "recruitment_requirement": "",
-            "support_partner_ids": [
-              "brom",
-              "devdan",
-              "calill"
-            ]
-          }
-        ],
-        "id": "nephenee"
+        "id": "mist"
       },
       {
         "characters": [
@@ -2499,12 +2597,12 @@
       {
         "characters": [
           {
-            "affinity": "fire",
+            "affinity": "thunder",
             "draft_slot_id": "",
             "free": false,
-            "id": "reyson",
+            "id": "janaff",
             "is_lord": false,
-            "name": "Reyson",
+            "name": "Janaff",
             "postlude_minimum_clears": 0,
             "postlude_unlock": "",
             "recruitment_chapter_ids": [
@@ -2512,23 +2610,23 @@
             ],
             "recruitment_requirement": "",
             "support_partner_ids": [
-              "tormod",
-              "ike",
-              "tanith"
+              "oscar",
+              "shinon",
+              "lucia"
             ]
           }
         ],
-        "id": "reyson"
+        "id": "janaff"
       },
       {
         "characters": [
           {
-            "affinity": "wind",
+            "affinity": "earth",
             "draft_slot_id": "",
             "free": false,
-            "id": "bastian",
+            "id": "lucia",
             "is_lord": false,
-            "name": "Bastian",
+            "name": "Lucia",
             "postlude_minimum_clears": 0,
             "postlude_unlock": "",
             "recruitment_chapter_ids": [
@@ -2536,13 +2634,36 @@
             ],
             "recruitment_requirement": "",
             "support_partner_ids": [
-              "volke",
-              "makalov",
-              "lucia"
+              "ilyana",
+              "janaff",
+              "bastian"
             ]
           }
         ],
-        "id": "bastian"
+        "id": "lucia"
+      },
+      {
+        "characters": [
+          {
+            "affinity": "heaven",
+            "draft_slot_id": "",
+            "free": false,
+            "id": "elincia",
+            "is_lord": false,
+            "name": "Elincia",
+            "postlude_minimum_clears": 0,
+            "postlude_unlock": "",
+            "recruitment_chapter_ids": [
+              "story:26"
+            ],
+            "recruitment_requirement": "",
+            "support_partner_ids": [
+              "geoffrey",
+              "ike"
+            ]
+          }
+        ],
+        "id": "elincia"
       },
       {
         "characters": [
@@ -2563,6 +2684,85 @@
         "id": "shiharam"
       }
     ],
+    "eligible_support_partners": [
+      [
+        "boyd",
+        [
+          "mist"
+        ]
+      ],
+      [
+        "elincia",
+        [
+          "ike"
+        ]
+      ],
+      [
+        "gatrie",
+        [
+          "ilyana"
+        ]
+      ],
+      [
+        "ike",
+        [
+          "elincia",
+          "oscar",
+          "soren"
+        ]
+      ],
+      [
+        "ilyana",
+        [
+          "gatrie",
+          "lucia"
+        ]
+      ],
+      [
+        "janaff",
+        [
+          "lucia",
+          "oscar"
+        ]
+      ],
+      [
+        "jill",
+        [
+          "mist"
+        ]
+      ],
+      [
+        "lucia",
+        [
+          "ilyana",
+          "janaff"
+        ]
+      ],
+      [
+        "mist",
+        [
+          "boyd",
+          "jill"
+        ]
+      ],
+      [
+        "oscar",
+        [
+          "ike",
+          "janaff"
+        ]
+      ],
+      [
+        "shiharam",
+        []
+      ],
+      [
+        "soren",
+        [
+          "ike"
+        ]
+      ]
+    ],
     "engage": null,
     "fates": null,
     "fortunes_weave": null,
@@ -2571,6 +2771,36 @@
     "include_lyn": false,
     "include_postlude": true,
     "innate_supports": [
+      {
+        "campaigns": [],
+        "character_ids": [
+          "oscar",
+          "boyd"
+        ],
+        "critical_avoid_bonus": 0,
+        "critical_bonus": 10,
+        "critical_immunity": false
+      },
+      {
+        "campaigns": [],
+        "character_ids": [
+          "ike",
+          "mist"
+        ],
+        "critical_avoid_bonus": 0,
+        "critical_bonus": 10,
+        "critical_immunity": false
+      },
+      {
+        "campaigns": [],
+        "character_ids": [
+          "lucia",
+          "elincia"
+        ],
+        "critical_avoid_bonus": 0,
+        "critical_bonus": 10,
+        "critical_immunity": false
+      },
       {
         "campaigns": [
           "trial-maps"
@@ -2592,6 +2822,26 @@
         "critical_avoid_bonus": 0,
         "critical_bonus": 0,
         "critical_immunity": true
+      },
+      {
+        "campaigns": [],
+        "character_ids": [
+          "elincia",
+          "ike"
+        ],
+        "critical_avoid_bonus": 0,
+        "critical_bonus": 0,
+        "critical_immunity": true
+      },
+      {
+        "campaigns": [],
+        "character_ids": [
+          "elincia",
+          "lucia"
+        ],
+        "critical_avoid_bonus": 0,
+        "critical_bonus": 0,
+        "critical_immunity": true
       }
     ],
     "postlude_unlocks": [
@@ -2602,6 +2852,7 @@
     ],
     "prologue_casualties": null,
     "required_chapters": [],
+    "retainer_ids": [],
     "routes": [
       {
         "compatible_choices": [
@@ -2681,8 +2932,233 @@
       },
       {
         "affinities": [
-          "wind",
-          "wind"
+          "light",
+          "earth"
+        ],
+        "bonuses": [
+          {
+            "attack": 0,
+            "avoid": 5,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 2
+          },
+          {
+            "attack": 0,
+            "avoid": 10,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 1,
+            "hit": 5
+          },
+          {
+            "attack": 0,
+            "avoid": 15,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 1,
+            "hit": 7
+          }
+        ],
+        "chapter_requirements": [
+          1,
+          2,
+          3
+        ],
+        "character_ids": [
+          "ilyana",
+          "lucia"
+        ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
+        "starting_rank": ""
+      },
+      {
+        "affinities": [
+          "fire",
+          "water"
+        ],
+        "bonuses": [
+          {
+            "attack": 1,
+            "avoid": 0,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 2
+          },
+          {
+            "attack": 2,
+            "avoid": 0,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 1,
+            "hit": 5
+          },
+          {
+            "attack": 3,
+            "avoid": 0,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 1,
+            "hit": 7
+          }
+        ],
+        "chapter_requirements": [
+          6,
+          10,
+          17
+        ],
+        "character_ids": [
+          "boyd",
+          "mist"
+        ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
+        "starting_rank": ""
+      },
+      {
+        "affinities": [
+          "thunder",
+          "water"
+        ],
+        "bonuses": [
+          {
+            "attack": 0,
+            "avoid": 2,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 1,
+            "hit": 0
+          },
+          {
+            "attack": 1,
+            "avoid": 5,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 2,
+            "hit": 0
+          },
+          {
+            "attack": 1,
+            "avoid": 7,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 3,
+            "hit": 0
+          }
+        ],
+        "chapter_requirements": [
+          1,
+          3,
+          5
+        ],
+        "character_ids": [
+          "jill",
+          "mist"
+        ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
+        "starting_rank": ""
+      },
+      {
+        "affinities": [
+          "thunder",
+          "earth"
+        ],
+        "bonuses": [
+          {
+            "attack": 0,
+            "avoid": 7,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 0
+          },
+          {
+            "attack": 0,
+            "avoid": 15,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 1,
+            "hit": 0
+          },
+          {
+            "attack": 0,
+            "avoid": 22,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 1,
+            "hit": 0
+          }
+        ],
+        "chapter_requirements": [
+          3,
+          6,
+          8
+        ],
+        "character_ids": [
+          "janaff",
+          "oscar"
+        ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
+        "starting_rank": ""
+      },
+      {
+        "affinities": [
+          "thunder",
+          "earth"
+        ],
+        "bonuses": [
+          {
+            "attack": 0,
+            "avoid": 7,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 0
+          },
+          {
+            "attack": 0,
+            "avoid": 15,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 1,
+            "hit": 0
+          },
+          {
+            "attack": 0,
+            "avoid": 22,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 1,
+            "hit": 0
+          }
+        ],
+        "chapter_requirements": [
+          1,
+          2,
+          3
+        ],
+        "character_ids": [
+          "janaff",
+          "lucia"
+        ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
+        "starting_rank": ""
+      },
+      {
+        "affinities": [
+          "heaven",
+          "earth"
         ],
         "bonuses": [
           {
@@ -2711,103 +3187,13 @@
           }
         ],
         "chapter_requirements": [
-          0,
+          1,
           1,
           2
         ],
         "character_ids": [
-          "bastian",
-          "volke"
-        ],
-        "directional": false,
-        "maximum_rank": "",
-        "starting_points": 0,
-        "starting_rank": ""
-      },
-      {
-        "affinities": [
-          "wind",
-          "earth"
-        ],
-        "bonuses": [
-          {
-            "attack": 0,
-            "avoid": 7,
-            "critical": 0,
-            "critical_avoid": 0,
-            "defense": 0,
-            "hit": 2
-          },
-          {
-            "attack": 0,
-            "avoid": 15,
-            "critical": 0,
-            "critical_avoid": 0,
-            "defense": 0,
-            "hit": 5
-          },
-          {
-            "attack": 0,
-            "avoid": 22,
-            "critical": 0,
-            "critical_avoid": 0,
-            "defense": 0,
-            "hit": 7
-          }
-        ],
-        "chapter_requirements": [
-          2,
-          5,
-          8
-        ],
-        "character_ids": [
-          "kieran",
-          "oscar"
-        ],
-        "directional": false,
-        "maximum_rank": "",
-        "starting_points": 0,
-        "starting_rank": ""
-      },
-      {
-        "affinities": [
-          "earth",
-          "fire"
-        ],
-        "bonuses": [
-          {
-            "attack": 0,
-            "avoid": 5,
-            "critical": 0,
-            "critical_avoid": 0,
-            "defense": 0,
-            "hit": 2
-          },
-          {
-            "attack": 1,
-            "avoid": 10,
-            "critical": 0,
-            "critical_avoid": 0,
-            "defense": 0,
-            "hit": 5
-          },
-          {
-            "attack": 1,
-            "avoid": 15,
-            "critical": 0,
-            "critical_avoid": 0,
-            "defense": 0,
-            "hit": 7
-          }
-        ],
-        "chapter_requirements": [
-          5,
-          8,
-          11
-        ],
-        "character_ids": [
-          "ike",
-          "reyson"
+          "elincia",
+          "ike"
         ],
         "directional": false,
         "maximum_rank": "",
@@ -2913,15 +3299,15 @@
     "character_ids": [
       "ike",
       "oscar",
+      "boyd",
       "gatrie",
       "soren",
       "ilyana",
-      "volke",
-      "kieran",
-      "nephenee",
+      "mist",
       "jill",
-      "reyson",
-      "bastian",
+      "janaff",
+      "lucia",
+      "elincia",
       "shiharam"
     ],
     "covered_chapter_ids": [
@@ -2969,15 +3355,15 @@
     "drafted_names": [
       "Ike",
       "Oscar",
+      "Boyd",
       "Gatrie",
       "Soren",
       "Ilyana",
-      "Volke",
-      "Kieran",
-      "Nephenee",
+      "Mist",
       "Jill",
-      "Reyson",
-      "Bastian",
+      "Janaff",
+      "Lucia",
+      "Elincia",
       "Shiharam"
     ],
     "free_names": [],

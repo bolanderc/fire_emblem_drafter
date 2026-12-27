@@ -75,8 +75,9 @@ class FE10DraftTests(unittest.TestCase):
             self.assertEqual(result.team_size, 15)
             self.assertEqual(len(result.chapter_coverage), 43)
             self.assertTrue(result.coverage_feasible)
-            self.assertTrue(all(c.covered for c in result.chapter_coverage))
-            self.assertEqual(coverage(result)["1-9"].usable_character_ids, ("micaiah",))
+            self.assertTrue(all(c.covered for c in result.chapter_coverage if c.coverage_required))
+            self.assertEqual(coverage(result)["1-9"].scripted_free_character_ids, ("micaiah", "black-knight"))
+            self.assertFalse(coverage(result)["1-9"].coverage_required)
             self.assertFalse({"black-knight", "pelleas", "lehran"} & {c.id for c in result.characters})
         self.assertEqual(draft(FE10, DraftOptions("story", 70)).team_size, 70)
         with self.assertRaises(ValueError):
@@ -95,14 +96,15 @@ class FE10DraftTests(unittest.TestCase):
         self.assertNotIn("nephenee", maps["4-p"].usable_character_ids)
         self.assertNotIn("nephenee", maps["4-1"].usable_character_ids)
         self.assertIn("geoffrey", maps["4-5"].usable_character_ids)
-        with self.assertRaises(ValueError):
-            draft(FE10, DraftOptions("story", 15, excluded_characters=("micaiah",)))
+        without_micaiah = draft(FE10, DraftOptions("story", 15, excluded_characters=("micaiah",), seed=42))
+        self.assertTrue(without_micaiah.coverage_feasible)
+        self.assertNotIn("micaiah", {c.id for c in without_micaiah.characters})
         with self.assertRaises(ValueError):
             draft(FE10, DraftOptions("story", 10, required_characters=("black-knight",)))
         result = draft(FE10, DraftOptions("story", 1, required_characters=("haar",),
                                           require_chapter_coverage=False))
         self.assertFalse(result.coverage_feasible)
-        self.assertFalse(coverage(result)["1-9"].covered)
+        self.assertTrue(coverage(result)["1-9"].covered)
         self.assertTrue(coverage(result)["4-2"].covered)
 
     def test_route_scenarios_and_recruitment_timing(self):
@@ -120,7 +122,7 @@ class FE10DraftTests(unittest.TestCase):
                     self.assertEqual(unit in maps["3-7"].usable_character_ids, choice == "early")
                     self.assertEqual(unit in maps["3-12"].usable_character_ids, choice != "early")
                     self.assertEqual(unit in maps["3-e"].usable_character_ids, choice != "stay")
-                self.assertTrue(all(c.covered for c in result.chapter_coverage))
+                self.assertTrue(all(c.covered for c in result.chapter_coverage if c.coverage_required))
         result = draft(FE10, DraftOptions("story", 5, require_chapter_coverage=False))
         self.assertEqual([len(r.compatible_choices) for r in result.routes], [3, 3])
 

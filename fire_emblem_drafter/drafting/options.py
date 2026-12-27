@@ -1,4 +1,5 @@
 from dataclasses import dataclass, field, fields
+from functools import wraps
 from typing import TYPE_CHECKING, Mapping, Optional, Tuple, Union
 
 from ..models import Game
@@ -20,6 +21,11 @@ class BaseDraftOptions:
     route_choices: Mapping[str, str] = field(default_factory=dict)
     seed: Optional[int] = None
     require_chapter_coverage: bool = True
+    campaign_pool: Optional[Tuple[str, ...]] = None
+    require_retainers: bool = False
+    require_recruit_supports: bool = False
+    coverage_scope: str = "required"
+    randomize_classes: bool = False
 
 
 @dataclass(frozen=True)
@@ -30,7 +36,6 @@ class FE7Options(BaseDraftOptions):
 @dataclass(frozen=True)
 class FE8Options(BaseDraftOptions):
     include_postlude: bool = False
-    randomize_classes: bool = False
     both_routes_cleared: bool = False
 
 
@@ -40,7 +45,6 @@ class FE9Options(BaseDraftOptions):
     completed_story_clears: int = 1
     difficulty: str = "normal"
     linked_gba_games: Tuple[str, ...] = ()
-    randomize_classes: bool = False
 
 
 @dataclass(frozen=True)
@@ -54,7 +58,6 @@ class FE10Options(BaseDraftOptions):
 
 @dataclass(frozen=True)
 class FE11Options(BaseDraftOptions):
-    randomize_classes: bool = False
     include_gaidens: bool = False
 
 
@@ -64,7 +67,6 @@ class FE13Options(BaseDraftOptions):
     avatar_gender: str = "random"
     parent_draft_policy: str = "any"
     required_marriages: Tuple[Tuple[str, str], ...] = ()
-    randomize_classes: bool = False
     include_spotpass_paralogues: bool = False
     include_dlc_classes: bool = False
 
@@ -78,7 +80,6 @@ class FE14Options(BaseDraftOptions):
     parent_draft_policy: str = "any"
     required_marriages: Tuple[Tuple[str, str], ...] = ()
     required_friendships: Tuple[Tuple[str, str], ...] = ()
-    randomize_classes: bool = False
     include_partner_seals: bool = False
     include_friendship_seals: bool = False
     owned_campaign_count: int = 1
@@ -94,7 +95,6 @@ class FE15Options(BaseDraftOptions):
     celica_team_size: Optional[int] = None
     include_postlude: bool = False
     thabes_size: Optional[int] = None
-    randomize_classes: bool = False
     pitchfork_count: int = 0
     allow_dread_fighter_loop: bool = False
     include_overclasses: bool = False
@@ -103,9 +103,7 @@ class FE15Options(BaseDraftOptions):
 
 @dataclass(frozen=True)
 class FE16Options(BaseDraftOptions):
-    campaign_pool: Optional[Tuple[str, ...]] = None
     avatar_gender: str = "random"
-    randomize_classes: bool = False
     randomize_dancer: bool = False
     dancer_character_id: Optional[str] = None
     include_ashen_wolves: bool = False
@@ -117,7 +115,6 @@ class FE16Options(BaseDraftOptions):
 @dataclass(frozen=True)
 class FE17Options(BaseDraftOptions):
     randomize_emblems: bool = False
-    randomize_classes: bool = False
     include_dlc_emblems: bool = False
     include_xenologue_recruits: bool = False
     include_xenologue_classes: bool = False
@@ -126,10 +123,7 @@ class FE17Options(BaseDraftOptions):
 
 @dataclass(frozen=True)
 class FE18Options(BaseDraftOptions):
-    campaign_pool: Optional[Tuple[str, ...]] = None
     require_auto_recruits: bool = False
-    require_recruit_supports: bool = False
-    randomize_classes: bool = False
     include_limited_classes: bool = False
     fresh_start: bool = False
     avatar_gender: str = "random"
@@ -169,6 +163,10 @@ class DraftOptions:
     randomize_classes: bool = False
     include_gaidens: bool = False
     both_routes_cleared: bool = False
+    campaign_pool: Optional[Tuple[str, ...]] = None
+    require_retainers: bool = False
+    require_recruit_supports: bool = False
+    coverage_scope: str = "required"
 
 
 _GAME_OPTIONS = {
@@ -185,18 +183,70 @@ _GAME_OPTIONS = {
     "fe18": FE18Options,
 }
 
+_PREVIOUS_EXTRAS = {
+    FE7Options: ("include_lyn",),
+    FE8Options: ("include_postlude", "randomize_classes", "both_routes_cleared"),
+    FE9Options: ("include_postlude", "completed_story_clears", "difficulty", "linked_gba_games", "randomize_classes"),
+    FE10Options: ("lord_scope", "include_tower", "tower_size", "new_game_plus", "transferred_a_supports"),
+    FE11Options: ("randomize_classes", "include_gaidens"),
+    FE13Options: ("include_children", "avatar_gender", "parent_draft_policy", "required_marriages",
+                  "randomize_classes", "include_spotpass_paralogues", "include_dlc_classes"),
+    FE14Options: ("include_children", "avatar_gender", "avatar_talent", "lord_scope", "parent_draft_policy",
+                  "required_marriages", "required_friendships", "randomize_classes", "include_partner_seals",
+                  "include_friendship_seals", "owned_campaign_count", "include_dlc_classes", "include_dlc_anna",
+                  "avatar_boon", "avatar_bane"),
+    FE15Options: ("alm_team_size", "celica_team_size", "include_postlude", "thabes_size", "randomize_classes",
+                  "pitchfork_count", "allow_dread_fighter_loop", "include_overclasses", "include_dlc_supports"),
+    FE16Options: ("campaign_pool", "avatar_gender", "randomize_classes", "randomize_dancer", "dancer_character_id",
+                  "include_ashen_wolves", "include_dlc_anna", "include_dlc_classes", "cindered_shadows_cleared_chapters"),
+    FE17Options: ("randomize_emblems", "randomize_classes", "include_dlc_emblems", "include_xenologue_recruits",
+                  "include_xenologue_classes", "xenologue_cleared_after_chapter"),
+    FE18Options: ("campaign_pool", "require_auto_recruits", "require_recruit_supports", "randomize_classes",
+                  "include_limited_classes", "fresh_start", "avatar_gender", "starting_gold", "starting_inventory",
+                  "starting_support_points", "starting_renown_points", "completed_quests", "completed_routes",
+                  "prior_recruits", "prior_drafts"),
+}
+
+
+def _preserve_positional_options(option_type, extras):
+    previous = tuple(item.name for item in fields(BaseDraftOptions))[:9] + extras
+    original = option_type.__init__
+
+    @wraps(original)
+    def initialize(self, *args, **kwargs):
+        if len(args) > len(previous):
+            raise TypeError("New option fields must be provided by keyword")
+        for name, value in zip(previous, args):
+            if name in kwargs:
+                raise TypeError(f"Multiple values for option {name}")
+            kwargs[name] = value
+        original(self, **kwargs)
+
+    option_type.__init__ = initialize
+
+
+for _option_type, _extras in _PREVIOUS_EXTRAS.items():
+    _preserve_positional_options(_option_type, _extras)
+
+
 DraftOptionsInput = Union[BaseDraftOptions, DraftOptions]
 
 
 def normalize_options(game: Game, options: DraftOptionsInput) -> DraftOptionsInput:
     """Validate the shared input and adapt legacy calls at the API boundary."""
-    if options.campaign not in game.campaigns and not (
-        game.id in ("fe16", "fe18") and isinstance(options, (FE16Options, FE18Options)) and options.campaign == "random"
-    ):
+    if options.campaign not in game.campaigns and options.campaign != "random":
         raise ValueError(f"Unknown campaign: {options.campaign}")
     if isinstance(options.team_size, bool) or not isinstance(options.team_size, int) or options.team_size < 0:
         raise ValueError("Team size must be a nonnegative integer")
 
+    if options.coverage_scope not in ("required", "story", "reachable"):
+        raise ValueError("coverage_scope must be required, story or reachable")
+    if options.campaign_pool is not None:
+        pool = options.campaign_pool
+        if options.campaign != "random" or not pool or len(set(pool)) != len(pool) or not set(pool) <= set(game.campaigns):
+            raise ValueError("campaign_pool requires random and distinct supported campaigns")
+    if options.randomize_classes and game.id not in ("fe8", "fe9", "fe11", "fe13", "fe14", "fe15", "fe16", "fe17", "fe18"):
+        raise ValueError("Class randomization is unavailable for this game")
     target = _GAME_OPTIONS.get(game.id, BaseDraftOptions)
     legacy = isinstance(options, DraftOptions)
     if legacy:

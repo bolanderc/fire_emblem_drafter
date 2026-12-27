@@ -2,6 +2,8 @@
   "options": {
     "avatar_gender": "random",
     "campaign": "story",
+    "campaign_pool": null,
+    "coverage_scope": "required",
     "excluded_characters": [],
     "include_children": true,
     "include_dlc_classes": true,
@@ -11,6 +13,8 @@
     "randomize_classes": true,
     "require_chapter_coverage": true,
     "require_lords": false,
+    "require_recruit_supports": false,
+    "require_retainers": false,
     "required_characters": [
       "priam",
       "morgan"
@@ -26,6 +30,7 @@
       "chrom_marriage_deadline": "story:11",
       "chrom_spouse_choices": [
         "maribelle",
+        "olivia",
         "robin",
         "sully",
         "sumia",
@@ -113,16 +118,16 @@
           ]
         },
         {
-          "class_id": "dark-flier",
+          "class_id": "dark-knight",
           "stats": [
             0,
-            3,
-            0,
-            3,
-            0,
-            0,
             2,
-            0
+            0,
+            0,
+            0,
+            3,
+            1,
+            1
           ]
         },
         {
@@ -191,6 +196,19 @@
           ]
         },
         {
+          "class_id": "great-lord",
+          "stats": [
+            0,
+            0,
+            0,
+            4,
+            4,
+            0,
+            0,
+            0
+          ]
+        },
+        {
           "class_id": "griffon-rider",
           "stats": [
             3,
@@ -225,6 +243,19 @@
             0,
             0,
             4,
+            0,
+            0
+          ]
+        },
+        {
+          "class_id": "lord",
+          "stats": [
+            0,
+            0,
+            0,
+            3,
+            3,
+            0,
             0,
             0
           ]
@@ -440,173 +471,8 @@
       ],
       "parent_choices": [
         {
-          "character_id": "inigo",
-          "choices": [
-            {
-              "class_ids": [
-                "assassin",
-                "barbarian",
-                "berserker",
-                "bow-knight",
-                "dark-knight",
-                "dark-mage",
-                "dread-fighter",
-                "hero",
-                "mercenary",
-                "myrmidon",
-                "sorcerer",
-                "swordmaster",
-                "thief",
-                "trickster",
-                "warrior"
-              ],
-              "grandparent_choices": [],
-              "parent_ids": [
-                "henry",
-                "olivia"
-              ],
-              "recruitment_class_id": "mercenary",
-              "required_chapter_ids": []
-            },
-            {
-              "class_ids": [
-                "assassin",
-                "barbarian",
-                "berserker",
-                "bow-knight",
-                "dark-knight",
-                "dark-mage",
-                "dread-fighter",
-                "hero",
-                "mage",
-                "mercenary",
-                "myrmidon",
-                "priest",
-                "sage",
-                "sorcerer",
-                "swordmaster",
-                "war-monk",
-                "warrior"
-              ],
-              "grandparent_choices": [],
-              "parent_ids": [
-                "libra",
-                "olivia"
-              ],
-              "recruitment_class_id": "mercenary",
-              "required_chapter_ids": []
-            }
-          ]
-        },
-        {
           "character_id": "gerome",
           "choices": [
-            {
-              "class_ids": [
-                "bow-knight",
-                "dread-fighter",
-                "fighter",
-                "griffon-rider",
-                "hero",
-                "mercenary",
-                "priest",
-                "sage",
-                "villager",
-                "war-monk",
-                "warrior",
-                "wyvern-lord",
-                "wyvern-rider"
-              ],
-              "grandparent_choices": [],
-              "parent_ids": [
-                "cherche",
-                "donnel"
-              ],
-              "recruitment_class_id": "wyvern-rider",
-              "required_chapter_ids": [
-                "story:p1"
-              ]
-            },
-            {
-              "class_ids": [
-                "cavalier",
-                "dread-fighter",
-                "fighter",
-                "general",
-                "great-knight",
-                "griffon-rider",
-                "hero",
-                "knight",
-                "paladin",
-                "priest",
-                "sage",
-                "war-monk",
-                "warrior",
-                "wyvern-lord",
-                "wyvern-rider"
-              ],
-              "grandparent_choices": [],
-              "parent_ids": [
-                "cherche",
-                "frederick"
-              ],
-              "recruitment_class_id": "wyvern-rider",
-              "required_chapter_ids": []
-            },
-            {
-              "class_ids": [
-                "assassin",
-                "dread-fighter",
-                "fighter",
-                "griffon-rider",
-                "hero",
-                "myrmidon",
-                "priest",
-                "sage",
-                "swordmaster",
-                "thief",
-                "trickster",
-                "war-monk",
-                "warrior",
-                "wyvern-lord",
-                "wyvern-rider"
-              ],
-              "grandparent_choices": [],
-              "parent_ids": [
-                "cherche",
-                "gaius"
-              ],
-              "recruitment_class_id": "wyvern-rider",
-              "required_chapter_ids": []
-            },
-            {
-              "class_ids": [
-                "assassin",
-                "barbarian",
-                "berserker",
-                "bow-knight",
-                "dread-fighter",
-                "fighter",
-                "griffon-rider",
-                "hero",
-                "mercenary",
-                "myrmidon",
-                "priest",
-                "sage",
-                "swordmaster",
-                "war-monk",
-                "warrior",
-                "wyvern-lord",
-                "wyvern-rider"
-              ],
-              "grandparent_choices": [],
-              "parent_ids": [
-                "cherche",
-                "gregor"
-              ],
-              "recruitment_class_id": "wyvern-rider",
-              "required_chapter_ids": []
-            },
             {
               "class_ids": [
                 "assassin",
@@ -638,33 +504,6 @@
             },
             {
               "class_ids": [
-                "assassin",
-                "dread-fighter",
-                "fighter",
-                "general",
-                "great-knight",
-                "griffon-rider",
-                "hero",
-                "knight",
-                "priest",
-                "sage",
-                "thief",
-                "trickster",
-                "war-monk",
-                "warrior",
-                "wyvern-lord",
-                "wyvern-rider"
-              ],
-              "grandparent_choices": [],
-              "parent_ids": [
-                "cherche",
-                "kellam"
-              ],
-              "recruitment_class_id": "wyvern-rider",
-              "required_chapter_ids": []
-            },
-            {
-              "class_ids": [
                 "dark-knight",
                 "dark-mage",
                 "dread-fighter",
@@ -684,143 +523,6 @@
               "parent_ids": [
                 "cherche",
                 "libra"
-              ],
-              "recruitment_class_id": "wyvern-rider",
-              "required_chapter_ids": []
-            },
-            {
-              "class_ids": [
-                "assassin",
-                "dread-fighter",
-                "fighter",
-                "griffon-rider",
-                "hero",
-                "myrmidon",
-                "priest",
-                "sage",
-                "swordmaster",
-                "thief",
-                "trickster",
-                "war-monk",
-                "warrior",
-                "wyvern-lord",
-                "wyvern-rider"
-              ],
-              "grandparent_choices": [],
-              "parent_ids": [
-                "cherche",
-                "lonqu"
-              ],
-              "recruitment_class_id": "wyvern-rider",
-              "required_chapter_ids": []
-            },
-            {
-              "class_ids": [
-                "archer",
-                "bow-knight",
-                "cavalier",
-                "dark-knight",
-                "dread-fighter",
-                "fighter",
-                "great-knight",
-                "griffon-rider",
-                "hero",
-                "mage",
-                "paladin",
-                "priest",
-                "sage",
-                "sniper",
-                "war-monk",
-                "warrior",
-                "wyvern-lord",
-                "wyvern-rider"
-              ],
-              "grandparent_choices": [],
-              "parent_ids": [
-                "cherche",
-                "ricken"
-              ],
-              "recruitment_class_id": "wyvern-rider",
-              "required_chapter_ids": []
-            },
-            {
-              "class_ids": [
-                "archer",
-                "assassin",
-                "bow-knight",
-                "cavalier",
-                "dread-fighter",
-                "fighter",
-                "great-knight",
-                "griffon-rider",
-                "hero",
-                "myrmidon",
-                "paladin",
-                "priest",
-                "sage",
-                "sniper",
-                "swordmaster",
-                "war-monk",
-                "warrior",
-                "wyvern-lord",
-                "wyvern-rider"
-              ],
-              "grandparent_choices": [],
-              "parent_ids": [
-                "cherche",
-                "stahl"
-              ],
-              "recruitment_class_id": "wyvern-rider",
-              "required_chapter_ids": []
-            },
-            {
-              "class_ids": [
-                "assassin",
-                "barbarian",
-                "berserker",
-                "dread-fighter",
-                "fighter",
-                "griffon-rider",
-                "hero",
-                "priest",
-                "sage",
-                "thief",
-                "trickster",
-                "war-monk",
-                "warrior",
-                "wyvern-lord",
-                "wyvern-rider"
-              ],
-              "grandparent_choices": [],
-              "parent_ids": [
-                "cherche",
-                "vaike"
-              ],
-              "recruitment_class_id": "wyvern-rider",
-              "required_chapter_ids": []
-            },
-            {
-              "class_ids": [
-                "archer",
-                "bow-knight",
-                "dark-knight",
-                "dread-fighter",
-                "fighter",
-                "griffon-rider",
-                "hero",
-                "mage",
-                "priest",
-                "sage",
-                "sniper",
-                "war-monk",
-                "warrior",
-                "wyvern-lord",
-                "wyvern-rider"
-              ],
-              "grandparent_choices": [],
-              "parent_ids": [
-                "cherche",
-                "virion"
               ],
               "recruitment_class_id": "wyvern-rider",
               "required_chapter_ids": []
@@ -1222,7 +924,6 @@
                 "tactician",
                 "thief",
                 "trickster",
-                "villager",
                 "war-monk",
                 "warrior",
                 "wyvern-lord",
@@ -1231,51 +932,11 @@
               "grandparent_choices": [
                 [
                   "cherche",
-                  "donnel"
-                ],
-                [
-                  "cherche",
-                  "frederick"
-                ],
-                [
-                  "cherche",
-                  "gaius"
-                ],
-                [
-                  "cherche",
-                  "gregor"
-                ],
-                [
-                  "cherche",
                   "henry"
                 ],
                 [
                   "cherche",
-                  "kellam"
-                ],
-                [
-                  "cherche",
                   "libra"
-                ],
-                [
-                  "cherche",
-                  "lonqu"
-                ],
-                [
-                  "cherche",
-                  "ricken"
-                ],
-                [
-                  "cherche",
-                  "stahl"
-                ],
-                [
-                  "cherche",
-                  "vaike"
-                ],
-                [
-                  "cherche",
-                  "virion"
                 ]
               ],
               "parent_ids": [
@@ -1403,6 +1064,7 @@
                 "tactician",
                 "thief",
                 "trickster",
+                "villager",
                 "war-monk",
                 "warrior",
                 "wyvern-lord",
@@ -1410,12 +1072,56 @@
               ],
               "grandparent_choices": [
                 [
+                  "chrom",
+                  "olivia"
+                ],
+                [
+                  "donnel",
+                  "olivia"
+                ],
+                [
+                  "frederick",
+                  "olivia"
+                ],
+                [
+                  "gaius",
+                  "olivia"
+                ],
+                [
+                  "gregor",
+                  "olivia"
+                ],
+                [
                   "henry",
+                  "olivia"
+                ],
+                [
+                  "kellam",
                   "olivia"
                 ],
                 [
                   "libra",
                   "olivia"
+                ],
+                [
+                  "lonqu",
+                  "olivia"
+                ],
+                [
+                  "olivia",
+                  "ricken"
+                ],
+                [
+                  "olivia",
+                  "stahl"
+                ],
+                [
+                  "olivia",
+                  "vaike"
+                ],
+                [
+                  "olivia",
+                  "virion"
                 ]
               ],
               "parent_ids": [
@@ -2266,8 +1972,15 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
-        "usable_character_ids": [
+        "coverage_reason": "exempt",
+        "coverage_required": false,
+        "scripted_free_character_ids": [
+          "chrom",
           "robin"
+        ],
+        "usable_character_ids": [
+          "robin",
+          "chrom"
         ]
       },
       {
@@ -2290,8 +2003,15 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
-        "usable_character_ids": [
+        "coverage_reason": "exempt",
+        "coverage_required": false,
+        "scripted_free_character_ids": [
+          "chrom",
           "robin"
+        ],
+        "usable_character_ids": [
+          "robin",
+          "chrom"
         ]
       },
       {
@@ -2316,8 +2036,12 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "robin",
+          "chrom",
           "virion"
         ]
       },
@@ -2346,8 +2070,12 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "robin",
+          "chrom",
           "virion"
         ]
       },
@@ -2378,8 +2106,12 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "robin",
+          "chrom",
           "virion",
           "sumia",
           "kellam"
@@ -2413,8 +2145,12 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "robin",
+          "chrom",
           "virion",
           "sumia",
           "kellam",
@@ -2452,8 +2188,12 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "robin",
+          "chrom",
           "virion",
           "sumia",
           "kellam",
@@ -2493,8 +2233,12 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "robin",
+          "chrom",
           "virion",
           "sumia",
           "kellam",
@@ -2535,8 +2279,12 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "robin",
+          "chrom",
           "virion",
           "sumia",
           "kellam",
@@ -2580,8 +2328,12 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "robin",
+          "chrom",
           "virion",
           "sumia",
           "kellam",
@@ -2627,8 +2379,12 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "robin",
+          "chrom",
           "virion",
           "sumia",
           "kellam",
@@ -2675,8 +2431,12 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "robin",
+          "chrom",
           "virion",
           "sumia",
           "kellam",
@@ -2724,8 +2484,12 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "robin",
+          "chrom",
           "virion",
           "sumia",
           "kellam",
@@ -2774,8 +2538,12 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "robin",
+          "chrom",
           "virion",
           "sumia",
           "kellam",
@@ -2825,8 +2593,12 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "robin",
+          "chrom",
           "virion",
           "sumia",
           "kellam",
@@ -2864,7 +2636,6 @@
             "cherche",
             "henry",
             "lucina",
-            "inigo",
             "brady",
             "kjelle",
             "severa",
@@ -2886,14 +2657,17 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "robin",
+          "chrom",
           "virion",
           "sumia",
           "kellam",
           "donnel",
           "cordelia",
-          "inigo",
           "morgan",
           "nah"
         ]
@@ -2953,15 +2727,18 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "robin",
+          "chrom",
           "virion",
           "sumia",
           "kellam",
           "donnel",
           "cordelia",
           "sayri",
-          "inigo",
           "gerome",
           "morgan",
           "nah"
@@ -3022,15 +2799,18 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "robin",
+          "chrom",
           "virion",
           "sumia",
           "kellam",
           "donnel",
           "cordelia",
           "sayri",
-          "inigo",
           "gerome",
           "morgan",
           "nah"
@@ -3091,15 +2871,18 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "robin",
+          "chrom",
           "virion",
           "sumia",
           "kellam",
           "donnel",
           "cordelia",
           "sayri",
-          "inigo",
           "gerome",
           "morgan",
           "nah"
@@ -3160,15 +2943,18 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "robin",
+          "chrom",
           "virion",
           "sumia",
           "kellam",
           "donnel",
           "cordelia",
           "sayri",
-          "inigo",
           "gerome",
           "morgan",
           "nah"
@@ -3231,15 +3017,18 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "robin",
+          "chrom",
           "virion",
           "sumia",
           "kellam",
           "donnel",
           "cordelia",
           "sayri",
-          "inigo",
           "gerome",
           "morgan",
           "nah"
@@ -3302,15 +3091,18 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "robin",
+          "chrom",
           "virion",
           "sumia",
           "kellam",
           "donnel",
           "cordelia",
           "sayri",
-          "inigo",
           "gerome",
           "morgan",
           "nah"
@@ -3373,15 +3165,18 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "robin",
+          "chrom",
           "virion",
           "sumia",
           "kellam",
           "donnel",
           "cordelia",
           "sayri",
-          "inigo",
           "gerome",
           "morgan",
           "nah"
@@ -3444,15 +3239,18 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "robin",
+          "chrom",
           "virion",
           "sumia",
           "kellam",
           "donnel",
           "cordelia",
           "sayri",
-          "inigo",
           "gerome",
           "morgan",
           "nah"
@@ -3517,8 +3315,12 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "robin",
+          "chrom",
           "virion",
           "sumia",
           "kellam",
@@ -3526,7 +3328,6 @@
           "cordelia",
           "sayri",
           "flavia",
-          "inigo",
           "gerome",
           "morgan",
           "nah"
@@ -3591,8 +3392,12 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "robin",
+          "chrom",
           "virion",
           "sumia",
           "kellam",
@@ -3600,7 +3405,6 @@
           "cordelia",
           "sayri",
           "flavia",
-          "inigo",
           "gerome",
           "morgan",
           "nah"
@@ -3665,8 +3469,12 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "robin",
+          "chrom",
           "virion",
           "sumia",
           "kellam",
@@ -3674,7 +3482,6 @@
           "cordelia",
           "sayri",
           "flavia",
-          "inigo",
           "gerome",
           "morgan",
           "nah"
@@ -3745,8 +3552,12 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "robin",
+          "chrom",
           "virion",
           "sumia",
           "kellam",
@@ -3754,7 +3565,6 @@
           "cordelia",
           "sayri",
           "flavia",
-          "inigo",
           "gerome",
           "morgan",
           "nah",
@@ -3791,8 +3601,12 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "prerequisite",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "robin",
+          "chrom",
           "virion",
           "sumia",
           "kellam",
@@ -3830,8 +3644,12 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "optional",
+        "coverage_required": false,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "robin",
+          "chrom",
           "virion",
           "sumia",
           "kellam",
@@ -3872,8 +3690,12 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "optional",
+        "coverage_required": false,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "robin",
+          "chrom",
           "virion",
           "sumia",
           "kellam",
@@ -3920,8 +3742,12 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "optional",
+        "coverage_required": false,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "robin",
+          "chrom",
           "virion",
           "sumia",
           "kellam",
@@ -3974,8 +3800,12 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "optional",
+        "coverage_required": false,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "robin",
+          "chrom",
           "virion",
           "sumia",
           "kellam",
@@ -4014,14 +3844,7 @@
             "cherche",
             "henry",
             "lucina",
-            "owain",
             "inigo",
-            "kjelle",
-            "severa",
-            "morgan",
-            "yarne",
-            "laurent",
-            "noire",
             "nah"
           ],
           "campaign": "story",
@@ -4036,15 +3859,17 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "optional",
+        "coverage_required": false,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "robin",
+          "chrom",
           "virion",
           "sumia",
           "kellam",
           "donnel",
           "cordelia",
-          "inigo",
-          "morgan",
           "nah"
         ]
       },
@@ -4078,11 +3903,13 @@
             "cherche",
             "henry",
             "lucina",
+            "sayri",
             "owain",
             "inigo",
             "brady",
             "kjelle",
             "severa",
+            "gerome",
             "morgan",
             "yarne",
             "laurent",
@@ -4101,14 +3928,19 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "optional",
+        "coverage_required": false,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "robin",
+          "chrom",
           "virion",
           "sumia",
           "kellam",
           "donnel",
           "cordelia",
-          "inigo",
+          "sayri",
+          "gerome",
           "morgan",
           "nah"
         ]
@@ -4157,8 +3989,12 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "optional",
+        "coverage_required": false,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "robin",
+          "chrom",
           "virion",
           "sumia",
           "kellam",
@@ -4198,7 +4034,6 @@
             "lucina",
             "sayri",
             "tiki",
-            "inigo",
             "cynthia",
             "gerome",
             "nah"
@@ -4215,15 +4050,18 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "optional",
+        "coverage_required": false,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "robin",
+          "chrom",
           "virion",
           "sumia",
           "kellam",
           "donnel",
           "cordelia",
           "sayri",
-          "inigo",
           "gerome",
           "nah"
         ]
@@ -4272,8 +4110,12 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "optional",
+        "coverage_required": false,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "robin",
+          "chrom",
           "virion",
           "sumia",
           "kellam",
@@ -4336,15 +4178,18 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "prerequisite",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "robin",
+          "chrom",
           "virion",
           "sumia",
           "kellam",
           "donnel",
           "cordelia",
           "sayri",
-          "inigo",
           "gerome",
           "morgan",
           "nah"
@@ -4415,8 +4260,12 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "prerequisite",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "robin",
+          "chrom",
           "virion",
           "sumia",
           "kellam",
@@ -4424,7 +4273,6 @@
           "cordelia",
           "sayri",
           "flavia",
-          "inigo",
           "gerome",
           "morgan",
           "nah",
@@ -4477,8 +4325,12 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "optional",
+        "coverage_required": false,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "robin",
+          "chrom",
           "virion",
           "sumia",
           "kellam",
@@ -4530,8 +4382,12 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "optional",
+        "coverage_required": false,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "robin",
+          "chrom",
           "virion",
           "sumia",
           "kellam",
@@ -4583,8 +4439,12 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "optional",
+        "coverage_required": false,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "robin",
+          "chrom",
           "virion",
           "sumia",
           "kellam",
@@ -4642,8 +4502,12 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "prerequisite",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "robin",
+          "chrom",
           "virion",
           "sumia",
           "kellam",
@@ -4708,15 +4572,18 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "optional",
+        "coverage_required": false,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "robin",
+          "chrom",
           "virion",
           "sumia",
           "kellam",
           "donnel",
           "cordelia",
           "sayri",
-          "inigo",
           "gerome",
           "morgan",
           "nah"
@@ -4782,8 +4649,12 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "prerequisite",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "robin",
+          "chrom",
           "virion",
           "sumia",
           "kellam",
@@ -4791,7 +4662,6 @@
           "cordelia",
           "sayri",
           "flavia",
-          "inigo",
           "gerome",
           "morgan",
           "nah",
@@ -4858,8 +4728,12 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "prerequisite",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "robin",
+          "chrom",
           "virion",
           "sumia",
           "kellam",
@@ -4867,7 +4741,6 @@
           "cordelia",
           "sayri",
           "flavia",
-          "inigo",
           "gerome",
           "morgan",
           "nah",
@@ -4935,8 +4808,12 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "optional",
+        "coverage_required": false,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "robin",
+          "chrom",
           "virion",
           "sumia",
           "kellam",
@@ -4944,7 +4821,6 @@
           "cordelia",
           "sayri",
           "flavia",
-          "inigo",
           "gerome",
           "morgan",
           "nah",
@@ -5015,8 +4891,12 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "optional",
+        "coverage_required": false,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "robin",
+          "chrom",
           "virion",
           "sumia",
           "kellam",
@@ -5024,7 +4904,6 @@
           "cordelia",
           "sayri",
           "flavia",
-          "inigo",
           "gerome",
           "morgan",
           "nah",
@@ -5095,8 +4974,12 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "optional",
+        "coverage_required": false,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "robin",
+          "chrom",
           "virion",
           "sumia",
           "kellam",
@@ -5104,7 +4987,6 @@
           "cordelia",
           "sayri",
           "flavia",
-          "inigo",
           "gerome",
           "morgan",
           "nah",
@@ -5176,8 +5058,12 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "prerequisite",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "robin",
+          "chrom",
           "virion",
           "sumia",
           "kellam",
@@ -5185,7 +5071,6 @@
           "cordelia",
           "sayri",
           "flavia",
-          "inigo",
           "gerome",
           "morgan",
           "nah",
@@ -5222,8 +5107,12 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "prerequisite",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "robin",
+          "chrom",
           "virion",
           "sumia",
           "kellam",
@@ -5259,8 +5148,12 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "prerequisite",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "robin",
+          "chrom",
           "virion",
           "sumia",
           "kellam",
@@ -5276,6 +5169,15 @@
         "earliest_reclass_chapter_id": "",
         "intermediate_class_ids": [],
         "promotion_class_id": "trickster",
+        "promotion_weapon_type": ""
+      },
+      {
+        "assigned_class_id": "lord",
+        "canon_class_id": "lord",
+        "character_id": "chrom",
+        "earliest_reclass_chapter_id": "",
+        "intermediate_class_ids": [],
+        "promotion_class_id": "great-lord",
         "promotion_weapon_type": ""
       },
       {
@@ -5315,12 +5217,12 @@
         "promotion_weapon_type": ""
       },
       {
-        "assigned_class_id": "pegasus-knight",
+        "assigned_class_id": "bride",
         "canon_class_id": "pegasus-knight",
         "character_id": "cordelia",
         "earliest_reclass_chapter_id": "",
         "intermediate_class_ids": [],
-        "promotion_class_id": "dark-flier",
+        "promotion_class_id": "",
         "promotion_weapon_type": ""
       },
       {
@@ -5333,30 +5235,21 @@
         "promotion_weapon_type": ""
       },
       {
-        "assigned_class_id": "bride",
+        "assigned_class_id": "thief",
         "canon_class_id": "hero",
         "character_id": "flavia",
         "earliest_reclass_chapter_id": "",
         "intermediate_class_ids": [],
-        "promotion_class_id": "",
+        "promotion_class_id": "assassin",
         "promotion_weapon_type": ""
       },
       {
         "assigned_class_id": "dark-mage",
-        "canon_class_id": "mercenary",
-        "character_id": "inigo",
-        "earliest_reclass_chapter_id": "",
-        "intermediate_class_ids": [],
-        "promotion_class_id": "sorcerer",
-        "promotion_weapon_type": ""
-      },
-      {
-        "assigned_class_id": "dread-fighter",
         "canon_class_id": "wyvern-rider",
         "character_id": "gerome",
         "earliest_reclass_chapter_id": "",
         "intermediate_class_ids": [],
-        "promotion_class_id": "",
+        "promotion_class_id": "sorcerer",
         "promotion_weapon_type": ""
       },
       {
@@ -5378,12 +5271,12 @@
         "promotion_weapon_type": ""
       },
       {
-        "assigned_class_id": "thief",
+        "assigned_class_id": "dark-mage",
         "canon_class_id": "trickster",
         "character_id": "gangrel",
         "earliest_reclass_chapter_id": "",
         "intermediate_class_ids": [],
-        "promotion_class_id": "assassin",
+        "promotion_class_id": "dark-knight",
         "promotion_weapon_type": ""
       },
       {
@@ -5474,6 +5367,36 @@
           }
         ],
         "id": "robin"
+      },
+      {
+        "characters": [
+          {
+            "affinity": "",
+            "draft_slot_id": "",
+            "free": false,
+            "id": "chrom",
+            "is_lord": true,
+            "name": "Chrom",
+            "postlude_minimum_clears": 0,
+            "postlude_unlock": "",
+            "recruitment_chapter_ids": [
+              "story:premonition"
+            ],
+            "recruitment_requirement": "",
+            "support_partner_ids": [
+              "frederick",
+              "gaius",
+              "lissa",
+              "maribelle",
+              "olivia",
+              "robin",
+              "sully",
+              "sumia",
+              "vaike"
+            ]
+          }
+        ],
+        "id": "chrom"
       },
       {
         "characters": [
@@ -5693,38 +5616,6 @@
             "affinity": "",
             "draft_slot_id": "",
             "free": false,
-            "id": "inigo",
-            "is_lord": false,
-            "name": "Inigo",
-            "postlude_minimum_clears": 0,
-            "postlude_unlock": "",
-            "recruitment_chapter_ids": [
-              "story:p6"
-            ],
-            "recruitment_requirement": "Chrom or Olivia recruits Inigo",
-            "support_partner_ids": [
-              "brady",
-              "cynthia",
-              "gerome",
-              "kjelle",
-              "lucina",
-              "morgan",
-              "nah",
-              "noire",
-              "owain",
-              "robin",
-              "severa"
-            ]
-          }
-        ],
-        "id": "inigo"
-      },
-      {
-        "characters": [
-          {
-            "affinity": "",
-            "draft_slot_id": "",
-            "free": false,
             "id": "gerome",
             "is_lord": false,
             "name": "Gerome",
@@ -5881,6 +5772,145 @@
         "id": "priam"
       }
     ],
+    "eligible_support_partners": [
+      [
+        "chrom",
+        [
+          "morgan",
+          "robin",
+          "sumia"
+        ]
+      ],
+      [
+        "cordelia",
+        [
+          "donnel",
+          "kellam",
+          "robin",
+          "sumia",
+          "virion"
+        ]
+      ],
+      [
+        "donnel",
+        [
+          "cordelia",
+          "kellam",
+          "morgan",
+          "nah",
+          "robin"
+        ]
+      ],
+      [
+        "flavia",
+        [
+          "robin"
+        ]
+      ],
+      [
+        "gangrel",
+        [
+          "morgan",
+          "robin"
+        ]
+      ],
+      [
+        "gerome",
+        [
+          "morgan",
+          "nah",
+          "robin"
+        ]
+      ],
+      [
+        "kellam",
+        [
+          "cordelia",
+          "donnel",
+          "morgan",
+          "robin"
+        ]
+      ],
+      [
+        "morgan",
+        [
+          "chrom",
+          "donnel",
+          "gangrel",
+          "gerome",
+          "kellam",
+          "nah",
+          "priam",
+          "robin",
+          "virion",
+          "walhart"
+        ]
+      ],
+      [
+        "nah",
+        [
+          "donnel",
+          "gerome",
+          "morgan",
+          "robin"
+        ]
+      ],
+      [
+        "priam",
+        [
+          "morgan",
+          "robin"
+        ]
+      ],
+      [
+        "robin",
+        [
+          "chrom",
+          "cordelia",
+          "donnel",
+          "flavia",
+          "gangrel",
+          "gerome",
+          "kellam",
+          "morgan",
+          "nah",
+          "priam",
+          "sayri",
+          "sumia",
+          "virion",
+          "walhart"
+        ]
+      ],
+      [
+        "sayri",
+        [
+          "robin"
+        ]
+      ],
+      [
+        "sumia",
+        [
+          "chrom",
+          "cordelia",
+          "robin"
+        ]
+      ],
+      [
+        "virion",
+        [
+          "cordelia",
+          "morgan",
+          "robin"
+        ]
+      ],
+      [
+        "walhart",
+        [
+          "morgan",
+          "robin"
+        ]
+      ]
+    ],
     "engage": null,
     "fates": null,
     "fortunes_weave": null,
@@ -5916,57 +5946,6 @@
         "number": "p1",
         "optional": true,
         "requirement": "Complete Chapter 3",
-        "requires_prelude": false,
-        "route_choice_id": null
-      },
-      {
-        "available_character_ids": [
-          "robin",
-          "chrom",
-          "lissa",
-          "frederick",
-          "sully",
-          "virion",
-          "stahl",
-          "vaike",
-          "miriel",
-          "sumia",
-          "kellam",
-          "donnel",
-          "lonqu",
-          "ricken",
-          "maribelle",
-          "panne",
-          "gaius",
-          "cordelia",
-          "gregor",
-          "nowi",
-          "libra",
-          "tharja",
-          "anna",
-          "olivia",
-          "cherche",
-          "henry",
-          "lucina",
-          "owain",
-          "inigo",
-          "kjelle",
-          "severa",
-          "morgan",
-          "yarne",
-          "laurent",
-          "noire",
-          "nah"
-        ],
-        "campaign": "story",
-        "free_guest_character_ids": [],
-        "id": "story:p6",
-        "linked_game_ids": [],
-        "minimum_clear_difficulty": "",
-        "name": "A Man for Flowers",
-        "number": "p6",
-        "optional": true,
-        "requirement": "After Chapter 13, Olivia is married and the world-map path is open",
         "requires_prelude": false,
         "route_choice_id": null
       },
@@ -6375,8 +6354,188 @@
         "route_choice_id": null
       }
     ],
+    "retainer_ids": [],
     "routes": [],
     "supports": [
+      {
+        "affinities": [
+          "",
+          ""
+        ],
+        "bonuses": [
+          {
+            "attack": 0,
+            "avoid": 10,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 10
+          },
+          {
+            "attack": 0,
+            "avoid": 10,
+            "critical": 0,
+            "critical_avoid": 10,
+            "defense": 0,
+            "hit": 10
+          },
+          {
+            "attack": 0,
+            "avoid": 10,
+            "critical": 10,
+            "critical_avoid": 10,
+            "defense": 0,
+            "hit": 10
+          }
+        ],
+        "chapter_requirements": null,
+        "character_ids": [
+          "chrom",
+          "morgan"
+        ],
+        "directional": false,
+        "family_conditions": [
+          [
+            [
+              "chrom",
+              "robin"
+            ]
+          ]
+        ],
+        "family_point_requirements": [
+          0,
+          4,
+          11
+        ],
+        "family_starting_rank": "C",
+        "maximum_rank": "A",
+        "ordinary_support": false,
+        "point_requirements": [
+          0,
+          4,
+          11
+        ],
+        "starting_points": 0,
+        "starting_rank": ""
+      },
+      {
+        "affinities": [
+          "",
+          ""
+        ],
+        "bonuses": [
+          {
+            "attack": 0,
+            "avoid": 10,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 10
+          },
+          {
+            "attack": 0,
+            "avoid": 10,
+            "critical": 0,
+            "critical_avoid": 10,
+            "defense": 0,
+            "hit": 10
+          },
+          {
+            "attack": 0,
+            "avoid": 10,
+            "critical": 10,
+            "critical_avoid": 10,
+            "defense": 0,
+            "hit": 10
+          },
+          {
+            "attack": 0,
+            "avoid": 10,
+            "critical": 10,
+            "critical_avoid": 10,
+            "defense": 0,
+            "hit": 15
+          }
+        ],
+        "chapter_requirements": null,
+        "character_ids": [
+          "chrom",
+          "robin"
+        ],
+        "directional": false,
+        "family_conditions": [],
+        "family_point_requirements": [],
+        "family_starting_rank": "",
+        "maximum_rank": "S",
+        "ordinary_support": true,
+        "point_requirements": [
+          4,
+          8,
+          13,
+          18
+        ],
+        "starting_points": 0,
+        "starting_rank": ""
+      },
+      {
+        "affinities": [
+          "",
+          ""
+        ],
+        "bonuses": [
+          {
+            "attack": 0,
+            "avoid": 10,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 10
+          },
+          {
+            "attack": 0,
+            "avoid": 10,
+            "critical": 0,
+            "critical_avoid": 10,
+            "defense": 0,
+            "hit": 10
+          },
+          {
+            "attack": 0,
+            "avoid": 10,
+            "critical": 10,
+            "critical_avoid": 10,
+            "defense": 0,
+            "hit": 10
+          },
+          {
+            "attack": 0,
+            "avoid": 10,
+            "critical": 10,
+            "critical_avoid": 10,
+            "defense": 0,
+            "hit": 15
+          }
+        ],
+        "chapter_requirements": null,
+        "character_ids": [
+          "chrom",
+          "sumia"
+        ],
+        "directional": false,
+        "family_conditions": [],
+        "family_point_requirements": [],
+        "family_starting_rank": "",
+        "maximum_rank": "S",
+        "ordinary_support": true,
+        "point_requirements": [
+          2,
+          6,
+          10,
+          14
+        ],
+        "starting_points": 0,
+        "starting_rank": ""
+      },
       {
         "affinities": [
           "",
@@ -6650,67 +6809,6 @@
           8,
           13,
           18
-        ],
-        "starting_points": 0,
-        "starting_rank": ""
-      },
-      {
-        "affinities": [
-          "",
-          ""
-        ],
-        "bonuses": [
-          {
-            "attack": 0,
-            "avoid": 10,
-            "critical": 0,
-            "critical_avoid": 0,
-            "defense": 0,
-            "hit": 10
-          },
-          {
-            "attack": 0,
-            "avoid": 10,
-            "critical": 0,
-            "critical_avoid": 10,
-            "defense": 0,
-            "hit": 10
-          },
-          {
-            "attack": 0,
-            "avoid": 10,
-            "critical": 10,
-            "critical_avoid": 10,
-            "defense": 0,
-            "hit": 10
-          }
-        ],
-        "chapter_requirements": null,
-        "character_ids": [
-          "donnel",
-          "gerome"
-        ],
-        "directional": false,
-        "family_conditions": [
-          [
-            [
-              "cherche",
-              "donnel"
-            ]
-          ]
-        ],
-        "family_point_requirements": [
-          0,
-          4,
-          11
-        ],
-        "family_starting_rank": "C",
-        "maximum_rank": "A",
-        "ordinary_support": false,
-        "point_requirements": [
-          0,
-          4,
-          11
         ],
         "starting_points": 0,
         "starting_rank": ""
@@ -7150,117 +7248,6 @@
         "chapter_requirements": null,
         "character_ids": [
           "gerome",
-          "inigo"
-        ],
-        "directional": false,
-        "family_conditions": [],
-        "family_point_requirements": [],
-        "family_starting_rank": "",
-        "maximum_rank": "A",
-        "ordinary_support": true,
-        "point_requirements": [
-          3,
-          8,
-          15
-        ],
-        "starting_points": 0,
-        "starting_rank": ""
-      },
-      {
-        "affinities": [
-          "",
-          ""
-        ],
-        "bonuses": [
-          {
-            "attack": 0,
-            "avoid": 10,
-            "critical": 0,
-            "critical_avoid": 0,
-            "defense": 0,
-            "hit": 10
-          },
-          {
-            "attack": 0,
-            "avoid": 10,
-            "critical": 0,
-            "critical_avoid": 10,
-            "defense": 0,
-            "hit": 10
-          },
-          {
-            "attack": 0,
-            "avoid": 10,
-            "critical": 10,
-            "critical_avoid": 10,
-            "defense": 0,
-            "hit": 10
-          }
-        ],
-        "chapter_requirements": null,
-        "character_ids": [
-          "gerome",
-          "kellam"
-        ],
-        "directional": false,
-        "family_conditions": [
-          [
-            [
-              "cherche",
-              "kellam"
-            ]
-          ]
-        ],
-        "family_point_requirements": [
-          0,
-          4,
-          11
-        ],
-        "family_starting_rank": "C",
-        "maximum_rank": "A",
-        "ordinary_support": false,
-        "point_requirements": [
-          0,
-          4,
-          11
-        ],
-        "starting_points": 0,
-        "starting_rank": ""
-      },
-      {
-        "affinities": [
-          "",
-          ""
-        ],
-        "bonuses": [
-          {
-            "attack": 0,
-            "avoid": 10,
-            "critical": 0,
-            "critical_avoid": 0,
-            "defense": 0,
-            "hit": 10
-          },
-          {
-            "attack": 0,
-            "avoid": 10,
-            "critical": 0,
-            "critical_avoid": 10,
-            "defense": 0,
-            "hit": 10
-          },
-          {
-            "attack": 0,
-            "avoid": 10,
-            "critical": 10,
-            "critical_avoid": 10,
-            "defense": 0,
-            "hit": 10
-          }
-        ],
-        "chapter_requirements": null,
-        "character_ids": [
-          "gerome",
           "morgan"
         ],
         "directional": false,
@@ -7389,246 +7376,6 @@
         "chapter_requirements": null,
         "character_ids": [
           "gerome",
-          "robin"
-        ],
-        "directional": false,
-        "family_conditions": [],
-        "family_point_requirements": [],
-        "family_starting_rank": "",
-        "maximum_rank": "S",
-        "ordinary_support": true,
-        "point_requirements": [
-          4,
-          8,
-          13,
-          18
-        ],
-        "starting_points": 0,
-        "starting_rank": ""
-      },
-      {
-        "affinities": [
-          "",
-          ""
-        ],
-        "bonuses": [
-          {
-            "attack": 0,
-            "avoid": 10,
-            "critical": 0,
-            "critical_avoid": 0,
-            "defense": 0,
-            "hit": 10
-          },
-          {
-            "attack": 0,
-            "avoid": 10,
-            "critical": 0,
-            "critical_avoid": 10,
-            "defense": 0,
-            "hit": 10
-          },
-          {
-            "attack": 0,
-            "avoid": 10,
-            "critical": 10,
-            "critical_avoid": 10,
-            "defense": 0,
-            "hit": 10
-          }
-        ],
-        "chapter_requirements": null,
-        "character_ids": [
-          "gerome",
-          "virion"
-        ],
-        "directional": false,
-        "family_conditions": [
-          [
-            [
-              "cherche",
-              "virion"
-            ]
-          ]
-        ],
-        "family_point_requirements": [
-          0,
-          4,
-          11
-        ],
-        "family_starting_rank": "C",
-        "maximum_rank": "A",
-        "ordinary_support": false,
-        "point_requirements": [
-          0,
-          4,
-          11
-        ],
-        "starting_points": 0,
-        "starting_rank": ""
-      },
-      {
-        "affinities": [
-          "",
-          ""
-        ],
-        "bonuses": [
-          {
-            "attack": 0,
-            "avoid": 10,
-            "critical": 0,
-            "critical_avoid": 0,
-            "defense": 0,
-            "hit": 10
-          },
-          {
-            "attack": 0,
-            "avoid": 10,
-            "critical": 0,
-            "critical_avoid": 10,
-            "defense": 0,
-            "hit": 10
-          },
-          {
-            "attack": 0,
-            "avoid": 10,
-            "critical": 10,
-            "critical_avoid": 10,
-            "defense": 0,
-            "hit": 10
-          }
-        ],
-        "chapter_requirements": null,
-        "character_ids": [
-          "inigo",
-          "morgan"
-        ],
-        "directional": false,
-        "family_conditions": [
-          [
-            [
-              "inigo",
-              "robin"
-            ]
-          ]
-        ],
-        "family_point_requirements": [
-          0,
-          4,
-          11
-        ],
-        "family_starting_rank": "C",
-        "maximum_rank": "A",
-        "ordinary_support": false,
-        "point_requirements": [
-          0,
-          4,
-          11
-        ],
-        "starting_points": 0,
-        "starting_rank": ""
-      },
-      {
-        "affinities": [
-          "",
-          ""
-        ],
-        "bonuses": [
-          {
-            "attack": 0,
-            "avoid": 10,
-            "critical": 0,
-            "critical_avoid": 0,
-            "defense": 0,
-            "hit": 10
-          },
-          {
-            "attack": 0,
-            "avoid": 10,
-            "critical": 0,
-            "critical_avoid": 10,
-            "defense": 0,
-            "hit": 10
-          },
-          {
-            "attack": 0,
-            "avoid": 10,
-            "critical": 10,
-            "critical_avoid": 10,
-            "defense": 0,
-            "hit": 10
-          },
-          {
-            "attack": 0,
-            "avoid": 10,
-            "critical": 10,
-            "critical_avoid": 10,
-            "defense": 0,
-            "hit": 15
-          }
-        ],
-        "chapter_requirements": null,
-        "character_ids": [
-          "inigo",
-          "nah"
-        ],
-        "directional": false,
-        "family_conditions": [],
-        "family_point_requirements": [],
-        "family_starting_rank": "",
-        "maximum_rank": "S",
-        "ordinary_support": true,
-        "point_requirements": [
-          4,
-          8,
-          13,
-          18
-        ],
-        "starting_points": 0,
-        "starting_rank": ""
-      },
-      {
-        "affinities": [
-          "",
-          ""
-        ],
-        "bonuses": [
-          {
-            "attack": 0,
-            "avoid": 10,
-            "critical": 0,
-            "critical_avoid": 0,
-            "defense": 0,
-            "hit": 10
-          },
-          {
-            "attack": 0,
-            "avoid": 10,
-            "critical": 0,
-            "critical_avoid": 10,
-            "defense": 0,
-            "hit": 10
-          },
-          {
-            "attack": 0,
-            "avoid": 10,
-            "critical": 10,
-            "critical_avoid": 10,
-            "defense": 0,
-            "hit": 10
-          },
-          {
-            "attack": 0,
-            "avoid": 10,
-            "critical": 10,
-            "critical_avoid": 10,
-            "defense": 0,
-            "hit": 15
-          }
-        ],
-        "chapter_requirements": null,
-        "character_ids": [
-          "inigo",
           "robin"
         ],
         "directional": false,
@@ -8542,6 +8289,7 @@
   "summary": {
     "character_ids": [
       "robin",
+      "chrom",
       "virion",
       "sumia",
       "kellam",
@@ -8549,7 +8297,6 @@
       "cordelia",
       "sayri",
       "flavia",
-      "inigo",
       "gerome",
       "morgan",
       "nah",
@@ -8614,6 +8361,7 @@
     ],
     "drafted_names": [
       "Robin",
+      "Chrom",
       "Virion",
       "Sumia",
       "Kellam",
@@ -8621,7 +8369,6 @@
       "Cordelia",
       "Say'ri",
       "Flavia",
-      "Inigo",
       "Gerome",
       "Morgan",
       "Nah",

@@ -2,7 +2,9 @@
   "options": {
     "both_routes_cleared": false,
     "campaign": "eliwood",
+    "campaign_pool": null,
     "completed_story_clears": 1,
+    "coverage_scope": "required",
     "difficulty": "normal",
     "excluded_characters": [],
     "include_gaidens": false,
@@ -16,6 +18,8 @@
     "randomize_classes": false,
     "require_chapter_coverage": true,
     "require_lords": false,
+    "require_recruit_supports": false,
+    "require_retainers": false,
     "required_characters": [],
     "route_choices": {},
     "seed": 42,
@@ -49,6 +53,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "dorcas",
           "lowen"
@@ -78,6 +85,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "dorcas",
           "lowen",
@@ -111,6 +121,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "dorcas",
           "serra",
@@ -145,6 +158,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "optional",
+        "coverage_required": false,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "dorcas",
           "serra",
@@ -182,6 +198,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "dorcas",
           "serra",
@@ -226,6 +245,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "sain",
           "kent",
@@ -274,6 +296,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "sain",
           "kent",
@@ -323,6 +348,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "optional",
+        "coverage_required": false,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "sain",
           "kent",
@@ -372,6 +400,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "sain",
           "kent",
@@ -423,6 +454,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "sain",
           "kent",
@@ -474,6 +508,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "optional",
+        "coverage_required": false,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "sain",
           "kent",
@@ -526,6 +563,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "sain",
           "kent",
@@ -579,6 +619,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "sain",
           "kent",
@@ -635,6 +678,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "sain",
           "kent",
@@ -692,6 +738,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "sain",
           "kent",
@@ -750,6 +799,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "optional",
+        "coverage_required": false,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "sain",
           "kent",
@@ -809,6 +861,9 @@
           "requires_prelude": false,
           "route_choice_id": "linus"
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "sain",
           "kent",
@@ -868,6 +923,9 @@
           "requires_prelude": false,
           "route_choice_id": "lloyd"
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "sain",
           "kent",
@@ -930,6 +988,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "sain",
           "kent",
@@ -994,6 +1055,9 @@
           "requires_prelude": false,
           "route_choice_id": "kenneth"
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "sain",
           "kent",
@@ -1058,6 +1122,9 @@
           "requires_prelude": false,
           "route_choice_id": "jerme"
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "sain",
           "kent",
@@ -1123,6 +1190,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "sain",
           "kent",
@@ -1190,6 +1260,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "optional",
+        "coverage_required": false,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "sain",
           "kent",
@@ -1258,6 +1331,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "sain",
           "kent",
@@ -1326,6 +1402,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "sain",
           "kent",
@@ -1394,6 +1473,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "sain",
           "kent",
@@ -1462,6 +1544,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "exempt",
+        "coverage_required": false,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "sain",
           "kent",
@@ -1532,6 +1617,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "sain",
           "kent",
@@ -1602,6 +1690,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "sain",
           "kent",
@@ -1673,6 +1764,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "sain",
           "kent",
@@ -1690,7 +1784,7 @@
       }
     ],
     "class_assignments": [],
-    "coverage_feasible": null,
+    "coverage_feasible": true,
     "drafted": [
       {
         "characters": [
@@ -2029,6 +2123,81 @@
         "id": "athos"
       }
     ],
+    "eligible_support_partners": [
+      [
+        "athos",
+        []
+      ],
+      [
+        "dorcas",
+        [
+          "vaida"
+        ]
+      ],
+      [
+        "erk",
+        [
+          "nino",
+          "priscilla",
+          "serra"
+        ]
+      ],
+      [
+        "hawkeye",
+        []
+      ],
+      [
+        "hector",
+        [
+          "serra"
+        ]
+      ],
+      [
+        "kent",
+        [
+          "sain"
+        ]
+      ],
+      [
+        "lowen",
+        []
+      ],
+      [
+        "nino",
+        [
+          "erk"
+        ]
+      ],
+      [
+        "priscilla",
+        [
+          "erk",
+          "sain"
+        ]
+      ],
+      [
+        "sain",
+        [
+          "kent",
+          "priscilla",
+          "serra"
+        ]
+      ],
+      [
+        "serra",
+        [
+          "erk",
+          "hector",
+          "sain"
+        ]
+      ],
+      [
+        "vaida",
+        [
+          "dorcas"
+        ]
+      ]
+    ],
     "engage": null,
     "fates": null,
     "fortunes_weave": null,
@@ -2068,6 +2237,7 @@
     "postlude_unlocks": [],
     "prologue_casualties": null,
     "required_chapters": [],
+    "retainer_ids": [],
     "routes": [
       {
         "compatible_choices": [

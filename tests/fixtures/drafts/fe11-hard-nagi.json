@@ -2,7 +2,9 @@
   "options": {
     "both_routes_cleared": false,
     "campaign": "hard",
+    "campaign_pool": null,
     "completed_story_clears": 1,
+    "coverage_scope": "required",
     "difficulty": "normal",
     "excluded_characters": [],
     "include_gaidens": true,
@@ -16,6 +18,8 @@
     "randomize_classes": true,
     "require_chapter_coverage": true,
     "require_lords": false,
+    "require_recruit_supports": false,
+    "require_retainers": false,
     "required_characters": [
       "nagi",
       "athena",
@@ -59,6 +63,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "draug",
           "wrys"
@@ -94,6 +101,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "draug",
           "wrys",
@@ -135,6 +145,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "draug",
           "wrys",
@@ -178,6 +191,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "draug",
           "wrys",
@@ -227,6 +243,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "draug",
           "wrys",
@@ -277,6 +296,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "draug",
           "wrys",
@@ -329,6 +351,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "prerequisite",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "draug",
           "wrys",
@@ -383,6 +408,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "draug",
           "wrys",
@@ -440,6 +468,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "draug",
           "wrys",
@@ -498,6 +529,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "draug",
           "wrys",
@@ -558,6 +592,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "draug",
           "wrys",
@@ -620,6 +657,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "draug",
           "wrys",
@@ -687,6 +727,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "draug",
           "wrys",
@@ -755,6 +798,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "prerequisite",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "draug",
           "wrys",
@@ -826,6 +872,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "draug",
           "wrys",
@@ -902,6 +951,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "draug",
           "wrys",
@@ -978,6 +1030,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "draug",
           "wrys",
@@ -1056,6 +1111,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "draug",
           "wrys",
@@ -1135,6 +1193,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "draug",
           "wrys",
@@ -1214,6 +1275,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "prerequisite",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "draug",
           "wrys",
@@ -1295,6 +1359,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "draug",
           "wrys",
@@ -1377,6 +1444,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "draug",
           "wrys",
@@ -1460,6 +1530,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "draug",
           "wrys",
@@ -1543,6 +1616,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "prerequisite",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "draug",
           "wrys",
@@ -1627,6 +1703,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "draug",
           "wrys",
@@ -1712,6 +1791,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "draug",
           "wrys",
@@ -1797,6 +1879,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "draug",
           "wrys",
@@ -1883,6 +1968,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "draug",
           "wrys",
@@ -1969,6 +2057,9 @@
           "requires_prelude": false,
           "route_choice_id": "nagi"
         },
+        "coverage_reason": "prerequisite",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "draug",
           "wrys",
@@ -2056,6 +2147,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "draug",
           "wrys",
@@ -2212,7 +2306,7 @@
         "promotion_weapon_type": ""
       }
     ],
-    "coverage_feasible": null,
+    "coverage_feasible": true,
     "drafted": [
       {
         "characters": [
@@ -2578,6 +2672,76 @@
         "id": "nagi"
       }
     ],
+    "eligible_support_partners": [
+      [
+        "arran",
+        []
+      ],
+      [
+        "astram",
+        [
+          "midia"
+        ]
+      ],
+      [
+        "athena",
+        []
+      ],
+      [
+        "beck",
+        []
+      ],
+      [
+        "cord",
+        [
+          "ogma"
+        ]
+      ],
+      [
+        "darros",
+        []
+      ],
+      [
+        "draug",
+        []
+      ],
+      [
+        "etzel",
+        []
+      ],
+      [
+        "horace",
+        []
+      ],
+      [
+        "midia",
+        [
+          "astram"
+        ]
+      ],
+      [
+        "nagi",
+        []
+      ],
+      [
+        "ogma",
+        [
+          "cord"
+        ]
+      ],
+      [
+        "rickard",
+        []
+      ],
+      [
+        "wrys",
+        []
+      ],
+      [
+        "ymir",
+        []
+      ]
+    ],
     "engage": null,
     "fates": null,
     "fortunes_weave": null,
@@ -2885,6 +3049,7 @@
         "route_choice_id": "nagi"
       }
     ],
+    "retainer_ids": [],
     "routes": [
       {
         "compatible_choices": [
