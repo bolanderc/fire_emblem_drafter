@@ -1,14 +1,17 @@
 {
   "options": {
+    "anna_shop_cleared": false,
     "avatar_gender": "random",
     "campaign": "cai",
     "campaign_pool": null,
     "completed_quests": null,
     "completed_routes": null,
     "coverage_scope": "required",
+    "dining_discount": 0,
     "excluded_characters": [],
     "fresh_start": true,
     "include_limited_classes": false,
+    "item_purchase_discount": 0,
     "lords_count_toward_size": true,
     "prior_drafts": [],
     "prior_recruits": null,
@@ -3408,37 +3411,37 @@
           ],
           [
             3,
-            26,
+            24,
             32
           ],
           [
             4,
-            24,
+            22,
             24
           ],
           [
             5,
-            83,
+            41,
             104
           ],
           [
             6,
-            74,
+            62,
             120
           ],
           [
             7,
-            75,
+            117,
             120
           ],
           [
             8,
-            2,
+            62,
             172
           ],
           [
             9,
-            2,
+            0,
             32
           ],
           [
@@ -3448,12 +3451,12 @@
           ],
           [
             11,
-            2,
+            0,
             28
           ],
           [
             12,
-            2,
+            0,
             92
           ]
         ],
@@ -3464,81 +3467,74 @@
           "q-009",
           "q-010",
           "q-011",
+          "q-012",
           "q-017",
           "q-018",
           "q-019",
           "q-020",
-          "q-021",
-          "q-022",
-          "q-023",
           "q-024",
           "q-025",
           "q-026",
-          "q-027",
-          "q-028",
           "q-029",
           "q-030",
           "q-031",
           "q-032",
-          "q-035",
-          "q-036",
+          "q-037",
+          "q-038",
+          "q-039",
           "q-092",
           "q-093",
           "q-094",
+          "q-096",
           "q-097",
           "q-098",
           "q-099",
           "q-100",
           "q-101",
           "q-102",
-          "q-103",
           "q-104",
-          "q-105",
           "q-106",
-          "q-107"
+          "q-107",
+          "q-108"
         ],
         "conditional_requirements": [
-          "Confirm quest 'A Bouquet of Eternal Love' travel, timing and prerequisites in game.",
-          "Confirm quest 'A Challenge' travel, timing and prerequisites in game.",
-          "Confirm quest 'A Peculiar Message' travel, timing and prerequisites in game.",
-          "Confirm quest 'A Screeching, Strange Shadow' travel, timing and prerequisites in game.",
-          "Confirm quest 'A Sword of Deadly Renown' travel, timing and prerequisites in game.",
-          "Confirm quest 'A Taste from Home' travel, timing and prerequisites in game.",
-          "Confirm quest 'A Taste of Nostalgia' travel, timing and prerequisites in game.",
-          "Confirm quest 'Awaiting You at the Inn' travel, timing and prerequisites in game.",
-          "Confirm quest 'Behelda Axes' travel, timing and prerequisites in game.",
-          "Confirm quest 'Defeat Aguiño's Thieves' travel, timing and prerequisites in game.",
-          "Confirm quest 'Energy Nuts' travel, timing and prerequisites in game.",
-          "Confirm quest 'Ever Employed a Blacksmith?' travel, timing and prerequisites in game.",
-          "Confirm quest 'Fate of the Expedition' travel, timing and prerequisites in game.",
-          "Confirm quest 'Find Fellowship at the Temples' travel, timing and prerequisites in game.",
-          "Confirm quest 'Fish Are Gross' travel, timing and prerequisites in game.",
-          "Confirm quest 'Furious Vengeance' travel, timing and prerequisites in game.",
-          "Confirm quest 'Gifts of the Marketplace!' travel, timing and prerequisites in game.",
-          "Confirm quest 'Granada's Thieves' travel, timing and prerequisites in game.",
-          "Confirm quest 'Help My Feelings Take Wing' travel, timing and prerequisites in game.",
-          "Confirm quest 'Helping a Bug Hater' travel, timing and prerequisites in game.",
-          "Confirm quest 'Hidden Memories' travel, timing and prerequisites in game.",
-          "Confirm quest 'Legacy of a Legendary Sculptor' travel, timing and prerequisites in game.",
-          "Confirm quest 'Lost Hair Clip' travel, timing and prerequisites in game.",
-          "Confirm quest 'Lost Temple Cat' travel, timing and prerequisites in game.",
-          "Confirm quest 'Monster in the Night' travel, timing and prerequisites in game.",
-          "Confirm quest 'More Fabled Insect Pearls' travel, timing and prerequisites in game.",
-          "Confirm quest 'Petals of Encouragement' travel, timing and prerequisites in game.",
-          "Confirm quest 'Primal Crystal' travel, timing and prerequisites in game.",
-          "Confirm quest 'Rare Stone Hunting' travel, timing and prerequisites in game.",
-          "Confirm quest 'Request to Capture Orniuses' travel, timing and prerequisites in game.",
-          "Confirm quest 'Searching for Smithing Stones' travel, timing and prerequisites in game.",
-          "Confirm quest 'Sinister Sacrifices' travel, timing and prerequisites in game.",
-          "Confirm quest 'Soil Survey' travel, timing and prerequisites in game.",
-          "Confirm quest 'The Artisans of Megaira' travel, timing and prerequisites in game.",
-          "Confirm quest 'The Fabled Sunset' travel, timing and prerequisites in game.",
-          "Confirm quest 'Trouble at the Gate' travel, timing and prerequisites in game.",
-          "Confirm quest 'Valeri's Eight Fangs' travel, timing and prerequisites in game.",
-          "Confirm quest 'Vegetables for Saramis Guests' travel, timing and prerequisites in game.",
-          "Confirm temple audience availability during this chapter."
+          "Confirm quest 'A Bouquet of Eternal Love' graph-based travel, roads and prerequisites in game.",
+          "Confirm quest 'A Challenge' graph-based travel, roads and prerequisites in game.",
+          "Confirm quest 'A Peculiar Message' graph-based travel, roads and prerequisites in game.",
+          "Confirm quest 'A Screeching, Strange Shadow' graph-based travel, roads and prerequisites in game.",
+          "Confirm quest 'A Sword of Deadly Renown' graph-based travel, roads and prerequisites in game.",
+          "Confirm quest 'A Taste from Home' graph-based travel, roads and prerequisites in game.",
+          "Confirm quest 'Awaiting You at the Inn' graph-based travel, roads and prerequisites in game.",
+          "Confirm quest 'Beasts Blocking the Path Home' graph-based travel, roads and prerequisites in game.",
+          "Confirm quest 'Behelda Axes' graph-based travel, roads and prerequisites in game.",
+          "Confirm quest 'Blight-Louse Extermination Request' graph-based travel, roads and prerequisites in game.",
+          "Confirm quest 'Energy Nuts' graph-based travel, roads and prerequisites in game.",
+          "Confirm quest 'Ever Employed a Blacksmith?' graph-based travel, roads and prerequisites in game.",
+          "Confirm quest 'Find Fellowship at the Temples' graph-based travel, roads and prerequisites in game.",
+          "Confirm quest 'Furious Vengeance' graph-based travel, roads and prerequisites in game.",
+          "Confirm quest 'Gifts of the Marketplace!' graph-based travel, roads and prerequisites in game.",
+          "Confirm quest 'Granada's Thieves' graph-based travel, roads and prerequisites in game.",
+          "Confirm quest 'Help My Feelings Take Wing' graph-based travel, roads and prerequisites in game.",
+          "Confirm quest 'Helping a Bug Hater' graph-based travel, roads and prerequisites in game.",
+          "Confirm quest 'Hidden Memories' graph-based travel, roads and prerequisites in game.",
+          "Confirm quest 'Huge, Hairy Beasts' graph-based travel, roads and prerequisites in game.",
+          "Confirm quest 'Knowing More about Him' graph-based travel, roads and prerequisites in game.",
+          "Confirm quest 'Lost Hair Clip' graph-based travel, roads and prerequisites in game.",
+          "Confirm quest 'Lost Temple Cat' graph-based travel, roads and prerequisites in game.",
+          "Confirm quest 'Monster in the Night' graph-based travel, roads and prerequisites in game.",
+          "Confirm quest 'Petals of Encouragement' graph-based travel, roads and prerequisites in game.",
+          "Confirm quest 'Purloined Spellcaster's Tools' graph-based travel, roads and prerequisites in game.",
+          "Confirm quest 'Request to Capture Orniuses' graph-based travel, roads and prerequisites in game.",
+          "Confirm quest 'Searching for Smithing Stones' graph-based travel, roads and prerequisites in game.",
+          "Confirm quest 'Sinister Sacrifices' graph-based travel, roads and prerequisites in game.",
+          "Confirm quest 'Soil Survey' graph-based travel, roads and prerequisites in game.",
+          "Confirm quest 'The Fabled Sunset' graph-based travel, roads and prerequisites in game.",
+          "Confirm quest 'The Missing Granddaughter' graph-based travel, roads and prerequisites in game.",
+          "Confirm quest 'Trouble at the Gate' graph-based travel, roads and prerequisites in game.",
+          "Confirm quest 'Valeri's Eight Fangs' graph-based travel, roads and prerequisites in game.",
+          "Confirm quest 'Vegetables for Saramis Guests' graph-based travel, roads and prerequisites in game."
         ],
-        "gold_remaining": 56350,
+        "gold_remaining": 41950,
         "inventory": [
           [
             "baal-pike",
@@ -3553,11 +3549,15 @@
             1
           ],
           [
-            "desert-millet",
-            1
+            "cadam",
+            2
           ],
           [
-            "flying-manual",
+            "dates",
+            2
+          ],
+          [
+            "desert-millet",
             1
           ],
           [
@@ -3569,39 +3569,19 @@
             1
           ],
           [
-            "heavy-armor-manual",
-            1
-          ],
-          [
             "iron-axe",
             1
-          ],
-          [
-            "jyoppa",
-            5
           ],
           [
             "linking-rock",
             1
           ],
           [
-            "lucky-coin",
-            1
-          ],
-          [
-            "orders-staff",
+            "mane-ornament",
             1
           ],
           [
             "pickled-bulbs",
-            1
-          ],
-          [
-            "pongo",
-            2
-          ],
-          [
-            "riding-manual",
             1
           ],
           [
@@ -3621,16 +3601,8 @@
             1
           ],
           [
-            "sunstone",
-            2
-          ],
-          [
-            "tempest-bow",
+            "white-magic-manual",
             1
-          ],
-          [
-            "wun-fruit",
-            2
           ],
           [
             "yarc-meat",
@@ -3663,6 +3635,10 @@
             4
           ],
           [
+            "q-012",
+            4
+          ],
+          [
             "q-017",
             5
           ],
@@ -3679,18 +3655,6 @@
             5
           ],
           [
-            "q-021",
-            5
-          ],
-          [
-            "q-022",
-            5
-          ],
-          [
-            "q-023",
-            5
-          ],
-          [
             "q-024",
             6
           ],
@@ -3700,14 +3664,6 @@
           ],
           [
             "q-026",
-            6
-          ],
-          [
-            "q-027",
-            6
-          ],
-          [
-            "q-028",
             6
           ],
           [
@@ -3727,12 +3683,16 @@
             7
           ],
           [
-            "q-035",
-            7
+            "q-037",
+            8
           ],
           [
-            "q-036",
-            7
+            "q-038",
+            8
+          ],
+          [
+            "q-039",
+            8
           ],
           [
             "q-092",
@@ -3745,6 +3705,10 @@
           [
             "q-094",
             3
+          ],
+          [
+            "q-096",
+            4
           ],
           [
             "q-097",
@@ -3771,15 +3735,7 @@
             5
           ],
           [
-            "q-103",
-            7
-          ],
-          [
             "q-104",
-            7
-          ],
-          [
-            "q-105",
             7
           ],
           [
@@ -3789,9 +3745,14 @@
           [
             "q-107",
             6
+          ],
+          [
+            "q-108",
+            8
           ]
         ],
-        "renown_points": 10110,
+        "relief_points": 0,
+        "renown_points": 9460,
         "schedule": [
           {
             "action": "Previous story battle Renown",
@@ -3802,6 +3763,7 @@
             "gold_delta": 0,
             "item_deltas": [],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 500,
             "support_deltas": [],
             "turn": 0,
@@ -3812,10 +3774,11 @@
             "chapter": 3,
             "character_ids": [],
             "conditional": false,
-            "date": "",
+            "date": "1449-02-20T12:00",
             "gold_delta": 0,
             "item_deltas": [],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 500,
             "support_deltas": [],
             "turn": 0,
@@ -3826,7 +3789,7 @@
             "chapter": 3,
             "character_ids": [],
             "conditional": true,
-            "date": "",
+            "date": "1449-02-20T12:00",
             "gold_delta": 0,
             "item_deltas": [
               [
@@ -3835,17 +3798,18 @@
               ]
             ],
             "location": "Dagsion",
+            "relief_delta": 0,
             "renown_delta": 10,
             "support_deltas": [],
             "turn": 0,
-            "turns_used": 1
+            "turns_used": 0
           },
           {
             "action": "Complete quest: Gifts of the Marketplace!",
             "chapter": 3,
             "character_ids": [],
             "conditional": true,
-            "date": "",
+            "date": "1449-02-20T12:00",
             "gold_delta": 0,
             "item_deltas": [
               [
@@ -3854,23 +3818,25 @@
               ]
             ],
             "location": "Dagsion",
+            "relief_delta": 0,
             "renown_delta": 10,
             "support_deltas": [],
-            "turn": 1,
-            "turns_used": 1
+            "turn": 0,
+            "turns_used": 0
           },
           {
             "action": "Complete quest: Lost Hair Clip",
             "chapter": 3,
             "character_ids": [],
             "conditional": true,
-            "date": "",
+            "date": "1449-02-20T12:00",
             "gold_delta": 550,
             "item_deltas": [],
             "location": "Niraga Mine",
+            "relief_delta": 0,
             "renown_delta": 100,
             "support_deltas": [],
-            "turn": 2,
+            "turn": 0,
             "turns_used": 8
           },
           {
@@ -3878,28 +3844,30 @@
             "chapter": 3,
             "character_ids": [],
             "conditional": true,
-            "date": "",
+            "date": "1449-02-22T12:00",
             "gold_delta": 550,
             "item_deltas": [],
             "location": "Dagsion; City Streets; Rolling Breeze Hill",
+            "relief_delta": 0,
             "renown_delta": 130,
             "support_deltas": [],
-            "turn": 10,
-            "turns_used": 8
+            "turn": 8,
+            "turns_used": 7
           },
           {
             "action": "Complete quest: The Fabled Sunset",
             "chapter": 3,
             "character_ids": [],
             "conditional": true,
-            "date": "",
+            "date": "1449-02-24T06:00",
             "gold_delta": 550,
             "item_deltas": [],
             "location": "Dagsion; City Streets; Magnus Plateau",
+            "relief_delta": 0,
             "renown_delta": 130,
             "support_deltas": [],
-            "turn": 18,
-            "turns_used": 8
+            "turn": 15,
+            "turns_used": 9
           },
           {
             "action": "Previous story battle Renown",
@@ -3910,6 +3878,7 @@
             "gold_delta": 0,
             "item_deltas": [],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 500,
             "support_deltas": [],
             "turn": 0,
@@ -3929,17 +3898,18 @@
               ]
             ],
             "location": "Dagsion; City Streets; Valeri Gorge",
+            "relief_delta": 0,
             "renown_delta": 30,
             "support_deltas": [],
             "turn": 0,
-            "turns_used": 8
+            "turns_used": 7
           },
           {
             "action": "Complete quest: Granada's Thieves",
             "chapter": 4,
             "character_ids": [],
             "conditional": true,
-            "date": "1449-03-03T12:00",
+            "date": "1449-03-03T06:00",
             "gold_delta": 600,
             "item_deltas": [
               [
@@ -3948,24 +3918,76 @@
               ]
             ],
             "location": "Dagsion; City Streets; Granada Fort Ruins",
+            "relief_delta": 0,
             "renown_delta": 30,
             "support_deltas": [],
-            "turn": 8,
-            "turns_used": 8
+            "turn": 7,
+            "turns_used": 7
           },
           {
             "action": "Complete quest: Searching for Smithing Stones",
             "chapter": 4,
             "character_ids": [],
             "conditional": true,
-            "date": "1449-03-05T12:00",
+            "date": "1449-03-05T00:00",
             "gold_delta": 600,
             "item_deltas": [],
             "location": "Dagsion; Shopping Arcade; Heretics' Cave",
+            "relief_delta": 0,
             "renown_delta": 30,
             "support_deltas": [],
-            "turn": 16,
+            "turn": 14,
             "turns_used": 8
+          },
+          {
+            "action": "Complete quest: Knowing More about Him",
+            "chapter": 4,
+            "character_ids": [],
+            "conditional": true,
+            "date": "1449-03-07T00:00",
+            "gold_delta": 600,
+            "item_deltas": [
+              [
+                "mane-ornament",
+                1
+              ]
+            ],
+            "location": "Dagsion",
+            "relief_delta": 0,
+            "renown_delta": 30,
+            "support_deltas": [],
+            "turn": 22,
+            "turns_used": 0
+          },
+          {
+            "action": "Complete quest: The Missing Granddaughter",
+            "chapter": 4,
+            "character_ids": [],
+            "conditional": true,
+            "date": "1449-03-07T00:00",
+            "gold_delta": 1500,
+            "item_deltas": [],
+            "location": "Dagsion; Arena",
+            "relief_delta": 0,
+            "renown_delta": 100,
+            "support_deltas": [],
+            "turn": 22,
+            "turns_used": 0
+          },
+          {
+            "action": "Smyrnos audience (Renown 2)",
+            "chapter": 4,
+            "character_ids": [],
+            "conditional": false,
+            "date": "1449-03-07T00:00",
+            "gold_delta": 0,
+            "item_deltas": [],
+            "location": "Dagsion",
+            "relief_delta": 0,
+            "renown_delta": 50,
+            "support_deltas": [],
+            "turn": 22,
+            "turns_used": 0
           },
           {
             "action": "Previous story battle Renown",
@@ -3976,6 +3998,7 @@
             "gold_delta": 0,
             "item_deltas": [],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 500,
             "support_deltas": [],
             "turn": 0,
@@ -3995,17 +4018,18 @@
               ]
             ],
             "location": "Dagsion",
+            "relief_delta": 0,
             "renown_delta": 10,
             "support_deltas": [],
             "turn": 0,
-            "turns_used": 1
+            "turns_used": 0
           },
           {
             "action": "Complete quest: Behelda Axes",
             "chapter": 5,
             "character_ids": [],
             "conditional": true,
-            "date": "1449-03-15T18:00",
+            "date": "1449-03-15T12:00",
             "gold_delta": 1000,
             "item_deltas": [
               [
@@ -4018,17 +4042,18 @@
               ]
             ],
             "location": "Dagsion; Napier Woods",
+            "relief_delta": 0,
             "renown_delta": 50,
             "support_deltas": [],
-            "turn": 1,
-            "turns_used": 8
+            "turn": 0,
+            "turns_used": 7
           },
           {
             "action": "Complete quest: Sinister Sacrifices",
             "chapter": 5,
             "character_ids": [],
             "conditional": true,
-            "date": "1449-03-17T18:00",
+            "date": "1449-03-17T06:00",
             "gold_delta": 1000,
             "item_deltas": [
               [
@@ -4037,17 +4062,18 @@
               ]
             ],
             "location": "Dagsion; Lower Temple Row; Sunset Fortress",
+            "relief_delta": 0,
             "renown_delta": 50,
             "support_deltas": [],
-            "turn": 9,
-            "turns_used": 8
+            "turn": 7,
+            "turns_used": 11
           },
           {
             "action": "Complete quest: Petals of Encouragement",
             "chapter": 5,
             "character_ids": [],
             "conditional": true,
-            "date": "1449-03-19T18:00",
+            "date": "1449-03-20T00:00",
             "gold_delta": 800,
             "item_deltas": [
               [
@@ -4056,9 +4082,10 @@
               ]
             ],
             "location": "Dagsion; City Streets; Yaaman",
+            "relief_delta": 0,
             "renown_delta": 50,
             "support_deltas": [],
-            "turn": 17,
+            "turn": 18,
             "turns_used": 8
           },
           {
@@ -4066,102 +4093,44 @@
             "chapter": 5,
             "character_ids": [],
             "conditional": true,
-            "date": "1449-03-21T18:00",
+            "date": "1449-03-22T00:00",
             "gold_delta": 1500,
             "item_deltas": [],
             "location": "Dagsion; Stable; City Streets",
+            "relief_delta": 0,
             "renown_delta": 100,
             "support_deltas": [],
-            "turn": 25,
-            "turns_used": 8
-          },
-          {
-            "action": "Complete quest: More Fabled Insect Pearls",
-            "chapter": 5,
-            "character_ids": [],
-            "conditional": true,
-            "date": "1449-03-23T18:00",
-            "gold_delta": 8000,
-            "item_deltas": [
-              [
-                "wun-fruit",
-                2
-              ],
-              [
-                "pongo",
-                2
-              ]
-            ],
-            "location": "Dagsion; City Streets",
-            "renown_delta": 30,
-            "support_deltas": [],
-            "turn": 33,
-            "turns_used": 8
-          },
-          {
-            "action": "Complete quest: Fate of the Expedition",
-            "chapter": 5,
-            "character_ids": [],
-            "conditional": true,
-            "date": "1449-03-25T18:00",
-            "gold_delta": 0,
-            "item_deltas": [
-              [
-                "lucky-coin",
-                1
-              ]
-            ],
-            "location": "Dagsion; Heretics' Cave",
-            "renown_delta": 30,
-            "support_deltas": [],
-            "turn": 41,
-            "turns_used": 8
-          },
-          {
-            "action": "Complete quest: Primal Crystal",
-            "chapter": 5,
-            "character_ids": [],
-            "conditional": true,
-            "date": "1449-03-27T18:00",
-            "gold_delta": 0,
-            "item_deltas": [
-              [
-                "orders-staff",
-                1
-              ]
-            ],
-            "location": "Dagsion; City Streets; Fallen General's Barrows",
-            "renown_delta": 30,
-            "support_deltas": [],
-            "turn": 49,
-            "turns_used": 8
+            "turn": 26,
+            "turns_used": 1
           },
           {
             "action": "Complete quest: Request to Capture Orniuses",
             "chapter": 5,
             "character_ids": [],
             "conditional": true,
-            "date": "1449-03-29T18:00",
+            "date": "1449-03-22T06:00",
             "gold_delta": 2000,
             "item_deltas": [],
             "location": "Dagsion; Stable; Elissa Pass",
+            "relief_delta": 0,
             "renown_delta": 200,
             "support_deltas": [],
-            "turn": 57,
-            "turns_used": 8
+            "turn": 27,
+            "turns_used": 6
           },
           {
             "action": "Complete quest: Hidden Memories",
             "chapter": 5,
             "character_ids": [],
             "conditional": true,
-            "date": "1449-03-31T18:00",
+            "date": "1449-03-23T18:00",
             "gold_delta": 2000,
             "item_deltas": [],
             "location": "Dagsion; Collapsed Fort",
+            "relief_delta": 0,
             "renown_delta": 100,
             "support_deltas": [],
-            "turn": 65,
+            "turn": 33,
             "turns_used": 8
           },
           {
@@ -4169,28 +4138,120 @@
             "chapter": 5,
             "character_ids": [],
             "conditional": true,
-            "date": "1449-04-02T18:00",
+            "date": "1449-03-25T18:00",
             "gold_delta": 2000,
             "item_deltas": [],
             "location": "Dagsion; Arena",
+            "relief_delta": 0,
             "renown_delta": 180,
             "support_deltas": [],
-            "turn": 73,
-            "turns_used": 8
+            "turn": 41,
+            "turns_used": 0
           },
           {
-            "action": "Temple audiences",
+            "action": "Mars audience (Renown 2)",
             "chapter": 5,
             "character_ids": [],
-            "conditional": true,
-            "date": "1449-04-04T18:00",
+            "conditional": false,
+            "date": "1449-03-25T18:00",
             "gold_delta": 0,
             "item_deltas": [],
-            "location": "",
-            "renown_delta": 200,
+            "location": "Dagsion",
+            "relief_delta": 0,
+            "renown_delta": 50,
             "support_deltas": [],
-            "turn": 81,
-            "turns_used": 2
+            "turn": 41,
+            "turns_used": 0
+          },
+          {
+            "action": "Mars audience (Renown 4)",
+            "chapter": 5,
+            "character_ids": [],
+            "conditional": false,
+            "date": "1449-03-25T18:00",
+            "gold_delta": 0,
+            "item_deltas": [],
+            "location": "Dagsion",
+            "relief_delta": 0,
+            "renown_delta": 50,
+            "support_deltas": [],
+            "turn": 41,
+            "turns_used": 0
+          },
+          {
+            "action": "Smyrnos audience (Renown 4)",
+            "chapter": 5,
+            "character_ids": [],
+            "conditional": false,
+            "date": "1449-03-25T18:00",
+            "gold_delta": 0,
+            "item_deltas": [],
+            "location": "Dagsion",
+            "relief_delta": 0,
+            "renown_delta": 50,
+            "support_deltas": [],
+            "turn": 41,
+            "turns_used": 0
+          },
+          {
+            "action": "Jurah audience (Renown 2)",
+            "chapter": 5,
+            "character_ids": [],
+            "conditional": false,
+            "date": "1449-03-25T18:00",
+            "gold_delta": 0,
+            "item_deltas": [],
+            "location": "Dagsion",
+            "relief_delta": 0,
+            "renown_delta": 50,
+            "support_deltas": [],
+            "turn": 41,
+            "turns_used": 0
+          },
+          {
+            "action": "Jurah audience (Renown 4)",
+            "chapter": 5,
+            "character_ids": [],
+            "conditional": false,
+            "date": "1449-03-25T18:00",
+            "gold_delta": 0,
+            "item_deltas": [],
+            "location": "Dagsion",
+            "relief_delta": 0,
+            "renown_delta": 50,
+            "support_deltas": [],
+            "turn": 41,
+            "turns_used": 0
+          },
+          {
+            "action": "Kalla audience (Renown 2)",
+            "chapter": 5,
+            "character_ids": [],
+            "conditional": false,
+            "date": "1449-03-25T18:00",
+            "gold_delta": 0,
+            "item_deltas": [],
+            "location": "Dagsion",
+            "relief_delta": 0,
+            "renown_delta": 50,
+            "support_deltas": [],
+            "turn": 41,
+            "turns_used": 0
+          },
+          {
+            "action": "Kalla audience (Renown 4)",
+            "chapter": 5,
+            "character_ids": [],
+            "conditional": false,
+            "date": "1449-03-25T18:00",
+            "gold_delta": 0,
+            "item_deltas": [],
+            "location": "Dagsion",
+            "relief_delta": 0,
+            "renown_delta": 50,
+            "support_deltas": [],
+            "turn": 41,
+            "turns_used": 0
           },
           {
             "action": "Purchase beginner-license",
@@ -4199,7 +4260,7 @@
               "cai"
             ],
             "conditional": false,
-            "date": "1449-04-05T06:00",
+            "date": "1449-03-25T18:00",
             "gold_delta": -300,
             "item_deltas": [
               [
@@ -4208,9 +4269,10 @@
               ]
             ],
             "location": "Dagsion",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [],
-            "turn": 83,
+            "turn": 41,
             "turns_used": 0
           },
           {
@@ -4220,7 +4282,7 @@
               "cai"
             ],
             "conditional": false,
-            "date": "1449-04-05T06:00",
+            "date": "1449-03-25T18:00",
             "gold_delta": 0,
             "item_deltas": [
               [
@@ -4229,9 +4291,10 @@
               ]
             ],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [],
-            "turn": 83,
+            "turn": 41,
             "turns_used": 0
           },
           {
@@ -4241,7 +4304,7 @@
               "peter"
             ],
             "conditional": false,
-            "date": "1449-04-05T06:00",
+            "date": "1449-03-25T18:00",
             "gold_delta": -300,
             "item_deltas": [
               [
@@ -4250,9 +4313,10 @@
               ]
             ],
             "location": "Dagsion",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [],
-            "turn": 83,
+            "turn": 41,
             "turns_used": 0
           },
           {
@@ -4262,7 +4326,7 @@
               "peter"
             ],
             "conditional": false,
-            "date": "1449-04-05T06:00",
+            "date": "1449-03-25T18:00",
             "gold_delta": 0,
             "item_deltas": [
               [
@@ -4271,9 +4335,10 @@
               ]
             ],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [],
-            "turn": 83,
+            "turn": 41,
             "turns_used": 0
           },
           {
@@ -4283,7 +4348,7 @@
               "tialla"
             ],
             "conditional": false,
-            "date": "1449-04-05T06:00",
+            "date": "1449-03-25T18:00",
             "gold_delta": -300,
             "item_deltas": [
               [
@@ -4292,9 +4357,10 @@
               ]
             ],
             "location": "Dagsion",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [],
-            "turn": 83,
+            "turn": 41,
             "turns_used": 0
           },
           {
@@ -4304,7 +4370,7 @@
               "tialla"
             ],
             "conditional": false,
-            "date": "1449-04-05T06:00",
+            "date": "1449-03-25T18:00",
             "gold_delta": 0,
             "item_deltas": [
               [
@@ -4313,9 +4379,10 @@
               ]
             ],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [],
-            "turn": 83,
+            "turn": 41,
             "turns_used": 0
           },
           {
@@ -4323,10 +4390,11 @@
             "chapter": 6,
             "character_ids": [],
             "conditional": false,
-            "date": "",
+            "date": "1449-04-20T12:00",
             "gold_delta": 0,
             "item_deltas": [],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 500,
             "support_deltas": [],
             "turn": 0,
@@ -4337,7 +4405,7 @@
             "chapter": 6,
             "character_ids": [],
             "conditional": true,
-            "date": "",
+            "date": "1449-04-20T12:00",
             "gold_delta": 2000,
             "item_deltas": [
               [
@@ -4346,23 +4414,25 @@
               ]
             ],
             "location": "Dagsion; City Streets; Sunlit Garden",
+            "relief_delta": 0,
             "renown_delta": 50,
             "support_deltas": [],
             "turn": 0,
-            "turns_used": 8
+            "turns_used": 14
           },
           {
             "action": "Complete quest: Soil Survey",
             "chapter": 6,
             "character_ids": [],
             "conditional": true,
-            "date": "",
+            "date": "1449-04-24T00:00",
             "gold_delta": 2000,
             "item_deltas": [],
             "location": "Dagsion; Ruins of Megrez",
+            "relief_delta": 0,
             "renown_delta": 50,
             "support_deltas": [],
-            "turn": 8,
+            "turn": 14,
             "turns_used": 8
           },
           {
@@ -4370,7 +4440,7 @@
             "chapter": 6,
             "character_ids": [],
             "conditional": true,
-            "date": "",
+            "date": "1449-04-26T00:00",
             "gold_delta": 0,
             "item_deltas": [
               [
@@ -4379,61 +4449,25 @@
               ]
             ],
             "location": "Dagsion; Shopping Arcade",
+            "relief_delta": 0,
             "renown_delta": 10,
             "support_deltas": [],
-            "turn": 16,
-            "turns_used": 8
-          },
-          {
-            "action": "Complete quest: Defeat Aguiño's Thieves",
-            "chapter": 6,
-            "character_ids": [],
-            "conditional": true,
-            "date": "",
-            "gold_delta": 2000,
-            "item_deltas": [
-              [
-                "jyoppa",
-                5
-              ]
-            ],
-            "location": "Dagsion; Lyoshan Fort",
-            "renown_delta": 30,
-            "support_deltas": [],
-            "turn": 24,
-            "turns_used": 8
-          },
-          {
-            "action": "Complete quest: A Taste of Nostalgia",
-            "chapter": 6,
-            "character_ids": [],
-            "conditional": true,
-            "date": "",
-            "gold_delta": 3000,
-            "item_deltas": [
-              [
-                "sunstone",
-                2
-              ]
-            ],
-            "location": "Dagsion; Kira",
-            "renown_delta": 80,
-            "support_deltas": [],
-            "turn": 32,
-            "turns_used": 8
+            "turn": 22,
+            "turns_used": 0
           },
           {
             "action": "Complete quest: A Bouquet of Eternal Love",
             "chapter": 6,
             "character_ids": [],
             "conditional": true,
-            "date": "",
+            "date": "1449-04-26T00:00",
             "gold_delta": 2500,
             "item_deltas": [],
             "location": "Dagsion; Wodan Pass",
+            "relief_delta": 0,
             "renown_delta": 130,
             "support_deltas": [],
-            "turn": 40,
+            "turn": 22,
             "turns_used": 8
           },
           {
@@ -4441,56 +4475,105 @@
             "chapter": 6,
             "character_ids": [],
             "conditional": true,
-            "date": "",
+            "date": "1449-04-28T00:00",
             "gold_delta": 2500,
             "item_deltas": [],
             "location": "Dagsion; Smyrnos's Branch Temple; Arena",
+            "relief_delta": 0,
             "renown_delta": 130,
             "support_deltas": [],
-            "turn": 48,
-            "turns_used": 8
+            "turn": 30,
+            "turns_used": 0
           },
           {
             "action": "Complete quest: Helping a Bug Hater",
             "chapter": 6,
             "character_ids": [],
             "conditional": true,
-            "date": "",
+            "date": "1449-04-28T00:00",
             "gold_delta": 2500,
             "item_deltas": [],
             "location": "Dagsion; Klytius Plains",
+            "relief_delta": 0,
             "renown_delta": 100,
             "support_deltas": [],
-            "turn": 56,
-            "turns_used": 8
+            "turn": 30,
+            "turns_used": 10
           },
           {
             "action": "Complete quest: Vegetables for Saramis Guests",
             "chapter": 6,
             "character_ids": [],
             "conditional": true,
-            "date": "",
+            "date": "1449-04-30T12:00",
             "gold_delta": 2500,
             "item_deltas": [],
             "location": "Gaura Grassland",
+            "relief_delta": 0,
             "renown_delta": 200,
             "support_deltas": [],
-            "turn": 64,
+            "turn": 40,
             "turns_used": 8
           },
           {
-            "action": "Temple audiences",
+            "action": "Smyrnos audience (Renown 6)",
             "chapter": 6,
             "character_ids": [],
-            "conditional": true,
-            "date": "",
+            "conditional": false,
+            "date": "1449-05-02T12:00",
             "gold_delta": 0,
             "item_deltas": [],
-            "location": "",
-            "renown_delta": 200,
+            "location": "Dagsion",
+            "relief_delta": 0,
+            "renown_delta": 50,
             "support_deltas": [],
-            "turn": 72,
-            "turns_used": 2
+            "turn": 48,
+            "turns_used": 0
+          },
+          {
+            "action": "Jurah audience (Renown 6)",
+            "chapter": 6,
+            "character_ids": [],
+            "conditional": false,
+            "date": "1449-05-03T00:00",
+            "gold_delta": 0,
+            "item_deltas": [],
+            "location": "Dagsion",
+            "relief_delta": 0,
+            "renown_delta": 50,
+            "support_deltas": [],
+            "turn": 50,
+            "turns_used": 0
+          },
+          {
+            "action": "Kalla audience (Renown 6)",
+            "chapter": 6,
+            "character_ids": [],
+            "conditional": false,
+            "date": "1449-05-04T00:00",
+            "gold_delta": 0,
+            "item_deltas": [],
+            "location": "Dagsion",
+            "relief_delta": 0,
+            "renown_delta": 50,
+            "support_deltas": [],
+            "turn": 54,
+            "turns_used": 0
+          },
+          {
+            "action": "Mars audience (Renown 6)",
+            "chapter": 6,
+            "character_ids": [],
+            "conditional": false,
+            "date": "1449-05-06T00:00",
+            "gold_delta": 0,
+            "item_deltas": [],
+            "location": "Dagsion",
+            "relief_delta": 0,
+            "renown_delta": 50,
+            "support_deltas": [],
+            "turn": 62,
+            "turns_used": 0
           },
           {
             "action": "Purchase specialty-license",
@@ -4499,7 +4582,7 @@
               "cai"
             ],
             "conditional": false,
-            "date": "",
+            "date": "1449-05-06T00:00",
             "gold_delta": -500,
             "item_deltas": [
               [
@@ -4508,9 +4591,10 @@
               ]
             ],
             "location": "Dagsion",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [],
-            "turn": 74,
+            "turn": 62,
             "turns_used": 0
           },
           {
@@ -4520,7 +4604,7 @@
               "cai"
             ],
             "conditional": false,
-            "date": "",
+            "date": "1449-05-06T00:00",
             "gold_delta": 0,
             "item_deltas": [
               [
@@ -4529,9 +4613,10 @@
               ]
             ],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [],
-            "turn": 74,
+            "turn": 62,
             "turns_used": 0
           },
           {
@@ -4541,7 +4626,7 @@
               "peter"
             ],
             "conditional": false,
-            "date": "",
+            "date": "1449-05-06T00:00",
             "gold_delta": -500,
             "item_deltas": [
               [
@@ -4550,9 +4635,10 @@
               ]
             ],
             "location": "Dagsion",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [],
-            "turn": 74,
+            "turn": 62,
             "turns_used": 0
           },
           {
@@ -4562,7 +4648,7 @@
               "peter"
             ],
             "conditional": false,
-            "date": "",
+            "date": "1449-05-06T00:00",
             "gold_delta": 0,
             "item_deltas": [
               [
@@ -4571,9 +4657,10 @@
               ]
             ],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [],
-            "turn": 74,
+            "turn": 62,
             "turns_used": 0
           },
           {
@@ -4583,7 +4670,7 @@
               "tialla"
             ],
             "conditional": false,
-            "date": "",
+            "date": "1449-05-06T00:00",
             "gold_delta": -500,
             "item_deltas": [
               [
@@ -4592,9 +4679,10 @@
               ]
             ],
             "location": "Dagsion",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [],
-            "turn": 74,
+            "turn": 62,
             "turns_used": 0
           },
           {
@@ -4604,7 +4692,7 @@
               "tialla"
             ],
             "conditional": false,
-            "date": "",
+            "date": "1449-05-06T00:00",
             "gold_delta": 0,
             "item_deltas": [
               [
@@ -4613,9 +4701,10 @@
               ]
             ],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [],
-            "turn": 74,
+            "turn": 62,
             "turns_used": 0
           },
           {
@@ -4627,6 +4716,7 @@
             "gold_delta": 0,
             "item_deltas": [],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 500,
             "support_deltas": [],
             "turn": 0,
@@ -4646,17 +4736,18 @@
               ]
             ],
             "location": "Dagsion; Lower Temple Row; Fallen General's Barrows",
+            "relief_delta": 0,
             "renown_delta": 80,
             "support_deltas": [],
             "turn": 0,
-            "turns_used": 8
+            "turns_used": 13
           },
           {
             "action": "Complete quest: A Sword of Deadly Renown",
             "chapter": 7,
             "character_ids": [],
             "conditional": true,
-            "date": "1449-06-11T12:00",
+            "date": "1449-06-12T18:00",
             "gold_delta": 4000,
             "item_deltas": [
               [
@@ -4665,31 +4756,33 @@
               ]
             ],
             "location": "Dagsion; Shopping Arcade; Regia",
+            "relief_delta": 0,
             "renown_delta": 30,
             "support_deltas": [],
-            "turn": 8,
-            "turns_used": 8
+            "turn": 13,
+            "turns_used": 10
           },
           {
             "action": "Complete quest: A Challenge",
             "chapter": 7,
             "character_ids": [],
             "conditional": true,
-            "date": "1449-06-13T12:00",
+            "date": "1449-06-15T06:00",
             "gold_delta": 1000,
             "item_deltas": [],
             "location": "Dagsion; Sonai Pass",
+            "relief_delta": 0,
             "renown_delta": 50,
             "support_deltas": [],
-            "turn": 16,
-            "turns_used": 8
+            "turn": 23,
+            "turns_used": 71
           },
           {
             "action": "Complete quest: A Taste from Home",
             "chapter": 7,
             "character_ids": [],
             "conditional": true,
-            "date": "1449-06-15T12:00",
+            "date": "1449-07-03T00:00",
             "gold_delta": 2000,
             "item_deltas": [
               [
@@ -4698,126 +4791,41 @@
               ]
             ],
             "location": "Dagsion; Aguiño",
+            "relief_delta": 0,
             "renown_delta": 50,
             "support_deltas": [],
-            "turn": 24,
-            "turns_used": 8
-          },
-          {
-            "action": "Complete quest: Rare Stone Hunting",
-            "chapter": 7,
-            "character_ids": [],
-            "conditional": true,
-            "date": "1449-06-17T12:00",
-            "gold_delta": 0,
-            "item_deltas": [
-              [
-                "tempest-bow",
-                1
-              ]
-            ],
-            "location": "Dagsion; Masked Woods; Cougar Woodlands",
-            "renown_delta": 80,
-            "support_deltas": [],
-            "turn": 32,
-            "turns_used": 8
-          },
-          {
-            "action": "Complete quest: Legacy of a Legendary Sculptor",
-            "chapter": 7,
-            "character_ids": [],
-            "conditional": true,
-            "date": "1449-06-19T12:00",
-            "gold_delta": 5000,
-            "item_deltas": [
-              [
-                "riding-manual",
-                1
-              ],
-              [
-                "heavy-armor-manual",
-                1
-              ],
-              [
-                "flying-manual",
-                1
-              ]
-            ],
-            "location": "Dagsion; Lower Temple Row; Credna's Branch Temple; Gaura Grassland; Utuna Pass; Lake Brontes; Solel's Temple",
-            "renown_delta": 100,
-            "support_deltas": [],
-            "turn": 40,
-            "turns_used": 8
-          },
-          {
-            "action": "Complete quest: The Artisans of Megaira",
-            "chapter": 7,
-            "character_ids": [],
-            "conditional": true,
-            "date": "1449-06-21T12:00",
-            "gold_delta": 5000,
-            "item_deltas": [],
-            "location": "Dagsion; Megaira",
-            "renown_delta": 130,
-            "support_deltas": [],
-            "turn": 48,
-            "turns_used": 8
+            "turn": 94,
+            "turns_used": 14
           },
           {
             "action": "Complete quest: Trouble at the Gate",
             "chapter": 7,
             "character_ids": [],
             "conditional": true,
-            "date": "1449-06-23T12:00",
+            "date": "1449-07-06T12:00",
             "gold_delta": 3000,
             "item_deltas": [],
             "location": "Dagsion; City Streets; Hugo Stronghold",
+            "relief_delta": 0,
             "renown_delta": 100,
             "support_deltas": [],
-            "turn": 56,
-            "turns_used": 8
-          },
-          {
-            "action": "Complete quest: Fish Are Gross",
-            "chapter": 7,
-            "character_ids": [],
-            "conditional": true,
-            "date": "1449-06-25T12:00",
-            "gold_delta": 3000,
-            "item_deltas": [],
-            "location": "Dagsion; Fina Reef",
-            "renown_delta": 180,
-            "support_deltas": [],
-            "turn": 64,
-            "turns_used": 8
+            "turn": 108,
+            "turns_used": 9
           },
           {
             "action": "Complete quest: Help My Feelings Take Wing",
             "chapter": 7,
             "character_ids": [],
             "conditional": true,
-            "date": "1449-06-27T12:00",
+            "date": "1449-07-08T18:00",
             "gold_delta": 3000,
             "item_deltas": [],
             "location": "Dagsion",
+            "relief_delta": 0,
             "renown_delta": 130,
             "support_deltas": [],
-            "turn": 72,
-            "turns_used": 1
-          },
-          {
-            "action": "Temple audiences",
-            "chapter": 7,
-            "character_ids": [],
-            "conditional": true,
-            "date": "1449-06-27T18:00",
-            "gold_delta": 0,
-            "item_deltas": [],
-            "location": "",
-            "renown_delta": 200,
-            "support_deltas": [],
-            "turn": 73,
-            "turns_used": 2
+            "turn": 117,
+            "turns_used": 0
           },
           {
             "action": "Previous story battle Renown",
@@ -4828,52 +4836,160 @@
             "gold_delta": 0,
             "item_deltas": [],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 500,
             "support_deltas": [],
             "turn": 0,
             "turns_used": 0
           },
           {
-            "action": "Temple audiences",
+            "action": "Complete quest: Huge, Hairy Beasts",
             "chapter": 8,
             "character_ids": [],
             "conditional": true,
             "date": "1449-07-20T12:00",
-            "gold_delta": 0,
-            "item_deltas": [],
-            "location": "",
-            "renown_delta": 200,
+            "gold_delta": 1500,
+            "item_deltas": [
+              [
+                "cadam",
+                2
+              ],
+              [
+                "dates",
+                2
+              ]
+            ],
+            "location": "Dagsion; Moonwatch Pass",
+            "relief_delta": 0,
+            "renown_delta": 80,
             "support_deltas": [],
             "turn": 0,
-            "turns_used": 2
+            "turns_used": 19
+          },
+          {
+            "action": "Complete quest: Blight-Louse Extermination Request",
+            "chapter": 8,
+            "character_ids": [],
+            "conditional": true,
+            "date": "1449-07-25T06:00",
+            "gold_delta": 2500,
+            "item_deltas": [],
+            "location": "Dagsion; Bugs' Burrow",
+            "relief_delta": 0,
+            "renown_delta": 50,
+            "support_deltas": [],
+            "turn": 19,
+            "turns_used": 13
+          },
+          {
+            "action": "Complete quest: Purloined Spellcaster's Tools",
+            "chapter": 8,
+            "character_ids": [],
+            "conditional": true,
+            "date": "1449-07-28T12:00",
+            "gold_delta": 1500,
+            "item_deltas": [
+              [
+                "white-magic-manual",
+                1
+              ]
+            ],
+            "location": "Dagsion; Secret Altar",
+            "relief_delta": 0,
+            "renown_delta": 80,
+            "support_deltas": [],
+            "turn": 32,
+            "turns_used": 14
+          },
+          {
+            "action": "Complete quest: Beasts Blocking the Path Home",
+            "chapter": 8,
+            "character_ids": [],
+            "conditional": true,
+            "date": "1449-08-01T00:00",
+            "gold_delta": 4000,
+            "item_deltas": [],
+            "location": "Dagsion; City Streets; Libertas Stronghold",
+            "relief_delta": 0,
+            "renown_delta": 100,
+            "support_deltas": [],
+            "turn": 46,
+            "turns_used": 15
+          },
+          {
+            "action": "Mars audience (Renown 8)",
+            "chapter": 8,
+            "character_ids": [],
+            "conditional": false,
+            "date": "1449-08-05T00:00",
+            "gold_delta": 0,
+            "item_deltas": [],
+            "location": "Dagsion",
+            "relief_delta": 0,
+            "renown_delta": 50,
+            "support_deltas": [],
+            "turn": 62,
+            "turns_used": 0
+          },
+          {
+            "action": "Smyrnos audience (Renown 8)",
+            "chapter": 8,
+            "character_ids": [],
+            "conditional": false,
+            "date": "1449-08-05T00:00",
+            "gold_delta": 0,
+            "item_deltas": [],
+            "location": "Dagsion",
+            "relief_delta": 0,
+            "renown_delta": 50,
+            "support_deltas": [],
+            "turn": 62,
+            "turns_used": 0
+          },
+          {
+            "action": "Jurah audience (Renown 8)",
+            "chapter": 8,
+            "character_ids": [],
+            "conditional": false,
+            "date": "1449-08-05T00:00",
+            "gold_delta": 0,
+            "item_deltas": [],
+            "location": "Dagsion",
+            "relief_delta": 0,
+            "renown_delta": 50,
+            "support_deltas": [],
+            "turn": 62,
+            "turns_used": 0
+          },
+          {
+            "action": "Kalla audience (Renown 8)",
+            "chapter": 8,
+            "character_ids": [],
+            "conditional": false,
+            "date": "1449-08-05T00:00",
+            "gold_delta": 0,
+            "item_deltas": [],
+            "location": "Dagsion",
+            "relief_delta": 0,
+            "renown_delta": 50,
+            "support_deltas": [],
+            "turn": 62,
+            "turns_used": 0
           },
           {
             "action": "Previous story battle Renown",
             "chapter": 9,
             "character_ids": [],
             "conditional": false,
-            "date": "",
+            "date": "1449-09-03T12:00",
             "gold_delta": 0,
             "item_deltas": [],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 500,
             "support_deltas": [],
             "turn": 0,
             "turns_used": 0
-          },
-          {
-            "action": "Temple audiences",
-            "chapter": 9,
-            "character_ids": [],
-            "conditional": true,
-            "date": "",
-            "gold_delta": 0,
-            "item_deltas": [],
-            "location": "",
-            "renown_delta": 200,
-            "support_deltas": [],
-            "turn": 0,
-            "turns_used": 2
           },
           {
             "action": "Previous story battle Renown",
@@ -4884,24 +5000,71 @@
             "gold_delta": 0,
             "item_deltas": [],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 500,
             "support_deltas": [],
             "turn": 0,
             "turns_used": 0
           },
           {
-            "action": "Temple audiences",
+            "action": "Mars audience (Renown 9)",
             "chapter": 10,
             "character_ids": [],
-            "conditional": true,
-            "date": "1449-09-15T12:00",
+            "conditional": false,
+            "date": "1449-09-16T00:00",
             "gold_delta": 0,
             "item_deltas": [],
-            "location": "",
-            "renown_delta": 200,
+            "location": "Dagsion",
+            "relief_delta": 0,
+            "renown_delta": 50,
             "support_deltas": [],
-            "turn": 0,
-            "turns_used": 2
+            "turn": 2,
+            "turns_used": 0
+          },
+          {
+            "action": "Smyrnos audience (Renown 9)",
+            "chapter": 10,
+            "character_ids": [],
+            "conditional": false,
+            "date": "1449-09-16T00:00",
+            "gold_delta": 0,
+            "item_deltas": [],
+            "location": "Dagsion",
+            "relief_delta": 0,
+            "renown_delta": 50,
+            "support_deltas": [],
+            "turn": 2,
+            "turns_used": 0
+          },
+          {
+            "action": "Jurah audience (Renown 9)",
+            "chapter": 10,
+            "character_ids": [],
+            "conditional": false,
+            "date": "1449-09-16T00:00",
+            "gold_delta": 0,
+            "item_deltas": [],
+            "location": "Dagsion",
+            "relief_delta": 0,
+            "renown_delta": 50,
+            "support_deltas": [],
+            "turn": 2,
+            "turns_used": 0
+          },
+          {
+            "action": "Kalla audience (Renown 9)",
+            "chapter": 10,
+            "character_ids": [],
+            "conditional": false,
+            "date": "1449-09-16T00:00",
+            "gold_delta": 0,
+            "item_deltas": [],
+            "location": "Dagsion",
+            "relief_delta": 0,
+            "renown_delta": 50,
+            "support_deltas": [],
+            "turn": 2,
+            "turns_used": 0
           },
           {
             "action": "Purchase advanced-license",
@@ -4919,6 +5082,7 @@
               ]
             ],
             "location": "Dagsion",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [],
             "turn": 2,
@@ -4940,6 +5104,7 @@
               ]
             ],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [],
             "turn": 2,
@@ -4961,6 +5126,7 @@
               ]
             ],
             "location": "Dagsion",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [],
             "turn": 2,
@@ -4982,6 +5148,7 @@
               ]
             ],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [],
             "turn": 2,
@@ -4992,28 +5159,15 @@
             "chapter": 11,
             "character_ids": [],
             "conditional": false,
-            "date": "",
+            "date": "1449-10-16T12:00",
             "gold_delta": 0,
             "item_deltas": [],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 500,
             "support_deltas": [],
             "turn": 0,
             "turns_used": 0
-          },
-          {
-            "action": "Temple audiences",
-            "chapter": 11,
-            "character_ids": [],
-            "conditional": true,
-            "date": "",
-            "gold_delta": 0,
-            "item_deltas": [],
-            "location": "",
-            "renown_delta": 200,
-            "support_deltas": [],
-            "turn": 0,
-            "turns_used": 2
           },
           {
             "action": "Purchase advanced-license",
@@ -5022,7 +5176,7 @@
               "tialla"
             ],
             "conditional": false,
-            "date": "",
+            "date": "1449-10-16T12:00",
             "gold_delta": -3000,
             "item_deltas": [
               [
@@ -5031,9 +5185,10 @@
               ]
             ],
             "location": "Dagsion",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [],
-            "turn": 2,
+            "turn": 0,
             "turns_used": 0
           },
           {
@@ -5043,7 +5198,7 @@
               "tialla"
             ],
             "conditional": false,
-            "date": "",
+            "date": "1449-10-16T12:00",
             "gold_delta": 0,
             "item_deltas": [
               [
@@ -5052,9 +5207,10 @@
               ]
             ],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [],
-            "turn": 2,
+            "turn": 0,
             "turns_used": 0
           },
           {
@@ -5066,24 +5222,71 @@
             "gold_delta": 0,
             "item_deltas": [],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 500,
             "support_deltas": [],
             "turn": 0,
             "turns_used": 0
           },
           {
-            "action": "Temple audiences",
+            "action": "Mars audience (Renown 10)",
             "chapter": 12,
             "character_ids": [],
-            "conditional": true,
+            "conditional": false,
             "date": "1449-11-04T12:00",
             "gold_delta": 0,
             "item_deltas": [],
-            "location": "",
-            "renown_delta": 200,
+            "location": "Dagsion",
+            "relief_delta": 0,
+            "renown_delta": 50,
             "support_deltas": [],
             "turn": 0,
-            "turns_used": 2
+            "turns_used": 0
+          },
+          {
+            "action": "Smyrnos audience (Renown 10)",
+            "chapter": 12,
+            "character_ids": [],
+            "conditional": false,
+            "date": "1449-11-04T12:00",
+            "gold_delta": 0,
+            "item_deltas": [],
+            "location": "Dagsion",
+            "relief_delta": 0,
+            "renown_delta": 50,
+            "support_deltas": [],
+            "turn": 0,
+            "turns_used": 0
+          },
+          {
+            "action": "Jurah audience (Renown 10)",
+            "chapter": 12,
+            "character_ids": [],
+            "conditional": false,
+            "date": "1449-11-04T12:00",
+            "gold_delta": 0,
+            "item_deltas": [],
+            "location": "Dagsion",
+            "relief_delta": 0,
+            "renown_delta": 50,
+            "support_deltas": [],
+            "turn": 0,
+            "turns_used": 0
+          },
+          {
+            "action": "Kalla audience (Renown 10)",
+            "chapter": 12,
+            "character_ids": [],
+            "conditional": false,
+            "date": "1449-11-04T12:00",
+            "gold_delta": 0,
+            "item_deltas": [],
+            "location": "Dagsion",
+            "relief_delta": 0,
+            "renown_delta": 50,
+            "support_deltas": [],
+            "turn": 0,
+            "turns_used": 0
           }
         ],
         "verified": false
@@ -5964,6 +6167,7 @@
           "method": "lord",
           "planned_chapter": 1,
           "planned_date": "",
+          "quest_acceptance_windows": [],
           "quest_deadlines": [],
           "quest_ids": [],
           "renown_level": 0,
@@ -5984,6 +6188,7 @@
           "method": "auto",
           "planned_chapter": 1,
           "planned_date": "",
+          "quest_acceptance_windows": [],
           "quest_deadlines": [],
           "quest_ids": [],
           "renown_level": 0,
@@ -6004,6 +6209,7 @@
           "method": "auto",
           "planned_chapter": 1,
           "planned_date": "",
+          "quest_acceptance_windows": [],
           "quest_deadlines": [],
           "quest_ids": [],
           "renown_level": 0,

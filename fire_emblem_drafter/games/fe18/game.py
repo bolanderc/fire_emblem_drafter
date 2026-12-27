@@ -29,13 +29,26 @@ SOURCES = {
     "mothers-gift": ("Corroios Fort Ruins after accepting Ultand's Request",),
     "monument-verse": ("Cai: Secret Altar", "Dietrich/Theodora: Atla Peak"),
     "hingosh": ("Baina Oasis market, 1500G",),
+    "blue-ginji": ("World-map gathering and material crates; restore Aurora's main temple",),
+    "jyoppa": ("World-map gathering and material crates; restore Jurah's main temple",),
+    "almamet": ("World-map gathering and material crates; restore Smyrnos's main temple",),
+    "lazanibata": ("World-map gathering and material crates; restore Mars's main temple",),
+    "lightstar": ("World-map gathering and material crates; restore Credna's main temple",),
+    "dakka-monja": ("Vegetable Crate or Luxury Veg. Crate; restore Kalla's main temple",),
+    "dagdan-aegis": ("Dagsion, during Jurah's Request",),
+    "golden-helm": ("Nemea Cavern, during Mars's Request",),
+    "desert-sunstone": ("Dragonbone Tangle, during Credna's Request",),
+    "sandalwood": ("Brigadier Pass, during Kalla's Request",),
+    "building-materials": ("Ribeira, Kassite and restored town markets",),
+    "hakuren": ("World-map gathering and restored town markets",),
+    "angelica": ("Starbirth Garden, Isle of Balor, Pale Raven's Perch; Messalina Orchards market, 1500G",),
     "magic-echo-shard": ("Combat art upgrade materials; acquire through exploration and rewards",),
 }
 QUEST_ITEMS = {"q-067": ("rare-ginji", 1), "q-068": ("mothers-gift", 1), "q-070": ("monument-verse", 1),
                "q-047": ("violet-brooch", 1), "q-043": ("hingosh", 1)}
 LATER = {
-    "talimun": ("para-talimun", 1), "anatolia": ("para-anatolia", 1), "bertrand": ("para-bertrand", 1),
-    "orchel": ("para-orchel", 1), "centurio": ("q-079", 2), "aswan": ("", 5),
+    "talimun": ("para-talimun", 2), "anatolia": ("para-anatolia", 2), "bertrand": ("para-bertrand", 2),
+    "orchel": ("para-orchel", 2), "centurio": ("q-079", 2), "aswan": ("", 5),
     "tahonia": ("", 5), "klapka": ("", 5), "anna": ("para-anna", 2),
 }
 
@@ -70,7 +83,7 @@ def route_recruits(route):
     return result
 
 
-def salvation_recruits(records, routes, quest_ids, assume_all):
+def salvation_recruits(records, routes, quest_ids, assume_all, item_purchase_discount=0, anna_shop_cleared=False):
     result = {}
     for unit in ("eshmel", "hong-hua", "troy"):
         result[unit] = Recruit(unit, "lord" if unit == "eshmel" else "auto", 1, 0, 1, "", 0, 0, 0, (), (), ())
@@ -104,7 +117,9 @@ def salvation_recruits(records, routes, quest_ids, assume_all):
             "klapka": "Complete Theodora's War Arc; keep Klapka alive during the battle with Mahadu.",
             "anna": "Complete Golden Secret, clear its route, and buy out Anna's shop in Part III.",
         }[unit]
-        result[unit] = Recruit(unit, "optional", first, 0, first, "", 0, 0, 0, (), local_quest, (), requirement)
+        gold = (120000 * (100 - item_purchase_discount) // 100
+                if unit == "anna" and not anna_shop_cleared else 0)
+        result[unit] = Recruit(unit, "optional", first, 0, first, "", 0, 0, gold, (), local_quest, (), requirement)
     return result
 
 

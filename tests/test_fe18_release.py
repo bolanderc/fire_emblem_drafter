@@ -138,11 +138,11 @@ class FortuneReleaseTests(unittest.TestCase):
     def test_timed_quest_must_finish_before_deadline(self):
         options = FE18Options("cai", 1, fresh_start=True)
         ledger = Ledger("cai", options)
-        self.assertTrue(ledger.action(10, "Prior activity", turns=36))
+        self.assertTrue(ledger.action(10, "Prior activity", turns=41))
         self.assertFalse(ledger.quest("para-bertrand", 10))
         self.assertNotIn("para-bertrand", ledger.completed_at)
         early = Ledger("cai", options)
-        self.assertTrue(early.action(10, "Prior activity", turns=32))
+        self.assertTrue(early.action(10, "Prior activity", turns=40))
         self.assertTrue(early.quest("para-bertrand", 10))
         self.assertEqual(early.completed_at["para-bertrand"], 10)
 
@@ -161,7 +161,9 @@ class FortuneReleaseTests(unittest.TestCase):
         self.assertIn("q-083", ledger.completed_at)
         options = FE18Options("salvation", 1, starting_gold=100000, include_limited_classes=True)
         ledger = Ledger("salvation", options)
+        from fire_emblem_drafter.games.fe18.calendar import windows
         for chapter in (4, 5, 6):
-            self.assertTrue(ledger.action(chapter, "Reserve all time", turns=ledger.capacity(chapter)))
+            for offset, length, _ in windows("salvation", chapter):
+                self.assertTrue(ledger.action(chapter, "Reserve all time", turns=length, at=offset))
         self.assertIsNone(path_for("cai", recruit, "sentinel", "the-trident", "salvation", options,
                                    random.Random(42), ledger, 2, set()))
