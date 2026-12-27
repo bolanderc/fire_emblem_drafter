@@ -2,6 +2,22 @@
 
 ## [Unreleased]
 
+## [0.12.0] - 2026-12-26
+
+### Added
+
+- Shared random campaign selection, retainer requirements, optional-recruit support requirements, and coverage scopes for all supported games.
+- Campaign-specific core companion lists independent of automatic recruitment, with Shadow Dragon casualty-aware selection.
+- Common coverage reasons, scripted free combatants, eligible support partners, and consistent coverage feasibility reporting.
+
+### Changed
+
+- Default coverage now checks mandatory maps and draft prerequisites. Optional maps remain visible.
+- Scripted solo/tutorial battles permit their designated characters as free combatants, including Micaiah and the Black Knight in Radiant Dawn 1-9.
+- Required lords follow the same free-slot policy across games; internal solver selections still consume counted slots.
+- Game-specific option objects and historical positional constructors remain supported.
+- Six additional fixed-seed snapshots and common contract tests, including all eleven games.
+
 ## [0.11.0] - 2026-12-26
 
 ### Added
