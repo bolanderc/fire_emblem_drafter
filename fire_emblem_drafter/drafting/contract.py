@@ -189,8 +189,7 @@ def annotate(result, options, retainers=()):
     return replace(result, eligible_support_partners=support_partners(result))
 
 
-def unsupported_recruits(result, options):
-    partners = dict(result.eligible_support_partners)
+def support_required_ids(result, options):
     exempt = automatic_ids(result) | {c.id for c in result.characters if c.is_lord or c.free}
     if result.game_id == "fe14":
         from ..games.fe14.data import ROYALS
@@ -198,4 +197,70 @@ def unsupported_recruits(result, options):
             exempt.update(ROYALS)
         elif options.lord_scope == "protagonists":
             exempt.add("azura")
-    return tuple(sorted(unit for unit, members in partners.items() if unit not in exempt and not members))
+    return tuple(sorted(unit for unit, _ in result.eligible_support_partners if unit not in exempt))
+
+
+def family_supports_feasible(result, marriages, complete, validate_partial):
+    """Find a single compatible marriage plan for every required partner."""
+    required = set(result.required_support_character_ids)
+    if not required:
+        return True
+    partners = dict(result.eligible_support_partners)
+    alternatives = defaultdict(set)
+    for support in result.supports:
+        a, b = support.character_ids
+        if b not in partners.get(a, ()):
+            continue
+        conditions = [frozenset(tuple(sorted(pair)) for pair in condition)
+                      for condition in getattr(support, "family_conditions", ())]
+        if getattr(support, "ordinary_support", True):
+            conditions.append(frozenset())
+        for unit in required & {a, b}:
+            alternatives[unit].update(conditions)
+    fixed = frozenset(tuple(sorted(pair)) for pair in marriages)
+    if any(not alternatives[unit] for unit in required):
+        return False
+    if complete:
+        return all(any(condition <= fixed for condition in alternatives[unit]) for unit in required)
+    # Ordinary relationships need no marriage binding. Try constrained
+    # units first and memoize the union of required pair choices.
+    remaining = tuple(sorted((unit for unit in required if frozenset() not in alternatives[unit]),
+                             key=lambda unit: (len(alternatives[unit]), unit)))
+    failed = set()
+
+    def search(index, bindings):
+        if index == len(remaining):
+            return True
+        state = (index, bindings)
+        if state in failed:
+            return False
+        for condition in sorted(alternatives[remaining[index]], key=lambda group: tuple(sorted(group))):
+            merged = bindings | condition
+            if (merged == bindings or validate_partial(tuple(sorted(merged)))) and search(index + 1, merged):
+                return True
+        failed.add(state)
+        return False
+
+    return search(0, fixed)
+
+
+def unsupported_recruits(result, options):
+    required = support_required_ids(result, options)
+    partners = dict(result.eligible_support_partners)
+    missing = tuple(unit for unit in required if not partners[unit])
+    if missing or result.game_id not in ("fe13", "fe14") or not required:
+        return missing
+    marked = replace(result, required_support_character_ids=required)
+    unmarked = replace(marked, required_support_character_ids=())
+    if result.game_id == "fe13":
+        from ..games.fe13.drafting import validate_awakening_marriages
+        validate = lambda pairs: bool(validate_awakening_marriages(unmarked, pairs, complete=False))
+        marriages = result.awakening.required_marriages
+    else:
+        from ..games.fe14.drafting import validate_fates_relationships
+        validate = lambda pairs: bool(validate_fates_relationships(unmarked, pairs, complete=False))
+        marriages = result.fates.required_marriages
+    if family_supports_feasible(marked, marriages, False, validate):
+        return ()
+    ordinary = {unit for support in result.supports if support.ordinary_support for unit in support.character_ids}
+    return tuple(unit for unit in required if unit not in ordinary)

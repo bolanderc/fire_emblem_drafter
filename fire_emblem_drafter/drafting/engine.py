@@ -6,7 +6,7 @@ from typing import Dict, Iterable, List, Tuple
 from ..models import Chapter, Character, Game, RouteChoice
 from .coverage import covering_slots
 from .contract import (DraftSearchExhausted, SIDE_CAMPAIGNS, annotate, is_exempt, map_required,
-                       prerequisite_map_ids, retainer_options, unsupported_recruits)
+                       prerequisite_map_ids, retainer_options, support_required_ids, unsupported_recruits)
 from .options import DraftOptionsInput, normalize_options
 from .result import ChapterCoverage, DraftEntry, DraftResult, PostludeUnlock, RouteResult
 
@@ -220,7 +220,7 @@ def _solve_contract(game, options, retainers, explicit_required):
             return result
         missing = unsupported_recruits(result, options)
         if not missing:
-            return result
+            return replace(result, required_support_character_ids=support_required_ids(result, options))
         unit = missing[0]
         required = set(attempt.required_characters)
         excluded = set(attempt.excluded_characters)

@@ -6,7 +6,7 @@ from dataclasses import replace
 from functools import lru_cache
 
 from ...drafting.engine import _slot_ids
-from ...drafting.contract import map_required
+from ...drafting.contract import family_supports_feasible, map_required
 from ...drafting.options import FE13Options
 from ...drafting.result import (
     AwakeningDetails, ChapterCoverage, ChildParentChoices, ClassAssignment, DraftEntry,
@@ -278,5 +278,11 @@ def validate_awakening_marriages(result, marriages, *, complete=True):
     solution = solve_family(details.avatar_gender, available, selected & CHILDREN, selected, selected,
                             len(selected), details.parent_draft_policy, details.required_marriages + marriages,
                             rules, details.include_dlc_classes, complete)
-    return MarriageValidation(solution is not None, "" if solution is not None else
-                              "The marriages conflict with recruitment, class, parent or marriage requirements")
+    if solution is None:
+        return MarriageValidation(False, "The marriages conflict with recruitment, class, parent or marriage requirements")
+    if result.required_support_character_ids:
+        unmarked = replace(result, required_support_character_ids=())
+        if not family_supports_feasible(result, details.required_marriages + marriages, complete,
+                                       lambda pairs: bool(validate_awakening_marriages(unmarked, pairs, complete=False))):
+            return MarriageValidation(False, "The marriages cannot satisfy all required support partners")
+    return MarriageValidation(True, "")

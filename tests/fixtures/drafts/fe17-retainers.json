@@ -3565,6 +3565,9 @@
         "route_choice_id": null
       }
     ],
+    "required_support_character_ids": [
+      "jean"
+    ],
     "retainer_ids": [
       "clanne",
       "framme",

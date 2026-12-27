@@ -508,6 +508,7 @@ class DraftResult:
     fortunes_weave: Optional[FortuneDetails] = None
     retainer_ids: Tuple[str, ...] = ()
     eligible_support_partners: Tuple[Tuple[str, Tuple[str, ...]], ...] = ()
+    required_support_character_ids: Tuple[str, ...] = ()
 
     @property
     def team_size(self) -> int:

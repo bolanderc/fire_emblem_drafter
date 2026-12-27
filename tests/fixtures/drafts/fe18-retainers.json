@@ -9331,6 +9331,12 @@
         "route_choice_id": null
       }
     ],
+    "required_support_character_ids": [
+      "jester",
+      "loretta",
+      "noctula",
+      "seteth"
+    ],
     "retainer_ids": [
       "peter",
       "tialla"

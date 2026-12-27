@@ -5971,6 +5971,7 @@
         "route_choice_id": null
       }
     ],
+    "required_support_character_ids": [],
     "retainer_ids": [],
     "routes": [],
     "supports": [

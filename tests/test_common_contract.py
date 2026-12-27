@@ -5,7 +5,9 @@ from fire_emblem_drafter import (BaseDraftOptions, FE7, FE8, FE9, FE10, FE11, FE
                                  FE16, FE17, FE18, FE7Options, FE8Options, FE9Options, FE10Options,
                                  FE11Options, FE13Options, FE14Options, FE15Options, FE16Options,
                                  FE17Options, FE18Options, draft)
-from fire_emblem_drafter.drafting.contract import RETAINERS, SCRIPTED_FREE, automatic_ids
+from fire_emblem_drafter.drafting.contract import RETAINERS, SCRIPTED_FREE, automatic_ids, family_supports_feasible
+from fire_emblem_drafter.drafting.result import DraftResult
+from fire_emblem_drafter.models.support import AwakeningSupport
 from fire_emblem_drafter.models import Chapter, Character, Game
 
 
@@ -111,6 +113,26 @@ class CommonDraftContractTests(unittest.TestCase):
         self.assertTrue(result.coverage_feasible)
         result = draft(game, replace(default, team_size=2, required_characters=("a", "b"), coverage_scope="story"))
         self.assertFalse(next(r for r in result.chapter_coverage if r.chapter.id == "extra").coverage_required)
+
+    def test_family_supports_require_one_compatible_marriage_set(self):
+        def family(first, second, parents):
+            return AwakeningSupport((first, second), ("", ""), (),
+                                   family_conditions=((parents,),), ordinary_support=False)
+        def distinct(pairs):
+            people = [unit for pair in pairs for unit in pair]
+            return len(people) == len(set(people))
+        result = DraftResult("fe13", "story", False, (), (),
+                             (family("child-a", "p", ("p", "q")), family("child-b", "p", ("p", "r"))), (),
+                             eligible_support_partners=(("child-a", ("p",)), ("child-b", ("p",)),
+                                                        ("p", ("child-a", "child-b"))),
+                             required_support_character_ids=("child-a", "child-b"))
+        self.assertFalse(family_supports_feasible(result, (), False, distinct))
+        self.assertFalse(family_supports_feasible(result, (("p", "q"),), True, distinct))
+        ordinary = AwakeningSupport(("child-b", "p"), ("", ""), ())
+        valid = replace(result, supports=(result.supports[0], ordinary))
+        self.assertTrue(family_supports_feasible(valid, (), False, distinct))
+        self.assertTrue(family_supports_feasible(valid, (("p", "q"),), True, distinct))
+        self.assertFalse(family_supports_feasible(valid, (("p", "r"),), True, distinct))
 
     def test_typed_positional_and_unsupported_options(self):
         self.assertTrue(FE8Options("eirika", 8, False, True, (), (), {}, 42, True, True).include_postlude)

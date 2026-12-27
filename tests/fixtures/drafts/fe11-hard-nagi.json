@@ -3049,6 +3049,7 @@
         "route_choice_id": "nagi"
       }
     ],
+    "required_support_character_ids": [],
     "retainer_ids": [],
     "routes": [
       {

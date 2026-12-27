@@ -6,7 +6,7 @@ from dataclasses import replace
 from functools import lru_cache
 
 from ...drafting.engine import _slot_ids
-from ...drafting.contract import map_required
+from ...drafting.contract import family_supports_feasible, map_required
 from ...drafting.result import (
     ChapterCoverage, ChildParentChoices, ClassAssignment, DraftEntry, DraftResult,
     FatesClassChoice, FatesClassRequirements, FatesDetails, MarriageValidation,
@@ -318,5 +318,11 @@ def validate_fates_relationships(result, marriages=(), friendships=(), *, comple
                   for requirement in details.class_requirements)
     solution = solver.solve(details.required_marriages + marriages, details.required_friendships + friendships,
                             rules, complete=complete)
-    return MarriageValidation(solution is not None, "" if solution is not None else
-                              "Relationships conflict with recruitment, marriage, friendship or class requirements")
+    if solution is None:
+        return MarriageValidation(False, "Relationships conflict with recruitment, marriage, friendship or class requirements")
+    if result.required_support_character_ids:
+        unmarked = replace(result, required_support_character_ids=())
+        if not family_supports_feasible(result, details.required_marriages + marriages, complete,
+                                       lambda pairs: bool(validate_fates_relationships(unmarked, pairs, friendships, complete=False))):
+            return MarriageValidation(False, "The relationships cannot satisfy all required support partners")
+    return MarriageValidation(True, "")

@@ -89,7 +89,7 @@ Import the matching options type from `fire_emblem_drafter` and pass it to `draf
 | `new_game_plus` | FE10: permit Pelleas and Lehran after loading Clear Data (default `False`) |
 | `transferred_a_supports` | FE10: tuple of FE9 A-support character ID pairs (default empty) |
 | `include_gaidens` | FE11: permit feasible gaiden recruits (default `False`) |
-| `randomize_classes` | FE8: choose legal promotion paths. FE9: choose promotion weapon types. FE11: assign tier-legal reclasses. FE13: choose legal base/special classes and promotions. FE16: select legal final classes and development paths. FE17: select legal final classes using assigned Emblems. FE18: select final classes and certification paths (default `False`) |
+| `randomize_classes` | FE8: choose legal promotion paths. FE9: choose promotion weapon types. FE11: assign tier-legal reclasses. FE13 and FE14: choose legal base/special classes and promotions. FE15: choose development branches. FE16: select legal final classes and development paths. FE17: select legal final classes using assigned Emblems. FE18: select final classes and certification paths (default `False`) |
 | `include_children` | FE13: permit optional child recruits; Lucina remains available (default `True`) |
 | `avatar_gender` | FE13, FE14, FE16, FE18: `male`, `female`, or `random` (default). FE18 also accepts `m` and `f` |
 | `parent_draft_policy` | FE13: `any` (default), `fixed`, or `both` |
@@ -154,7 +154,7 @@ assert result.coverage_feasible
 
 ### Support-partner rule
 
-`require_recruit_supports=True` requires each optional recruit in the selected team to have a reachable native support partner within that team, including required free lords. Lords and mandatory automatic recruits can furnish partners and are exempt from needing one themselves. Optional retainers are subject to the same rule as other optional recruits. Fortune's Weave requires a conversation, and Shadow Dragon requires attainable support points. `eligible_support_partners` reports the qualifying pairs, while each game's native support result retains its own bonus and relationship details.
+`require_recruit_supports=True` requires each optional recruit in the selected team to have a reachable native support partner within that team, including required free lords. Lords and mandatory automatic recruits can furnish partners and are exempt from needing one themselves. Optional retainers are subject to the same rule as other optional recruits. Fortune's Weave requires a conversation, and Shadow Dragon requires attainable support points. `eligible_support_partners` reports the qualifying pairs, while each game's native support result retains its own bonus and relationship details. Awakening and Fates validate that all required partners can exist under one compatible set of marriages, including when the player calls the relationship validator.
 
 The shared roster search considers additional partner selections and alternate rosters when an initial draw cannot meet the constraints. The bounded search raises `DraftSearchExhausted` (a `ValueError` subclass) when it reaches its limit without establishing feasibility. FE18 resource scheduling continues to report conditional estimates where exact in-game schedules remain unverified.
 
