@@ -1,14 +1,17 @@
 {
   "options": {
+    "anna_shop_cleared": false,
     "avatar_gender": "random",
     "campaign": "cai",
     "campaign_pool": null,
     "completed_quests": null,
     "completed_routes": null,
     "coverage_scope": "required",
+    "dining_discount": 0,
     "excluded_characters": [],
     "fresh_start": false,
     "include_limited_classes": false,
+    "item_purchase_discount": 0,
     "lords_count_toward_size": true,
     "prior_drafts": [],
     "prior_recruits": null,
@@ -245,6 +248,7 @@
             "nydine",
             "olympia",
             "peter",
+            "seteth",
             "simon",
             "sirocco",
             "sofia",
@@ -271,6 +275,7 @@
         "usable_character_ids": [
           "noctula",
           "peter",
+          "seteth",
           "tialla"
         ]
       },
@@ -1134,18 +1139,43 @@
       {
         "chapter": {
           "available_character_ids": [
+            "alexandra",
+            "benditz",
             "cai",
             "catania",
+            "dadao",
             "dante",
+            "esmeralda",
+            "fianna",
             "goliath",
             "guzran",
+            "halvin",
+            "inyoni",
             "io",
+            "jasmine",
+            "kiroc",
+            "lilian",
+            "loretta",
+            "ludia",
+            "lysander",
+            "majide",
+            "mikaela",
+            "mu",
+            "nezha",
             "ninae",
+            "noctula",
+            "nuzzuo",
             "nydine",
+            "olympia",
             "peter",
+            "seteth",
+            "simon",
+            "sirocco",
             "sofia",
             "tialla",
-            "yang-jie"
+            "ultand",
+            "yang-jie",
+            "zarcone"
           ],
           "campaign": "cai",
           "free_guest_character_ids": [],
@@ -1153,7 +1183,7 @@
           "linked_game_ids": [],
           "minimum_clear_difficulty": "",
           "name": "Jester's Request: Bale Lacerators",
-          "number": "3",
+          "number": "9",
           "optional": true,
           "requirement": "",
           "requires_prelude": false,
@@ -1163,25 +1193,53 @@
         "coverage_required": true,
         "scripted_free_character_ids": [],
         "usable_character_ids": [
+          "loretta",
+          "noctula",
           "peter",
+          "seteth",
           "tialla"
         ]
       },
       {
         "chapter": {
           "available_character_ids": [
+            "alexandra",
+            "benditz",
             "cai",
             "catania",
+            "dadao",
             "dante",
+            "esmeralda",
+            "fianna",
             "goliath",
             "guzran",
+            "halvin",
+            "inyoni",
             "io",
+            "jasmine",
+            "kiroc",
+            "lilian",
+            "loretta",
+            "ludia",
+            "lysander",
+            "majide",
+            "mikaela",
+            "mu",
+            "nezha",
             "ninae",
+            "noctula",
+            "nuzzuo",
             "nydine",
+            "olympia",
             "peter",
+            "seteth",
+            "simon",
+            "sirocco",
             "sofia",
             "tialla",
-            "yang-jie"
+            "ultand",
+            "yang-jie",
+            "zarcone"
           ],
           "campaign": "cai",
           "free_guest_character_ids": [],
@@ -1189,7 +1247,7 @@
           "linked_game_ids": [],
           "minimum_clear_difficulty": "",
           "name": "Jester's Request: Corpse-Gaol Dunanzo",
-          "number": "3",
+          "number": "9",
           "optional": true,
           "requirement": "",
           "requires_prelude": false,
@@ -1199,25 +1257,53 @@
         "coverage_required": true,
         "scripted_free_character_ids": [],
         "usable_character_ids": [
+          "loretta",
+          "noctula",
           "peter",
+          "seteth",
           "tialla"
         ]
       },
       {
         "chapter": {
           "available_character_ids": [
+            "alexandra",
+            "benditz",
             "cai",
             "catania",
+            "dadao",
             "dante",
+            "esmeralda",
+            "fianna",
             "goliath",
             "guzran",
+            "halvin",
+            "inyoni",
             "io",
+            "jasmine",
+            "kiroc",
+            "lilian",
+            "loretta",
+            "ludia",
+            "lysander",
+            "majide",
+            "mikaela",
+            "mu",
+            "nezha",
             "ninae",
+            "noctula",
+            "nuzzuo",
             "nydine",
+            "olympia",
             "peter",
+            "seteth",
+            "simon",
+            "sirocco",
             "sofia",
             "tialla",
-            "yang-jie"
+            "ultand",
+            "yang-jie",
+            "zarcone"
           ],
           "campaign": "cai",
           "free_guest_character_ids": [],
@@ -1225,7 +1311,7 @@
           "linked_game_ids": [],
           "minimum_clear_difficulty": "",
           "name": "Jester's Request: Underworld Wanderers",
-          "number": "3",
+          "number": "9",
           "optional": true,
           "requirement": "",
           "requires_prelude": false,
@@ -1235,7 +1321,10 @@
         "coverage_required": true,
         "scripted_free_character_ids": [],
         "usable_character_ids": [
+          "loretta",
+          "noctula",
           "peter",
+          "seteth",
           "tialla"
         ]
       },
@@ -1606,6 +1695,7 @@
             "nydine",
             "olympia",
             "peter",
+            "seteth",
             "simon",
             "sirocco",
             "sofia",
@@ -1632,6 +1722,7 @@
         "usable_character_ids": [
           "noctula",
           "peter",
+          "seteth",
           "tialla"
         ]
       },
@@ -3572,7 +3663,7 @@
             "postlude_minimum_clears": 0,
             "postlude_unlock": "",
             "recruitment_chapter_ids": [
-              "cai:part1:7"
+              "cai:part1:6"
             ],
             "recruitment_requirement": "",
             "support_partner_ids": [
@@ -3704,52 +3795,52 @@
           ],
           [
             3,
-            26,
+            24,
             32
           ],
           [
             4,
-            24,
+            18,
             24
           ],
           [
             5,
-            96,
+            94,
             104
           ],
           [
             6,
-            114,
+            62,
             120
           ],
           [
             7,
-            90,
+            54,
             120
           ],
           [
             8,
-            26,
+            34,
             172
           ],
           [
             9,
-            2,
+            14,
             32
           ],
           [
             10,
-            2,
+            0,
             120
           ],
           [
             11,
-            2,
+            0,
             28
           ],
           [
             12,
-            2,
+            0,
             92
           ]
         ],
@@ -3831,36 +3922,35 @@
           "q-110"
         ],
         "conditional_requirements": [
-          "Confirm meal ingredients and support gain.",
-          "Confirm quest 'A Bouquet of Eternal Love' travel, timing and prerequisites in game.",
-          "Confirm quest 'A Peculiar Message' travel, timing and prerequisites in game.",
-          "Confirm quest 'Beasts Blocking the Path Home' travel, timing and prerequisites in game.",
-          "Confirm quest 'Bringing Peace' travel, timing and prerequisites in game.",
-          "Confirm quest 'Cleaning an Abandoned House' travel, timing and prerequisites in game.",
-          "Confirm quest 'Fish Are Gross' travel, timing and prerequisites in game.",
-          "Confirm quest 'Furious Vengeance' travel, timing and prerequisites in game.",
-          "Confirm quest 'Help My Feelings Take Wing' travel, timing and prerequisites in game.",
-          "Confirm quest 'Helping a Bug Hater' travel, timing and prerequisites in game.",
-          "Confirm quest 'Hidden Memories' travel, timing and prerequisites in game.",
-          "Confirm quest 'Lost Hair Clip' travel, timing and prerequisites in game.",
-          "Confirm quest 'Lost Temple Cat' travel, timing and prerequisites in game.",
-          "Confirm quest 'Request to Capture Orniuses' travel, timing and prerequisites in game.",
-          "Confirm quest 'Seteth's Request' travel, timing and prerequisites in game.",
-          "Confirm quest 'The Artisans of Megaira' travel, timing and prerequisites in game.",
-          "Confirm quest 'The Fabled Sunset' travel, timing and prerequisites in game.",
-          "Confirm quest 'The Missing Granddaughter' travel, timing and prerequisites in game.",
-          "Confirm quest 'Trouble at the Gate' travel, timing and prerequisites in game.",
-          "Confirm quest 'Vegetables for Arago Guests' travel, timing and prerequisites in game.",
-          "Confirm quest 'Vegetables for Saramis Guests' travel, timing and prerequisites in game.",
-          "Confirm temple audience availability during this chapter.",
+          "Confirm inherited posthouse access before buying carriage tickets.",
+          "Confirm quest 'A Bouquet of Eternal Love' graph-based travel, roads and prerequisites in game.",
+          "Confirm quest 'A Peculiar Message' graph-based travel, roads and prerequisites in game.",
+          "Confirm quest 'Beasts Blocking the Path Home' graph-based travel, roads and prerequisites in game.",
+          "Confirm quest 'Bringing Peace' graph-based travel, roads and prerequisites in game.",
+          "Confirm quest 'Cleaning an Abandoned House' graph-based travel, roads and prerequisites in game.",
+          "Confirm quest 'Fish Are Gross' graph-based travel, roads and prerequisites in game.",
+          "Confirm quest 'Furious Vengeance' graph-based travel, roads and prerequisites in game.",
+          "Confirm quest 'Help My Feelings Take Wing' graph-based travel, roads and prerequisites in game.",
+          "Confirm quest 'Helping a Bug Hater' graph-based travel, roads and prerequisites in game.",
+          "Confirm quest 'Hidden Memories' graph-based travel, roads and prerequisites in game.",
+          "Confirm quest 'Lost Hair Clip' graph-based travel, roads and prerequisites in game.",
+          "Confirm quest 'Lost Temple Cat' graph-based travel, roads and prerequisites in game.",
+          "Confirm quest 'Request to Capture Orniuses' graph-based travel, roads and prerequisites in game.",
+          "Confirm quest 'Seteth's Request' estimated travel: map alias or route unlock unresolved, roads and prerequisites in game.",
+          "Confirm quest 'The Artisans of Megaira' graph-based travel, roads and prerequisites in game.",
+          "Confirm quest 'The Fabled Sunset' graph-based travel, roads and prerequisites in game.",
+          "Confirm quest 'The Missing Granddaughter' graph-based travel, roads and prerequisites in game.",
+          "Confirm quest 'Trouble at the Gate' graph-based travel, roads and prerequisites in game.",
+          "Confirm quest 'Vegetables for Arago Guests' graph-based travel, roads and prerequisites in game.",
+          "Confirm quest 'Vegetables for Saramis Guests' graph-based travel, roads and prerequisites in game.",
           "Obtain 2 iron-sword from Dagsion Armory; Regia, Callianeira Port, Alecto, Grand Aragon, Breston; Dagsion (1500G); Grand Aragon (1350G); Grand Aragon (750G); Saint Merida Branch (1500G); Alecto (1200G); Alecto (3000G); Callianeira Port (1200G); Callianeira Port (750G); Zoste (750G); Osiris (750G); Breston (1500G); Breston (3000G)",
-          "Obtain a liked gift for jester within the allocated 300G.",
-          "Obtain a liked gift for loretta within the allocated 300G.",
           "Obtain a liked gift for noctula within the allocated 300G.",
-          "Obtain a liked gift for seteth within the allocated 300G.",
+          "Obtain coffee-pastries for loretta at the documented price; confirm stock.",
+          "Obtain garum for jester at the documented price; confirm stock.",
+          "Obtain young-ghosh for seteth at the documented price; confirm stock.",
           "Prior shared quest completion is assumed unless supplied explicitly."
         ],
-        "gold_remaining": 135250,
+        "gold_remaining": 144380,
         "inventory": [
           [
             "baal-pike",
@@ -4266,15 +4356,15 @@
           ],
           [
             "q-076",
-            3
+            9
           ],
           [
             "q-077",
-            3
+            9
           ],
           [
             "q-078",
-            3
+            9
           ],
           [
             "q-092",
@@ -4353,7 +4443,8 @@
             8
           ]
         ],
-        "renown_points": 12400,
+        "relief_points": 0,
+        "renown_points": 10800,
         "schedule": [
           {
             "action": "Previous story battle Renown",
@@ -4364,6 +4455,7 @@
             "gold_delta": 0,
             "item_deltas": [],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 500,
             "support_deltas": [],
             "turn": 0,
@@ -4383,6 +4475,7 @@
               ]
             ],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [],
             "turn": 0,
@@ -4402,6 +4495,7 @@
               ]
             ],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [],
             "turn": 0,
@@ -4412,10 +4506,11 @@
             "chapter": 3,
             "character_ids": [],
             "conditional": false,
-            "date": "",
+            "date": "1449-02-20T12:00",
             "gold_delta": 0,
             "item_deltas": [],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 500,
             "support_deltas": [],
             "turn": 0,
@@ -4426,7 +4521,7 @@
             "chapter": 3,
             "character_ids": [],
             "conditional": true,
-            "date": "",
+            "date": "1449-02-20T12:00",
             "gold_delta": 0,
             "item_deltas": [
               [
@@ -4435,6 +4530,7 @@
               ]
             ],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 10,
             "support_deltas": [],
             "turn": 0,
@@ -4445,7 +4541,7 @@
             "chapter": 3,
             "character_ids": [],
             "conditional": true,
-            "date": "",
+            "date": "1449-02-20T12:00",
             "gold_delta": 0,
             "item_deltas": [
               [
@@ -4454,49 +4550,8 @@
               ]
             ],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 10,
-            "support_deltas": [],
-            "turn": 0,
-            "turns_used": 0
-          },
-          {
-            "action": "Prior quest reward: Jester's Request: Bale Lacerators",
-            "chapter": 3,
-            "character_ids": [],
-            "conditional": true,
-            "date": "",
-            "gold_delta": 0,
-            "item_deltas": [],
-            "location": "",
-            "renown_delta": 0,
-            "support_deltas": [],
-            "turn": 0,
-            "turns_used": 0
-          },
-          {
-            "action": "Prior quest reward: Jester's Request: Corpse-Gaol Dunanzo",
-            "chapter": 3,
-            "character_ids": [],
-            "conditional": true,
-            "date": "",
-            "gold_delta": 0,
-            "item_deltas": [],
-            "location": "",
-            "renown_delta": 0,
-            "support_deltas": [],
-            "turn": 0,
-            "turns_used": 0
-          },
-          {
-            "action": "Prior quest reward: Jester's Request: Underworld Wanderers",
-            "chapter": 3,
-            "character_ids": [],
-            "conditional": true,
-            "date": "",
-            "gold_delta": 0,
-            "item_deltas": [],
-            "location": "",
-            "renown_delta": 0,
             "support_deltas": [],
             "turn": 0,
             "turns_used": 0
@@ -4506,10 +4561,11 @@
             "chapter": 3,
             "character_ids": [],
             "conditional": true,
-            "date": "",
+            "date": "1449-02-20T12:00",
             "gold_delta": 550,
             "item_deltas": [],
             "location": "Niraga Mine",
+            "relief_delta": 0,
             "renown_delta": 100,
             "support_deltas": [],
             "turn": 0,
@@ -4520,40 +4576,43 @@
             "chapter": 3,
             "character_ids": [],
             "conditional": true,
-            "date": "",
+            "date": "1449-02-22T12:00",
             "gold_delta": 550,
             "item_deltas": [],
             "location": "Dagsion; City Streets; Rolling Breeze Hill",
+            "relief_delta": 0,
             "renown_delta": 130,
             "support_deltas": [],
             "turn": 8,
-            "turns_used": 8
+            "turns_used": 7
           },
           {
             "action": "Complete quest: The Fabled Sunset",
             "chapter": 3,
             "character_ids": [],
             "conditional": true,
-            "date": "",
+            "date": "1449-02-24T06:00",
             "gold_delta": 550,
             "item_deltas": [],
             "location": "Dagsion; City Streets; Magnus Plateau",
+            "relief_delta": 0,
             "renown_delta": 130,
             "support_deltas": [],
-            "turn": 16,
-            "turns_used": 8
+            "turn": 15,
+            "turns_used": 9
           },
           {
-            "action": "Present liked gift",
+            "action": "Present liked gift: garum",
             "chapter": 3,
             "character_ids": [
               "jester"
             ],
             "conditional": true,
-            "date": "",
-            "gold_delta": -300,
+            "date": "1449-02-26T12:00",
+            "gold_delta": -50,
             "item_deltas": [],
             "location": "Dagsion",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [
               [
@@ -4568,55 +4627,14 @@
             "action": "Present liked gift",
             "chapter": 3,
             "character_ids": [
-              "loretta"
-            ],
-            "conditional": true,
-            "date": "",
-            "gold_delta": -300,
-            "item_deltas": [],
-            "location": "Dagsion",
-            "renown_delta": 0,
-            "support_deltas": [
-              [
-                "loretta",
-                65
-              ]
-            ],
-            "turn": 24,
-            "turns_used": 0
-          },
-          {
-            "action": "Present liked gift",
-            "chapter": 3,
-            "character_ids": [
-              "seteth"
-            ],
-            "conditional": true,
-            "date": "",
-            "gold_delta": -300,
-            "item_deltas": [],
-            "location": "Dagsion",
-            "renown_delta": 0,
-            "support_deltas": [
-              [
-                "seteth",
-                65
-              ]
-            ],
-            "turn": 24,
-            "turns_used": 0
-          },
-          {
-            "action": "Present liked gift",
-            "chapter": 3,
-            "character_ids": [
               "noctula"
             ],
             "conditional": true,
-            "date": "",
+            "date": "1449-02-26T12:00",
             "gold_delta": -300,
             "item_deltas": [],
             "location": "Dagsion",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [
               [
@@ -4631,48 +4649,45 @@
             "action": "Share meal",
             "chapter": 3,
             "character_ids": [
-              "jester",
-              "loretta"
+              "jester"
             ],
-            "conditional": true,
-            "date": "",
-            "gold_delta": -200,
+            "conditional": false,
+            "date": "1449-02-26T12:00",
+            "gold_delta": -300,
             "item_deltas": [],
             "location": "Dagsion",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [
               [
                 "jester",
                 40
-              ],
-              [
-                "loretta",
-                40
               ]
             ],
             "turn": 24,
-            "turns_used": 1
+            "turns_used": 0
           },
           {
             "action": "Share meal",
             "chapter": 3,
             "character_ids": [
-              "seteth"
+              "jester"
             ],
-            "conditional": true,
-            "date": "",
-            "gold_delta": -200,
+            "conditional": false,
+            "date": "1449-02-26T12:00",
+            "gold_delta": -300,
             "item_deltas": [],
             "location": "Dagsion",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [
               [
-                "seteth",
+                "jester",
                 40
               ]
             ],
-            "turn": 25,
-            "turns_used": 1
+            "turn": 24,
+            "turns_used": 0
           },
           {
             "action": "Previous story battle Renown",
@@ -4683,6 +4698,7 @@
             "gold_delta": 0,
             "item_deltas": [],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 500,
             "support_deltas": [],
             "turn": 0,
@@ -4702,6 +4718,7 @@
               ]
             ],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 30,
             "support_deltas": [],
             "turn": 0,
@@ -4721,6 +4738,7 @@
               ]
             ],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 30,
             "support_deltas": [],
             "turn": 0,
@@ -4735,6 +4753,7 @@
             "gold_delta": 600,
             "item_deltas": [],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 30,
             "support_deltas": [],
             "turn": 0,
@@ -4754,6 +4773,7 @@
               ]
             ],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 30,
             "support_deltas": [],
             "turn": 0,
@@ -4768,6 +4788,7 @@
             "gold_delta": 5000,
             "item_deltas": [],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 30,
             "support_deltas": [],
             "turn": 0,
@@ -4787,6 +4808,7 @@
               ]
             ],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 30,
             "support_deltas": [],
             "turn": 0,
@@ -4806,9 +4828,394 @@
               ]
             ],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 30,
             "support_deltas": [],
             "turn": 0,
+            "turns_used": 0
+          },
+          {
+            "action": "Complete quest: Cleaning an Abandoned House",
+            "chapter": 4,
+            "character_ids": [],
+            "conditional": true,
+            "date": "1449-03-01T12:00",
+            "gold_delta": 1500,
+            "item_deltas": [],
+            "location": "Dagsion; Stable; Forsaken Lakehouse",
+            "relief_delta": 0,
+            "renown_delta": 130,
+            "support_deltas": [],
+            "turn": 0,
+            "turns_used": 7
+          },
+          {
+            "action": "Complete quest: The Missing Granddaughter",
+            "chapter": 4,
+            "character_ids": [],
+            "conditional": true,
+            "date": "1449-03-03T06:00",
+            "gold_delta": 1500,
+            "item_deltas": [],
+            "location": "Dagsion; Arena",
+            "relief_delta": 0,
+            "renown_delta": 100,
+            "support_deltas": [],
+            "turn": 7,
+            "turns_used": 0
+          },
+          {
+            "action": "Present liked gift: garum",
+            "chapter": 4,
+            "character_ids": [
+              "jester"
+            ],
+            "conditional": true,
+            "date": "1449-03-03T06:00",
+            "gold_delta": -50,
+            "item_deltas": [],
+            "location": "Dagsion",
+            "relief_delta": 0,
+            "renown_delta": 0,
+            "support_deltas": [
+              [
+                "jester",
+                65
+              ]
+            ],
+            "turn": 7,
+            "turns_used": 0
+          },
+          {
+            "action": "Present liked gift: coffee-pastries",
+            "chapter": 4,
+            "character_ids": [
+              "loretta"
+            ],
+            "conditional": true,
+            "date": "1449-03-03T06:00",
+            "gold_delta": -30,
+            "item_deltas": [],
+            "location": "Dagsion",
+            "relief_delta": 0,
+            "renown_delta": 0,
+            "support_deltas": [
+              [
+                "loretta",
+                65
+              ]
+            ],
+            "turn": 7,
+            "turns_used": 0
+          },
+          {
+            "action": "Present liked gift: young-ghosh",
+            "chapter": 4,
+            "character_ids": [
+              "seteth"
+            ],
+            "conditional": true,
+            "date": "1449-03-03T06:00",
+            "gold_delta": -50,
+            "item_deltas": [],
+            "location": "Dagsion",
+            "relief_delta": 0,
+            "renown_delta": 0,
+            "support_deltas": [
+              [
+                "seteth",
+                65
+              ]
+            ],
+            "turn": 7,
+            "turns_used": 0
+          },
+          {
+            "action": "Share meal",
+            "chapter": 4,
+            "character_ids": [
+              "loretta",
+              "seteth"
+            ],
+            "conditional": false,
+            "date": "1449-03-03T06:00",
+            "gold_delta": -300,
+            "item_deltas": [],
+            "location": "Dagsion",
+            "relief_delta": 0,
+            "renown_delta": 0,
+            "support_deltas": [
+              [
+                "loretta",
+                40
+              ],
+              [
+                "seteth",
+                40
+              ]
+            ],
+            "turn": 7,
+            "turns_used": 0
+          },
+          {
+            "action": "Share meal",
+            "chapter": 4,
+            "character_ids": [
+              "loretta",
+              "seteth"
+            ],
+            "conditional": false,
+            "date": "1449-03-03T06:00",
+            "gold_delta": -300,
+            "item_deltas": [],
+            "location": "Dagsion",
+            "relief_delta": 0,
+            "renown_delta": 0,
+            "support_deltas": [
+              [
+                "loretta",
+                40
+              ],
+              [
+                "seteth",
+                40
+              ]
+            ],
+            "turn": 7,
+            "turns_used": 0
+          },
+          {
+            "action": "Share meal",
+            "chapter": 4,
+            "character_ids": [
+              "loretta",
+              "seteth"
+            ],
+            "conditional": false,
+            "date": "1449-03-03T06:00",
+            "gold_delta": -300,
+            "item_deltas": [],
+            "location": "Dagsion",
+            "relief_delta": 0,
+            "renown_delta": 0,
+            "support_deltas": [
+              [
+                "loretta",
+                40
+              ],
+              [
+                "seteth",
+                40
+              ]
+            ],
+            "turn": 7,
+            "turns_used": 0
+          },
+          {
+            "action": "Present liked gift: garum",
+            "chapter": 4,
+            "character_ids": [
+              "jester"
+            ],
+            "conditional": true,
+            "date": "1449-03-04T00:00",
+            "gold_delta": -50,
+            "item_deltas": [],
+            "location": "Dagsion",
+            "relief_delta": 0,
+            "renown_delta": 0,
+            "support_deltas": [
+              [
+                "jester",
+                65
+              ]
+            ],
+            "turn": 10,
+            "turns_used": 0
+          },
+          {
+            "action": "Present liked gift: coffee-pastries",
+            "chapter": 4,
+            "character_ids": [
+              "loretta"
+            ],
+            "conditional": true,
+            "date": "1449-03-04T00:00",
+            "gold_delta": -30,
+            "item_deltas": [],
+            "location": "Dagsion",
+            "relief_delta": 0,
+            "renown_delta": 0,
+            "support_deltas": [
+              [
+                "loretta",
+                65
+              ]
+            ],
+            "turn": 10,
+            "turns_used": 0
+          },
+          {
+            "action": "Present liked gift: young-ghosh",
+            "chapter": 4,
+            "character_ids": [
+              "seteth"
+            ],
+            "conditional": true,
+            "date": "1449-03-04T00:00",
+            "gold_delta": -50,
+            "item_deltas": [],
+            "location": "Dagsion",
+            "relief_delta": 0,
+            "renown_delta": 0,
+            "support_deltas": [
+              [
+                "seteth",
+                65
+              ]
+            ],
+            "turn": 10,
+            "turns_used": 0
+          },
+          {
+            "action": "Share meal",
+            "chapter": 4,
+            "character_ids": [
+              "loretta",
+              "seteth"
+            ],
+            "conditional": false,
+            "date": "1449-03-04T00:00",
+            "gold_delta": -150,
+            "item_deltas": [],
+            "location": "Dagsion",
+            "relief_delta": 0,
+            "renown_delta": 0,
+            "support_deltas": [
+              [
+                "loretta",
+                40
+              ],
+              [
+                "seteth",
+                40
+              ]
+            ],
+            "turn": 10,
+            "turns_used": 0
+          },
+          {
+            "action": "Share meal",
+            "chapter": 4,
+            "character_ids": [
+              "jester",
+              "loretta"
+            ],
+            "conditional": false,
+            "date": "1449-03-04T00:00",
+            "gold_delta": -150,
+            "item_deltas": [],
+            "location": "Dagsion",
+            "relief_delta": 0,
+            "renown_delta": 0,
+            "support_deltas": [
+              [
+                "jester",
+                40
+              ],
+              [
+                "loretta",
+                40
+              ]
+            ],
+            "turn": 10,
+            "turns_used": 0
+          },
+          {
+            "action": "Share meal",
+            "chapter": 4,
+            "character_ids": [
+              "seteth",
+              "jester"
+            ],
+            "conditional": false,
+            "date": "1449-03-04T00:00",
+            "gold_delta": -150,
+            "item_deltas": [],
+            "location": "Dagsion",
+            "relief_delta": 0,
+            "renown_delta": 0,
+            "support_deltas": [
+              [
+                "seteth",
+                40
+              ],
+              [
+                "jester",
+                40
+              ]
+            ],
+            "turn": 10,
+            "turns_used": 0
+          },
+          {
+            "action": "Mars audience (Renown 2)",
+            "chapter": 4,
+            "character_ids": [],
+            "conditional": false,
+            "date": "1449-03-04T00:00",
+            "gold_delta": 0,
+            "item_deltas": [],
+            "location": "Dagsion",
+            "relief_delta": 0,
+            "renown_delta": 50,
+            "support_deltas": [],
+            "turn": 10,
+            "turns_used": 0
+          },
+          {
+            "action": "Smyrnos audience (Renown 2)",
+            "chapter": 4,
+            "character_ids": [],
+            "conditional": false,
+            "date": "1449-03-04T00:00",
+            "gold_delta": 0,
+            "item_deltas": [],
+            "location": "Dagsion",
+            "relief_delta": 0,
+            "renown_delta": 50,
+            "support_deltas": [],
+            "turn": 10,
+            "turns_used": 0
+          },
+          {
+            "action": "Jurah audience (Renown 2)",
+            "chapter": 4,
+            "character_ids": [],
+            "conditional": false,
+            "date": "1449-03-04T00:00",
+            "gold_delta": 0,
+            "item_deltas": [],
+            "location": "Dagsion",
+            "relief_delta": 0,
+            "renown_delta": 50,
+            "support_deltas": [],
+            "turn": 10,
+            "turns_used": 0
+          },
+          {
+            "action": "Kalla audience (Renown 2)",
+            "chapter": 4,
+            "character_ids": [],
+            "conditional": false,
+            "date": "1449-03-04T00:00",
+            "gold_delta": 0,
+            "item_deltas": [],
+            "location": "Dagsion",
+            "relief_delta": 0,
+            "renown_delta": 50,
+            "support_deltas": [],
+            "turn": 10,
             "turns_used": 0
           },
           {
@@ -4816,41 +5223,14 @@
             "chapter": 4,
             "character_ids": [],
             "conditional": true,
-            "date": "1449-03-01T12:00",
+            "date": "1449-03-04T00:00",
             "gold_delta": 0,
             "item_deltas": [],
             "location": "Mount Ouranos; Mount Orgus Trail",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [],
-            "turn": 0,
-            "turns_used": 8
-          },
-          {
-            "action": "Complete quest: Cleaning an Abandoned House",
-            "chapter": 4,
-            "character_ids": [],
-            "conditional": true,
-            "date": "1449-03-03T12:00",
-            "gold_delta": 1500,
-            "item_deltas": [],
-            "location": "Dagsion; Stable; Forsaken Lakehouse",
-            "renown_delta": 130,
-            "support_deltas": [],
-            "turn": 8,
-            "turns_used": 8
-          },
-          {
-            "action": "Complete quest: The Missing Granddaughter",
-            "chapter": 4,
-            "character_ids": [],
-            "conditional": true,
-            "date": "1449-03-05T12:00",
-            "gold_delta": 1500,
-            "item_deltas": [],
-            "location": "Dagsion; Arena",
-            "renown_delta": 100,
-            "support_deltas": [],
-            "turn": 16,
+            "turn": 10,
             "turns_used": 8
           },
           {
@@ -4862,6 +5242,7 @@
             "gold_delta": 0,
             "item_deltas": [],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 500,
             "support_deltas": [],
             "turn": 0,
@@ -4881,6 +5262,7 @@
               ]
             ],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 10,
             "support_deltas": [],
             "turn": 0,
@@ -4904,6 +5286,7 @@
               ]
             ],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 50,
             "support_deltas": [],
             "turn": 0,
@@ -4923,6 +5306,7 @@
               ]
             ],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 50,
             "support_deltas": [],
             "turn": 0,
@@ -4942,6 +5326,7 @@
               ]
             ],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 50,
             "support_deltas": [],
             "turn": 0,
@@ -4956,6 +5341,7 @@
             "gold_delta": 1500,
             "item_deltas": [],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 100,
             "support_deltas": [],
             "turn": 0,
@@ -4979,6 +5365,7 @@
               ]
             ],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 30,
             "support_deltas": [],
             "turn": 0,
@@ -4998,6 +5385,7 @@
               ]
             ],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 30,
             "support_deltas": [],
             "turn": 0,
@@ -5017,6 +5405,7 @@
               ]
             ],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 30,
             "support_deltas": [],
             "turn": 0,
@@ -5031,23 +5420,25 @@
             "gold_delta": 2000,
             "item_deltas": [],
             "location": "Dagsion; Stable; Elissa Pass",
+            "relief_delta": 0,
             "renown_delta": 200,
             "support_deltas": [],
             "turn": 0,
-            "turns_used": 8
+            "turns_used": 6
           },
           {
             "action": "Complete quest: Hidden Memories",
             "chapter": 5,
             "character_ids": [],
             "conditional": true,
-            "date": "1449-03-17T12:00",
+            "date": "1449-03-17T00:00",
             "gold_delta": 2000,
             "item_deltas": [],
             "location": "Dagsion; Collapsed Fort",
+            "relief_delta": 0,
             "renown_delta": 100,
             "support_deltas": [],
-            "turn": 8,
+            "turn": 6,
             "turns_used": 8
           },
           {
@@ -5055,150 +5446,235 @@
             "chapter": 5,
             "character_ids": [],
             "conditional": true,
-            "date": "1449-03-19T12:00",
+            "date": "1449-03-19T00:00",
             "gold_delta": 2000,
             "item_deltas": [],
             "location": "Dagsion; Arena",
+            "relief_delta": 0,
             "renown_delta": 180,
             "support_deltas": [],
-            "turn": 16,
-            "turns_used": 8
+            "turn": 14,
+            "turns_used": 0
           },
           {
-            "action": "Temple audiences",
+            "action": "Present liked gift: garum",
+            "chapter": 5,
+            "character_ids": [
+              "jester"
+            ],
+            "conditional": true,
+            "date": "1449-03-19T00:00",
+            "gold_delta": -50,
+            "item_deltas": [],
+            "location": "Dagsion",
+            "relief_delta": 0,
+            "renown_delta": 0,
+            "support_deltas": [
+              [
+                "jester",
+                65
+              ]
+            ],
+            "turn": 14,
+            "turns_used": 0
+          },
+          {
+            "action": "Present liked gift: coffee-pastries",
+            "chapter": 5,
+            "character_ids": [
+              "loretta"
+            ],
+            "conditional": true,
+            "date": "1449-03-19T00:00",
+            "gold_delta": -30,
+            "item_deltas": [],
+            "location": "Dagsion",
+            "relief_delta": 0,
+            "renown_delta": 0,
+            "support_deltas": [
+              [
+                "loretta",
+                65
+              ]
+            ],
+            "turn": 14,
+            "turns_used": 0
+          },
+          {
+            "action": "Present liked gift: young-ghosh",
+            "chapter": 5,
+            "character_ids": [
+              "seteth"
+            ],
+            "conditional": true,
+            "date": "1449-03-19T00:00",
+            "gold_delta": -50,
+            "item_deltas": [],
+            "location": "Dagsion",
+            "relief_delta": 0,
+            "renown_delta": 0,
+            "support_deltas": [
+              [
+                "seteth",
+                65
+              ]
+            ],
+            "turn": 14,
+            "turns_used": 0
+          },
+          {
+            "action": "Share meal",
+            "chapter": 5,
+            "character_ids": [
+              "loretta",
+              "seteth"
+            ],
+            "conditional": false,
+            "date": "1449-03-19T00:00",
+            "gold_delta": -300,
+            "item_deltas": [],
+            "location": "Dagsion",
+            "relief_delta": 0,
+            "renown_delta": 0,
+            "support_deltas": [
+              [
+                "loretta",
+                52
+              ],
+              [
+                "seteth",
+                52
+              ]
+            ],
+            "turn": 14,
+            "turns_used": 0
+          },
+          {
+            "action": "Share meal",
+            "chapter": 5,
+            "character_ids": [
+              "jester",
+              "loretta"
+            ],
+            "conditional": false,
+            "date": "1449-03-19T00:00",
+            "gold_delta": -300,
+            "item_deltas": [],
+            "location": "Dagsion",
+            "relief_delta": 0,
+            "renown_delta": 0,
+            "support_deltas": [
+              [
+                "jester",
+                52
+              ],
+              [
+                "loretta",
+                52
+              ]
+            ],
+            "turn": 14,
+            "turns_used": 0
+          },
+          {
+            "action": "Share meal",
+            "chapter": 5,
+            "character_ids": [
+              "seteth",
+              "jester"
+            ],
+            "conditional": false,
+            "date": "1449-03-19T00:00",
+            "gold_delta": -300,
+            "item_deltas": [],
+            "location": "Dagsion",
+            "relief_delta": 0,
+            "renown_delta": 0,
+            "support_deltas": [
+              [
+                "seteth",
+                52
+              ],
+              [
+                "jester",
+                52
+              ]
+            ],
+            "turn": 14,
+            "turns_used": 0
+          },
+          {
+            "action": "Mars audience (Renown 4)",
             "chapter": 5,
             "character_ids": [],
-            "conditional": true,
-            "date": "1449-03-21T12:00",
+            "conditional": false,
+            "date": "1449-03-20T00:00",
             "gold_delta": 0,
             "item_deltas": [],
-            "location": "",
-            "renown_delta": 200,
+            "location": "Dagsion",
+            "relief_delta": 0,
+            "renown_delta": 50,
             "support_deltas": [],
-            "turn": 24,
-            "turns_used": 2
+            "turn": 18,
+            "turns_used": 0
           },
           {
-            "action": "Present liked gift",
+            "action": "Smyrnos audience (Renown 4)",
             "chapter": 5,
-            "character_ids": [
-              "jester"
-            ],
-            "conditional": true,
-            "date": "1449-03-22T00:00",
-            "gold_delta": -300,
+            "character_ids": [],
+            "conditional": false,
+            "date": "1449-03-21T00:00",
+            "gold_delta": 0,
             "item_deltas": [],
             "location": "Dagsion",
-            "renown_delta": 0,
-            "support_deltas": [
-              [
-                "jester",
-                65
-              ]
-            ],
+            "relief_delta": 0,
+            "renown_delta": 50,
+            "support_deltas": [],
+            "turn": 22,
+            "turns_used": 0
+          },
+          {
+            "action": "Jurah audience (Renown 4)",
+            "chapter": 5,
+            "character_ids": [],
+            "conditional": false,
+            "date": "1449-03-22T00:00",
+            "gold_delta": 0,
+            "item_deltas": [],
+            "location": "Dagsion",
+            "relief_delta": 0,
+            "renown_delta": 50,
+            "support_deltas": [],
             "turn": 26,
             "turns_used": 0
           },
           {
-            "action": "Present liked gift",
+            "action": "Kalla audience (Renown 4)",
             "chapter": 5,
-            "character_ids": [
-              "loretta"
-            ],
-            "conditional": true,
-            "date": "1449-03-22T00:00",
-            "gold_delta": -300,
+            "character_ids": [],
+            "conditional": false,
+            "date": "1449-03-23T00:00",
+            "gold_delta": 0,
             "item_deltas": [],
             "location": "Dagsion",
-            "renown_delta": 0,
-            "support_deltas": [
-              [
-                "loretta",
-                65
-              ]
-            ],
-            "turn": 26,
+            "relief_delta": 0,
+            "renown_delta": 50,
+            "support_deltas": [],
+            "turn": 30,
             "turns_used": 0
           },
           {
-            "action": "Present liked gift",
-            "chapter": 5,
-            "character_ids": [
-              "seteth"
-            ],
-            "conditional": true,
-            "date": "1449-03-22T00:00",
-            "gold_delta": -300,
-            "item_deltas": [],
-            "location": "Dagsion",
-            "renown_delta": 0,
-            "support_deltas": [
-              [
-                "seteth",
-                65
-              ]
-            ],
-            "turn": 26,
-            "turns_used": 0
-          },
-          {
-            "action": "Share meal",
-            "chapter": 5,
-            "character_ids": [
-              "jester",
-              "loretta"
-            ],
-            "conditional": true,
-            "date": "1449-03-22T00:00",
-            "gold_delta": -200,
-            "item_deltas": [],
-            "location": "Dagsion",
-            "renown_delta": 0,
-            "support_deltas": [
-              [
-                "jester",
-                52
-              ],
-              [
-                "loretta",
-                52
-              ]
-            ],
-            "turn": 26,
-            "turns_used": 1
-          },
-          {
-            "action": "Share meal",
-            "chapter": 5,
-            "character_ids": [
-              "seteth"
-            ],
-            "conditional": true,
-            "date": "1449-03-22T06:00",
-            "gold_delta": -200,
-            "item_deltas": [],
-            "location": "Dagsion",
-            "renown_delta": 0,
-            "support_deltas": [
-              [
-                "seteth",
-                52
-              ]
-            ],
-            "turn": 27,
-            "turns_used": 1
-          },
-          {
-            "action": "Present liked gift",
+            "action": "Present liked gift: garum",
             "chapter": 5,
             "character_ids": [
               "jester"
             ],
             "conditional": true,
             "date": "1449-03-25T00:00",
-            "gold_delta": -300,
+            "gold_delta": -50,
             "item_deltas": [],
             "location": "Dagsion",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [
               [
@@ -5210,16 +5686,17 @@
             "turns_used": 0
           },
           {
-            "action": "Present liked gift",
+            "action": "Present liked gift: coffee-pastries",
             "chapter": 5,
             "character_ids": [
               "loretta"
             ],
             "conditional": true,
             "date": "1449-03-25T00:00",
-            "gold_delta": -300,
+            "gold_delta": -30,
             "item_deltas": [],
             "location": "Dagsion",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [
               [
@@ -5231,16 +5708,17 @@
             "turns_used": 0
           },
           {
-            "action": "Present liked gift",
+            "action": "Present liked gift: young-ghosh",
             "chapter": 5,
             "character_ids": [
               "seteth"
             ],
             "conditional": true,
             "date": "1449-03-25T00:00",
-            "gold_delta": -300,
+            "gold_delta": -50,
             "item_deltas": [],
             "location": "Dagsion",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [
               [
@@ -5255,14 +5733,42 @@
             "action": "Share meal",
             "chapter": 5,
             "character_ids": [
+              "loretta",
+              "seteth"
+            ],
+            "conditional": false,
+            "date": "1449-03-25T00:00",
+            "gold_delta": -150,
+            "item_deltas": [],
+            "location": "Dagsion",
+            "relief_delta": 0,
+            "renown_delta": 0,
+            "support_deltas": [
+              [
+                "loretta",
+                52
+              ],
+              [
+                "seteth",
+                52
+              ]
+            ],
+            "turn": 38,
+            "turns_used": 0
+          },
+          {
+            "action": "Share meal",
+            "chapter": 5,
+            "character_ids": [
               "jester",
               "loretta"
             ],
-            "conditional": true,
+            "conditional": false,
             "date": "1449-03-25T00:00",
-            "gold_delta": -200,
+            "gold_delta": -150,
             "item_deltas": [],
             "location": "Dagsion",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [
               [
@@ -5275,40 +5781,47 @@
               ]
             ],
             "turn": 38,
-            "turns_used": 1
+            "turns_used": 0
           },
           {
             "action": "Share meal",
             "chapter": 5,
             "character_ids": [
-              "seteth"
+              "seteth",
+              "jester"
             ],
-            "conditional": true,
-            "date": "1449-03-25T06:00",
-            "gold_delta": -200,
+            "conditional": false,
+            "date": "1449-03-25T00:00",
+            "gold_delta": -150,
             "item_deltas": [],
             "location": "Dagsion",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [
               [
                 "seteth",
                 52
+              ],
+              [
+                "jester",
+                52
               ]
             ],
-            "turn": 39,
-            "turns_used": 1
+            "turn": 38,
+            "turns_used": 0
           },
           {
-            "action": "Present liked gift",
+            "action": "Present liked gift: garum",
             "chapter": 5,
             "character_ids": [
               "jester"
             ],
             "conditional": true,
             "date": "1449-04-01T00:00",
-            "gold_delta": -300,
+            "gold_delta": -50,
             "item_deltas": [],
             "location": "Dagsion",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [
               [
@@ -5320,16 +5833,17 @@
             "turns_used": 0
           },
           {
-            "action": "Present liked gift",
+            "action": "Present liked gift: coffee-pastries",
             "chapter": 5,
             "character_ids": [
               "loretta"
             ],
             "conditional": true,
             "date": "1449-04-01T00:00",
-            "gold_delta": -300,
+            "gold_delta": -30,
             "item_deltas": [],
             "location": "Dagsion",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [
               [
@@ -5341,21 +5855,49 @@
             "turns_used": 0
           },
           {
-            "action": "Present liked gift",
+            "action": "Present liked gift: young-ghosh",
             "chapter": 5,
             "character_ids": [
               "seteth"
             ],
             "conditional": true,
             "date": "1449-04-01T00:00",
-            "gold_delta": -300,
+            "gold_delta": -50,
             "item_deltas": [],
             "location": "Dagsion",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [
               [
                 "seteth",
                 65
+              ]
+            ],
+            "turn": 66,
+            "turns_used": 0
+          },
+          {
+            "action": "Share meal",
+            "chapter": 5,
+            "character_ids": [
+              "loretta",
+              "seteth"
+            ],
+            "conditional": false,
+            "date": "1449-04-01T00:00",
+            "gold_delta": -150,
+            "item_deltas": [],
+            "location": "Dagsion",
+            "relief_delta": 0,
+            "renown_delta": 0,
+            "support_deltas": [
+              [
+                "loretta",
+                52
+              ],
+              [
+                "seteth",
+                52
               ]
             ],
             "turn": 66,
@@ -5368,11 +5910,12 @@
               "jester",
               "loretta"
             ],
-            "conditional": true,
+            "conditional": false,
             "date": "1449-04-01T00:00",
-            "gold_delta": -200,
+            "gold_delta": -150,
             "item_deltas": [],
             "location": "Dagsion",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [
               [
@@ -5385,40 +5928,47 @@
               ]
             ],
             "turn": 66,
-            "turns_used": 1
+            "turns_used": 0
           },
           {
             "action": "Share meal",
             "chapter": 5,
             "character_ids": [
-              "seteth"
+              "seteth",
+              "jester"
             ],
-            "conditional": true,
-            "date": "1449-04-01T06:00",
-            "gold_delta": -200,
+            "conditional": false,
+            "date": "1449-04-01T00:00",
+            "gold_delta": -150,
             "item_deltas": [],
             "location": "Dagsion",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [
               [
                 "seteth",
                 52
+              ],
+              [
+                "jester",
+                52
               ]
             ],
-            "turn": 67,
-            "turns_used": 1
+            "turn": 66,
+            "turns_used": 0
           },
           {
-            "action": "Present liked gift",
+            "action": "Present liked gift: garum",
             "chapter": 5,
             "character_ids": [
               "jester"
             ],
             "conditional": true,
             "date": "1449-04-08T00:00",
-            "gold_delta": -300,
+            "gold_delta": -50,
             "item_deltas": [],
             "location": "Dagsion",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [
               [
@@ -5430,16 +5980,17 @@
             "turns_used": 0
           },
           {
-            "action": "Present liked gift",
+            "action": "Present liked gift: coffee-pastries",
             "chapter": 5,
             "character_ids": [
               "loretta"
             ],
             "conditional": true,
             "date": "1449-04-08T00:00",
-            "gold_delta": -300,
+            "gold_delta": -30,
             "item_deltas": [],
             "location": "Dagsion",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [
               [
@@ -5451,21 +6002,49 @@
             "turns_used": 0
           },
           {
-            "action": "Present liked gift",
+            "action": "Present liked gift: young-ghosh",
             "chapter": 5,
             "character_ids": [
               "seteth"
             ],
             "conditional": true,
             "date": "1449-04-08T00:00",
-            "gold_delta": -300,
+            "gold_delta": -50,
             "item_deltas": [],
             "location": "Dagsion",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [
               [
                 "seteth",
                 65
+              ]
+            ],
+            "turn": 94,
+            "turns_used": 0
+          },
+          {
+            "action": "Share meal",
+            "chapter": 5,
+            "character_ids": [
+              "loretta",
+              "seteth"
+            ],
+            "conditional": false,
+            "date": "1449-04-08T00:00",
+            "gold_delta": -150,
+            "item_deltas": [],
+            "location": "Dagsion",
+            "relief_delta": 0,
+            "renown_delta": 0,
+            "support_deltas": [
+              [
+                "loretta",
+                52
+              ],
+              [
+                "seteth",
+                52
               ]
             ],
             "turn": 94,
@@ -5478,11 +6057,12 @@
               "jester",
               "loretta"
             ],
-            "conditional": true,
+            "conditional": false,
             "date": "1449-04-08T00:00",
-            "gold_delta": -200,
+            "gold_delta": -150,
             "item_deltas": [],
             "location": "Dagsion",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [
               [
@@ -5495,28 +6075,34 @@
               ]
             ],
             "turn": 94,
-            "turns_used": 1
+            "turns_used": 0
           },
           {
             "action": "Share meal",
             "chapter": 5,
             "character_ids": [
-              "seteth"
+              "seteth",
+              "jester"
             ],
-            "conditional": true,
-            "date": "1449-04-08T06:00",
-            "gold_delta": -200,
+            "conditional": false,
+            "date": "1449-04-08T00:00",
+            "gold_delta": -150,
             "item_deltas": [],
             "location": "Dagsion",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [
               [
                 "seteth",
                 52
+              ],
+              [
+                "jester",
+                52
               ]
             ],
-            "turn": 95,
-            "turns_used": 1
+            "turn": 94,
+            "turns_used": 0
           },
           {
             "action": "Recruit noctula",
@@ -5525,13 +6111,14 @@
               "noctula"
             ],
             "conditional": false,
-            "date": "1449-04-08T12:00",
+            "date": "1449-04-08T00:00",
             "gold_delta": 0,
             "item_deltas": [],
             "location": "Dagsion",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [],
-            "turn": 96,
+            "turn": 94,
             "turns_used": 0
           },
           {
@@ -5541,7 +6128,7 @@
               "peter"
             ],
             "conditional": false,
-            "date": "1449-04-08T12:00",
+            "date": "1449-04-08T00:00",
             "gold_delta": -300,
             "item_deltas": [
               [
@@ -5550,9 +6137,10 @@
               ]
             ],
             "location": "Dagsion",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [],
-            "turn": 96,
+            "turn": 94,
             "turns_used": 0
           },
           {
@@ -5562,7 +6150,7 @@
               "peter"
             ],
             "conditional": false,
-            "date": "1449-04-08T12:00",
+            "date": "1449-04-08T00:00",
             "gold_delta": 0,
             "item_deltas": [
               [
@@ -5571,9 +6159,10 @@
               ]
             ],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [],
-            "turn": 96,
+            "turn": 94,
             "turns_used": 0
           },
           {
@@ -5581,10 +6170,11 @@
             "chapter": 6,
             "character_ids": [],
             "conditional": false,
-            "date": "",
+            "date": "1449-04-20T12:00",
             "gold_delta": 0,
             "item_deltas": [],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 500,
             "support_deltas": [],
             "turn": 0,
@@ -5595,7 +6185,7 @@
             "chapter": 6,
             "character_ids": [],
             "conditional": true,
-            "date": "",
+            "date": "1449-04-20T12:00",
             "gold_delta": 2000,
             "item_deltas": [
               [
@@ -5604,6 +6194,7 @@
               ]
             ],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 50,
             "support_deltas": [],
             "turn": 0,
@@ -5614,10 +6205,11 @@
             "chapter": 6,
             "character_ids": [],
             "conditional": true,
-            "date": "",
+            "date": "1449-04-20T12:00",
             "gold_delta": 2000,
             "item_deltas": [],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 50,
             "support_deltas": [],
             "turn": 0,
@@ -5628,7 +6220,7 @@
             "chapter": 6,
             "character_ids": [],
             "conditional": true,
-            "date": "",
+            "date": "1449-04-20T12:00",
             "gold_delta": 0,
             "item_deltas": [
               [
@@ -5637,6 +6229,7 @@
               ]
             ],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 10,
             "support_deltas": [],
             "turn": 0,
@@ -5647,7 +6240,7 @@
             "chapter": 6,
             "character_ids": [],
             "conditional": true,
-            "date": "",
+            "date": "1449-04-20T12:00",
             "gold_delta": 2000,
             "item_deltas": [
               [
@@ -5656,6 +6249,7 @@
               ]
             ],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 30,
             "support_deltas": [],
             "turn": 0,
@@ -5666,7 +6260,7 @@
             "chapter": 6,
             "character_ids": [],
             "conditional": true,
-            "date": "",
+            "date": "1449-04-20T12:00",
             "gold_delta": 3000,
             "item_deltas": [
               [
@@ -5675,6 +6269,7 @@
               ]
             ],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 80,
             "support_deltas": [],
             "turn": 0,
@@ -5685,10 +6280,11 @@
             "chapter": 6,
             "character_ids": [],
             "conditional": true,
-            "date": "",
+            "date": "1449-04-20T12:00",
             "gold_delta": 0,
             "item_deltas": [],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [],
             "turn": 0,
@@ -5699,10 +6295,11 @@
             "chapter": 6,
             "character_ids": [],
             "conditional": true,
-            "date": "",
+            "date": "1449-04-20T12:00",
             "gold_delta": 2500,
             "item_deltas": [],
             "location": "Dagsion; Wodan Pass",
+            "relief_delta": 0,
             "renown_delta": 130,
             "support_deltas": [],
             "turn": 0,
@@ -5713,68 +6310,220 @@
             "chapter": 6,
             "character_ids": [],
             "conditional": true,
-            "date": "",
+            "date": "1449-04-22T12:00",
             "gold_delta": 2500,
             "item_deltas": [],
             "location": "Dagsion; Smyrnos's Branch Temple; Arena",
+            "relief_delta": 0,
             "renown_delta": 130,
             "support_deltas": [],
             "turn": 8,
-            "turns_used": 8
+            "turns_used": 0
           },
           {
             "action": "Complete quest: Helping a Bug Hater",
             "chapter": 6,
             "character_ids": [],
             "conditional": true,
-            "date": "",
+            "date": "1449-04-22T12:00",
             "gold_delta": 2500,
             "item_deltas": [],
             "location": "Dagsion; Klytius Plains",
+            "relief_delta": 0,
             "renown_delta": 100,
             "support_deltas": [],
-            "turn": 16,
-            "turns_used": 8
+            "turn": 8,
+            "turns_used": 10
           },
           {
             "action": "Complete quest: Vegetables for Saramis Guests",
             "chapter": 6,
             "character_ids": [],
             "conditional": true,
-            "date": "",
+            "date": "1449-04-25T00:00",
             "gold_delta": 2500,
             "item_deltas": [],
             "location": "Gaura Grassland",
+            "relief_delta": 0,
             "renown_delta": 200,
             "support_deltas": [],
-            "turn": 24,
+            "turn": 18,
             "turns_used": 8
           },
           {
-            "action": "Temple audiences",
+            "action": "Present liked gift: garum",
+            "chapter": 6,
+            "character_ids": [
+              "jester"
+            ],
+            "conditional": true,
+            "date": "1449-04-27T00:00",
+            "gold_delta": -50,
+            "item_deltas": [],
+            "location": "Dagsion",
+            "relief_delta": 0,
+            "renown_delta": 0,
+            "support_deltas": [
+              [
+                "jester",
+                65
+              ]
+            ],
+            "turn": 26,
+            "turns_used": 0
+          },
+          {
+            "action": "Present liked gift: coffee-pastries",
+            "chapter": 6,
+            "character_ids": [
+              "loretta"
+            ],
+            "conditional": true,
+            "date": "1449-04-27T00:00",
+            "gold_delta": -30,
+            "item_deltas": [],
+            "location": "Dagsion",
+            "relief_delta": 0,
+            "renown_delta": 0,
+            "support_deltas": [
+              [
+                "loretta",
+                65
+              ]
+            ],
+            "turn": 26,
+            "turns_used": 0
+          },
+          {
+            "action": "Present liked gift: young-ghosh",
+            "chapter": 6,
+            "character_ids": [
+              "seteth"
+            ],
+            "conditional": true,
+            "date": "1449-04-27T00:00",
+            "gold_delta": -50,
+            "item_deltas": [],
+            "location": "Dagsion",
+            "relief_delta": 0,
+            "renown_delta": 0,
+            "support_deltas": [
+              [
+                "seteth",
+                65
+              ]
+            ],
+            "turn": 26,
+            "turns_used": 0
+          },
+          {
+            "action": "Share meal",
+            "chapter": 6,
+            "character_ids": [
+              "loretta",
+              "seteth"
+            ],
+            "conditional": false,
+            "date": "1449-04-27T00:00",
+            "gold_delta": -300,
+            "item_deltas": [],
+            "location": "Dagsion",
+            "relief_delta": 0,
+            "renown_delta": 0,
+            "support_deltas": [
+              [
+                "loretta",
+                52
+              ],
+              [
+                "seteth",
+                52
+              ]
+            ],
+            "turn": 26,
+            "turns_used": 0
+          },
+          {
+            "action": "Share meal",
+            "chapter": 6,
+            "character_ids": [
+              "jester",
+              "loretta"
+            ],
+            "conditional": false,
+            "date": "1449-04-27T00:00",
+            "gold_delta": -300,
+            "item_deltas": [],
+            "location": "Dagsion",
+            "relief_delta": 0,
+            "renown_delta": 0,
+            "support_deltas": [
+              [
+                "jester",
+                52
+              ],
+              [
+                "loretta",
+                52
+              ]
+            ],
+            "turn": 26,
+            "turns_used": 0
+          },
+          {
+            "action": "Share meal",
+            "chapter": 6,
+            "character_ids": [
+              "seteth",
+              "jester"
+            ],
+            "conditional": false,
+            "date": "1449-04-27T00:00",
+            "gold_delta": -300,
+            "item_deltas": [],
+            "location": "Dagsion",
+            "relief_delta": 0,
+            "renown_delta": 0,
+            "support_deltas": [
+              [
+                "seteth",
+                52
+              ],
+              [
+                "jester",
+                52
+              ]
+            ],
+            "turn": 26,
+            "turns_used": 0
+          },
+          {
+            "action": "Kalla audience (Renown 6)",
             "chapter": 6,
             "character_ids": [],
-            "conditional": true,
-            "date": "",
+            "conditional": false,
+            "date": "1449-04-27T00:00",
             "gold_delta": 0,
             "item_deltas": [],
-            "location": "",
-            "renown_delta": 200,
+            "location": "Dagsion",
+            "relief_delta": 0,
+            "renown_delta": 50,
             "support_deltas": [],
-            "turn": 32,
-            "turns_used": 2
+            "turn": 26,
+            "turns_used": 0
           },
           {
-            "action": "Present liked gift",
+            "action": "Present liked gift: garum",
             "chapter": 6,
             "character_ids": [
               "jester"
             ],
             "conditional": true,
-            "date": "",
-            "gold_delta": -300,
+            "date": "1449-04-29T00:00",
+            "gold_delta": -50,
             "item_deltas": [],
             "location": "Dagsion",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [
               [
@@ -5786,16 +6535,17 @@
             "turns_used": 0
           },
           {
-            "action": "Present liked gift",
+            "action": "Present liked gift: coffee-pastries",
             "chapter": 6,
             "character_ids": [
               "loretta"
             ],
             "conditional": true,
-            "date": "",
-            "gold_delta": -300,
+            "date": "1449-04-29T00:00",
+            "gold_delta": -30,
             "item_deltas": [],
             "location": "Dagsion",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [
               [
@@ -5807,21 +6557,49 @@
             "turns_used": 0
           },
           {
-            "action": "Present liked gift",
+            "action": "Present liked gift: young-ghosh",
             "chapter": 6,
             "character_ids": [
               "seteth"
             ],
             "conditional": true,
-            "date": "",
-            "gold_delta": -300,
+            "date": "1449-04-29T00:00",
+            "gold_delta": -50,
             "item_deltas": [],
             "location": "Dagsion",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [
               [
                 "seteth",
                 65
+              ]
+            ],
+            "turn": 34,
+            "turns_used": 0
+          },
+          {
+            "action": "Share meal",
+            "chapter": 6,
+            "character_ids": [
+              "loretta",
+              "seteth"
+            ],
+            "conditional": false,
+            "date": "1449-04-29T00:00",
+            "gold_delta": -150,
+            "item_deltas": [],
+            "location": "Dagsion",
+            "relief_delta": 0,
+            "renown_delta": 0,
+            "support_deltas": [
+              [
+                "loretta",
+                52
+              ],
+              [
+                "seteth",
+                52
               ]
             ],
             "turn": 34,
@@ -5834,11 +6612,12 @@
               "jester",
               "loretta"
             ],
-            "conditional": true,
-            "date": "",
-            "gold_delta": -200,
+            "conditional": false,
+            "date": "1449-04-29T00:00",
+            "gold_delta": -150,
             "item_deltas": [],
             "location": "Dagsion",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [
               [
@@ -5851,40 +6630,92 @@
               ]
             ],
             "turn": 34,
-            "turns_used": 1
+            "turns_used": 0
           },
           {
             "action": "Share meal",
             "chapter": 6,
             "character_ids": [
-              "seteth"
+              "seteth",
+              "jester"
             ],
-            "conditional": true,
-            "date": "",
-            "gold_delta": -200,
+            "conditional": false,
+            "date": "1449-04-29T00:00",
+            "gold_delta": -150,
             "item_deltas": [],
             "location": "Dagsion",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [
               [
                 "seteth",
                 52
+              ],
+              [
+                "jester",
+                52
               ]
             ],
-            "turn": 35,
-            "turns_used": 1
+            "turn": 34,
+            "turns_used": 0
           },
           {
-            "action": "Present liked gift",
+            "action": "Mars audience (Renown 6)",
+            "chapter": 6,
+            "character_ids": [],
+            "conditional": false,
+            "date": "1449-04-29T00:00",
+            "gold_delta": 0,
+            "item_deltas": [],
+            "location": "Dagsion",
+            "relief_delta": 0,
+            "renown_delta": 50,
+            "support_deltas": [],
+            "turn": 34,
+            "turns_used": 0
+          },
+          {
+            "action": "Smyrnos audience (Renown 6)",
+            "chapter": 6,
+            "character_ids": [],
+            "conditional": false,
+            "date": "1449-04-29T00:00",
+            "gold_delta": 0,
+            "item_deltas": [],
+            "location": "Dagsion",
+            "relief_delta": 0,
+            "renown_delta": 50,
+            "support_deltas": [],
+            "turn": 34,
+            "turns_used": 0
+          },
+          {
+            "action": "Jurah audience (Renown 6)",
+            "chapter": 6,
+            "character_ids": [],
+            "conditional": false,
+            "date": "1449-04-29T00:00",
+            "gold_delta": 0,
+            "item_deltas": [],
+            "location": "Dagsion",
+            "relief_delta": 0,
+            "renown_delta": 50,
+            "support_deltas": [],
+            "turn": 34,
+            "turns_used": 0
+          },
+          {
+            "action": "Present liked gift: garum",
             "chapter": 6,
             "character_ids": [
               "jester"
             ],
             "conditional": true,
-            "date": "",
-            "gold_delta": -300,
+            "date": "1449-05-06T00:00",
+            "gold_delta": -50,
             "item_deltas": [],
             "location": "Dagsion",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [
               [
@@ -5892,20 +6723,21 @@
                 65
               ]
             ],
-            "turn": 56,
+            "turn": 62,
             "turns_used": 0
           },
           {
-            "action": "Present liked gift",
+            "action": "Present liked gift: coffee-pastries",
             "chapter": 6,
             "character_ids": [
               "loretta"
             ],
             "conditional": true,
-            "date": "",
-            "gold_delta": -300,
+            "date": "1449-05-06T00:00",
+            "gold_delta": -30,
             "item_deltas": [],
             "location": "Dagsion",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [
               [
@@ -5913,20 +6745,21 @@
                 65
               ]
             ],
-            "turn": 56,
+            "turn": 62,
             "turns_used": 0
           },
           {
-            "action": "Present liked gift",
+            "action": "Present liked gift: young-ghosh",
             "chapter": 6,
             "character_ids": [
               "seteth"
             ],
             "conditional": true,
-            "date": "",
-            "gold_delta": -300,
+            "date": "1449-05-06T00:00",
+            "gold_delta": -50,
             "item_deltas": [],
             "location": "Dagsion",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [
               [
@@ -5934,275 +6767,25 @@
                 65
               ]
             ],
-            "turn": 56,
+            "turn": 62,
             "turns_used": 0
           },
           {
-            "action": "Share meal",
-            "chapter": 6,
-            "character_ids": [
-              "jester",
-              "loretta"
-            ],
-            "conditional": true,
-            "date": "",
-            "gold_delta": -200,
-            "item_deltas": [],
-            "location": "Dagsion",
-            "renown_delta": 0,
-            "support_deltas": [
-              [
-                "jester",
-                52
-              ],
-              [
-                "loretta",
-                52
-              ]
-            ],
-            "turn": 56,
-            "turns_used": 1
-          },
-          {
-            "action": "Share meal",
+            "action": "Recruit seteth",
             "chapter": 6,
             "character_ids": [
               "seteth"
             ],
-            "conditional": true,
-            "date": "",
-            "gold_delta": -200,
+            "conditional": false,
+            "date": "1449-05-06T00:00",
+            "gold_delta": 0,
             "item_deltas": [],
             "location": "Dagsion",
+            "relief_delta": 0,
             "renown_delta": 0,
-            "support_deltas": [
-              [
-                "seteth",
-                52
-              ]
-            ],
-            "turn": 57,
-            "turns_used": 1
-          },
-          {
-            "action": "Present liked gift",
-            "chapter": 6,
-            "character_ids": [
-              "jester"
-            ],
-            "conditional": true,
-            "date": "",
-            "gold_delta": -300,
-            "item_deltas": [],
-            "location": "Dagsion",
-            "renown_delta": 0,
-            "support_deltas": [
-              [
-                "jester",
-                65
-              ]
-            ],
-            "turn": 84,
+            "support_deltas": [],
+            "turn": 62,
             "turns_used": 0
-          },
-          {
-            "action": "Present liked gift",
-            "chapter": 6,
-            "character_ids": [
-              "loretta"
-            ],
-            "conditional": true,
-            "date": "",
-            "gold_delta": -300,
-            "item_deltas": [],
-            "location": "Dagsion",
-            "renown_delta": 0,
-            "support_deltas": [
-              [
-                "loretta",
-                65
-              ]
-            ],
-            "turn": 84,
-            "turns_used": 0
-          },
-          {
-            "action": "Present liked gift",
-            "chapter": 6,
-            "character_ids": [
-              "seteth"
-            ],
-            "conditional": true,
-            "date": "",
-            "gold_delta": -300,
-            "item_deltas": [],
-            "location": "Dagsion",
-            "renown_delta": 0,
-            "support_deltas": [
-              [
-                "seteth",
-                65
-              ]
-            ],
-            "turn": 84,
-            "turns_used": 0
-          },
-          {
-            "action": "Share meal",
-            "chapter": 6,
-            "character_ids": [
-              "jester",
-              "loretta"
-            ],
-            "conditional": true,
-            "date": "",
-            "gold_delta": -200,
-            "item_deltas": [],
-            "location": "Dagsion",
-            "renown_delta": 0,
-            "support_deltas": [
-              [
-                "jester",
-                52
-              ],
-              [
-                "loretta",
-                52
-              ]
-            ],
-            "turn": 84,
-            "turns_used": 1
-          },
-          {
-            "action": "Share meal",
-            "chapter": 6,
-            "character_ids": [
-              "seteth"
-            ],
-            "conditional": true,
-            "date": "",
-            "gold_delta": -200,
-            "item_deltas": [],
-            "location": "Dagsion",
-            "renown_delta": 0,
-            "support_deltas": [
-              [
-                "seteth",
-                52
-              ]
-            ],
-            "turn": 85,
-            "turns_used": 1
-          },
-          {
-            "action": "Present liked gift",
-            "chapter": 6,
-            "character_ids": [
-              "jester"
-            ],
-            "conditional": true,
-            "date": "",
-            "gold_delta": -300,
-            "item_deltas": [],
-            "location": "Dagsion",
-            "renown_delta": 0,
-            "support_deltas": [
-              [
-                "jester",
-                65
-              ]
-            ],
-            "turn": 112,
-            "turns_used": 0
-          },
-          {
-            "action": "Present liked gift",
-            "chapter": 6,
-            "character_ids": [
-              "loretta"
-            ],
-            "conditional": true,
-            "date": "",
-            "gold_delta": -300,
-            "item_deltas": [],
-            "location": "Dagsion",
-            "renown_delta": 0,
-            "support_deltas": [
-              [
-                "loretta",
-                65
-              ]
-            ],
-            "turn": 112,
-            "turns_used": 0
-          },
-          {
-            "action": "Present liked gift",
-            "chapter": 6,
-            "character_ids": [
-              "seteth"
-            ],
-            "conditional": true,
-            "date": "",
-            "gold_delta": -300,
-            "item_deltas": [],
-            "location": "Dagsion",
-            "renown_delta": 0,
-            "support_deltas": [
-              [
-                "seteth",
-                65
-              ]
-            ],
-            "turn": 112,
-            "turns_used": 0
-          },
-          {
-            "action": "Share meal",
-            "chapter": 6,
-            "character_ids": [
-              "jester",
-              "loretta"
-            ],
-            "conditional": true,
-            "date": "",
-            "gold_delta": -200,
-            "item_deltas": [],
-            "location": "Dagsion",
-            "renown_delta": 0,
-            "support_deltas": [
-              [
-                "jester",
-                52
-              ],
-              [
-                "loretta",
-                52
-              ]
-            ],
-            "turn": 112,
-            "turns_used": 1
-          },
-          {
-            "action": "Share meal",
-            "chapter": 6,
-            "character_ids": [
-              "seteth"
-            ],
-            "conditional": true,
-            "date": "",
-            "gold_delta": -200,
-            "item_deltas": [],
-            "location": "Dagsion",
-            "renown_delta": 0,
-            "support_deltas": [
-              [
-                "seteth",
-                52
-              ]
-            ],
-            "turn": 113,
-            "turns_used": 1
           },
           {
             "action": "Purchase specialty-license",
@@ -6211,7 +6794,7 @@
               "noctula"
             ],
             "conditional": false,
-            "date": "",
+            "date": "1449-05-06T00:00",
             "gold_delta": -500,
             "item_deltas": [
               [
@@ -6220,9 +6803,10 @@
               ]
             ],
             "location": "Dagsion",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [],
-            "turn": 114,
+            "turn": 62,
             "turns_used": 0
           },
           {
@@ -6232,7 +6816,7 @@
               "noctula"
             ],
             "conditional": false,
-            "date": "",
+            "date": "1449-05-06T00:00",
             "gold_delta": 0,
             "item_deltas": [
               [
@@ -6241,9 +6825,10 @@
               ]
             ],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [],
-            "turn": 114,
+            "turn": 62,
             "turns_used": 0
           },
           {
@@ -6253,7 +6838,7 @@
               "peter"
             ],
             "conditional": false,
-            "date": "",
+            "date": "1449-05-06T00:00",
             "gold_delta": -500,
             "item_deltas": [
               [
@@ -6262,9 +6847,10 @@
               ]
             ],
             "location": "Dagsion",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [],
-            "turn": 114,
+            "turn": 62,
             "turns_used": 0
           },
           {
@@ -6274,7 +6860,7 @@
               "peter"
             ],
             "conditional": false,
-            "date": "",
+            "date": "1449-05-06T00:00",
             "gold_delta": 0,
             "item_deltas": [
               [
@@ -6283,9 +6869,10 @@
               ]
             ],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [],
-            "turn": 114,
+            "turn": 62,
             "turns_used": 0
           },
           {
@@ -6297,6 +6884,7 @@
             "gold_delta": 0,
             "item_deltas": [],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 500,
             "support_deltas": [],
             "turn": 0,
@@ -6316,6 +6904,7 @@
               ]
             ],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 80,
             "support_deltas": [],
             "turn": 0,
@@ -6335,6 +6924,7 @@
               ]
             ],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 30,
             "support_deltas": [],
             "turn": 0,
@@ -6349,6 +6939,7 @@
             "gold_delta": 1000,
             "item_deltas": [],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 50,
             "support_deltas": [],
             "turn": 0,
@@ -6368,6 +6959,7 @@
               ]
             ],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 50,
             "support_deltas": [],
             "turn": 0,
@@ -6387,6 +6979,7 @@
               ]
             ],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 80,
             "support_deltas": [],
             "turn": 0,
@@ -6414,6 +7007,7 @@
               ]
             ],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 100,
             "support_deltas": [],
             "turn": 0,
@@ -6428,458 +7022,115 @@
             "gold_delta": 5000,
             "item_deltas": [],
             "location": "Dagsion; Megaira",
+            "relief_delta": 0,
             "renown_delta": 130,
             "support_deltas": [],
             "turn": 0,
-            "turns_used": 8
+            "turns_used": 18
           },
           {
             "action": "Complete quest: Trouble at the Gate",
             "chapter": 7,
             "character_ids": [],
             "conditional": true,
-            "date": "1449-06-11T12:00",
+            "date": "1449-06-14T00:00",
             "gold_delta": 3000,
             "item_deltas": [],
             "location": "Dagsion; City Streets; Hugo Stronghold",
+            "relief_delta": 0,
             "renown_delta": 100,
             "support_deltas": [],
-            "turn": 8,
-            "turns_used": 8
+            "turn": 18,
+            "turns_used": 9
           },
           {
             "action": "Complete quest: Fish Are Gross",
             "chapter": 7,
             "character_ids": [],
             "conditional": true,
-            "date": "1449-06-13T12:00",
+            "date": "1449-06-16T06:00",
             "gold_delta": 3000,
             "item_deltas": [],
             "location": "Dagsion; Fina Reef",
+            "relief_delta": 0,
             "renown_delta": 180,
             "support_deltas": [],
-            "turn": 16,
-            "turns_used": 8
+            "turn": 27,
+            "turns_used": 12
           },
           {
             "action": "Complete quest: Help My Feelings Take Wing",
             "chapter": 7,
             "character_ids": [],
             "conditional": true,
-            "date": "1449-06-15T12:00",
+            "date": "1449-06-19T06:00",
             "gold_delta": 3000,
             "item_deltas": [],
             "location": "Dagsion",
+            "relief_delta": 0,
             "renown_delta": 130,
             "support_deltas": [],
-            "turn": 24,
-            "turns_used": 1
+            "turn": 39,
+            "turns_used": 0
           },
           {
-            "action": "Temple audiences",
+            "action": "Mars audience (Renown 8)",
             "chapter": 7,
             "character_ids": [],
-            "conditional": true,
-            "date": "1449-06-15T18:00",
+            "conditional": false,
+            "date": "1449-06-19T06:00",
             "gold_delta": 0,
             "item_deltas": [],
-            "location": "",
-            "renown_delta": 200,
+            "location": "Dagsion",
+            "relief_delta": 0,
+            "renown_delta": 50,
             "support_deltas": [],
-            "turn": 25,
-            "turns_used": 2
-          },
-          {
-            "action": "Present liked gift",
-            "chapter": 7,
-            "character_ids": [
-              "jester"
-            ],
-            "conditional": true,
-            "date": "1449-06-16T06:00",
-            "gold_delta": -300,
-            "item_deltas": [],
-            "location": "Dagsion",
-            "renown_delta": 0,
-            "support_deltas": [
-              [
-                "jester",
-                65
-              ]
-            ],
-            "turn": 27,
+            "turn": 39,
             "turns_used": 0
           },
           {
-            "action": "Present liked gift",
+            "action": "Smyrnos audience (Renown 8)",
             "chapter": 7,
-            "character_ids": [
-              "loretta"
-            ],
-            "conditional": true,
-            "date": "1449-06-16T06:00",
-            "gold_delta": -300,
+            "character_ids": [],
+            "conditional": false,
+            "date": "1449-06-20T00:00",
+            "gold_delta": 0,
             "item_deltas": [],
             "location": "Dagsion",
-            "renown_delta": 0,
-            "support_deltas": [
-              [
-                "loretta",
-                65
-              ]
-            ],
-            "turn": 27,
+            "relief_delta": 0,
+            "renown_delta": 50,
+            "support_deltas": [],
+            "turn": 42,
             "turns_used": 0
           },
           {
-            "action": "Present liked gift",
+            "action": "Jurah audience (Renown 8)",
             "chapter": 7,
-            "character_ids": [
-              "seteth"
-            ],
-            "conditional": true,
-            "date": "1449-06-16T06:00",
-            "gold_delta": -300,
+            "character_ids": [],
+            "conditional": false,
+            "date": "1449-06-21T00:00",
+            "gold_delta": 0,
             "item_deltas": [],
             "location": "Dagsion",
-            "renown_delta": 0,
-            "support_deltas": [
-              [
-                "seteth",
-                65
-              ]
-            ],
-            "turn": 27,
+            "relief_delta": 0,
+            "renown_delta": 50,
+            "support_deltas": [],
+            "turn": 46,
             "turns_used": 0
           },
           {
-            "action": "Share meal",
+            "action": "Kalla audience (Renown 8)",
             "chapter": 7,
-            "character_ids": [
-              "jester",
-              "loretta"
-            ],
-            "conditional": true,
-            "date": "1449-06-16T06:00",
-            "gold_delta": -200,
+            "character_ids": [],
+            "conditional": false,
+            "date": "1449-06-22T00:00",
+            "gold_delta": 0,
             "item_deltas": [],
             "location": "Dagsion",
-            "renown_delta": 0,
-            "support_deltas": [
-              [
-                "jester",
-                52
-              ],
-              [
-                "loretta",
-                52
-              ]
-            ],
-            "turn": 27,
-            "turns_used": 1
-          },
-          {
-            "action": "Share meal",
-            "chapter": 7,
-            "character_ids": [
-              "seteth"
-            ],
-            "conditional": true,
-            "date": "1449-06-16T12:00",
-            "gold_delta": -200,
-            "item_deltas": [],
-            "location": "Dagsion",
-            "renown_delta": 0,
-            "support_deltas": [
-              [
-                "seteth",
-                52
-              ]
-            ],
-            "turn": 28,
-            "turns_used": 1
-          },
-          {
-            "action": "Present liked gift",
-            "chapter": 7,
-            "character_ids": [
-              "jester"
-            ],
-            "conditional": true,
-            "date": "1449-06-17T00:00",
-            "gold_delta": -300,
-            "item_deltas": [],
-            "location": "Dagsion",
-            "renown_delta": 0,
-            "support_deltas": [
-              [
-                "jester",
-                65
-              ]
-            ],
-            "turn": 30,
-            "turns_used": 0
-          },
-          {
-            "action": "Present liked gift",
-            "chapter": 7,
-            "character_ids": [
-              "loretta"
-            ],
-            "conditional": true,
-            "date": "1449-06-17T00:00",
-            "gold_delta": -300,
-            "item_deltas": [],
-            "location": "Dagsion",
-            "renown_delta": 0,
-            "support_deltas": [
-              [
-                "loretta",
-                65
-              ]
-            ],
-            "turn": 30,
-            "turns_used": 0
-          },
-          {
-            "action": "Present liked gift",
-            "chapter": 7,
-            "character_ids": [
-              "seteth"
-            ],
-            "conditional": true,
-            "date": "1449-06-17T00:00",
-            "gold_delta": -300,
-            "item_deltas": [],
-            "location": "Dagsion",
-            "renown_delta": 0,
-            "support_deltas": [
-              [
-                "seteth",
-                65
-              ]
-            ],
-            "turn": 30,
-            "turns_used": 0
-          },
-          {
-            "action": "Share meal",
-            "chapter": 7,
-            "character_ids": [
-              "jester",
-              "loretta"
-            ],
-            "conditional": true,
-            "date": "1449-06-17T00:00",
-            "gold_delta": -200,
-            "item_deltas": [],
-            "location": "Dagsion",
-            "renown_delta": 0,
-            "support_deltas": [
-              [
-                "jester",
-                52
-              ],
-              [
-                "loretta",
-                52
-              ]
-            ],
-            "turn": 30,
-            "turns_used": 1
-          },
-          {
-            "action": "Share meal",
-            "chapter": 7,
-            "character_ids": [
-              "seteth"
-            ],
-            "conditional": true,
-            "date": "1449-06-17T06:00",
-            "gold_delta": -200,
-            "item_deltas": [],
-            "location": "Dagsion",
-            "renown_delta": 0,
-            "support_deltas": [
-              [
-                "seteth",
-                52
-              ]
-            ],
-            "turn": 31,
-            "turns_used": 1
-          },
-          {
-            "action": "Present liked gift",
-            "chapter": 7,
-            "character_ids": [
-              "jester"
-            ],
-            "conditional": true,
-            "date": "1449-06-24T00:00",
-            "gold_delta": -300,
-            "item_deltas": [],
-            "location": "Dagsion",
-            "renown_delta": 0,
-            "support_deltas": [
-              [
-                "jester",
-                65
-              ]
-            ],
-            "turn": 58,
-            "turns_used": 0
-          },
-          {
-            "action": "Present liked gift",
-            "chapter": 7,
-            "character_ids": [
-              "loretta"
-            ],
-            "conditional": true,
-            "date": "1449-06-24T00:00",
-            "gold_delta": -300,
-            "item_deltas": [],
-            "location": "Dagsion",
-            "renown_delta": 0,
-            "support_deltas": [
-              [
-                "loretta",
-                65
-              ]
-            ],
-            "turn": 58,
-            "turns_used": 0
-          },
-          {
-            "action": "Present liked gift",
-            "chapter": 7,
-            "character_ids": [
-              "seteth"
-            ],
-            "conditional": true,
-            "date": "1449-06-24T00:00",
-            "gold_delta": -300,
-            "item_deltas": [],
-            "location": "Dagsion",
-            "renown_delta": 0,
-            "support_deltas": [
-              [
-                "seteth",
-                65
-              ]
-            ],
-            "turn": 58,
-            "turns_used": 0
-          },
-          {
-            "action": "Share meal",
-            "chapter": 7,
-            "character_ids": [
-              "jester",
-              "loretta"
-            ],
-            "conditional": true,
-            "date": "1449-06-24T00:00",
-            "gold_delta": -200,
-            "item_deltas": [],
-            "location": "Dagsion",
-            "renown_delta": 0,
-            "support_deltas": [
-              [
-                "jester",
-                52
-              ],
-              [
-                "loretta",
-                52
-              ]
-            ],
-            "turn": 58,
-            "turns_used": 1
-          },
-          {
-            "action": "Share meal",
-            "chapter": 7,
-            "character_ids": [
-              "seteth"
-            ],
-            "conditional": true,
-            "date": "1449-06-24T06:00",
-            "gold_delta": -200,
-            "item_deltas": [],
-            "location": "Dagsion",
-            "renown_delta": 0,
-            "support_deltas": [
-              [
-                "seteth",
-                52
-              ]
-            ],
-            "turn": 59,
-            "turns_used": 1
-          },
-          {
-            "action": "Present liked gift",
-            "chapter": 7,
-            "character_ids": [
-              "jester"
-            ],
-            "conditional": true,
-            "date": "1449-07-01T00:00",
-            "gold_delta": -300,
-            "item_deltas": [],
-            "location": "Dagsion",
-            "renown_delta": 0,
-            "support_deltas": [
-              [
-                "jester",
-                65
-              ]
-            ],
-            "turn": 86,
-            "turns_used": 0
-          },
-          {
-            "action": "Present liked gift",
-            "chapter": 7,
-            "character_ids": [
-              "loretta"
-            ],
-            "conditional": true,
-            "date": "1449-07-01T00:00",
-            "gold_delta": -300,
-            "item_deltas": [],
-            "location": "Dagsion",
-            "renown_delta": 0,
-            "support_deltas": [
-              [
-                "loretta",
-                65
-              ]
-            ],
-            "turn": 86,
-            "turns_used": 0
-          },
-          {
-            "action": "Present liked gift",
-            "chapter": 7,
-            "character_ids": [
-              "seteth"
-            ],
-            "conditional": true,
-            "date": "1449-07-01T00:00",
-            "gold_delta": -300,
-            "item_deltas": [],
-            "location": "Dagsion",
-            "renown_delta": 0,
-            "support_deltas": [
-              [
-                "seteth",
-                65
-              ]
-            ],
-            "turn": 86,
+            "relief_delta": 0,
+            "renown_delta": 50,
+            "support_deltas": [],
+            "turn": 50,
             "turns_used": 0
           },
           {
@@ -6889,7 +7140,7 @@
               "loretta"
             ],
             "conditional": false,
-            "date": "1449-07-01T00:00",
+            "date": "1449-06-22T00:00",
             "gold_delta": -1500,
             "item_deltas": [
               [
@@ -6898,9 +7149,10 @@
               ]
             ],
             "location": "Dagsion",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [],
-            "turn": 86,
+            "turn": 50,
             "turns_used": 0
           },
           {
@@ -6910,7 +7162,7 @@
               "loretta"
             ],
             "conditional": true,
-            "date": "1449-07-01T00:00",
+            "date": "1449-06-22T00:00",
             "gold_delta": -3000,
             "item_deltas": [
               [
@@ -6919,9 +7171,10 @@
               ]
             ],
             "location": "Dagsion Armory; Regia, Callianeira Port, Alecto, Grand Aragon, Breston; Dagsion (1500G); Grand Aragon (1350G); Grand Aragon (750G); Saint Merida Branch (1500G); Alecto (1200G); Alecto (3000G); Callianeira Port (1200G); Callianeira Port (750G); Zoste (750G); Osiris (750G); Breston (1500G); Breston (3000G)",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [],
-            "turn": 86,
+            "turn": 50,
             "turns_used": 4
           },
           {
@@ -6931,7 +7184,7 @@
               "loretta"
             ],
             "conditional": false,
-            "date": "1449-07-02T00:00",
+            "date": "1449-06-23T00:00",
             "gold_delta": 0,
             "item_deltas": [
               [
@@ -6940,25 +7193,10 @@
               ]
             ],
             "location": "Dagsion",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [],
-            "turn": 90,
-            "turns_used": 0
-          },
-          {
-            "action": "Recruit seteth",
-            "chapter": 7,
-            "character_ids": [
-              "seteth"
-            ],
-            "conditional": false,
-            "date": "1449-07-02T00:00",
-            "gold_delta": 0,
-            "item_deltas": [],
-            "location": "Dagsion",
-            "renown_delta": 0,
-            "support_deltas": [],
-            "turn": 90,
+            "turn": 54,
             "turns_used": 0
           },
           {
@@ -6968,7 +7206,7 @@
               "loretta"
             ],
             "conditional": false,
-            "date": "1449-07-02T00:00",
+            "date": "1449-06-23T00:00",
             "gold_delta": -500,
             "item_deltas": [
               [
@@ -6977,9 +7215,10 @@
               ]
             ],
             "location": "Dagsion",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [],
-            "turn": 90,
+            "turn": 54,
             "turns_used": 0
           },
           {
@@ -6989,7 +7228,7 @@
               "loretta"
             ],
             "conditional": false,
-            "date": "1449-07-02T00:00",
+            "date": "1449-06-23T00:00",
             "gold_delta": 0,
             "item_deltas": [
               [
@@ -6998,9 +7237,10 @@
               ]
             ],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [],
-            "turn": 90,
+            "turn": 54,
             "turns_used": 0
           },
           {
@@ -7012,6 +7252,7 @@
             "gold_delta": 0,
             "item_deltas": [],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 500,
             "support_deltas": [],
             "turn": 0,
@@ -7035,6 +7276,7 @@
               ]
             ],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 80,
             "support_deltas": [],
             "turn": 0,
@@ -7049,6 +7291,7 @@
             "gold_delta": 2500,
             "item_deltas": [],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 50,
             "support_deltas": [],
             "turn": 0,
@@ -7068,6 +7311,7 @@
               ]
             ],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 80,
             "support_deltas": [],
             "turn": 0,
@@ -7087,7 +7331,23 @@
               ]
             ],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 100,
+            "support_deltas": [],
+            "turn": 0,
+            "turns_used": 0
+          },
+          {
+            "action": "Carriage fares: Beasts Blocking the Path Home",
+            "chapter": 8,
+            "character_ids": [],
+            "conditional": true,
+            "date": "1449-07-20T12:00",
+            "gold_delta": -600,
+            "item_deltas": [],
+            "location": "Dagsion; City Streets; Libertas Stronghold",
+            "relief_delta": 0,
+            "renown_delta": 0,
             "support_deltas": [],
             "turn": 0,
             "turns_used": 0
@@ -7101,62 +7361,112 @@
             "gold_delta": 4000,
             "item_deltas": [],
             "location": "Dagsion; City Streets; Libertas Stronghold",
+            "relief_delta": 0,
             "renown_delta": 100,
             "support_deltas": [],
             "turn": 0,
-            "turns_used": 8
+            "turns_used": 11
           },
           {
             "action": "Complete quest: Bringing Peace",
             "chapter": 8,
             "character_ids": [],
             "conditional": true,
-            "date": "1449-07-22T12:00",
+            "date": "1449-07-23T06:00",
             "gold_delta": 7000,
             "item_deltas": [],
             "location": "Dagsion; Upper Temple Row; Mulciber Marshlands",
+            "relief_delta": 0,
             "renown_delta": 130,
             "support_deltas": [],
-            "turn": 8,
-            "turns_used": 8
+            "turn": 11,
+            "turns_used": 13
           },
           {
             "action": "Complete quest: Vegetables for Arago Guests",
             "chapter": 8,
             "character_ids": [],
             "conditional": true,
-            "date": "1449-07-24T12:00",
+            "date": "1449-07-26T12:00",
             "gold_delta": 2500,
             "item_deltas": [],
             "location": "Dagsion; Lower Temple Row; Gaura Grassland",
-            "renown_delta": 200,
-            "support_deltas": [],
-            "turn": 16,
-            "turns_used": 8
-          },
-          {
-            "action": "Temple audiences",
-            "chapter": 8,
-            "character_ids": [],
-            "conditional": true,
-            "date": "1449-07-26T12:00",
-            "gold_delta": 0,
-            "item_deltas": [],
-            "location": "",
+            "relief_delta": 0,
             "renown_delta": 200,
             "support_deltas": [],
             "turn": 24,
-            "turns_used": 2
+            "turns_used": 8
+          },
+          {
+            "action": "Mars audience (Renown 9)",
+            "chapter": 8,
+            "character_ids": [],
+            "conditional": false,
+            "date": "1449-07-29T00:00",
+            "gold_delta": 0,
+            "item_deltas": [],
+            "location": "Dagsion",
+            "relief_delta": 0,
+            "renown_delta": 50,
+            "support_deltas": [],
+            "turn": 34,
+            "turns_used": 0
+          },
+          {
+            "action": "Smyrnos audience (Renown 9)",
+            "chapter": 8,
+            "character_ids": [],
+            "conditional": false,
+            "date": "1449-07-29T00:00",
+            "gold_delta": 0,
+            "item_deltas": [],
+            "location": "Dagsion",
+            "relief_delta": 0,
+            "renown_delta": 50,
+            "support_deltas": [],
+            "turn": 34,
+            "turns_used": 0
+          },
+          {
+            "action": "Jurah audience (Renown 9)",
+            "chapter": 8,
+            "character_ids": [],
+            "conditional": false,
+            "date": "1449-07-29T00:00",
+            "gold_delta": 0,
+            "item_deltas": [],
+            "location": "Dagsion",
+            "relief_delta": 0,
+            "renown_delta": 50,
+            "support_deltas": [],
+            "turn": 34,
+            "turns_used": 0
+          },
+          {
+            "action": "Kalla audience (Renown 9)",
+            "chapter": 8,
+            "character_ids": [],
+            "conditional": false,
+            "date": "1449-07-29T00:00",
+            "gold_delta": 0,
+            "item_deltas": [],
+            "location": "Dagsion",
+            "relief_delta": 0,
+            "renown_delta": 50,
+            "support_deltas": [],
+            "turn": 34,
+            "turns_used": 0
           },
           {
             "action": "Previous story battle Renown",
             "chapter": 9,
             "character_ids": [],
             "conditional": false,
-            "date": "",
+            "date": "1449-09-03T12:00",
             "gold_delta": 0,
             "item_deltas": [],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 500,
             "support_deltas": [],
             "turn": 0,
@@ -7167,10 +7477,11 @@
             "chapter": 9,
             "character_ids": [],
             "conditional": true,
-            "date": "",
+            "date": "1449-09-03T12:00",
             "gold_delta": 2000,
             "item_deltas": [],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 50,
             "support_deltas": [],
             "turn": 0,
@@ -7181,7 +7492,7 @@
             "chapter": 9,
             "character_ids": [],
             "conditional": true,
-            "date": "",
+            "date": "1449-09-03T12:00",
             "gold_delta": 4000,
             "item_deltas": [
               [
@@ -7190,6 +7501,7 @@
               ]
             ],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 50,
             "support_deltas": [],
             "turn": 0,
@@ -7200,7 +7512,7 @@
             "chapter": 9,
             "character_ids": [],
             "conditional": true,
-            "date": "",
+            "date": "1449-09-03T12:00",
             "gold_delta": 6000,
             "item_deltas": [
               [
@@ -7209,6 +7521,7 @@
               ]
             ],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 50,
             "support_deltas": [],
             "turn": 0,
@@ -7219,7 +7532,7 @@
             "chapter": 9,
             "character_ids": [],
             "conditional": true,
-            "date": "",
+            "date": "1449-09-03T12:00",
             "gold_delta": 10000,
             "item_deltas": [
               [
@@ -7228,6 +7541,7 @@
               ]
             ],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 50,
             "support_deltas": [],
             "turn": 0,
@@ -7238,7 +7552,7 @@
             "chapter": 9,
             "character_ids": [],
             "conditional": true,
-            "date": "",
+            "date": "1449-09-03T12:00",
             "gold_delta": 0,
             "item_deltas": [
               [
@@ -7247,24 +7561,116 @@
               ]
             ],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 50,
             "support_deltas": [],
             "turn": 0,
             "turns_used": 0
           },
           {
-            "action": "Temple audiences",
+            "action": "Mars audience (Renown 10)",
+            "chapter": 9,
+            "character_ids": [],
+            "conditional": false,
+            "date": "1449-09-04T00:00",
+            "gold_delta": 0,
+            "item_deltas": [],
+            "location": "Dagsion",
+            "relief_delta": 0,
+            "renown_delta": 50,
+            "support_deltas": [],
+            "turn": 2,
+            "turns_used": 0
+          },
+          {
+            "action": "Smyrnos audience (Renown 10)",
+            "chapter": 9,
+            "character_ids": [],
+            "conditional": false,
+            "date": "1449-09-05T00:00",
+            "gold_delta": 0,
+            "item_deltas": [],
+            "location": "Dagsion",
+            "relief_delta": 0,
+            "renown_delta": 50,
+            "support_deltas": [],
+            "turn": 6,
+            "turns_used": 0
+          },
+          {
+            "action": "Jurah audience (Renown 10)",
+            "chapter": 9,
+            "character_ids": [],
+            "conditional": false,
+            "date": "1449-09-06T00:00",
+            "gold_delta": 0,
+            "item_deltas": [],
+            "location": "Dagsion",
+            "relief_delta": 0,
+            "renown_delta": 50,
+            "support_deltas": [],
+            "turn": 10,
+            "turns_used": 0
+          },
+          {
+            "action": "Kalla audience (Renown 10)",
+            "chapter": 9,
+            "character_ids": [],
+            "conditional": false,
+            "date": "1449-09-07T00:00",
+            "gold_delta": 0,
+            "item_deltas": [],
+            "location": "Dagsion",
+            "relief_delta": 0,
+            "renown_delta": 50,
+            "support_deltas": [],
+            "turn": 14,
+            "turns_used": 0
+          },
+          {
+            "action": "Prior quest reward: Jester's Request: Bale Lacerators",
             "chapter": 9,
             "character_ids": [],
             "conditional": true,
-            "date": "",
+            "date": "1449-09-07T00:00",
             "gold_delta": 0,
             "item_deltas": [],
             "location": "",
-            "renown_delta": 200,
+            "relief_delta": 0,
+            "renown_delta": 0,
             "support_deltas": [],
-            "turn": 0,
-            "turns_used": 2
+            "turn": 14,
+            "turns_used": 0
+          },
+          {
+            "action": "Prior quest reward: Jester's Request: Corpse-Gaol Dunanzo",
+            "chapter": 9,
+            "character_ids": [],
+            "conditional": true,
+            "date": "1449-09-07T00:00",
+            "gold_delta": 0,
+            "item_deltas": [],
+            "location": "",
+            "relief_delta": 0,
+            "renown_delta": 0,
+            "support_deltas": [],
+            "turn": 14,
+            "turns_used": 0
+          },
+          {
+            "action": "Prior quest reward: Jester's Request: Underworld Wanderers",
+            "chapter": 9,
+            "character_ids": [],
+            "conditional": true,
+            "date": "1449-09-07T00:00",
+            "gold_delta": 0,
+            "item_deltas": [],
+            "location": "",
+            "relief_delta": 0,
+            "renown_delta": 0,
+            "support_deltas": [],
+            "turn": 14,
+            "turns_used": 0
           },
           {
             "action": "Recruit jester",
@@ -7273,13 +7679,14 @@
               "jester"
             ],
             "conditional": false,
-            "date": "",
+            "date": "1449-09-07T00:00",
             "gold_delta": 0,
             "item_deltas": [],
             "location": "Dagsion",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [],
-            "turn": 2,
+            "turn": 14,
             "turns_used": 0
           },
           {
@@ -7289,7 +7696,7 @@
               "jester"
             ],
             "conditional": false,
-            "date": "",
+            "date": "1449-09-07T00:00",
             "gold_delta": -500,
             "item_deltas": [
               [
@@ -7298,9 +7705,10 @@
               ]
             ],
             "location": "Dagsion",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [],
-            "turn": 2,
+            "turn": 14,
             "turns_used": 0
           },
           {
@@ -7310,7 +7718,7 @@
               "jester"
             ],
             "conditional": false,
-            "date": "",
+            "date": "1449-09-07T00:00",
             "gold_delta": 0,
             "item_deltas": [
               [
@@ -7319,9 +7727,10 @@
               ]
             ],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [],
-            "turn": 2,
+            "turn": 14,
             "turns_used": 0
           },
           {
@@ -7333,6 +7742,7 @@
             "gold_delta": 0,
             "item_deltas": [],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 500,
             "support_deltas": [],
             "turn": 0,
@@ -7352,6 +7762,7 @@
               ]
             ],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 50,
             "support_deltas": [],
             "turn": 0,
@@ -7375,6 +7786,7 @@
               ]
             ],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 80,
             "support_deltas": [],
             "turn": 0,
@@ -7394,6 +7806,7 @@
               ]
             ],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 80,
             "support_deltas": [],
             "turn": 0,
@@ -7413,44 +7826,32 @@
               ]
             ],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 100,
             "support_deltas": [],
             "turn": 0,
             "turns_used": 0
           },
           {
-            "action": "Temple audiences",
+            "action": "Purchase advanced-license",
             "chapter": 10,
-            "character_ids": [],
-            "conditional": true,
+            "character_ids": [
+              "jester"
+            ],
+            "conditional": false,
             "date": "1449-09-15T12:00",
-            "gold_delta": 0,
-            "item_deltas": [],
-            "location": "",
-            "renown_delta": 200,
+            "gold_delta": -3000,
+            "item_deltas": [
+              [
+                "advanced-license",
+                1
+              ]
+            ],
+            "location": "Dagsion",
+            "relief_delta": 0,
+            "renown_delta": 0,
             "support_deltas": [],
             "turn": 0,
-            "turns_used": 2
-          },
-          {
-            "action": "Purchase advanced-license",
-            "chapter": 10,
-            "character_ids": [
-              "jester"
-            ],
-            "conditional": false,
-            "date": "1449-09-16T00:00",
-            "gold_delta": -3000,
-            "item_deltas": [
-              [
-                "advanced-license",
-                1
-              ]
-            ],
-            "location": "Dagsion",
-            "renown_delta": 0,
-            "support_deltas": [],
-            "turn": 2,
             "turns_used": 0
           },
           {
@@ -7460,7 +7861,7 @@
               "jester"
             ],
             "conditional": false,
-            "date": "1449-09-16T00:00",
+            "date": "1449-09-15T12:00",
             "gold_delta": 0,
             "item_deltas": [
               [
@@ -7469,9 +7870,10 @@
               ]
             ],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [],
-            "turn": 2,
+            "turn": 0,
             "turns_used": 0
           },
           {
@@ -7481,7 +7883,7 @@
               "loretta"
             ],
             "conditional": false,
-            "date": "1449-09-16T00:00",
+            "date": "1449-09-15T12:00",
             "gold_delta": -3000,
             "item_deltas": [
               [
@@ -7490,9 +7892,10 @@
               ]
             ],
             "location": "Dagsion",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [],
-            "turn": 2,
+            "turn": 0,
             "turns_used": 0
           },
           {
@@ -7502,7 +7905,7 @@
               "loretta"
             ],
             "conditional": false,
-            "date": "1449-09-16T00:00",
+            "date": "1449-09-15T12:00",
             "gold_delta": 0,
             "item_deltas": [
               [
@@ -7511,9 +7914,10 @@
               ]
             ],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [],
-            "turn": 2,
+            "turn": 0,
             "turns_used": 0
           },
           {
@@ -7521,11 +7925,12 @@
             "chapter": 11,
             "character_ids": [],
             "conditional": false,
-            "date": "",
+            "date": "1449-10-16T12:00",
             "gold_delta": 0,
             "item_deltas": [],
             "location": "",
-            "renown_delta": 500,
+            "relief_delta": 0,
+            "renown_delta": 440,
             "support_deltas": [],
             "turn": 0,
             "turns_used": 0
@@ -7535,7 +7940,7 @@
             "chapter": 11,
             "character_ids": [],
             "conditional": true,
-            "date": "",
+            "date": "1449-10-16T12:00",
             "gold_delta": 3000,
             "item_deltas": [
               [
@@ -7544,7 +7949,8 @@
               ]
             ],
             "location": "",
-            "renown_delta": 80,
+            "relief_delta": 0,
+            "renown_delta": 0,
             "support_deltas": [],
             "turn": 0,
             "turns_used": 0
@@ -7554,7 +7960,7 @@
             "chapter": 11,
             "character_ids": [],
             "conditional": true,
-            "date": "",
+            "date": "1449-10-16T12:00",
             "gold_delta": 2000,
             "item_deltas": [
               [
@@ -7563,7 +7969,8 @@
               ]
             ],
             "location": "",
-            "renown_delta": 80,
+            "relief_delta": 0,
+            "renown_delta": 0,
             "support_deltas": [],
             "turn": 0,
             "turns_used": 0
@@ -7573,7 +7980,7 @@
             "chapter": 11,
             "character_ids": [],
             "conditional": true,
-            "date": "",
+            "date": "1449-10-16T12:00",
             "gold_delta": 0,
             "item_deltas": [
               [
@@ -7582,24 +7989,11 @@
               ]
             ],
             "location": "",
-            "renown_delta": 100,
+            "relief_delta": 0,
+            "renown_delta": 0,
             "support_deltas": [],
             "turn": 0,
             "turns_used": 0
-          },
-          {
-            "action": "Temple audiences",
-            "chapter": 11,
-            "character_ids": [],
-            "conditional": true,
-            "date": "",
-            "gold_delta": 0,
-            "item_deltas": [],
-            "location": "",
-            "renown_delta": 200,
-            "support_deltas": [],
-            "turn": 0,
-            "turns_used": 2
           },
           {
             "action": "Purchase advanced-license",
@@ -7608,7 +8002,7 @@
               "noctula"
             ],
             "conditional": false,
-            "date": "",
+            "date": "1449-10-16T12:00",
             "gold_delta": -3000,
             "item_deltas": [
               [
@@ -7617,9 +8011,10 @@
               ]
             ],
             "location": "Dagsion",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [],
-            "turn": 2,
+            "turn": 0,
             "turns_used": 0
           },
           {
@@ -7629,7 +8024,7 @@
               "noctula"
             ],
             "conditional": false,
-            "date": "",
+            "date": "1449-10-16T12:00",
             "gold_delta": 0,
             "item_deltas": [
               [
@@ -7638,9 +8033,10 @@
               ]
             ],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [],
-            "turn": 2,
+            "turn": 0,
             "turns_used": 0
           },
           {
@@ -7652,7 +8048,8 @@
             "gold_delta": 0,
             "item_deltas": [],
             "location": "",
-            "renown_delta": 500,
+            "relief_delta": 0,
+            "renown_delta": 0,
             "support_deltas": [],
             "turn": 0,
             "turns_used": 0
@@ -7671,7 +8068,8 @@
               ]
             ],
             "location": "",
-            "renown_delta": 80,
+            "relief_delta": 0,
+            "renown_delta": 0,
             "support_deltas": [],
             "turn": 0,
             "turns_used": 0
@@ -7690,7 +8088,8 @@
               ]
             ],
             "location": "",
-            "renown_delta": 50,
+            "relief_delta": 0,
+            "renown_delta": 0,
             "support_deltas": [],
             "turn": 0,
             "turns_used": 0
@@ -7709,7 +8108,8 @@
               ]
             ],
             "location": "",
-            "renown_delta": 80,
+            "relief_delta": 0,
+            "renown_delta": 0,
             "support_deltas": [],
             "turn": 0,
             "turns_used": 0
@@ -7728,7 +8128,8 @@
               ]
             ],
             "location": "",
-            "renown_delta": 50,
+            "relief_delta": 0,
+            "renown_delta": 0,
             "support_deltas": [],
             "turn": 0,
             "turns_used": 0
@@ -7751,24 +8152,11 @@
               ]
             ],
             "location": "",
-            "renown_delta": 120,
+            "relief_delta": 0,
+            "renown_delta": 0,
             "support_deltas": [],
             "turn": 0,
             "turns_used": 0
-          },
-          {
-            "action": "Temple audiences",
-            "chapter": 12,
-            "character_ids": [],
-            "conditional": true,
-            "date": "1449-11-04T12:00",
-            "gold_delta": 0,
-            "item_deltas": [],
-            "location": "",
-            "renown_delta": 200,
-            "support_deltas": [],
-            "turn": 0,
-            "turns_used": 2
           },
           {
             "action": "Purchase advanced-license",
@@ -7777,7 +8165,7 @@
               "peter"
             ],
             "conditional": false,
-            "date": "1449-11-05T00:00",
+            "date": "1449-11-04T12:00",
             "gold_delta": -3000,
             "item_deltas": [
               [
@@ -7786,9 +8174,10 @@
               ]
             ],
             "location": "Dagsion",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [],
-            "turn": 2,
+            "turn": 0,
             "turns_used": 0
           },
           {
@@ -7798,7 +8187,7 @@
               "peter"
             ],
             "conditional": false,
-            "date": "1449-11-05T00:00",
+            "date": "1449-11-04T12:00",
             "gold_delta": 0,
             "item_deltas": [
               [
@@ -7807,9 +8196,10 @@
               ]
             ],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [],
-            "turn": 2,
+            "turn": 0,
             "turns_used": 0
           }
         ],
@@ -9294,7 +9684,7 @@
       "recruitments": [
         {
           "character_id": "jester",
-          "date_precision": "month",
+          "date_precision": "day",
           "deadline": "1449-11-27",
           "dialogue_choices": [],
           "earliest_recruitment_chapter": 3,
@@ -9305,7 +9695,8 @@
           "items": [],
           "method": "optional",
           "planned_chapter": 9,
-          "planned_date": "",
+          "planned_date": "1449-09-07T00:00",
+          "quest_acceptance_windows": [],
           "quest_deadlines": [
             [
               "q-076",
@@ -9364,7 +9755,8 @@
           ],
           "method": "optional",
           "planned_chapter": 7,
-          "planned_date": "1449-07-02T00:00",
+          "planned_date": "1449-06-23T00:00",
+          "quest_acceptance_windows": [],
           "quest_deadlines": [],
           "quest_ids": [],
           "renown_level": 7,
@@ -9384,7 +9776,8 @@
           "items": [],
           "method": "optional",
           "planned_chapter": 5,
-          "planned_date": "1449-04-08T12:00",
+          "planned_date": "1449-04-08T00:00",
+          "quest_acceptance_windows": [],
           "quest_deadlines": [],
           "quest_ids": [],
           "renown_level": 4,
@@ -9405,6 +9798,7 @@
           "method": "auto",
           "planned_chapter": 1,
           "planned_date": "",
+          "quest_acceptance_windows": [],
           "quest_deadlines": [],
           "quest_ids": [],
           "renown_level": 0,
@@ -9417,14 +9811,15 @@
           "deadline": "1449-11-27",
           "dialogue_choices": [],
           "earliest_recruitment_chapter": 4,
-          "earliest_recruitment_date": "",
+          "earliest_recruitment_date": "1449-03-01",
           "first_contact_chapter": 3,
           "first_contact_date": "1449-03",
           "gold": 0,
           "items": [],
           "method": "optional",
-          "planned_chapter": 7,
-          "planned_date": "1449-07-02T00:00",
+          "planned_chapter": 6,
+          "planned_date": "1449-05-06T00:00",
+          "quest_acceptance_windows": [],
           "quest_deadlines": [
             [
               "q-072",
@@ -9452,6 +9847,7 @@
           "method": "auto",
           "planned_chapter": 1,
           "planned_date": "",
+          "quest_acceptance_windows": [],
           "quest_deadlines": [],
           "quest_ids": [],
           "renown_level": 0,
@@ -9553,18 +9949,43 @@
       },
       {
         "available_character_ids": [
+          "alexandra",
+          "benditz",
           "cai",
           "catania",
+          "dadao",
           "dante",
+          "esmeralda",
+          "fianna",
           "goliath",
           "guzran",
+          "halvin",
+          "inyoni",
           "io",
+          "jasmine",
+          "kiroc",
+          "lilian",
+          "loretta",
+          "ludia",
+          "lysander",
+          "majide",
+          "mikaela",
+          "mu",
+          "nezha",
           "ninae",
+          "noctula",
+          "nuzzuo",
           "nydine",
+          "olympia",
           "peter",
+          "seteth",
+          "simon",
+          "sirocco",
           "sofia",
           "tialla",
-          "yang-jie"
+          "ultand",
+          "yang-jie",
+          "zarcone"
         ],
         "campaign": "cai",
         "free_guest_character_ids": [],
@@ -9572,7 +9993,7 @@
         "linked_game_ids": [],
         "minimum_clear_difficulty": "",
         "name": "Jester's Request: Bale Lacerators",
-        "number": "3",
+        "number": "9",
         "optional": true,
         "requirement": "",
         "requires_prelude": false,
@@ -9580,18 +10001,43 @@
       },
       {
         "available_character_ids": [
+          "alexandra",
+          "benditz",
           "cai",
           "catania",
+          "dadao",
           "dante",
+          "esmeralda",
+          "fianna",
           "goliath",
           "guzran",
+          "halvin",
+          "inyoni",
           "io",
+          "jasmine",
+          "kiroc",
+          "lilian",
+          "loretta",
+          "ludia",
+          "lysander",
+          "majide",
+          "mikaela",
+          "mu",
+          "nezha",
           "ninae",
+          "noctula",
+          "nuzzuo",
           "nydine",
+          "olympia",
           "peter",
+          "seteth",
+          "simon",
+          "sirocco",
           "sofia",
           "tialla",
-          "yang-jie"
+          "ultand",
+          "yang-jie",
+          "zarcone"
         ],
         "campaign": "cai",
         "free_guest_character_ids": [],
@@ -9599,7 +10045,7 @@
         "linked_game_ids": [],
         "minimum_clear_difficulty": "",
         "name": "Jester's Request: Corpse-Gaol Dunanzo",
-        "number": "3",
+        "number": "9",
         "optional": true,
         "requirement": "",
         "requires_prelude": false,
@@ -9607,18 +10053,43 @@
       },
       {
         "available_character_ids": [
+          "alexandra",
+          "benditz",
           "cai",
           "catania",
+          "dadao",
           "dante",
+          "esmeralda",
+          "fianna",
           "goliath",
           "guzran",
+          "halvin",
+          "inyoni",
           "io",
+          "jasmine",
+          "kiroc",
+          "lilian",
+          "loretta",
+          "ludia",
+          "lysander",
+          "majide",
+          "mikaela",
+          "mu",
+          "nezha",
           "ninae",
+          "noctula",
+          "nuzzuo",
           "nydine",
+          "olympia",
           "peter",
+          "seteth",
+          "simon",
+          "sirocco",
           "sofia",
           "tialla",
-          "yang-jie"
+          "ultand",
+          "yang-jie",
+          "zarcone"
         ],
         "campaign": "cai",
         "free_guest_character_ids": [],
@@ -9626,7 +10097,7 @@
         "linked_game_ids": [],
         "minimum_clear_difficulty": "",
         "name": "Jester's Request: Underworld Wanderers",
-        "number": "3",
+        "number": "9",
         "optional": true,
         "requirement": "",
         "requires_prelude": false,

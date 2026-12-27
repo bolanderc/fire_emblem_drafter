@@ -41,7 +41,7 @@ class GameOptionsTests(unittest.TestCase):
             FE18Options: {"campaign_pool", "require_auto_recruits", "require_recruit_supports", "randomize_classes",
                           "include_limited_classes", "fresh_start", "avatar_gender", "starting_gold", "starting_inventory",
                           "starting_support_points", "starting_renown_points", "completed_quests", "completed_routes",
-                          "prior_recruits", "prior_drafts"},
+                          "prior_recruits", "prior_drafts", "item_purchase_discount", "dining_discount", "anna_shop_cleared"},
             FE17Options: {"randomize_emblems", "randomize_classes", "include_dlc_emblems", "include_xenologue_recruits",
                           "include_xenologue_classes", "xenologue_cleared_after_chapter"},
             FE16Options: {"campaign_pool", "avatar_gender", "randomize_classes", "randomize_dancer",

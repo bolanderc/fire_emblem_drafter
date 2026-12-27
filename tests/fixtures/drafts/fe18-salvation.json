@@ -1,14 +1,17 @@
 {
   "options": {
+    "anna_shop_cleared": false,
     "avatar_gender": "random",
     "campaign": "salvation",
     "campaign_pool": null,
     "completed_quests": null,
     "completed_routes": null,
     "coverage_scope": "required",
+    "dining_discount": 0,
     "excluded_characters": [],
     "fresh_start": false,
     "include_limited_classes": true,
+    "item_purchase_discount": 0,
     "lords_count_toward_size": true,
     "prior_drafts": [],
     "prior_recruits": null,
@@ -34,15 +37,11 @@
       {
         "chapter": {
           "available_character_ids": [
-            "anatolia",
-            "bertrand",
             "cai",
             "dietrich",
             "eshmel",
             "hong-hua",
             "leda",
-            "orchel",
-            "talimun",
             "theodora",
             "troy"
           ],
@@ -62,7 +61,6 @@
         "coverage_required": true,
         "scripted_free_character_ids": [],
         "usable_character_ids": [
-          "orchel",
           "troy"
         ]
       },
@@ -1241,7 +1239,7 @@
             "postlude_minimum_clears": 0,
             "postlude_unlock": "",
             "recruitment_chapter_ids": [
-              "salvation:section:1"
+              "salvation:section:2"
             ],
             "recruitment_requirement": "Complete Orchel's Regret in Part I.",
             "support_partner_ids": [
@@ -2125,23 +2123,23 @@
           ],
           [
             2,
-            24,
-            36
+            52,
+            52
           ],
           [
             3,
-            0,
-            36
+            63,
+            68
           ],
           [
             4,
-            24,
-            56
+            80,
+            112
           ],
           [
             5,
             0,
-            76
+            152
           ],
           [
             6,
@@ -2158,12 +2156,19 @@
         "conditional_requirements": [
           "Complete Orchel's Regret in Part I.",
           "Confirm all five dungeon chest keys and travel to the Temple of the Diadem.",
-          "Confirm quest 'Credna's Request' travel, timing and prerequisites in game.",
-          "Confirm quest 'Jurah's Request' travel, timing and prerequisites in game.",
-          "Confirm quest 'Mars's Request' travel, timing and prerequisites in game.",
+          "Confirm quest 'Credna's Request' graph-based travel, roads and prerequisites in game.",
+          "Confirm quest 'Jurah's Request' graph-based travel, roads and prerequisites in game.",
+          "Confirm quest 'Mars's Request' graph-based travel, roads and prerequisites in game.",
+          "Confirm restoration material source, travel and four-turn rebuilding period.",
+          "Obtain 1 dagdan-aegis from Dagsion, during Jurah's Request",
           "Obtain 1 demonic-swordguard from the limited certification unlock",
+          "Obtain 1 desert-sunstone from Dragonbone Tangle, during Credna's Request",
           "Obtain 1 divinium-saddle from the limited certification unlock",
-          "Part III resources assumed available; exact dates and travel durations are unverified.",
+          "Obtain 1 golden-helm from Nemea Cavern, during Mars's Request",
+          "Obtain 1 jyoppa from World-map gathering and material crates; restore Jurah's main temple",
+          "Obtain 1 lazanibata from World-map gathering and material crates; restore Mars's main temple",
+          "Obtain 1 lightstar from World-map gathering and material crates; restore Credna's main temple",
+          "Part III resources assumed available; road openings and reconstruction may affect travel.",
           "Re-recruit in Dagsion from an earlier War Arc record."
         ],
         "gold_remaining": 0,
@@ -2179,31 +2184,16 @@
           ],
           [
             "q-085",
-            2
+            3
           ],
           [
             "q-087",
-            2
+            4
           ]
         ],
+        "relief_points": 300,
         "renown_points": 0,
         "schedule": [
-          {
-            "action": "Recruit orchel",
-            "chapter": 1,
-            "character_ids": [
-              "orchel"
-            ],
-            "conditional": true,
-            "date": "",
-            "gold_delta": 0,
-            "item_deltas": [],
-            "location": "Dagsion",
-            "renown_delta": 0,
-            "support_deltas": [],
-            "turn": 0,
-            "turns_used": 0
-          },
           {
             "action": "Recruit buccar",
             "chapter": 2,
@@ -2211,10 +2201,11 @@
               "buccar"
             ],
             "conditional": true,
-            "date": "",
+            "date": "1454-02-01T12:00",
             "gold_delta": 0,
             "item_deltas": [],
             "location": "Dagsion",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [],
             "turn": 0,
@@ -2227,10 +2218,11 @@
               "catania"
             ],
             "conditional": true,
-            "date": "",
+            "date": "1454-02-01T12:00",
             "gold_delta": 0,
             "item_deltas": [],
             "location": "Dagsion",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [],
             "turn": 0,
@@ -2243,10 +2235,11 @@
               "fianna"
             ],
             "conditional": true,
-            "date": "",
+            "date": "1454-02-01T12:00",
             "gold_delta": 0,
             "item_deltas": [],
             "location": "Dagsion",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [],
             "turn": 0,
@@ -2259,10 +2252,11 @@
               "guzran"
             ],
             "conditional": true,
-            "date": "",
+            "date": "1454-02-01T12:00",
             "gold_delta": 0,
             "item_deltas": [],
             "location": "Dagsion",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [],
             "turn": 0,
@@ -2275,10 +2269,11 @@
               "halvin"
             ],
             "conditional": true,
-            "date": "",
+            "date": "1454-02-01T12:00",
             "gold_delta": 0,
             "item_deltas": [],
             "location": "Dagsion",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [],
             "turn": 0,
@@ -2291,10 +2286,11 @@
               "inyoni"
             ],
             "conditional": true,
-            "date": "",
+            "date": "1454-02-01T12:00",
             "gold_delta": 0,
             "item_deltas": [],
             "location": "Dagsion",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [],
             "turn": 0,
@@ -2307,10 +2303,11 @@
               "loretta"
             ],
             "conditional": true,
-            "date": "",
+            "date": "1454-02-01T12:00",
             "gold_delta": 0,
             "item_deltas": [],
             "location": "Dagsion",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [],
             "turn": 0,
@@ -2323,10 +2320,28 @@
               "olympia"
             ],
             "conditional": true,
-            "date": "",
+            "date": "1454-02-01T12:00",
             "gold_delta": 0,
             "item_deltas": [],
             "location": "Dagsion",
+            "relief_delta": 0,
+            "renown_delta": 0,
+            "support_deltas": [],
+            "turn": 0,
+            "turns_used": 0
+          },
+          {
+            "action": "Recruit orchel",
+            "chapter": 2,
+            "character_ids": [
+              "orchel"
+            ],
+            "conditional": true,
+            "date": "1454-02-01T12:00",
+            "gold_delta": 0,
+            "item_deltas": [],
+            "location": "Dagsion",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [],
             "turn": 0,
@@ -2341,6 +2356,7 @@
             "gold_delta": 300,
             "item_deltas": [],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [],
             "turn": 0,
@@ -2353,7 +2369,7 @@
               "catania"
             ],
             "conditional": false,
-            "date": "",
+            "date": "1454-02-01T12:00",
             "gold_delta": -300,
             "item_deltas": [
               [
@@ -2362,6 +2378,7 @@
               ]
             ],
             "location": "Dagsion",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [],
             "turn": 0,
@@ -2374,7 +2391,7 @@
               "catania"
             ],
             "conditional": false,
-            "date": "",
+            "date": "1454-02-01T12:00",
             "gold_delta": 0,
             "item_deltas": [
               [
@@ -2383,6 +2400,7 @@
               ]
             ],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [],
             "turn": 0,
@@ -2397,6 +2415,7 @@
             "gold_delta": 500,
             "item_deltas": [],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [],
             "turn": 0,
@@ -2409,7 +2428,7 @@
               "catania"
             ],
             "conditional": false,
-            "date": "",
+            "date": "1454-02-01T12:00",
             "gold_delta": -500,
             "item_deltas": [
               [
@@ -2418,6 +2437,7 @@
               ]
             ],
             "location": "Dagsion",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [],
             "turn": 0,
@@ -2430,7 +2450,7 @@
               "catania"
             ],
             "conditional": false,
-            "date": "",
+            "date": "1454-02-01T12:00",
             "gold_delta": 0,
             "item_deltas": [
               [
@@ -2439,6 +2459,7 @@
               ]
             ],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [],
             "turn": 0,
@@ -2453,6 +2474,7 @@
             "gold_delta": 3000,
             "item_deltas": [],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [],
             "turn": 0,
@@ -2465,7 +2487,7 @@
               "catania"
             ],
             "conditional": false,
-            "date": "",
+            "date": "1454-02-01T12:00",
             "gold_delta": -3000,
             "item_deltas": [
               [
@@ -2474,6 +2496,7 @@
               ]
             ],
             "location": "Dagsion",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [],
             "turn": 0,
@@ -2486,7 +2509,7 @@
               "catania"
             ],
             "conditional": false,
-            "date": "",
+            "date": "1454-02-01T12:00",
             "gold_delta": 0,
             "item_deltas": [
               [
@@ -2495,65 +2518,25 @@
               ]
             ],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [],
             "turn": 0,
             "turns_used": 0
           },
           {
-            "action": "Complete quest: Mars's Request",
+            "action": "Assumed Part III funding",
             "chapter": 2,
             "character_ids": [],
             "conditional": true,
             "date": "",
-            "gold_delta": 10000,
+            "gold_delta": 500,
             "item_deltas": [],
-            "location": "Mars's Temple; Nemea Cavern",
+            "location": "",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [],
             "turn": 0,
-            "turns_used": 8
-          },
-          {
-            "action": "Purchase master-license",
-            "chapter": 2,
-            "character_ids": [
-              "catania"
-            ],
-            "conditional": false,
-            "date": "",
-            "gold_delta": -8000,
-            "item_deltas": [
-              [
-                "master-license",
-                1
-              ]
-            ],
-            "location": "Dagsion",
-            "renown_delta": 0,
-            "support_deltas": [],
-            "turn": 8,
-            "turns_used": 0
-          },
-          {
-            "action": "Certify swordmaster",
-            "chapter": 2,
-            "character_ids": [
-              "catania"
-            ],
-            "conditional": false,
-            "date": "",
-            "gold_delta": 0,
-            "item_deltas": [
-              [
-                "master-license",
-                -1
-              ]
-            ],
-            "location": "",
-            "renown_delta": 0,
-            "support_deltas": [],
-            "turn": 8,
             "turns_used": 0
           },
           {
@@ -2563,7 +2546,7 @@
               "halvin"
             ],
             "conditional": false,
-            "date": "",
+            "date": "1454-02-01T12:00",
             "gold_delta": -500,
             "item_deltas": [
               [
@@ -2572,9 +2555,10 @@
               ]
             ],
             "location": "Dagsion",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [],
-            "turn": 8,
+            "turn": 0,
             "turns_used": 0
           },
           {
@@ -2584,7 +2568,7 @@
               "halvin"
             ],
             "conditional": false,
-            "date": "",
+            "date": "1454-02-01T12:00",
             "gold_delta": 0,
             "item_deltas": [
               [
@@ -2593,9 +2577,10 @@
               ]
             ],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [],
-            "turn": 8,
+            "turn": 0,
             "turns_used": 0
           },
           {
@@ -2604,12 +2589,13 @@
             "character_ids": [],
             "conditional": true,
             "date": "",
-            "gold_delta": 1500,
+            "gold_delta": 3000,
             "item_deltas": [],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [],
-            "turn": 8,
+            "turn": 0,
             "turns_used": 0
           },
           {
@@ -2619,7 +2605,7 @@
               "halvin"
             ],
             "conditional": false,
-            "date": "",
+            "date": "1454-02-01T12:00",
             "gold_delta": -3000,
             "item_deltas": [
               [
@@ -2628,9 +2614,10 @@
               ]
             ],
             "location": "Dagsion",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [],
-            "turn": 8,
+            "turn": 0,
             "turns_used": 0
           },
           {
@@ -2640,7 +2627,7 @@
               "halvin"
             ],
             "conditional": false,
-            "date": "",
+            "date": "1454-02-01T12:00",
             "gold_delta": 0,
             "item_deltas": [
               [
@@ -2649,9 +2636,10 @@
               ]
             ],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [],
-            "turn": 8,
+            "turn": 0,
             "turns_used": 0
           },
           {
@@ -2663,9 +2651,10 @@
             "gold_delta": 8000,
             "item_deltas": [],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [],
-            "turn": 8,
+            "turn": 0,
             "turns_used": 0
           },
           {
@@ -2675,7 +2664,7 @@
               "halvin"
             ],
             "conditional": false,
-            "date": "",
+            "date": "1454-02-01T12:00",
             "gold_delta": -8000,
             "item_deltas": [
               [
@@ -2684,9 +2673,10 @@
               ]
             ],
             "location": "Dagsion",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [],
-            "turn": 8,
+            "turn": 0,
             "turns_used": 0
           },
           {
@@ -2696,7 +2686,7 @@
               "halvin"
             ],
             "conditional": false,
-            "date": "",
+            "date": "1454-02-01T12:00",
             "gold_delta": 0,
             "item_deltas": [
               [
@@ -2705,9 +2695,10 @@
               ]
             ],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [],
-            "turn": 8,
+            "turn": 0,
             "turns_used": 0
           },
           {
@@ -2719,9 +2710,10 @@
             "gold_delta": 3000,
             "item_deltas": [],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [],
-            "turn": 8,
+            "turn": 0,
             "turns_used": 0
           },
           {
@@ -2731,7 +2723,7 @@
               "inyoni"
             ],
             "conditional": false,
-            "date": "",
+            "date": "1454-02-01T12:00",
             "gold_delta": -3000,
             "item_deltas": [
               [
@@ -2740,9 +2732,10 @@
               ]
             ],
             "location": "Dagsion",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [],
-            "turn": 8,
+            "turn": 0,
             "turns_used": 0
           },
           {
@@ -2752,7 +2745,7 @@
               "inyoni"
             ],
             "conditional": false,
-            "date": "",
+            "date": "1454-02-01T12:00",
             "gold_delta": 0,
             "item_deltas": [
               [
@@ -2761,65 +2754,25 @@
               ]
             ],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [],
-            "turn": 8,
+            "turn": 0,
             "turns_used": 0
           },
           {
-            "action": "Complete quest: Credna's Request",
+            "action": "Assumed Part III funding",
             "chapter": 2,
             "character_ids": [],
             "conditional": true,
             "date": "",
-            "gold_delta": 10000,
+            "gold_delta": 300,
             "item_deltas": [],
-            "location": "Credna's Temple; Dragonbone Tangle",
-            "renown_delta": 0,
-            "support_deltas": [],
-            "turn": 8,
-            "turns_used": 8
-          },
-          {
-            "action": "Purchase master-license",
-            "chapter": 2,
-            "character_ids": [
-              "inyoni"
-            ],
-            "conditional": false,
-            "date": "",
-            "gold_delta": -8000,
-            "item_deltas": [
-              [
-                "master-license",
-                1
-              ]
-            ],
-            "location": "Dagsion",
-            "renown_delta": 0,
-            "support_deltas": [],
-            "turn": 16,
-            "turns_used": 0
-          },
-          {
-            "action": "Certify great-knight",
-            "chapter": 2,
-            "character_ids": [
-              "inyoni"
-            ],
-            "conditional": false,
-            "date": "",
-            "gold_delta": 0,
-            "item_deltas": [
-              [
-                "master-license",
-                -1
-              ]
-            ],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [],
-            "turn": 16,
+            "turn": 0,
             "turns_used": 0
           },
           {
@@ -2829,7 +2782,7 @@
               "buccar"
             ],
             "conditional": false,
-            "date": "",
+            "date": "1454-02-01T12:00",
             "gold_delta": -300,
             "item_deltas": [
               [
@@ -2838,9 +2791,10 @@
               ]
             ],
             "location": "Dagsion",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [],
-            "turn": 16,
+            "turn": 0,
             "turns_used": 0
           },
           {
@@ -2850,7 +2804,7 @@
               "buccar"
             ],
             "conditional": false,
-            "date": "",
+            "date": "1454-02-01T12:00",
             "gold_delta": 0,
             "item_deltas": [
               [
@@ -2859,9 +2813,25 @@
               ]
             ],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [],
-            "turn": 16,
+            "turn": 0,
+            "turns_used": 0
+          },
+          {
+            "action": "Assumed Part III funding",
+            "chapter": 2,
+            "character_ids": [],
+            "conditional": true,
+            "date": "",
+            "gold_delta": 500,
+            "item_deltas": [],
+            "location": "",
+            "relief_delta": 0,
+            "renown_delta": 0,
+            "support_deltas": [],
+            "turn": 0,
             "turns_used": 0
           },
           {
@@ -2871,7 +2841,7 @@
               "buccar"
             ],
             "conditional": false,
-            "date": "",
+            "date": "1454-02-01T12:00",
             "gold_delta": -500,
             "item_deltas": [
               [
@@ -2880,9 +2850,10 @@
               ]
             ],
             "location": "Dagsion",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [],
-            "turn": 16,
+            "turn": 0,
             "turns_used": 0
           },
           {
@@ -2892,7 +2863,7 @@
               "buccar"
             ],
             "conditional": false,
-            "date": "",
+            "date": "1454-02-01T12:00",
             "gold_delta": 0,
             "item_deltas": [
               [
@@ -2901,9 +2872,10 @@
               ]
             ],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [],
-            "turn": 16,
+            "turn": 0,
             "turns_used": 0
           },
           {
@@ -2912,12 +2884,13 @@
             "character_ids": [],
             "conditional": true,
             "date": "",
-            "gold_delta": 1800,
+            "gold_delta": 3000,
             "item_deltas": [],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [],
-            "turn": 16,
+            "turn": 0,
             "turns_used": 0
           },
           {
@@ -2927,7 +2900,7 @@
               "buccar"
             ],
             "conditional": false,
-            "date": "",
+            "date": "1454-02-01T12:00",
             "gold_delta": -3000,
             "item_deltas": [
               [
@@ -2936,9 +2909,10 @@
               ]
             ],
             "location": "Dagsion",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [],
-            "turn": 16,
+            "turn": 0,
             "turns_used": 0
           },
           {
@@ -2948,7 +2922,7 @@
               "buccar"
             ],
             "conditional": false,
-            "date": "",
+            "date": "1454-02-01T12:00",
             "gold_delta": 0,
             "item_deltas": [
               [
@@ -2957,9 +2931,10 @@
               ]
             ],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [],
-            "turn": 16,
+            "turn": 0,
             "turns_used": 0
           },
           {
@@ -2971,9 +2946,10 @@
             "gold_delta": 500,
             "item_deltas": [],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [],
-            "turn": 16,
+            "turn": 0,
             "turns_used": 0
           },
           {
@@ -2983,7 +2959,7 @@
               "guzran"
             ],
             "conditional": false,
-            "date": "",
+            "date": "1454-02-01T12:00",
             "gold_delta": -500,
             "item_deltas": [
               [
@@ -2992,9 +2968,10 @@
               ]
             ],
             "location": "Dagsion",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [],
-            "turn": 16,
+            "turn": 0,
             "turns_used": 0
           },
           {
@@ -3004,7 +2981,7 @@
               "guzran"
             ],
             "conditional": false,
-            "date": "",
+            "date": "1454-02-01T12:00",
             "gold_delta": 0,
             "item_deltas": [
               [
@@ -3013,9 +2990,10 @@
               ]
             ],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [],
-            "turn": 16,
+            "turn": 0,
             "turns_used": 0
           },
           {
@@ -3027,9 +3005,10 @@
             "gold_delta": 3000,
             "item_deltas": [],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [],
-            "turn": 16,
+            "turn": 0,
             "turns_used": 0
           },
           {
@@ -3039,7 +3018,7 @@
               "guzran"
             ],
             "conditional": false,
-            "date": "",
+            "date": "1454-02-01T12:00",
             "gold_delta": -3000,
             "item_deltas": [
               [
@@ -3048,9 +3027,10 @@
               ]
             ],
             "location": "Dagsion",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [],
-            "turn": 16,
+            "turn": 0,
             "turns_used": 0
           },
           {
@@ -3060,7 +3040,7 @@
               "guzran"
             ],
             "conditional": false,
-            "date": "",
+            "date": "1454-02-01T12:00",
             "gold_delta": 0,
             "item_deltas": [
               [
@@ -3069,24 +3049,150 @@
               ]
             ],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [],
-            "turn": 16,
+            "turn": 0,
             "turns_used": 0
+          },
+          {
+            "action": "Obtain jyoppa",
+            "chapter": 2,
+            "character_ids": [],
+            "conditional": true,
+            "date": "1454-02-01T12:00",
+            "gold_delta": 0,
+            "item_deltas": [
+              [
+                "jyoppa",
+                1
+              ]
+            ],
+            "location": "World-map gathering and material crates; restore Jurah's main temple",
+            "relief_delta": 0,
+            "renown_delta": 0,
+            "support_deltas": [],
+            "turn": 0,
+            "turns_used": 4
+          },
+          {
+            "action": "Restore Jurah's Temple",
+            "chapter": 2,
+            "character_ids": [],
+            "conditional": true,
+            "date": "1454-02-02T12:00",
+            "gold_delta": 0,
+            "item_deltas": [
+              [
+                "jyoppa",
+                -1
+              ]
+            ],
+            "location": "Jurah's Temple",
+            "relief_delta": 0,
+            "renown_delta": 0,
+            "support_deltas": [],
+            "turn": 4,
+            "turns_used": 20
+          },
+          {
+            "action": "Restoration reward: Jurah's Temple",
+            "chapter": 2,
+            "character_ids": [],
+            "conditional": false,
+            "date": "1454-02-07T12:00",
+            "gold_delta": 5000,
+            "item_deltas": [],
+            "location": "Jurah's Temple",
+            "relief_delta": 0,
+            "renown_delta": 0,
+            "support_deltas": [],
+            "turn": 24,
+            "turns_used": 0
+          },
+          {
+            "action": "Obtain dagdan-aegis",
+            "chapter": 2,
+            "character_ids": [],
+            "conditional": true,
+            "date": "1454-02-07T12:00",
+            "gold_delta": 0,
+            "item_deltas": [
+              [
+                "dagdan-aegis",
+                1
+              ]
+            ],
+            "location": "Dagsion, during Jurah's Request",
+            "relief_delta": 0,
+            "renown_delta": 0,
+            "support_deltas": [],
+            "turn": 24,
+            "turns_used": 4
           },
           {
             "action": "Complete quest: Jurah's Request",
             "chapter": 2,
             "character_ids": [],
             "conditional": true,
-            "date": "",
+            "date": "1454-02-11T12:00",
             "gold_delta": 10000,
-            "item_deltas": [],
+            "item_deltas": [
+              [
+                "dagdan-aegis",
+                -1
+              ]
+            ],
             "location": "Jurah's Temple; Dagsion; Upper Temple Row",
+            "relief_delta": 100,
             "renown_delta": 0,
             "support_deltas": [],
-            "turn": 16,
-            "turns_used": 8
+            "turn": 36,
+            "turns_used": 16
+          },
+          {
+            "action": "Purchase master-license",
+            "chapter": 2,
+            "character_ids": [
+              "guzran"
+            ],
+            "conditional": false,
+            "date": "1454-02-15T12:00",
+            "gold_delta": -8000,
+            "item_deltas": [
+              [
+                "master-license",
+                1
+              ]
+            ],
+            "location": "Dagsion",
+            "relief_delta": 0,
+            "renown_delta": 0,
+            "support_deltas": [],
+            "turn": 52,
+            "turns_used": 0
+          },
+          {
+            "action": "Certify valkyrium",
+            "chapter": 2,
+            "character_ids": [
+              "guzran"
+            ],
+            "conditional": false,
+            "date": "1454-02-15T12:00",
+            "gold_delta": 0,
+            "item_deltas": [
+              [
+                "master-license",
+                -1
+              ]
+            ],
+            "location": "",
+            "relief_delta": 0,
+            "renown_delta": 0,
+            "support_deltas": [],
+            "turn": 52,
+            "turns_used": 0
           },
           {
             "action": "Purchase specialty-license",
@@ -3095,7 +3201,7 @@
               "loretta"
             ],
             "conditional": false,
-            "date": "",
+            "date": "1454-02-15T12:00",
             "gold_delta": -500,
             "item_deltas": [
               [
@@ -3104,9 +3210,10 @@
               ]
             ],
             "location": "Dagsion",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [],
-            "turn": 24,
+            "turn": 52,
             "turns_used": 0
           },
           {
@@ -3116,7 +3223,7 @@
               "loretta"
             ],
             "conditional": false,
-            "date": "",
+            "date": "1454-02-15T12:00",
             "gold_delta": 0,
             "item_deltas": [
               [
@@ -3125,23 +3232,10 @@
               ]
             ],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [],
-            "turn": 24,
-            "turns_used": 0
-          },
-          {
-            "action": "Assumed Part III funding",
-            "chapter": 2,
-            "character_ids": [],
-            "conditional": true,
-            "date": "",
-            "gold_delta": 1500,
-            "item_deltas": [],
-            "location": "",
-            "renown_delta": 0,
-            "support_deltas": [],
-            "turn": 24,
+            "turn": 52,
             "turns_used": 0
           },
           {
@@ -3151,7 +3245,7 @@
               "loretta"
             ],
             "conditional": false,
-            "date": "",
+            "date": "1454-02-15T12:00",
             "gold_delta": -3000,
             "item_deltas": [
               [
@@ -3160,9 +3254,10 @@
               ]
             ],
             "location": "Dagsion",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [],
-            "turn": 24,
+            "turn": 52,
             "turns_used": 0
           },
           {
@@ -3172,7 +3267,7 @@
               "loretta"
             ],
             "conditional": false,
-            "date": "",
+            "date": "1454-02-15T12:00",
             "gold_delta": 0,
             "item_deltas": [
               [
@@ -3181,23 +3276,10 @@
               ]
             ],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [],
-            "turn": 24,
-            "turns_used": 0
-          },
-          {
-            "action": "Assumed Part III funding",
-            "chapter": 2,
-            "character_ids": [],
-            "conditional": true,
-            "date": "",
-            "gold_delta": 500,
-            "item_deltas": [],
-            "location": "",
-            "renown_delta": 0,
-            "support_deltas": [],
-            "turn": 24,
+            "turn": 52,
             "turns_used": 0
           },
           {
@@ -3207,7 +3289,7 @@
               "orchel"
             ],
             "conditional": false,
-            "date": "",
+            "date": "1454-02-15T12:00",
             "gold_delta": -500,
             "item_deltas": [
               [
@@ -3216,9 +3298,10 @@
               ]
             ],
             "location": "Dagsion",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [],
-            "turn": 24,
+            "turn": 52,
             "turns_used": 0
           },
           {
@@ -3228,7 +3311,7 @@
               "orchel"
             ],
             "conditional": false,
-            "date": "",
+            "date": "1454-02-15T12:00",
             "gold_delta": 0,
             "item_deltas": [
               [
@@ -3237,9 +3320,10 @@
               ]
             ],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [],
-            "turn": 24,
+            "turn": 52,
             "turns_used": 0
           },
           {
@@ -3248,12 +3332,13 @@
             "character_ids": [],
             "conditional": true,
             "date": "",
-            "gold_delta": 3000,
+            "gold_delta": 2000,
             "item_deltas": [],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [],
-            "turn": 24,
+            "turn": 52,
             "turns_used": 0
           },
           {
@@ -3263,7 +3348,7 @@
               "orchel"
             ],
             "conditional": false,
-            "date": "",
+            "date": "1454-02-15T12:00",
             "gold_delta": -3000,
             "item_deltas": [
               [
@@ -3272,9 +3357,10 @@
               ]
             ],
             "location": "Dagsion",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [],
-            "turn": 24,
+            "turn": 52,
             "turns_used": 0
           },
           {
@@ -3284,7 +3370,7 @@
               "orchel"
             ],
             "conditional": false,
-            "date": "",
+            "date": "1454-02-15T12:00",
             "gold_delta": 0,
             "item_deltas": [
               [
@@ -3293,9 +3379,10 @@
               ]
             ],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [],
-            "turn": 24,
+            "turn": 52,
             "turns_used": 0
           },
           {
@@ -3307,9 +3394,10 @@
             "gold_delta": 500,
             "item_deltas": [],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [],
-            "turn": 24,
+            "turn": 52,
             "turns_used": 0
           },
           {
@@ -3319,7 +3407,7 @@
               "olympia"
             ],
             "conditional": false,
-            "date": "",
+            "date": "1454-02-15T12:00",
             "gold_delta": -500,
             "item_deltas": [
               [
@@ -3328,9 +3416,10 @@
               ]
             ],
             "location": "Dagsion",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [],
-            "turn": 24,
+            "turn": 52,
             "turns_used": 0
           },
           {
@@ -3340,7 +3429,7 @@
               "olympia"
             ],
             "conditional": false,
-            "date": "",
+            "date": "1454-02-15T12:00",
             "gold_delta": 0,
             "item_deltas": [
               [
@@ -3349,9 +3438,10 @@
               ]
             ],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [],
-            "turn": 24,
+            "turn": 52,
             "turns_used": 0
           },
           {
@@ -3363,9 +3453,10 @@
             "gold_delta": 3000,
             "item_deltas": [],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [],
-            "turn": 24,
+            "turn": 52,
             "turns_used": 0
           },
           {
@@ -3375,7 +3466,7 @@
               "olympia"
             ],
             "conditional": false,
-            "date": "",
+            "date": "1454-02-15T12:00",
             "gold_delta": -3000,
             "item_deltas": [
               [
@@ -3384,9 +3475,10 @@
               ]
             ],
             "location": "Dagsion",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [],
-            "turn": 24,
+            "turn": 52,
             "turns_used": 0
           },
           {
@@ -3396,7 +3488,7 @@
               "olympia"
             ],
             "conditional": false,
-            "date": "",
+            "date": "1454-02-15T12:00",
             "gold_delta": 0,
             "item_deltas": [
               [
@@ -3405,9 +3497,10 @@
               ]
             ],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [],
-            "turn": 24,
+            "turn": 52,
             "turns_used": 0
           },
           {
@@ -3419,9 +3512,10 @@
             "gold_delta": 500,
             "item_deltas": [],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [],
-            "turn": 24,
+            "turn": 52,
             "turns_used": 0
           },
           {
@@ -3431,7 +3525,7 @@
               "fianna"
             ],
             "conditional": false,
-            "date": "",
+            "date": "1454-02-15T12:00",
             "gold_delta": -500,
             "item_deltas": [
               [
@@ -3440,9 +3534,10 @@
               ]
             ],
             "location": "Dagsion",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [],
-            "turn": 24,
+            "turn": 52,
             "turns_used": 0
           },
           {
@@ -3452,7 +3547,7 @@
               "fianna"
             ],
             "conditional": false,
-            "date": "",
+            "date": "1454-02-15T12:00",
             "gold_delta": 0,
             "item_deltas": [
               [
@@ -3461,9 +3556,10 @@
               ]
             ],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [],
-            "turn": 24,
+            "turn": 52,
             "turns_used": 0
           },
           {
@@ -3475,9 +3571,10 @@
             "gold_delta": 3000,
             "item_deltas": [],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [],
-            "turn": 24,
+            "turn": 52,
             "turns_used": 0
           },
           {
@@ -3487,7 +3584,7 @@
               "fianna"
             ],
             "conditional": false,
-            "date": "",
+            "date": "1454-02-15T12:00",
             "gold_delta": -3000,
             "item_deltas": [
               [
@@ -3496,9 +3593,10 @@
               ]
             ],
             "location": "Dagsion",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [],
-            "turn": 24,
+            "turn": 52,
             "turns_used": 0
           },
           {
@@ -3508,7 +3606,7 @@
               "fianna"
             ],
             "conditional": false,
-            "date": "",
+            "date": "1454-02-15T12:00",
             "gold_delta": 0,
             "item_deltas": [
               [
@@ -3517,33 +3615,115 @@
               ]
             ],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [],
-            "turn": 24,
+            "turn": 52,
             "turns_used": 0
           },
           {
-            "action": "Assumed Part III funding",
+            "action": "Obtain lazanibata",
             "chapter": 3,
             "character_ids": [],
             "conditional": true,
-            "date": "",
-            "gold_delta": 8000,
-            "item_deltas": [],
-            "location": "",
+            "date": "1454-02-16T12:00",
+            "gold_delta": 0,
+            "item_deltas": [
+              [
+                "lazanibata",
+                1
+              ]
+            ],
+            "location": "World-map gathering and material crates; restore Mars's main temple",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [],
             "turn": 0,
+            "turns_used": 4
+          },
+          {
+            "action": "Restore Mars's Temple",
+            "chapter": 3,
+            "character_ids": [],
+            "conditional": true,
+            "date": "1454-02-17T12:00",
+            "gold_delta": 0,
+            "item_deltas": [
+              [
+                "lazanibata",
+                -1
+              ]
+            ],
+            "location": "Mars's Temple",
+            "relief_delta": 0,
+            "renown_delta": 0,
+            "support_deltas": [],
+            "turn": 4,
+            "turns_used": 26
+          },
+          {
+            "action": "Restoration reward: Mars's Temple",
+            "chapter": 3,
+            "character_ids": [],
+            "conditional": false,
+            "date": "1454-02-24T00:00",
+            "gold_delta": 5000,
+            "item_deltas": [],
+            "location": "Mars's Temple",
+            "relief_delta": 0,
+            "renown_delta": 0,
+            "support_deltas": [],
+            "turn": 30,
             "turns_used": 0
+          },
+          {
+            "action": "Obtain golden-helm",
+            "chapter": 3,
+            "character_ids": [],
+            "conditional": true,
+            "date": "1454-02-24T00:00",
+            "gold_delta": 0,
+            "item_deltas": [
+              [
+                "golden-helm",
+                1
+              ]
+            ],
+            "location": "Nemea Cavern, during Mars's Request",
+            "relief_delta": 0,
+            "renown_delta": 0,
+            "support_deltas": [],
+            "turn": 30,
+            "turns_used": 4
+          },
+          {
+            "action": "Complete quest: Mars's Request",
+            "chapter": 3,
+            "character_ids": [],
+            "conditional": true,
+            "date": "1454-02-26T12:00",
+            "gold_delta": 10000,
+            "item_deltas": [
+              [
+                "golden-helm",
+                -1
+              ]
+            ],
+            "location": "Mars's Temple; Nemea Cavern",
+            "relief_delta": 100,
+            "renown_delta": 0,
+            "support_deltas": [],
+            "turn": 36,
+            "turns_used": 27
           },
           {
             "action": "Purchase master-license",
             "chapter": 3,
             "character_ids": [
-              "buccar"
+              "catania"
             ],
             "conditional": false,
-            "date": "",
+            "date": "1454-03-05T06:00",
             "gold_delta": -8000,
             "item_deltas": [
               [
@@ -3552,19 +3732,20 @@
               ]
             ],
             "location": "Dagsion",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [],
-            "turn": 0,
+            "turn": 63,
             "turns_used": 0
           },
           {
-            "action": "Certify great-knight",
+            "action": "Certify swordmaster",
             "chapter": 3,
             "character_ids": [
-              "buccar"
+              "catania"
             ],
             "conditional": false,
-            "date": "",
+            "date": "1454-03-05T06:00",
             "gold_delta": 0,
             "item_deltas": [
               [
@@ -3573,9 +3754,193 @@
               ]
             ],
             "location": "",
+            "relief_delta": 0,
+            "renown_delta": 0,
+            "support_deltas": [],
+            "turn": 63,
+            "turns_used": 0
+          },
+          {
+            "action": "Obtain lightstar",
+            "chapter": 4,
+            "character_ids": [],
+            "conditional": true,
+            "date": "1454-03-07T12:00",
+            "gold_delta": 0,
+            "item_deltas": [
+              [
+                "lightstar",
+                1
+              ]
+            ],
+            "location": "World-map gathering and material crates; restore Credna's main temple",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [],
             "turn": 0,
+            "turns_used": 4
+          },
+          {
+            "action": "Restore Credna's Temple",
+            "chapter": 4,
+            "character_ids": [],
+            "conditional": true,
+            "date": "1454-03-08T12:00",
+            "gold_delta": 0,
+            "item_deltas": [
+              [
+                "lightstar",
+                -1
+              ]
+            ],
+            "location": "Credna's Temple",
+            "relief_delta": 0,
+            "renown_delta": 0,
+            "support_deltas": [],
+            "turn": 4,
+            "turns_used": 20
+          },
+          {
+            "action": "Restoration reward: Credna's Temple",
+            "chapter": 4,
+            "character_ids": [],
+            "conditional": false,
+            "date": "1454-03-13T12:00",
+            "gold_delta": 5000,
+            "item_deltas": [],
+            "location": "Credna's Temple",
+            "relief_delta": 0,
+            "renown_delta": 0,
+            "support_deltas": [],
+            "turn": 24,
+            "turns_used": 0
+          },
+          {
+            "action": "Obtain desert-sunstone",
+            "chapter": 4,
+            "character_ids": [],
+            "conditional": true,
+            "date": "1454-03-13T12:00",
+            "gold_delta": 0,
+            "item_deltas": [
+              [
+                "desert-sunstone",
+                1
+              ]
+            ],
+            "location": "Dragonbone Tangle, during Credna's Request",
+            "relief_delta": 0,
+            "renown_delta": 0,
+            "support_deltas": [],
+            "turn": 24,
+            "turns_used": 4
+          },
+          {
+            "action": "Complete quest: Credna's Request",
+            "chapter": 4,
+            "character_ids": [],
+            "conditional": true,
+            "date": "1454-03-14T12:00",
+            "gold_delta": 10000,
+            "item_deltas": [
+              [
+                "desert-sunstone",
+                -1
+              ]
+            ],
+            "location": "Credna's Temple; Dragonbone Tangle",
+            "relief_delta": 100,
+            "renown_delta": 0,
+            "support_deltas": [],
+            "turn": 28,
+            "turns_used": 25
+          },
+          {
+            "action": "Purchase master-license",
+            "chapter": 4,
+            "character_ids": [
+              "inyoni"
+            ],
+            "conditional": false,
+            "date": "1454-03-20T18:00",
+            "gold_delta": -8000,
+            "item_deltas": [
+              [
+                "master-license",
+                1
+              ]
+            ],
+            "location": "Dagsion",
+            "relief_delta": 0,
+            "renown_delta": 0,
+            "support_deltas": [],
+            "turn": 53,
+            "turns_used": 0
+          },
+          {
+            "action": "Certify great-knight",
+            "chapter": 4,
+            "character_ids": [
+              "inyoni"
+            ],
+            "conditional": false,
+            "date": "1454-03-20T18:00",
+            "gold_delta": 0,
+            "item_deltas": [
+              [
+                "master-license",
+                -1
+              ]
+            ],
+            "location": "",
+            "relief_delta": 0,
+            "renown_delta": 0,
+            "support_deltas": [],
+            "turn": 53,
+            "turns_used": 0
+          },
+          {
+            "action": "Purchase master-license",
+            "chapter": 4,
+            "character_ids": [
+              "buccar"
+            ],
+            "conditional": false,
+            "date": "1454-03-20T18:00",
+            "gold_delta": -8000,
+            "item_deltas": [
+              [
+                "master-license",
+                1
+              ]
+            ],
+            "location": "Dagsion",
+            "relief_delta": 0,
+            "renown_delta": 0,
+            "support_deltas": [],
+            "turn": 53,
+            "turns_used": 0
+          },
+          {
+            "action": "Certify great-knight",
+            "chapter": 4,
+            "character_ids": [
+              "buccar"
+            ],
+            "conditional": false,
+            "date": "1454-03-20T18:00",
+            "gold_delta": 0,
+            "item_deltas": [
+              [
+                "master-license",
+                -1
+              ]
+            ],
+            "location": "",
+            "relief_delta": 0,
+            "renown_delta": 0,
+            "support_deltas": [],
+            "turn": 53,
             "turns_used": 0
           },
           {
@@ -3583,13 +3948,14 @@
             "chapter": 4,
             "character_ids": [],
             "conditional": true,
-            "date": "",
+            "date": "1454-03-22T12:00",
             "gold_delta": 0,
             "item_deltas": [],
             "location": "Heretics' Cave; Sand-Shadow Fort; Cougar Woodlands; Giant's-Print Fort; Enno Isle; Temple of the Diadem",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [],
-            "turn": 0,
+            "turn": 56,
             "turns_used": 20
           },
           {
@@ -3599,7 +3965,7 @@
               "buccar"
             ],
             "conditional": true,
-            "date": "",
+            "date": "1454-03-27T12:00",
             "gold_delta": 0,
             "item_deltas": [
               [
@@ -3608,9 +3974,10 @@
               ]
             ],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [],
-            "turn": 20,
+            "turn": 76,
             "turns_used": 4
           },
           {
@@ -3620,7 +3987,7 @@
               "buccar"
             ],
             "conditional": false,
-            "date": "",
+            "date": "1454-03-28T12:00",
             "gold_delta": 0,
             "item_deltas": [
               [
@@ -3629,65 +3996,10 @@
               ]
             ],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [],
-            "turn": 24,
-            "turns_used": 0
-          },
-          {
-            "action": "Purchase master-license",
-            "chapter": 4,
-            "character_ids": [
-              "guzran"
-            ],
-            "conditional": false,
-            "date": "",
-            "gold_delta": -8000,
-            "item_deltas": [
-              [
-                "master-license",
-                1
-              ]
-            ],
-            "location": "Dagsion",
-            "renown_delta": 0,
-            "support_deltas": [],
-            "turn": 24,
-            "turns_used": 0
-          },
-          {
-            "action": "Certify valkyrium",
-            "chapter": 4,
-            "character_ids": [
-              "guzran"
-            ],
-            "conditional": false,
-            "date": "",
-            "gold_delta": 0,
-            "item_deltas": [
-              [
-                "master-license",
-                -1
-              ]
-            ],
-            "location": "",
-            "renown_delta": 0,
-            "support_deltas": [],
-            "turn": 24,
-            "turns_used": 0
-          },
-          {
-            "action": "Assumed Part III funding",
-            "chapter": 5,
-            "character_ids": [],
-            "conditional": true,
-            "date": "",
-            "gold_delta": 8000,
-            "item_deltas": [],
-            "location": "",
-            "renown_delta": 0,
-            "support_deltas": [],
-            "turn": 0,
+            "turn": 80,
             "turns_used": 0
           },
           {
@@ -3697,7 +4009,7 @@
               "loretta"
             ],
             "conditional": false,
-            "date": "",
+            "date": "1454-04-06T12:00",
             "gold_delta": -8000,
             "item_deltas": [
               [
@@ -3706,6 +4018,7 @@
               ]
             ],
             "location": "Dagsion",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [],
             "turn": 0,
@@ -3718,7 +4031,7 @@
               "loretta"
             ],
             "conditional": false,
-            "date": "",
+            "date": "1454-04-06T12:00",
             "gold_delta": 0,
             "item_deltas": [
               [
@@ -3727,6 +4040,7 @@
               ]
             ],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [],
             "turn": 0,
@@ -3741,6 +4055,7 @@
             "gold_delta": 8000,
             "item_deltas": [],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [],
             "turn": 0,
@@ -3753,7 +4068,7 @@
               "orchel"
             ],
             "conditional": false,
-            "date": "",
+            "date": "1454-05-16T12:00",
             "gold_delta": -8000,
             "item_deltas": [
               [
@@ -3762,6 +4077,7 @@
               ]
             ],
             "location": "Dagsion",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [],
             "turn": 0,
@@ -3774,7 +4090,7 @@
               "orchel"
             ],
             "conditional": false,
-            "date": "",
+            "date": "1454-05-16T12:00",
             "gold_delta": 0,
             "item_deltas": [
               [
@@ -3783,6 +4099,7 @@
               ]
             ],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [],
             "turn": 0,
@@ -3795,7 +4112,7 @@
               "orchel"
             ],
             "conditional": true,
-            "date": "",
+            "date": "1454-05-16T12:00",
             "gold_delta": 0,
             "item_deltas": [
               [
@@ -3804,6 +4121,7 @@
               ]
             ],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [],
             "turn": 0,
@@ -3816,7 +4134,7 @@
               "orchel"
             ],
             "conditional": false,
-            "date": "",
+            "date": "1454-05-17T12:00",
             "gold_delta": 0,
             "item_deltas": [
               [
@@ -3825,6 +4143,7 @@
               ]
             ],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [],
             "turn": 4,
@@ -3839,6 +4158,7 @@
             "gold_delta": 8000,
             "item_deltas": [],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [],
             "turn": 4,
@@ -3851,7 +4171,7 @@
               "olympia"
             ],
             "conditional": false,
-            "date": "",
+            "date": "1454-05-17T12:00",
             "gold_delta": -8000,
             "item_deltas": [
               [
@@ -3860,6 +4180,7 @@
               ]
             ],
             "location": "Dagsion",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [],
             "turn": 4,
@@ -3872,7 +4193,7 @@
               "olympia"
             ],
             "conditional": false,
-            "date": "",
+            "date": "1454-05-17T12:00",
             "gold_delta": 0,
             "item_deltas": [
               [
@@ -3881,6 +4202,7 @@
               ]
             ],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [],
             "turn": 4,
@@ -3895,6 +4217,7 @@
             "gold_delta": 8000,
             "item_deltas": [],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [],
             "turn": 4,
@@ -3907,7 +4230,7 @@
               "fianna"
             ],
             "conditional": false,
-            "date": "",
+            "date": "1454-05-17T12:00",
             "gold_delta": -8000,
             "item_deltas": [
               [
@@ -3916,6 +4239,7 @@
               ]
             ],
             "location": "Dagsion",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [],
             "turn": 4,
@@ -3928,7 +4252,7 @@
               "fianna"
             ],
             "conditional": false,
-            "date": "",
+            "date": "1454-05-17T12:00",
             "gold_delta": 0,
             "item_deltas": [
               [
@@ -3937,6 +4261,7 @@
               ]
             ],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [],
             "turn": 4,
@@ -3951,6 +4276,7 @@
             "gold_delta": 8000,
             "item_deltas": [],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [],
             "turn": 4,
@@ -3963,7 +4289,7 @@
               "troy"
             ],
             "conditional": false,
-            "date": "",
+            "date": "1454-05-17T12:00",
             "gold_delta": -8000,
             "item_deltas": [
               [
@@ -3972,6 +4298,7 @@
               ]
             ],
             "location": "Dagsion",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [],
             "turn": 4,
@@ -3984,7 +4311,7 @@
               "troy"
             ],
             "conditional": false,
-            "date": "",
+            "date": "1454-05-17T12:00",
             "gold_delta": 0,
             "item_deltas": [
               [
@@ -3993,6 +4320,7 @@
               ]
             ],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [],
             "turn": 4,
@@ -4273,7 +4601,7 @@
               "class_id": "great-knight",
               "earliest_chapter": 2,
               "gold": 8000,
-              "planned_chapter": 3,
+              "planned_chapter": 4,
               "quest_ids": [
                 "q-087"
               ],
@@ -4597,7 +4925,7 @@
               "class_id": "swordmaster",
               "earliest_chapter": 2,
               "gold": 8000,
-              "planned_chapter": 2,
+              "planned_chapter": 3,
               "quest_ids": [
                 "q-085"
               ],
@@ -5186,7 +5514,7 @@
               "class_id": "valkyrium",
               "earliest_chapter": 2,
               "gold": 8000,
-              "planned_chapter": 4,
+              "planned_chapter": 2,
               "quest_ids": [
                 "q-084"
               ],
@@ -5721,7 +6049,7 @@
               "class_id": "great-knight",
               "earliest_chapter": 2,
               "gold": 8000,
-              "planned_chapter": 2,
+              "planned_chapter": 4,
               "quest_ids": [
                 "q-087"
               ],
@@ -6892,18 +7220,19 @@
       "recruitments": [
         {
           "character_id": "buccar",
-          "date_precision": "chapter",
-          "deadline": "",
+          "date_precision": "day",
+          "deadline": "1454-06-06",
           "dialogue_choices": [],
           "earliest_recruitment_chapter": 2,
-          "earliest_recruitment_date": "",
+          "earliest_recruitment_date": "1454-02-01",
           "first_contact_chapter": 2,
-          "first_contact_date": "",
+          "first_contact_date": "1454-02-01",
           "gold": 0,
           "items": [],
           "method": "optional",
           "planned_chapter": 2,
-          "planned_date": "",
+          "planned_date": "1454-02-01T12:00",
+          "quest_acceptance_windows": [],
           "quest_deadlines": [],
           "quest_ids": [],
           "renown_level": 0,
@@ -6912,18 +7241,19 @@
         },
         {
           "character_id": "catania",
-          "date_precision": "chapter",
-          "deadline": "",
+          "date_precision": "day",
+          "deadline": "1454-06-06",
           "dialogue_choices": [],
           "earliest_recruitment_chapter": 2,
-          "earliest_recruitment_date": "",
+          "earliest_recruitment_date": "1454-02-01",
           "first_contact_chapter": 2,
-          "first_contact_date": "",
+          "first_contact_date": "1454-02-01",
           "gold": 0,
           "items": [],
           "method": "optional",
           "planned_chapter": 2,
-          "planned_date": "",
+          "planned_date": "1454-02-01T12:00",
+          "quest_acceptance_windows": [],
           "quest_deadlines": [],
           "quest_ids": [],
           "renown_level": 0,
@@ -6932,18 +7262,19 @@
         },
         {
           "character_id": "fianna",
-          "date_precision": "chapter",
-          "deadline": "",
+          "date_precision": "day",
+          "deadline": "1454-06-06",
           "dialogue_choices": [],
           "earliest_recruitment_chapter": 2,
-          "earliest_recruitment_date": "",
+          "earliest_recruitment_date": "1454-02-01",
           "first_contact_chapter": 2,
-          "first_contact_date": "",
+          "first_contact_date": "1454-02-01",
           "gold": 0,
           "items": [],
           "method": "optional",
           "planned_chapter": 2,
-          "planned_date": "",
+          "planned_date": "1454-02-01T12:00",
+          "quest_acceptance_windows": [],
           "quest_deadlines": [],
           "quest_ids": [],
           "renown_level": 0,
@@ -6952,18 +7283,19 @@
         },
         {
           "character_id": "guzran",
-          "date_precision": "chapter",
-          "deadline": "",
+          "date_precision": "day",
+          "deadline": "1454-06-06",
           "dialogue_choices": [],
           "earliest_recruitment_chapter": 2,
-          "earliest_recruitment_date": "",
+          "earliest_recruitment_date": "1454-02-01",
           "first_contact_chapter": 2,
-          "first_contact_date": "",
+          "first_contact_date": "1454-02-01",
           "gold": 0,
           "items": [],
           "method": "optional",
           "planned_chapter": 2,
-          "planned_date": "",
+          "planned_date": "1454-02-01T12:00",
+          "quest_acceptance_windows": [],
           "quest_deadlines": [],
           "quest_ids": [],
           "renown_level": 0,
@@ -6972,18 +7304,19 @@
         },
         {
           "character_id": "halvin",
-          "date_precision": "chapter",
-          "deadline": "",
+          "date_precision": "day",
+          "deadline": "1454-06-06",
           "dialogue_choices": [],
           "earliest_recruitment_chapter": 2,
-          "earliest_recruitment_date": "",
+          "earliest_recruitment_date": "1454-02-01",
           "first_contact_chapter": 2,
-          "first_contact_date": "",
+          "first_contact_date": "1454-02-01",
           "gold": 0,
           "items": [],
           "method": "optional",
           "planned_chapter": 2,
-          "planned_date": "",
+          "planned_date": "1454-02-01T12:00",
+          "quest_acceptance_windows": [],
           "quest_deadlines": [],
           "quest_ids": [],
           "renown_level": 0,
@@ -6992,18 +7325,19 @@
         },
         {
           "character_id": "inyoni",
-          "date_precision": "chapter",
-          "deadline": "",
+          "date_precision": "day",
+          "deadline": "1454-06-06",
           "dialogue_choices": [],
           "earliest_recruitment_chapter": 2,
-          "earliest_recruitment_date": "",
+          "earliest_recruitment_date": "1454-02-01",
           "first_contact_chapter": 2,
-          "first_contact_date": "",
+          "first_contact_date": "1454-02-01",
           "gold": 0,
           "items": [],
           "method": "optional",
           "planned_chapter": 2,
-          "planned_date": "",
+          "planned_date": "1454-02-01T12:00",
+          "quest_acceptance_windows": [],
           "quest_deadlines": [],
           "quest_ids": [],
           "renown_level": 0,
@@ -7012,18 +7346,19 @@
         },
         {
           "character_id": "loretta",
-          "date_precision": "chapter",
-          "deadline": "",
+          "date_precision": "day",
+          "deadline": "1454-06-06",
           "dialogue_choices": [],
           "earliest_recruitment_chapter": 2,
-          "earliest_recruitment_date": "",
+          "earliest_recruitment_date": "1454-02-01",
           "first_contact_chapter": 2,
-          "first_contact_date": "",
+          "first_contact_date": "1454-02-01",
           "gold": 0,
           "items": [],
           "method": "optional",
           "planned_chapter": 2,
-          "planned_date": "",
+          "planned_date": "1454-02-01T12:00",
+          "quest_acceptance_windows": [],
           "quest_deadlines": [],
           "quest_ids": [],
           "renown_level": 0,
@@ -7032,18 +7367,19 @@
         },
         {
           "character_id": "olympia",
-          "date_precision": "chapter",
-          "deadline": "",
+          "date_precision": "day",
+          "deadline": "1454-06-06",
           "dialogue_choices": [],
           "earliest_recruitment_chapter": 2,
-          "earliest_recruitment_date": "",
+          "earliest_recruitment_date": "1454-02-01",
           "first_contact_chapter": 2,
-          "first_contact_date": "",
+          "first_contact_date": "1454-02-01",
           "gold": 0,
           "items": [],
           "method": "optional",
           "planned_chapter": 2,
-          "planned_date": "",
+          "planned_date": "1454-02-01T12:00",
+          "quest_acceptance_windows": [],
           "quest_deadlines": [],
           "quest_ids": [],
           "renown_level": 0,
@@ -7052,18 +7388,19 @@
         },
         {
           "character_id": "orchel",
-          "date_precision": "chapter",
-          "deadline": "",
+          "date_precision": "day",
+          "deadline": "1454-06-06",
           "dialogue_choices": [],
-          "earliest_recruitment_chapter": 1,
-          "earliest_recruitment_date": "",
-          "first_contact_chapter": 1,
-          "first_contact_date": "",
+          "earliest_recruitment_chapter": 2,
+          "earliest_recruitment_date": "1454-02-01",
+          "first_contact_chapter": 2,
+          "first_contact_date": "1454-02-01",
           "gold": 0,
           "items": [],
           "method": "optional",
-          "planned_chapter": 1,
-          "planned_date": "",
+          "planned_chapter": 2,
+          "planned_date": "1454-02-01T12:00",
+          "quest_acceptance_windows": [],
           "quest_deadlines": [],
           "quest_ids": [],
           "renown_level": 0,
@@ -7073,7 +7410,7 @@
         {
           "character_id": "troy",
           "date_precision": "chapter",
-          "deadline": "",
+          "deadline": "1454-06-06",
           "dialogue_choices": [],
           "earliest_recruitment_chapter": 1,
           "earliest_recruitment_date": "",
@@ -7084,6 +7421,7 @@
           "method": "auto",
           "planned_chapter": 1,
           "planned_date": "",
+          "quest_acceptance_windows": [],
           "quest_deadlines": [],
           "quest_ids": [],
           "renown_level": 0,

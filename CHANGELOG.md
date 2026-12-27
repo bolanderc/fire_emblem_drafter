@@ -2,6 +2,21 @@
 
 ## [Unreleased]
 
+## [1.1.0] - 2026-12-26
+
+### Added
+
+- Fortune's Weave full proficiency learnsets for Peppe, Klapka and Anna, and source-backed gift choices for 55 characters.
+- A road graph of 864 map nodes, 954 connections and published carriage fares with route-dependent checkpoint rules; conditional recruitment and quest travel estimates.
+- All five campaign calendars with split free-time windows, separate paralogue acceptance and completion dates, temple reconstruction materials and Salvation Relief Points.
+- Options for unlocked item and dining discounts and previous completion of Anna's shop buyout.
+
+### Fixed
+
+- Use documented support point multipliers, calendar-sensitive meal prices, zero-turn capital dining and individual temple audience limits.
+- Enforce the Anna shop buyout cost, correct late-joining character availability and account for additional recruitment, quest-chain and class unlock prerequisites.
+- Prevent failed quest attempts from consuming partial resources and ensure activities fit within each free-time period.
+
 ## [1.0.0] - 2026-12-26
 
 ### Added

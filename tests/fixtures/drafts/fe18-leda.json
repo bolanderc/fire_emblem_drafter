@@ -1,14 +1,17 @@
 {
   "options": {
+    "anna_shop_cleared": false,
     "avatar_gender": "random",
     "campaign": "leda",
     "campaign_pool": null,
     "completed_quests": null,
     "completed_routes": null,
     "coverage_scope": "required",
+    "dining_discount": 0,
     "excluded_characters": [],
     "fresh_start": false,
     "include_limited_classes": false,
+    "item_purchase_discount": 0,
     "lords_count_toward_size": true,
     "prior_drafts": [],
     "prior_recruits": null,
@@ -258,6 +261,7 @@
             "ludia",
             "lysander",
             "majide",
+            "mikaela",
             "mu",
             "nezha",
             "ninae",
@@ -266,6 +270,7 @@
             "olympia",
             "peter",
             "seteth",
+            "simon",
             "sirocco",
             "sofia",
             "ultand",
@@ -290,8 +295,10 @@
         "usable_character_ids": [
           "buccar",
           "catania",
+          "mikaela",
           "mu",
           "olympia",
+          "simon",
           "sirocco"
         ]
       },
@@ -1778,6 +1785,7 @@
             "ludia",
             "lysander",
             "majide",
+            "mikaela",
             "mu",
             "nezha",
             "ninae",
@@ -1786,6 +1794,7 @@
             "olympia",
             "peter",
             "seteth",
+            "simon",
             "sirocco",
             "sofia",
             "ultand",
@@ -1810,8 +1819,10 @@
         "usable_character_ids": [
           "buccar",
           "catania",
+          "mikaela",
           "mu",
           "olympia",
+          "simon",
           "sirocco"
         ]
       },
@@ -3472,7 +3483,7 @@
             "postlude_minimum_clears": 0,
             "postlude_unlock": "",
             "recruitment_chapter_ids": [
-              "leda:part1:7"
+              "leda:part1:6"
             ],
             "recruitment_requirement": "",
             "support_partner_ids": [
@@ -3555,7 +3566,7 @@
             "postlude_minimum_clears": 0,
             "postlude_unlock": "",
             "recruitment_chapter_ids": [
-              "leda:part1:7"
+              "leda:part1:6"
             ],
             "recruitment_requirement": "",
             "support_partner_ids": [
@@ -3700,22 +3711,22 @@
           ],
           [
             4,
-            57,
+            47,
             58
           ],
           [
             5,
-            115,
+            114,
             120
           ],
           [
             6,
-            71,
+            42,
             76
           ],
           [
             7,
-            56,
+            18,
             120
           ],
           [
@@ -3725,22 +3736,22 @@
           ],
           [
             9,
-            2,
+            10,
             204
           ],
           [
             10,
-            2,
+            0,
             68
           ],
           [
             11,
-            2,
+            0,
             85
           ],
           [
             12,
-            2,
+            0,
             80
           ]
         ],
@@ -3814,25 +3825,24 @@
           "q-172"
         ],
         "conditional_requirements": [
-          "Confirm meal ingredients and support gain.",
-          "Confirm quest 'Captains' Drink Recipes' travel, timing and prerequisites in game.",
-          "Confirm quest 'Dance at the Tavern' travel, timing and prerequisites in game.",
-          "Confirm quest 'Dance for Aguiño' travel, timing and prerequisites in game.",
-          "Confirm quest 'Dance for Callianeira Port' travel, timing and prerequisites in game.",
-          "Confirm quest 'Dance for Daimōn' travel, timing and prerequisites in game.",
-          "Confirm quest 'Dance for Mons' travel, timing and prerequisites in game.",
-          "Confirm quest 'Dance for Raivo Port' travel, timing and prerequisites in game.",
-          "Confirm quest 'Dance for Regia' travel, timing and prerequisites in game.",
-          "Confirm quest 'Dance for Yaaman' travel, timing and prerequisites in game.",
-          "Confirm quest 'Dance for Zoste' travel, timing and prerequisites in game.",
-          "Confirm quest 'Learning More about Mahdel' travel, timing and prerequisites in game.",
-          "Confirm quest 'Simple Drink Recipes' travel, timing and prerequisites in game.",
-          "Confirm temple audience availability during this chapter.",
-          "Obtain a liked gift for mikaela within the allocated 300G.",
-          "Obtain a liked gift for simon within the allocated 300G.",
+          "Confirm inherited posthouse access before buying carriage tickets.",
+          "Confirm quest 'Captains' Drink Recipes' graph-based travel, roads and prerequisites in game.",
+          "Confirm quest 'Dance at the Tavern' graph-based travel, roads and prerequisites in game.",
+          "Confirm quest 'Dance for Aguiño' graph-based travel, roads and prerequisites in game.",
+          "Confirm quest 'Dance for Callianeira Port' graph-based travel, roads and prerequisites in game.",
+          "Confirm quest 'Dance for Daimōn' graph-based travel, roads and prerequisites in game.",
+          "Confirm quest 'Dance for Mons' graph-based travel, roads and prerequisites in game.",
+          "Confirm quest 'Dance for Raivo Port' graph-based travel, roads and prerequisites in game.",
+          "Confirm quest 'Dance for Regia' graph-based travel, roads and prerequisites in game.",
+          "Confirm quest 'Dance for Yaaman' graph-based travel, roads and prerequisites in game.",
+          "Confirm quest 'Dance for Zoste' graph-based travel, roads and prerequisites in game.",
+          "Confirm quest 'Learning More about Mahdel' graph-based travel, roads and prerequisites in game.",
+          "Confirm quest 'Simple Drink Recipes' graph-based travel, roads and prerequisites in game.",
+          "Obtain coffee-pastries for mikaela at the documented price; confirm stock.",
+          "Obtain sharp-fishhook for simon at the documented price; confirm stock.",
           "Prior shared quest completion is assumed unless supplied explicitly."
         ],
-        "gold_remaining": 128100,
+        "gold_remaining": 131840,
         "inventory": [
           [
             "baal-pike",
@@ -4313,7 +4323,8 @@
             5
           ]
         ],
-        "renown_points": 12080,
+        "relief_points": 0,
+        "renown_points": 10800,
         "schedule": [
           {
             "action": "Previous story battle Renown",
@@ -4324,6 +4335,7 @@
             "gold_delta": 0,
             "item_deltas": [],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 500,
             "support_deltas": [],
             "turn": 0,
@@ -4338,6 +4350,7 @@
             "gold_delta": 0,
             "item_deltas": [],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 500,
             "support_deltas": [],
             "turn": 0,
@@ -4348,10 +4361,11 @@
             "chapter": 4,
             "character_ids": [],
             "conditional": false,
-            "date": "",
+            "date": "1449-03-21T00:00",
             "gold_delta": 0,
             "item_deltas": [],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 500,
             "support_deltas": [],
             "turn": 0,
@@ -4362,7 +4376,7 @@
             "chapter": 4,
             "character_ids": [],
             "conditional": true,
-            "date": "",
+            "date": "1449-03-21T00:00",
             "gold_delta": 0,
             "item_deltas": [
               [
@@ -4371,6 +4385,7 @@
               ]
             ],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [],
             "turn": 0,
@@ -4381,7 +4396,7 @@
             "chapter": 4,
             "character_ids": [],
             "conditional": true,
-            "date": "",
+            "date": "1449-03-21T00:00",
             "gold_delta": 0,
             "item_deltas": [
               [
@@ -4390,6 +4405,7 @@
               ]
             ],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [],
             "turn": 0,
@@ -4400,7 +4416,7 @@
             "chapter": 4,
             "character_ids": [],
             "conditional": true,
-            "date": "",
+            "date": "1449-03-21T00:00",
             "gold_delta": 0,
             "item_deltas": [
               [
@@ -4409,6 +4425,7 @@
               ]
             ],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 10,
             "support_deltas": [],
             "turn": 0,
@@ -4419,7 +4436,7 @@
             "chapter": 4,
             "character_ids": [],
             "conditional": true,
-            "date": "",
+            "date": "1449-03-21T00:00",
             "gold_delta": 0,
             "item_deltas": [
               [
@@ -4428,6 +4445,7 @@
               ]
             ],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 10,
             "support_deltas": [],
             "turn": 0,
@@ -4438,7 +4456,7 @@
             "chapter": 4,
             "character_ids": [],
             "conditional": true,
-            "date": "",
+            "date": "1449-03-21T00:00",
             "gold_delta": 0,
             "item_deltas": [
               [
@@ -4447,6 +4465,7 @@
               ]
             ],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 10,
             "support_deltas": [],
             "turn": 0,
@@ -4457,7 +4476,7 @@
             "chapter": 4,
             "character_ids": [],
             "conditional": true,
-            "date": "",
+            "date": "1449-03-21T00:00",
             "gold_delta": 600,
             "item_deltas": [
               [
@@ -4466,6 +4485,7 @@
               ]
             ],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 30,
             "support_deltas": [],
             "turn": 0,
@@ -4476,7 +4496,7 @@
             "chapter": 4,
             "character_ids": [],
             "conditional": true,
-            "date": "",
+            "date": "1449-03-21T00:00",
             "gold_delta": 600,
             "item_deltas": [
               [
@@ -4485,6 +4505,7 @@
               ]
             ],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 30,
             "support_deltas": [],
             "turn": 0,
@@ -4495,10 +4516,11 @@
             "chapter": 4,
             "character_ids": [],
             "conditional": true,
-            "date": "",
+            "date": "1449-03-21T00:00",
             "gold_delta": 600,
             "item_deltas": [],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 30,
             "support_deltas": [],
             "turn": 0,
@@ -4509,7 +4531,7 @@
             "chapter": 4,
             "character_ids": [],
             "conditional": true,
-            "date": "",
+            "date": "1449-03-21T00:00",
             "gold_delta": 600,
             "item_deltas": [
               [
@@ -4518,6 +4540,7 @@
               ]
             ],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 30,
             "support_deltas": [],
             "turn": 0,
@@ -4528,10 +4551,11 @@
             "chapter": 4,
             "character_ids": [],
             "conditional": true,
-            "date": "",
+            "date": "1449-03-21T00:00",
             "gold_delta": 5000,
             "item_deltas": [],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 30,
             "support_deltas": [],
             "turn": 0,
@@ -4542,7 +4566,7 @@
             "chapter": 4,
             "character_ids": [],
             "conditional": true,
-            "date": "",
+            "date": "1449-03-21T00:00",
             "gold_delta": 1000,
             "item_deltas": [
               [
@@ -4551,6 +4575,7 @@
               ]
             ],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 30,
             "support_deltas": [],
             "turn": 0,
@@ -4561,7 +4586,7 @@
             "chapter": 4,
             "character_ids": [],
             "conditional": true,
-            "date": "",
+            "date": "1449-03-21T00:00",
             "gold_delta": 500,
             "item_deltas": [
               [
@@ -4570,6 +4595,7 @@
               ]
             ],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 30,
             "support_deltas": [],
             "turn": 0,
@@ -4580,10 +4606,11 @@
             "chapter": 4,
             "character_ids": [],
             "conditional": true,
-            "date": "",
+            "date": "1449-03-21T00:00",
             "gold_delta": 0,
             "item_deltas": [],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [],
             "turn": 0,
@@ -4594,10 +4621,11 @@
             "chapter": 4,
             "character_ids": [],
             "conditional": true,
-            "date": "",
+            "date": "1449-03-21T00:00",
             "gold_delta": 0,
             "item_deltas": [],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [],
             "turn": 0,
@@ -4608,10 +4636,11 @@
             "chapter": 4,
             "character_ids": [],
             "conditional": true,
-            "date": "",
+            "date": "1449-03-21T00:00",
             "gold_delta": 0,
             "item_deltas": [],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [],
             "turn": 0,
@@ -4622,7 +4651,7 @@
             "chapter": 4,
             "character_ids": [],
             "conditional": true,
-            "date": "",
+            "date": "1449-03-21T00:00",
             "gold_delta": 3000,
             "item_deltas": [
               [
@@ -4635,6 +4664,7 @@
               ]
             ],
             "location": "Yaaman",
+            "relief_delta": 0,
             "renown_delta": 200,
             "support_deltas": [],
             "turn": 0,
@@ -4645,7 +4675,7 @@
             "chapter": 4,
             "character_ids": [],
             "conditional": true,
-            "date": "",
+            "date": "1449-03-23T00:00",
             "gold_delta": 3000,
             "item_deltas": [
               [
@@ -4658,17 +4688,18 @@
               ]
             ],
             "location": "Dagsion; Tavern; Regia",
+            "relief_delta": 0,
             "renown_delta": 180,
             "support_deltas": [],
             "turn": 8,
-            "turns_used": 8
+            "turns_used": 10
           },
           {
             "action": "Complete quest: Dance for Daimōn",
             "chapter": 4,
             "character_ids": [],
             "conditional": true,
-            "date": "",
+            "date": "1449-03-25T12:00",
             "gold_delta": 3000,
             "item_deltas": [
               [
@@ -4681,188 +4712,286 @@
               ]
             ],
             "location": "Dagsion; Tavern; Daimōn",
+            "relief_delta": 0,
             "renown_delta": 200,
             "support_deltas": [],
-            "turn": 16,
-            "turns_used": 8
+            "turn": 18,
+            "turns_used": 18
           },
           {
             "action": "Complete quest: Dance at the Tavern",
             "chapter": 4,
             "character_ids": [],
             "conditional": true,
-            "date": "",
+            "date": "1449-03-30T00:00",
             "gold_delta": 0,
             "item_deltas": [],
             "location": "Dagsion; Tavern",
+            "relief_delta": 0,
             "renown_delta": 200,
             "support_deltas": [],
-            "turn": 24,
-            "turns_used": 8
+            "turn": 36,
+            "turns_used": 0
           },
           {
             "action": "Complete quest: Simple Drink Recipes",
             "chapter": 4,
             "character_ids": [],
             "conditional": true,
-            "date": "",
+            "date": "1449-03-30T00:00",
             "gold_delta": 0,
             "item_deltas": [],
             "location": "Dagsion; Tavern; Traveler's Hill",
+            "relief_delta": 0,
             "renown_delta": 150,
             "support_deltas": [],
-            "turn": 32,
-            "turns_used": 8
+            "turn": 36,
+            "turns_used": 10
           },
           {
-            "action": "Temple audiences",
+            "action": "Present liked gift: coffee-pastries",
+            "chapter": 4,
+            "character_ids": [
+              "mikaela"
+            ],
+            "conditional": true,
+            "date": "1449-04-01T12:00",
+            "gold_delta": -30,
+            "item_deltas": [],
+            "location": "Dagsion",
+            "relief_delta": 0,
+            "renown_delta": 0,
+            "support_deltas": [
+              [
+                "mikaela",
+                65
+              ]
+            ],
+            "turn": 46,
+            "turns_used": 0
+          },
+          {
+            "action": "Present liked gift: sharp-fishhook",
+            "chapter": 4,
+            "character_ids": [
+              "simon"
+            ],
+            "conditional": true,
+            "date": "1449-04-01T12:00",
+            "gold_delta": -100,
+            "item_deltas": [],
+            "location": "Dagsion",
+            "relief_delta": 0,
+            "renown_delta": 0,
+            "support_deltas": [
+              [
+                "simon",
+                65
+              ]
+            ],
+            "turn": 46,
+            "turns_used": 0
+          },
+          {
+            "action": "Share meal",
+            "chapter": 4,
+            "character_ids": [
+              "mikaela",
+              "simon"
+            ],
+            "conditional": false,
+            "date": "1449-04-01T12:00",
+            "gold_delta": -150,
+            "item_deltas": [],
+            "location": "Dagsion",
+            "relief_delta": 0,
+            "renown_delta": 0,
+            "support_deltas": [
+              [
+                "mikaela",
+                40
+              ],
+              [
+                "simon",
+                40
+              ]
+            ],
+            "turn": 46,
+            "turns_used": 0
+          },
+          {
+            "action": "Share meal",
+            "chapter": 4,
+            "character_ids": [
+              "mikaela",
+              "simon"
+            ],
+            "conditional": false,
+            "date": "1449-04-01T12:00",
+            "gold_delta": -150,
+            "item_deltas": [],
+            "location": "Dagsion",
+            "relief_delta": 0,
+            "renown_delta": 0,
+            "support_deltas": [
+              [
+                "mikaela",
+                40
+              ],
+              [
+                "simon",
+                40
+              ]
+            ],
+            "turn": 46,
+            "turns_used": 0
+          },
+          {
+            "action": "Share meal",
+            "chapter": 4,
+            "character_ids": [
+              "mikaela",
+              "simon"
+            ],
+            "conditional": false,
+            "date": "1449-04-01T12:00",
+            "gold_delta": -150,
+            "item_deltas": [],
+            "location": "Dagsion",
+            "relief_delta": 0,
+            "renown_delta": 0,
+            "support_deltas": [
+              [
+                "mikaela",
+                40
+              ],
+              [
+                "simon",
+                40
+              ]
+            ],
+            "turn": 46,
+            "turns_used": 0
+          },
+          {
+            "action": "Mars audience (Renown 2)",
             "chapter": 4,
             "character_ids": [],
-            "conditional": true,
-            "date": "",
+            "conditional": false,
+            "date": "1449-04-01T12:00",
             "gold_delta": 0,
             "item_deltas": [],
-            "location": "",
-            "renown_delta": 200,
+            "location": "Dagsion",
+            "relief_delta": 0,
+            "renown_delta": 50,
             "support_deltas": [],
-            "turn": 40,
-            "turns_used": 2
-          },
-          {
-            "action": "Present liked gift",
-            "chapter": 4,
-            "character_ids": [
-              "mikaela"
-            ],
-            "conditional": true,
-            "date": "",
-            "gold_delta": -300,
-            "item_deltas": [],
-            "location": "Dagsion",
-            "renown_delta": 0,
-            "support_deltas": [
-              [
-                "mikaela",
-                65
-              ]
-            ],
-            "turn": 42,
+            "turn": 46,
             "turns_used": 0
           },
           {
-            "action": "Present liked gift",
+            "action": "Smyrnos audience (Renown 2)",
             "chapter": 4,
-            "character_ids": [
-              "simon"
-            ],
-            "conditional": true,
-            "date": "",
-            "gold_delta": -300,
+            "character_ids": [],
+            "conditional": false,
+            "date": "1449-04-01T12:00",
+            "gold_delta": 0,
             "item_deltas": [],
             "location": "Dagsion",
-            "renown_delta": 0,
-            "support_deltas": [
-              [
-                "simon",
-                65
-              ]
-            ],
-            "turn": 42,
+            "relief_delta": 0,
+            "renown_delta": 50,
+            "support_deltas": [],
+            "turn": 46,
             "turns_used": 0
           },
           {
-            "action": "Share meal",
+            "action": "Jurah audience (Renown 2)",
             "chapter": 4,
-            "character_ids": [
-              "mikaela",
-              "simon"
-            ],
-            "conditional": true,
-            "date": "",
-            "gold_delta": -200,
+            "character_ids": [],
+            "conditional": false,
+            "date": "1449-04-01T12:00",
+            "gold_delta": 0,
             "item_deltas": [],
             "location": "Dagsion",
-            "renown_delta": 0,
-            "support_deltas": [
-              [
-                "mikaela",
-                40
-              ],
-              [
-                "simon",
-                40
-              ]
-            ],
-            "turn": 42,
-            "turns_used": 1
-          },
-          {
-            "action": "Present liked gift",
-            "chapter": 4,
-            "character_ids": [
-              "mikaela"
-            ],
-            "conditional": true,
-            "date": "",
-            "gold_delta": -300,
-            "item_deltas": [],
-            "location": "Dagsion",
-            "renown_delta": 0,
-            "support_deltas": [
-              [
-                "mikaela",
-                65
-              ]
-            ],
-            "turn": 56,
+            "relief_delta": 0,
+            "renown_delta": 50,
+            "support_deltas": [],
+            "turn": 46,
             "turns_used": 0
           },
           {
-            "action": "Present liked gift",
+            "action": "Jurah audience (Renown 4)",
             "chapter": 4,
-            "character_ids": [
-              "simon"
-            ],
-            "conditional": true,
-            "date": "",
-            "gold_delta": -300,
+            "character_ids": [],
+            "conditional": false,
+            "date": "1449-04-01T12:00",
+            "gold_delta": 0,
             "item_deltas": [],
             "location": "Dagsion",
-            "renown_delta": 0,
-            "support_deltas": [
-              [
-                "simon",
-                65
-              ]
-            ],
-            "turn": 56,
+            "relief_delta": 0,
+            "renown_delta": 50,
+            "support_deltas": [],
+            "turn": 46,
             "turns_used": 0
           },
           {
-            "action": "Share meal",
+            "action": "Kalla audience (Renown 2)",
             "chapter": 4,
-            "character_ids": [
-              "mikaela",
-              "simon"
-            ],
-            "conditional": true,
-            "date": "",
-            "gold_delta": -200,
+            "character_ids": [],
+            "conditional": false,
+            "date": "1449-04-01T12:00",
+            "gold_delta": 0,
             "item_deltas": [],
             "location": "Dagsion",
-            "renown_delta": 0,
-            "support_deltas": [
-              [
-                "mikaela",
-                40
-              ],
-              [
-                "simon",
-                40
-              ]
-            ],
-            "turn": 56,
-            "turns_used": 1
+            "relief_delta": 0,
+            "renown_delta": 50,
+            "support_deltas": [],
+            "turn": 46,
+            "turns_used": 0
+          },
+          {
+            "action": "Kalla audience (Renown 4)",
+            "chapter": 4,
+            "character_ids": [],
+            "conditional": false,
+            "date": "1449-04-01T12:00",
+            "gold_delta": 0,
+            "item_deltas": [],
+            "location": "Dagsion",
+            "relief_delta": 0,
+            "renown_delta": 50,
+            "support_deltas": [],
+            "turn": 46,
+            "turns_used": 0
+          },
+          {
+            "action": "Mars audience (Renown 4)",
+            "chapter": 4,
+            "character_ids": [],
+            "conditional": false,
+            "date": "1449-04-01T18:00",
+            "gold_delta": 0,
+            "item_deltas": [],
+            "location": "Dagsion",
+            "relief_delta": 0,
+            "renown_delta": 50,
+            "support_deltas": [],
+            "turn": 47,
+            "turns_used": 0
+          },
+          {
+            "action": "Smyrnos audience (Renown 4)",
+            "chapter": 4,
+            "character_ids": [],
+            "conditional": false,
+            "date": "1449-04-01T18:00",
+            "gold_delta": 0,
+            "item_deltas": [],
+            "location": "Dagsion",
+            "relief_delta": 0,
+            "renown_delta": 50,
+            "support_deltas": [],
+            "turn": 47,
+            "turns_used": 0
           },
           {
             "action": "Previous story battle Renown",
@@ -4873,6 +5002,7 @@
             "gold_delta": 0,
             "item_deltas": [],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 500,
             "support_deltas": [],
             "turn": 0,
@@ -4896,6 +5026,7 @@
               ]
             ],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 50,
             "support_deltas": [],
             "turn": 0,
@@ -4915,6 +5046,7 @@
               ]
             ],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 50,
             "support_deltas": [],
             "turn": 0,
@@ -4934,6 +5066,7 @@
               ]
             ],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 50,
             "support_deltas": [],
             "turn": 0,
@@ -4948,6 +5081,7 @@
             "gold_delta": 1500,
             "item_deltas": [],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 100,
             "support_deltas": [],
             "turn": 0,
@@ -4971,6 +5105,7 @@
               ]
             ],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 30,
             "support_deltas": [],
             "turn": 0,
@@ -4990,6 +5125,7 @@
               ]
             ],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 30,
             "support_deltas": [],
             "turn": 0,
@@ -5009,6 +5145,7 @@
               ]
             ],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 30,
             "support_deltas": [],
             "turn": 0,
@@ -5023,6 +5160,22 @@
             "gold_delta": 0,
             "item_deltas": [],
             "location": "",
+            "relief_delta": 0,
+            "renown_delta": 0,
+            "support_deltas": [],
+            "turn": 0,
+            "turns_used": 0
+          },
+          {
+            "action": "Carriage fares: Dance for Callianeira Port",
+            "chapter": 5,
+            "character_ids": [],
+            "conditional": true,
+            "date": "1449-04-07T12:00",
+            "gold_delta": -400,
+            "item_deltas": [],
+            "location": "Dagsion; Tavern; Callianeira Port",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [],
             "turn": 0,
@@ -5046,17 +5199,33 @@
               ]
             ],
             "location": "Dagsion; Tavern; Callianeira Port",
+            "relief_delta": 0,
             "renown_delta": 200,
             "support_deltas": [],
             "turn": 0,
-            "turns_used": 8
+            "turns_used": 10
+          },
+          {
+            "action": "Carriage fares: Dance for Aguiño",
+            "chapter": 5,
+            "character_ids": [],
+            "conditional": true,
+            "date": "1449-04-10T00:00",
+            "gold_delta": -400,
+            "item_deltas": [],
+            "location": "Dagsion; Tavern; Aguiño",
+            "relief_delta": 0,
+            "renown_delta": 0,
+            "support_deltas": [],
+            "turn": 10,
+            "turns_used": 0
           },
           {
             "action": "Complete quest: Dance for Aguiño",
             "chapter": 5,
             "character_ids": [],
             "conditional": true,
-            "date": "1449-04-09T12:00",
+            "date": "1449-04-10T00:00",
             "gold_delta": 5000,
             "item_deltas": [
               [
@@ -5069,50 +5238,54 @@
               ]
             ],
             "location": "Dagsion; Tavern; Aguiño",
+            "relief_delta": 0,
             "renown_delta": 180,
             "support_deltas": [],
-            "turn": 8,
-            "turns_used": 8
+            "turn": 10,
+            "turns_used": 12
+          },
+          {
+            "action": "Carriage fares: Captains' Drink Recipes",
+            "chapter": 5,
+            "character_ids": [],
+            "conditional": true,
+            "date": "1449-04-13T00:00",
+            "gold_delta": -400,
+            "item_deltas": [],
+            "location": "Dagsion; Tavern; Myugria Great Tree",
+            "relief_delta": 0,
+            "renown_delta": 0,
+            "support_deltas": [],
+            "turn": 22,
+            "turns_used": 0
           },
           {
             "action": "Complete quest: Captains' Drink Recipes",
             "chapter": 5,
             "character_ids": [],
             "conditional": true,
-            "date": "1449-04-11T12:00",
+            "date": "1449-04-13T00:00",
             "gold_delta": 0,
             "item_deltas": [],
             "location": "Dagsion; Tavern; Myugria Great Tree",
+            "relief_delta": 0,
             "renown_delta": 180,
             "support_deltas": [],
-            "turn": 16,
-            "turns_used": 8
+            "turn": 22,
+            "turns_used": 14
           },
           {
-            "action": "Temple audiences",
-            "chapter": 5,
-            "character_ids": [],
-            "conditional": true,
-            "date": "1449-04-13T12:00",
-            "gold_delta": 0,
-            "item_deltas": [],
-            "location": "",
-            "renown_delta": 200,
-            "support_deltas": [],
-            "turn": 24,
-            "turns_used": 2
-          },
-          {
-            "action": "Present liked gift",
+            "action": "Present liked gift: coffee-pastries",
             "chapter": 5,
             "character_ids": [
               "mikaela"
             ],
             "conditional": true,
-            "date": "1449-04-14T00:00",
-            "gold_delta": -300,
+            "date": "1449-04-16T12:00",
+            "gold_delta": -30,
             "item_deltas": [],
             "location": "Dagsion",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [
               [
@@ -5120,20 +5293,21 @@
                 65
               ]
             ],
-            "turn": 26,
+            "turn": 36,
             "turns_used": 0
           },
           {
-            "action": "Present liked gift",
+            "action": "Present liked gift: sharp-fishhook",
             "chapter": 5,
             "character_ids": [
               "simon"
             ],
             "conditional": true,
-            "date": "1449-04-14T00:00",
-            "gold_delta": -300,
+            "date": "1449-04-16T12:00",
+            "gold_delta": -100,
             "item_deltas": [],
             "location": "Dagsion",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [
               [
@@ -5141,7 +5315,7 @@
                 65
               ]
             ],
-            "turn": 26,
+            "turn": 36,
             "turns_used": 0
           },
           {
@@ -5151,11 +5325,12 @@
               "mikaela",
               "simon"
             ],
-            "conditional": true,
-            "date": "1449-04-14T00:00",
-            "gold_delta": -200,
+            "conditional": false,
+            "date": "1449-04-16T12:00",
+            "gold_delta": -300,
             "item_deltas": [],
             "location": "Dagsion",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [
               [
@@ -5167,49 +5342,7 @@
                 52
               ]
             ],
-            "turn": 26,
-            "turns_used": 1
-          },
-          {
-            "action": "Present liked gift",
-            "chapter": 5,
-            "character_ids": [
-              "mikaela"
-            ],
-            "conditional": true,
-            "date": "1449-04-15T00:00",
-            "gold_delta": -300,
-            "item_deltas": [],
-            "location": "Dagsion",
-            "renown_delta": 0,
-            "support_deltas": [
-              [
-                "mikaela",
-                65
-              ]
-            ],
-            "turn": 30,
-            "turns_used": 0
-          },
-          {
-            "action": "Present liked gift",
-            "chapter": 5,
-            "character_ids": [
-              "simon"
-            ],
-            "conditional": true,
-            "date": "1449-04-15T00:00",
-            "gold_delta": -300,
-            "item_deltas": [],
-            "location": "Dagsion",
-            "renown_delta": 0,
-            "support_deltas": [
-              [
-                "simon",
-                65
-              ]
-            ],
-            "turn": 30,
+            "turn": 36,
             "turns_used": 0
           },
           {
@@ -5219,11 +5352,12 @@
               "mikaela",
               "simon"
             ],
-            "conditional": true,
-            "date": "1449-04-15T00:00",
-            "gold_delta": -200,
+            "conditional": false,
+            "date": "1449-04-16T12:00",
+            "gold_delta": -300,
             "item_deltas": [],
             "location": "Dagsion",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [
               [
@@ -5235,20 +5369,48 @@
                 52
               ]
             ],
-            "turn": 30,
-            "turns_used": 1
+            "turn": 36,
+            "turns_used": 0
           },
           {
-            "action": "Present liked gift",
+            "action": "Share meal",
+            "chapter": 5,
+            "character_ids": [
+              "mikaela",
+              "simon"
+            ],
+            "conditional": false,
+            "date": "1449-04-16T12:00",
+            "gold_delta": -300,
+            "item_deltas": [],
+            "location": "Dagsion",
+            "relief_delta": 0,
+            "renown_delta": 0,
+            "support_deltas": [
+              [
+                "mikaela",
+                52
+              ],
+              [
+                "simon",
+                52
+              ]
+            ],
+            "turn": 36,
+            "turns_used": 0
+          },
+          {
+            "action": "Present liked gift: coffee-pastries",
             "chapter": 5,
             "character_ids": [
               "mikaela"
             ],
             "conditional": true,
             "date": "1449-04-22T00:00",
-            "gold_delta": -300,
+            "gold_delta": -30,
             "item_deltas": [],
             "location": "Dagsion",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [
               [
@@ -5260,16 +5422,17 @@
             "turns_used": 0
           },
           {
-            "action": "Present liked gift",
+            "action": "Present liked gift: sharp-fishhook",
             "chapter": 5,
             "character_ids": [
               "simon"
             ],
             "conditional": true,
             "date": "1449-04-22T00:00",
-            "gold_delta": -300,
+            "gold_delta": -100,
             "item_deltas": [],
             "location": "Dagsion",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [
               [
@@ -5287,11 +5450,12 @@
               "mikaela",
               "simon"
             ],
-            "conditional": true,
+            "conditional": false,
             "date": "1449-04-22T00:00",
-            "gold_delta": -200,
+            "gold_delta": -150,
             "item_deltas": [],
             "location": "Dagsion",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [
               [
@@ -5304,19 +5468,74 @@
               ]
             ],
             "turn": 58,
-            "turns_used": 1
+            "turns_used": 0
           },
           {
-            "action": "Present liked gift",
+            "action": "Share meal",
+            "chapter": 5,
+            "character_ids": [
+              "mikaela",
+              "simon"
+            ],
+            "conditional": false,
+            "date": "1449-04-22T00:00",
+            "gold_delta": -150,
+            "item_deltas": [],
+            "location": "Dagsion",
+            "relief_delta": 0,
+            "renown_delta": 0,
+            "support_deltas": [
+              [
+                "mikaela",
+                52
+              ],
+              [
+                "simon",
+                52
+              ]
+            ],
+            "turn": 58,
+            "turns_used": 0
+          },
+          {
+            "action": "Share meal",
+            "chapter": 5,
+            "character_ids": [
+              "mikaela",
+              "simon"
+            ],
+            "conditional": false,
+            "date": "1449-04-22T00:00",
+            "gold_delta": -150,
+            "item_deltas": [],
+            "location": "Dagsion",
+            "relief_delta": 0,
+            "renown_delta": 0,
+            "support_deltas": [
+              [
+                "mikaela",
+                52
+              ],
+              [
+                "simon",
+                52
+              ]
+            ],
+            "turn": 58,
+            "turns_used": 0
+          },
+          {
+            "action": "Present liked gift: coffee-pastries",
             "chapter": 5,
             "character_ids": [
               "mikaela"
             ],
             "conditional": true,
             "date": "1449-04-29T00:00",
-            "gold_delta": -300,
+            "gold_delta": -30,
             "item_deltas": [],
             "location": "Dagsion",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [
               [
@@ -5328,16 +5547,17 @@
             "turns_used": 0
           },
           {
-            "action": "Present liked gift",
+            "action": "Present liked gift: sharp-fishhook",
             "chapter": 5,
             "character_ids": [
               "simon"
             ],
             "conditional": true,
             "date": "1449-04-29T00:00",
-            "gold_delta": -300,
+            "gold_delta": -100,
             "item_deltas": [],
             "location": "Dagsion",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [
               [
@@ -5355,11 +5575,12 @@
               "mikaela",
               "simon"
             ],
-            "conditional": true,
+            "conditional": false,
             "date": "1449-04-29T00:00",
-            "gold_delta": -200,
+            "gold_delta": -150,
             "item_deltas": [],
             "location": "Dagsion",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [
               [
@@ -5372,19 +5593,74 @@
               ]
             ],
             "turn": 86,
-            "turns_used": 1
+            "turns_used": 0
           },
           {
-            "action": "Present liked gift",
+            "action": "Share meal",
+            "chapter": 5,
+            "character_ids": [
+              "mikaela",
+              "simon"
+            ],
+            "conditional": false,
+            "date": "1449-04-29T00:00",
+            "gold_delta": -150,
+            "item_deltas": [],
+            "location": "Dagsion",
+            "relief_delta": 0,
+            "renown_delta": 0,
+            "support_deltas": [
+              [
+                "mikaela",
+                52
+              ],
+              [
+                "simon",
+                52
+              ]
+            ],
+            "turn": 86,
+            "turns_used": 0
+          },
+          {
+            "action": "Share meal",
+            "chapter": 5,
+            "character_ids": [
+              "mikaela",
+              "simon"
+            ],
+            "conditional": false,
+            "date": "1449-04-29T00:00",
+            "gold_delta": -150,
+            "item_deltas": [],
+            "location": "Dagsion",
+            "relief_delta": 0,
+            "renown_delta": 0,
+            "support_deltas": [
+              [
+                "mikaela",
+                52
+              ],
+              [
+                "simon",
+                52
+              ]
+            ],
+            "turn": 86,
+            "turns_used": 0
+          },
+          {
+            "action": "Present liked gift: coffee-pastries",
             "chapter": 5,
             "character_ids": [
               "mikaela"
             ],
             "conditional": true,
             "date": "1449-05-06T00:00",
-            "gold_delta": -300,
+            "gold_delta": -30,
             "item_deltas": [],
             "location": "Dagsion",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [
               [
@@ -5396,16 +5672,17 @@
             "turns_used": 0
           },
           {
-            "action": "Present liked gift",
+            "action": "Present liked gift: sharp-fishhook",
             "chapter": 5,
             "character_ids": [
               "simon"
             ],
             "conditional": true,
             "date": "1449-05-06T00:00",
-            "gold_delta": -300,
+            "gold_delta": -100,
             "item_deltas": [],
             "location": "Dagsion",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [
               [
@@ -5423,11 +5700,12 @@
               "mikaela",
               "simon"
             ],
-            "conditional": true,
+            "conditional": false,
             "date": "1449-05-06T00:00",
-            "gold_delta": -200,
+            "gold_delta": -150,
             "item_deltas": [],
             "location": "Dagsion",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [
               [
@@ -5440,7 +5718,61 @@
               ]
             ],
             "turn": 114,
-            "turns_used": 1
+            "turns_used": 0
+          },
+          {
+            "action": "Share meal",
+            "chapter": 5,
+            "character_ids": [
+              "mikaela",
+              "simon"
+            ],
+            "conditional": false,
+            "date": "1449-05-06T00:00",
+            "gold_delta": -150,
+            "item_deltas": [],
+            "location": "Dagsion",
+            "relief_delta": 0,
+            "renown_delta": 0,
+            "support_deltas": [
+              [
+                "mikaela",
+                52
+              ],
+              [
+                "simon",
+                52
+              ]
+            ],
+            "turn": 114,
+            "turns_used": 0
+          },
+          {
+            "action": "Share meal",
+            "chapter": 5,
+            "character_ids": [
+              "mikaela",
+              "simon"
+            ],
+            "conditional": false,
+            "date": "1449-05-06T00:00",
+            "gold_delta": -150,
+            "item_deltas": [],
+            "location": "Dagsion",
+            "relief_delta": 0,
+            "renown_delta": 0,
+            "support_deltas": [
+              [
+                "mikaela",
+                52
+              ],
+              [
+                "simon",
+                52
+              ]
+            ],
+            "turn": 114,
+            "turns_used": 0
           },
           {
             "action": "Purchase beginner-license",
@@ -5449,7 +5781,7 @@
               "buccar"
             ],
             "conditional": false,
-            "date": "1449-05-06T06:00",
+            "date": "1449-05-06T00:00",
             "gold_delta": -300,
             "item_deltas": [
               [
@@ -5458,9 +5790,10 @@
               ]
             ],
             "location": "Dagsion",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [],
-            "turn": 115,
+            "turn": 114,
             "turns_used": 0
           },
           {
@@ -5470,7 +5803,7 @@
               "buccar"
             ],
             "conditional": false,
-            "date": "1449-05-06T06:00",
+            "date": "1449-05-06T00:00",
             "gold_delta": 0,
             "item_deltas": [
               [
@@ -5479,9 +5812,10 @@
               ]
             ],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [],
-            "turn": 115,
+            "turn": 114,
             "turns_used": 0
           },
           {
@@ -5491,7 +5825,7 @@
               "catania"
             ],
             "conditional": false,
-            "date": "1449-05-06T06:00",
+            "date": "1449-05-06T00:00",
             "gold_delta": -300,
             "item_deltas": [
               [
@@ -5500,9 +5834,10 @@
               ]
             ],
             "location": "Dagsion",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [],
-            "turn": 115,
+            "turn": 114,
             "turns_used": 0
           },
           {
@@ -5512,7 +5847,7 @@
               "catania"
             ],
             "conditional": false,
-            "date": "1449-05-06T06:00",
+            "date": "1449-05-06T00:00",
             "gold_delta": 0,
             "item_deltas": [
               [
@@ -5521,9 +5856,10 @@
               ]
             ],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [],
-            "turn": 115,
+            "turn": 114,
             "turns_used": 0
           },
           {
@@ -5533,7 +5869,7 @@
               "mu"
             ],
             "conditional": false,
-            "date": "1449-05-06T06:00",
+            "date": "1449-05-06T00:00",
             "gold_delta": -300,
             "item_deltas": [
               [
@@ -5542,9 +5878,10 @@
               ]
             ],
             "location": "Dagsion",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [],
-            "turn": 115,
+            "turn": 114,
             "turns_used": 0
           },
           {
@@ -5554,7 +5891,7 @@
               "mu"
             ],
             "conditional": false,
-            "date": "1449-05-06T06:00",
+            "date": "1449-05-06T00:00",
             "gold_delta": 0,
             "item_deltas": [
               [
@@ -5563,9 +5900,10 @@
               ]
             ],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [],
-            "turn": 115,
+            "turn": 114,
             "turns_used": 0
           },
           {
@@ -5577,6 +5915,7 @@
             "gold_delta": 0,
             "item_deltas": [],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 500,
             "support_deltas": [],
             "turn": 0,
@@ -5596,6 +5935,7 @@
               ]
             ],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 50,
             "support_deltas": [],
             "turn": 0,
@@ -5610,6 +5950,7 @@
             "gold_delta": 2000,
             "item_deltas": [],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 50,
             "support_deltas": [],
             "turn": 0,
@@ -5629,6 +5970,7 @@
               ]
             ],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 10,
             "support_deltas": [],
             "turn": 0,
@@ -5648,6 +5990,7 @@
               ]
             ],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 30,
             "support_deltas": [],
             "turn": 0,
@@ -5667,6 +6010,7 @@
               ]
             ],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 80,
             "support_deltas": [],
             "turn": 0,
@@ -5690,17 +6034,18 @@
               ]
             ],
             "location": "Dagsion; Tavern; Raivo Port",
+            "relief_delta": 0,
             "renown_delta": 180,
             "support_deltas": [],
             "turn": 0,
-            "turns_used": 8
+            "turns_used": 10
           },
           {
             "action": "Complete quest: Dance for Zoste",
             "chapter": 6,
             "character_ids": [],
             "conditional": true,
-            "date": "1449-05-11T12:00",
+            "date": "1449-05-12T00:00",
             "gold_delta": 5000,
             "item_deltas": [
               [
@@ -5713,104 +6058,209 @@
               ]
             ],
             "location": "Dagsion; Tavern; Zoste",
+            "relief_delta": 0,
             "renown_delta": 180,
             "support_deltas": [],
-            "turn": 8,
-            "turns_used": 8
+            "turn": 10,
+            "turns_used": 12
           },
           {
-            "action": "Temple audiences",
+            "action": "Present liked gift: coffee-pastries",
+            "chapter": 6,
+            "character_ids": [
+              "mikaela"
+            ],
+            "conditional": true,
+            "date": "1449-05-15T00:00",
+            "gold_delta": -30,
+            "item_deltas": [],
+            "location": "Dagsion",
+            "relief_delta": 0,
+            "renown_delta": 0,
+            "support_deltas": [
+              [
+                "mikaela",
+                65
+              ]
+            ],
+            "turn": 22,
+            "turns_used": 0
+          },
+          {
+            "action": "Present liked gift: sharp-fishhook",
+            "chapter": 6,
+            "character_ids": [
+              "simon"
+            ],
+            "conditional": true,
+            "date": "1449-05-15T00:00",
+            "gold_delta": -100,
+            "item_deltas": [],
+            "location": "Dagsion",
+            "relief_delta": 0,
+            "renown_delta": 0,
+            "support_deltas": [
+              [
+                "simon",
+                65
+              ]
+            ],
+            "turn": 22,
+            "turns_used": 0
+          },
+          {
+            "action": "Share meal",
+            "chapter": 6,
+            "character_ids": [
+              "mikaela",
+              "simon"
+            ],
+            "conditional": false,
+            "date": "1449-05-15T00:00",
+            "gold_delta": -300,
+            "item_deltas": [],
+            "location": "Dagsion",
+            "relief_delta": 0,
+            "renown_delta": 0,
+            "support_deltas": [
+              [
+                "mikaela",
+                52
+              ],
+              [
+                "simon",
+                52
+              ]
+            ],
+            "turn": 22,
+            "turns_used": 0
+          },
+          {
+            "action": "Share meal",
+            "chapter": 6,
+            "character_ids": [
+              "mikaela",
+              "simon"
+            ],
+            "conditional": false,
+            "date": "1449-05-15T00:00",
+            "gold_delta": -300,
+            "item_deltas": [],
+            "location": "Dagsion",
+            "relief_delta": 0,
+            "renown_delta": 0,
+            "support_deltas": [
+              [
+                "mikaela",
+                52
+              ],
+              [
+                "simon",
+                52
+              ]
+            ],
+            "turn": 22,
+            "turns_used": 0
+          },
+          {
+            "action": "Share meal",
+            "chapter": 6,
+            "character_ids": [
+              "mikaela",
+              "simon"
+            ],
+            "conditional": false,
+            "date": "1449-05-15T00:00",
+            "gold_delta": -300,
+            "item_deltas": [],
+            "location": "Dagsion",
+            "relief_delta": 0,
+            "renown_delta": 0,
+            "support_deltas": [
+              [
+                "mikaela",
+                52
+              ],
+              [
+                "simon",
+                52
+              ]
+            ],
+            "turn": 22,
+            "turns_used": 0
+          },
+          {
+            "action": "Mars audience (Renown 6)",
             "chapter": 6,
             "character_ids": [],
-            "conditional": true,
-            "date": "1449-05-13T12:00",
+            "conditional": false,
+            "date": "1449-05-15T00:00",
             "gold_delta": 0,
             "item_deltas": [],
-            "location": "",
-            "renown_delta": 200,
+            "location": "Dagsion",
+            "relief_delta": 0,
+            "renown_delta": 50,
             "support_deltas": [],
-            "turn": 16,
-            "turns_used": 2
-          },
-          {
-            "action": "Present liked gift",
-            "chapter": 6,
-            "character_ids": [
-              "mikaela"
-            ],
-            "conditional": true,
-            "date": "1449-05-14T00:00",
-            "gold_delta": -300,
-            "item_deltas": [],
-            "location": "Dagsion",
-            "renown_delta": 0,
-            "support_deltas": [
-              [
-                "mikaela",
-                65
-              ]
-            ],
-            "turn": 18,
+            "turn": 22,
             "turns_used": 0
           },
           {
-            "action": "Present liked gift",
+            "action": "Smyrnos audience (Renown 6)",
             "chapter": 6,
-            "character_ids": [
-              "simon"
-            ],
-            "conditional": true,
-            "date": "1449-05-14T00:00",
-            "gold_delta": -300,
+            "character_ids": [],
+            "conditional": false,
+            "date": "1449-05-16T00:00",
+            "gold_delta": 0,
             "item_deltas": [],
             "location": "Dagsion",
-            "renown_delta": 0,
-            "support_deltas": [
-              [
-                "simon",
-                65
-              ]
-            ],
-            "turn": 18,
+            "relief_delta": 0,
+            "renown_delta": 50,
+            "support_deltas": [],
+            "turn": 26,
             "turns_used": 0
           },
           {
-            "action": "Share meal",
+            "action": "Jurah audience (Renown 6)",
             "chapter": 6,
-            "character_ids": [
-              "mikaela",
-              "simon"
-            ],
-            "conditional": true,
-            "date": "1449-05-14T00:00",
-            "gold_delta": -200,
+            "character_ids": [],
+            "conditional": false,
+            "date": "1449-05-17T00:00",
+            "gold_delta": 0,
             "item_deltas": [],
             "location": "Dagsion",
-            "renown_delta": 0,
-            "support_deltas": [
-              [
-                "mikaela",
-                52
-              ],
-              [
-                "simon",
-                52
-              ]
-            ],
-            "turn": 18,
-            "turns_used": 1
+            "relief_delta": 0,
+            "renown_delta": 50,
+            "support_deltas": [],
+            "turn": 30,
+            "turns_used": 0
           },
           {
-            "action": "Present liked gift",
+            "action": "Kalla audience (Renown 6)",
+            "chapter": 6,
+            "character_ids": [],
+            "conditional": false,
+            "date": "1449-05-18T00:00",
+            "gold_delta": 0,
+            "item_deltas": [],
+            "location": "Dagsion",
+            "relief_delta": 0,
+            "renown_delta": 50,
+            "support_deltas": [],
+            "turn": 34,
+            "turns_used": 0
+          },
+          {
+            "action": "Present liked gift: coffee-pastries",
             "chapter": 6,
             "character_ids": [
               "mikaela"
             ],
             "conditional": true,
             "date": "1449-05-20T00:00",
-            "gold_delta": -300,
+            "gold_delta": -30,
             "item_deltas": [],
             "location": "Dagsion",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [
               [
@@ -5822,16 +6272,17 @@
             "turns_used": 0
           },
           {
-            "action": "Present liked gift",
+            "action": "Present liked gift: sharp-fishhook",
             "chapter": 6,
             "character_ids": [
               "simon"
             ],
             "conditional": true,
             "date": "1449-05-20T00:00",
-            "gold_delta": -300,
+            "gold_delta": -100,
             "item_deltas": [],
             "location": "Dagsion",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [
               [
@@ -5849,11 +6300,12 @@
               "mikaela",
               "simon"
             ],
-            "conditional": true,
+            "conditional": false,
             "date": "1449-05-20T00:00",
-            "gold_delta": -200,
+            "gold_delta": -150,
             "item_deltas": [],
             "location": "Dagsion",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [
               [
@@ -5866,75 +6318,41 @@
               ]
             ],
             "turn": 42,
-            "turns_used": 1
+            "turns_used": 0
           },
           {
-            "action": "Present liked gift",
+            "action": "Recruit mikaela",
             "chapter": 6,
             "character_ids": [
               "mikaela"
             ],
-            "conditional": true,
-            "date": "1449-05-27T00:00",
-            "gold_delta": -300,
+            "conditional": false,
+            "date": "1449-05-20T00:00",
+            "gold_delta": -3000,
             "item_deltas": [],
             "location": "Dagsion",
+            "relief_delta": 0,
             "renown_delta": 0,
-            "support_deltas": [
-              [
-                "mikaela",
-                65
-              ]
-            ],
-            "turn": 70,
+            "support_deltas": [],
+            "turn": 42,
             "turns_used": 0
           },
           {
-            "action": "Present liked gift",
+            "action": "Recruit simon",
             "chapter": 6,
             "character_ids": [
               "simon"
             ],
-            "conditional": true,
-            "date": "1449-05-27T00:00",
-            "gold_delta": -300,
+            "conditional": false,
+            "date": "1449-05-20T00:00",
+            "gold_delta": -500,
             "item_deltas": [],
             "location": "Dagsion",
+            "relief_delta": 0,
             "renown_delta": 0,
-            "support_deltas": [
-              [
-                "simon",
-                65
-              ]
-            ],
-            "turn": 70,
+            "support_deltas": [],
+            "turn": 42,
             "turns_used": 0
-          },
-          {
-            "action": "Share meal",
-            "chapter": 6,
-            "character_ids": [
-              "mikaela",
-              "simon"
-            ],
-            "conditional": true,
-            "date": "1449-05-27T00:00",
-            "gold_delta": -200,
-            "item_deltas": [],
-            "location": "Dagsion",
-            "renown_delta": 0,
-            "support_deltas": [
-              [
-                "mikaela",
-                52
-              ],
-              [
-                "simon",
-                52
-              ]
-            ],
-            "turn": 70,
-            "turns_used": 1
           },
           {
             "action": "Purchase specialty-license",
@@ -5943,7 +6361,7 @@
               "buccar"
             ],
             "conditional": false,
-            "date": "1449-05-27T06:00",
+            "date": "1449-05-20T00:00",
             "gold_delta": -500,
             "item_deltas": [
               [
@@ -5952,9 +6370,10 @@
               ]
             ],
             "location": "Dagsion",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [],
-            "turn": 71,
+            "turn": 42,
             "turns_used": 0
           },
           {
@@ -5964,7 +6383,7 @@
               "buccar"
             ],
             "conditional": false,
-            "date": "1449-05-27T06:00",
+            "date": "1449-05-20T00:00",
             "gold_delta": 0,
             "item_deltas": [
               [
@@ -5973,9 +6392,10 @@
               ]
             ],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [],
-            "turn": 71,
+            "turn": 42,
             "turns_used": 0
           },
           {
@@ -5985,7 +6405,7 @@
               "catania"
             ],
             "conditional": false,
-            "date": "1449-05-27T06:00",
+            "date": "1449-05-20T00:00",
             "gold_delta": -500,
             "item_deltas": [
               [
@@ -5994,9 +6414,10 @@
               ]
             ],
             "location": "Dagsion",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [],
-            "turn": 71,
+            "turn": 42,
             "turns_used": 0
           },
           {
@@ -6006,7 +6427,7 @@
               "catania"
             ],
             "conditional": false,
-            "date": "1449-05-27T06:00",
+            "date": "1449-05-20T00:00",
             "gold_delta": 0,
             "item_deltas": [
               [
@@ -6015,19 +6436,20 @@
               ]
             ],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [],
-            "turn": 71,
+            "turn": 42,
             "turns_used": 0
           },
           {
             "action": "Purchase specialty-license",
             "chapter": 6,
             "character_ids": [
-              "mu"
+              "mikaela"
             ],
             "conditional": false,
-            "date": "1449-05-27T06:00",
+            "date": "1449-05-20T00:00",
             "gold_delta": -500,
             "item_deltas": [
               [
@@ -6036,19 +6458,20 @@
               ]
             ],
             "location": "Dagsion",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [],
-            "turn": 71,
+            "turn": 42,
             "turns_used": 0
           },
           {
-            "action": "Certify brigand",
+            "action": "Certify priest",
             "chapter": 6,
             "character_ids": [
-              "mu"
+              "mikaela"
             ],
             "conditional": false,
-            "date": "1449-05-27T06:00",
+            "date": "1449-05-20T00:00",
             "gold_delta": 0,
             "item_deltas": [
               [
@@ -6057,9 +6480,10 @@
               ]
             ],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [],
-            "turn": 71,
+            "turn": 42,
             "turns_used": 0
           },
           {
@@ -6067,10 +6491,11 @@
             "chapter": 7,
             "character_ids": [],
             "conditional": false,
-            "date": "",
+            "date": "1449-05-29T12:00",
             "gold_delta": 0,
             "item_deltas": [],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 500,
             "support_deltas": [],
             "turn": 0,
@@ -6081,7 +6506,7 @@
             "chapter": 7,
             "character_ids": [],
             "conditional": true,
-            "date": "",
+            "date": "1449-05-29T12:00",
             "gold_delta": 1000,
             "item_deltas": [
               [
@@ -6090,6 +6515,7 @@
               ]
             ],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 80,
             "support_deltas": [],
             "turn": 0,
@@ -6100,7 +6526,7 @@
             "chapter": 7,
             "character_ids": [],
             "conditional": true,
-            "date": "",
+            "date": "1449-05-29T12:00",
             "gold_delta": 4000,
             "item_deltas": [
               [
@@ -6109,6 +6535,7 @@
               ]
             ],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 30,
             "support_deltas": [],
             "turn": 0,
@@ -6119,10 +6546,11 @@
             "chapter": 7,
             "character_ids": [],
             "conditional": true,
-            "date": "",
+            "date": "1449-05-29T12:00",
             "gold_delta": 1000,
             "item_deltas": [],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 50,
             "support_deltas": [],
             "turn": 0,
@@ -6133,7 +6561,7 @@
             "chapter": 7,
             "character_ids": [],
             "conditional": true,
-            "date": "",
+            "date": "1449-05-29T12:00",
             "gold_delta": 2000,
             "item_deltas": [
               [
@@ -6142,6 +6570,7 @@
               ]
             ],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 50,
             "support_deltas": [],
             "turn": 0,
@@ -6152,7 +6581,7 @@
             "chapter": 7,
             "character_ids": [],
             "conditional": true,
-            "date": "",
+            "date": "1449-05-29T12:00",
             "gold_delta": 0,
             "item_deltas": [
               [
@@ -6161,6 +6590,7 @@
               ]
             ],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 80,
             "support_deltas": [],
             "turn": 0,
@@ -6171,7 +6601,7 @@
             "chapter": 7,
             "character_ids": [],
             "conditional": true,
-            "date": "",
+            "date": "1449-05-29T12:00",
             "gold_delta": 5000,
             "item_deltas": [
               [
@@ -6188,6 +6618,7 @@
               ]
             ],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 100,
             "support_deltas": [],
             "turn": 0,
@@ -6198,21 +6629,37 @@
             "chapter": 7,
             "character_ids": [],
             "conditional": true,
-            "date": "",
+            "date": "1449-05-29T12:00",
             "gold_delta": 0,
             "item_deltas": [],
             "location": "Dagsion",
+            "relief_delta": 0,
             "renown_delta": 30,
             "support_deltas": [],
             "turn": 0,
-            "turns_used": 1
+            "turns_used": 0
+          },
+          {
+            "action": "Carriage fares: Dance for Mons",
+            "chapter": 7,
+            "character_ids": [],
+            "conditional": true,
+            "date": "1449-05-29T12:00",
+            "gold_delta": -600,
+            "item_deltas": [],
+            "location": "Dagsion; Tavern; Mons",
+            "relief_delta": 0,
+            "renown_delta": 0,
+            "support_deltas": [],
+            "turn": 0,
+            "turns_used": 0
           },
           {
             "action": "Complete quest: Dance for Mons",
             "chapter": 7,
             "character_ids": [],
             "conditional": true,
-            "date": "",
+            "date": "1449-05-29T12:00",
             "gold_delta": 5000,
             "item_deltas": [
               [
@@ -6225,243 +6672,80 @@
               ]
             ],
             "location": "Dagsion; Tavern; Mons",
+            "relief_delta": 0,
             "renown_delta": 200,
             "support_deltas": [],
-            "turn": 1,
-            "turns_used": 8
+            "turn": 0,
+            "turns_used": 10
           },
           {
-            "action": "Temple audiences",
+            "action": "Kalla audience (Renown 8)",
             "chapter": 7,
             "character_ids": [],
-            "conditional": true,
-            "date": "",
+            "conditional": false,
+            "date": "1449-06-01T00:00",
             "gold_delta": 0,
             "item_deltas": [],
-            "location": "",
-            "renown_delta": 200,
+            "location": "Dagsion",
+            "relief_delta": 0,
+            "renown_delta": 50,
             "support_deltas": [],
-            "turn": 9,
-            "turns_used": 2
-          },
-          {
-            "action": "Present liked gift",
-            "chapter": 7,
-            "character_ids": [
-              "mikaela"
-            ],
-            "conditional": true,
-            "date": "",
-            "gold_delta": -300,
-            "item_deltas": [],
-            "location": "Dagsion",
-            "renown_delta": 0,
-            "support_deltas": [
-              [
-                "mikaela",
-                65
-              ]
-            ],
-            "turn": 11,
+            "turn": 10,
             "turns_used": 0
           },
           {
-            "action": "Present liked gift",
+            "action": "Mars audience (Renown 8)",
             "chapter": 7,
-            "character_ids": [
-              "simon"
-            ],
-            "conditional": true,
-            "date": "",
-            "gold_delta": -300,
-            "item_deltas": [],
-            "location": "Dagsion",
-            "renown_delta": 0,
-            "support_deltas": [
-              [
-                "simon",
-                65
-              ]
-            ],
-            "turn": 11,
-            "turns_used": 0
-          },
-          {
-            "action": "Share meal",
-            "chapter": 7,
-            "character_ids": [
-              "mikaela",
-              "simon"
-            ],
-            "conditional": true,
-            "date": "",
-            "gold_delta": -200,
-            "item_deltas": [],
-            "location": "Dagsion",
-            "renown_delta": 0,
-            "support_deltas": [
-              [
-                "mikaela",
-                52
-              ],
-              [
-                "simon",
-                52
-              ]
-            ],
-            "turn": 11,
-            "turns_used": 1
-          },
-          {
-            "action": "Present liked gift",
-            "chapter": 7,
-            "character_ids": [
-              "mikaela"
-            ],
-            "conditional": true,
-            "date": "",
-            "gold_delta": -300,
-            "item_deltas": [],
-            "location": "Dagsion",
-            "renown_delta": 0,
-            "support_deltas": [
-              [
-                "mikaela",
-                65
-              ]
-            ],
-            "turn": 28,
-            "turns_used": 0
-          },
-          {
-            "action": "Present liked gift",
-            "chapter": 7,
-            "character_ids": [
-              "simon"
-            ],
-            "conditional": true,
-            "date": "",
-            "gold_delta": -300,
-            "item_deltas": [],
-            "location": "Dagsion",
-            "renown_delta": 0,
-            "support_deltas": [
-              [
-                "simon",
-                65
-              ]
-            ],
-            "turn": 28,
-            "turns_used": 0
-          },
-          {
-            "action": "Share meal",
-            "chapter": 7,
-            "character_ids": [
-              "mikaela",
-              "simon"
-            ],
-            "conditional": true,
-            "date": "",
-            "gold_delta": -200,
-            "item_deltas": [],
-            "location": "Dagsion",
-            "renown_delta": 0,
-            "support_deltas": [
-              [
-                "mikaela",
-                52
-              ],
-              [
-                "simon",
-                52
-              ]
-            ],
-            "turn": 28,
-            "turns_used": 1
-          },
-          {
-            "action": "Present liked gift",
-            "chapter": 7,
-            "character_ids": [
-              "mikaela"
-            ],
-            "conditional": true,
-            "date": "",
-            "gold_delta": -300,
-            "item_deltas": [],
-            "location": "Dagsion",
-            "renown_delta": 0,
-            "support_deltas": [
-              [
-                "mikaela",
-                65
-              ]
-            ],
-            "turn": 56,
-            "turns_used": 0
-          },
-          {
-            "action": "Present liked gift",
-            "chapter": 7,
-            "character_ids": [
-              "simon"
-            ],
-            "conditional": true,
-            "date": "",
-            "gold_delta": -300,
-            "item_deltas": [],
-            "location": "Dagsion",
-            "renown_delta": 0,
-            "support_deltas": [
-              [
-                "simon",
-                65
-              ]
-            ],
-            "turn": 56,
-            "turns_used": 0
-          },
-          {
-            "action": "Recruit mikaela",
-            "chapter": 7,
-            "character_ids": [
-              "mikaela"
-            ],
+            "character_ids": [],
             "conditional": false,
-            "date": "",
-            "gold_delta": -3000,
+            "date": "1449-06-03T00:00",
+            "gold_delta": 0,
             "item_deltas": [],
             "location": "Dagsion",
-            "renown_delta": 0,
+            "relief_delta": 0,
+            "renown_delta": 50,
             "support_deltas": [],
-            "turn": 56,
+            "turn": 18,
             "turns_used": 0
           },
           {
-            "action": "Recruit simon",
+            "action": "Smyrnos audience (Renown 8)",
             "chapter": 7,
-            "character_ids": [
-              "simon"
-            ],
+            "character_ids": [],
             "conditional": false,
-            "date": "",
-            "gold_delta": -500,
+            "date": "1449-06-03T00:00",
+            "gold_delta": 0,
             "item_deltas": [],
             "location": "Dagsion",
-            "renown_delta": 0,
+            "relief_delta": 0,
+            "renown_delta": 50,
             "support_deltas": [],
-            "turn": 56,
+            "turn": 18,
+            "turns_used": 0
+          },
+          {
+            "action": "Jurah audience (Renown 8)",
+            "chapter": 7,
+            "character_ids": [],
+            "conditional": false,
+            "date": "1449-06-03T00:00",
+            "gold_delta": 0,
+            "item_deltas": [],
+            "location": "Dagsion",
+            "relief_delta": 0,
+            "renown_delta": 50,
+            "support_deltas": [],
+            "turn": 18,
             "turns_used": 0
           },
           {
             "action": "Purchase specialty-license",
             "chapter": 7,
             "character_ids": [
-              "mikaela"
+              "mu"
             ],
             "conditional": false,
-            "date": "",
+            "date": "1449-06-03T00:00",
             "gold_delta": -500,
             "item_deltas": [
               [
@@ -6470,19 +6754,20 @@
               ]
             ],
             "location": "Dagsion",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [],
-            "turn": 56,
+            "turn": 18,
             "turns_used": 0
           },
           {
-            "action": "Certify priest",
+            "action": "Certify brigand",
             "chapter": 7,
             "character_ids": [
-              "mikaela"
+              "mu"
             ],
             "conditional": false,
-            "date": "",
+            "date": "1449-06-03T00:00",
             "gold_delta": 0,
             "item_deltas": [
               [
@@ -6491,9 +6776,10 @@
               ]
             ],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [],
-            "turn": 56,
+            "turn": 18,
             "turns_used": 0
           },
           {
@@ -6505,6 +6791,7 @@
             "gold_delta": 0,
             "item_deltas": [],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 500,
             "support_deltas": [],
             "turn": 0,
@@ -6528,6 +6815,7 @@
               ]
             ],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 80,
             "support_deltas": [],
             "turn": 0,
@@ -6542,6 +6830,7 @@
             "gold_delta": 2500,
             "item_deltas": [],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 50,
             "support_deltas": [],
             "turn": 0,
@@ -6561,6 +6850,7 @@
               ]
             ],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 80,
             "support_deltas": [],
             "turn": 0,
@@ -6580,24 +6870,71 @@
               ]
             ],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 100,
             "support_deltas": [],
             "turn": 0,
             "turns_used": 0
           },
           {
-            "action": "Temple audiences",
+            "action": "Mars audience (Renown 9)",
             "chapter": 8,
             "character_ids": [],
-            "conditional": true,
-            "date": "1449-06-30T12:00",
+            "conditional": false,
+            "date": "1449-07-01T00:00",
             "gold_delta": 0,
             "item_deltas": [],
-            "location": "",
-            "renown_delta": 200,
+            "location": "Dagsion",
+            "relief_delta": 0,
+            "renown_delta": 50,
             "support_deltas": [],
-            "turn": 0,
-            "turns_used": 2
+            "turn": 2,
+            "turns_used": 0
+          },
+          {
+            "action": "Smyrnos audience (Renown 9)",
+            "chapter": 8,
+            "character_ids": [],
+            "conditional": false,
+            "date": "1449-07-01T00:00",
+            "gold_delta": 0,
+            "item_deltas": [],
+            "location": "Dagsion",
+            "relief_delta": 0,
+            "renown_delta": 50,
+            "support_deltas": [],
+            "turn": 2,
+            "turns_used": 0
+          },
+          {
+            "action": "Jurah audience (Renown 9)",
+            "chapter": 8,
+            "character_ids": [],
+            "conditional": false,
+            "date": "1449-07-01T00:00",
+            "gold_delta": 0,
+            "item_deltas": [],
+            "location": "Dagsion",
+            "relief_delta": 0,
+            "renown_delta": 50,
+            "support_deltas": [],
+            "turn": 2,
+            "turns_used": 0
+          },
+          {
+            "action": "Kalla audience (Renown 9)",
+            "chapter": 8,
+            "character_ids": [],
+            "conditional": false,
+            "date": "1449-07-01T00:00",
+            "gold_delta": 0,
+            "item_deltas": [],
+            "location": "Dagsion",
+            "relief_delta": 0,
+            "renown_delta": 50,
+            "support_deltas": [],
+            "turn": 2,
+            "turns_used": 0
           },
           {
             "action": "Previous story battle Renown",
@@ -6608,6 +6945,7 @@
             "gold_delta": 0,
             "item_deltas": [],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 500,
             "support_deltas": [],
             "turn": 0,
@@ -6622,6 +6960,7 @@
             "gold_delta": 2000,
             "item_deltas": [],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 50,
             "support_deltas": [],
             "turn": 0,
@@ -6641,6 +6980,7 @@
               ]
             ],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 50,
             "support_deltas": [],
             "turn": 0,
@@ -6660,6 +7000,7 @@
               ]
             ],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 50,
             "support_deltas": [],
             "turn": 0,
@@ -6679,6 +7020,7 @@
               ]
             ],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 50,
             "support_deltas": [],
             "turn": 0,
@@ -6698,24 +7040,71 @@
               ]
             ],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 50,
             "support_deltas": [],
             "turn": 0,
             "turns_used": 0
           },
           {
-            "action": "Temple audiences",
+            "action": "Jurah audience (Renown 10)",
             "chapter": 9,
             "character_ids": [],
-            "conditional": true,
+            "conditional": false,
             "date": "1449-07-12T12:00",
             "gold_delta": 0,
             "item_deltas": [],
-            "location": "",
-            "renown_delta": 200,
+            "location": "Dagsion",
+            "relief_delta": 0,
+            "renown_delta": 50,
             "support_deltas": [],
             "turn": 0,
-            "turns_used": 2
+            "turns_used": 0
+          },
+          {
+            "action": "Kalla audience (Renown 10)",
+            "chapter": 9,
+            "character_ids": [],
+            "conditional": false,
+            "date": "1449-07-13T00:00",
+            "gold_delta": 0,
+            "item_deltas": [],
+            "location": "Dagsion",
+            "relief_delta": 0,
+            "renown_delta": 50,
+            "support_deltas": [],
+            "turn": 2,
+            "turns_used": 0
+          },
+          {
+            "action": "Mars audience (Renown 10)",
+            "chapter": 9,
+            "character_ids": [],
+            "conditional": false,
+            "date": "1449-07-15T00:00",
+            "gold_delta": 0,
+            "item_deltas": [],
+            "location": "Dagsion",
+            "relief_delta": 0,
+            "renown_delta": 50,
+            "support_deltas": [],
+            "turn": 10,
+            "turns_used": 0
+          },
+          {
+            "action": "Smyrnos audience (Renown 10)",
+            "chapter": 9,
+            "character_ids": [],
+            "conditional": false,
+            "date": "1449-07-15T00:00",
+            "gold_delta": 0,
+            "item_deltas": [],
+            "location": "Dagsion",
+            "relief_delta": 0,
+            "renown_delta": 50,
+            "support_deltas": [],
+            "turn": 10,
+            "turns_used": 0
           },
           {
             "action": "Previous story battle Renown",
@@ -6726,6 +7115,7 @@
             "gold_delta": 0,
             "item_deltas": [],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 500,
             "support_deltas": [],
             "turn": 0,
@@ -6745,6 +7135,7 @@
               ]
             ],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 50,
             "support_deltas": [],
             "turn": 0,
@@ -6768,6 +7159,7 @@
               ]
             ],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 80,
             "support_deltas": [],
             "turn": 0,
@@ -6787,6 +7179,7 @@
               ]
             ],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 80,
             "support_deltas": [],
             "turn": 0,
@@ -6806,44 +7199,32 @@
               ]
             ],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 100,
             "support_deltas": [],
             "turn": 0,
             "turns_used": 0
           },
           {
-            "action": "Temple audiences",
+            "action": "Purchase advanced-license",
             "chapter": 10,
-            "character_ids": [],
-            "conditional": true,
+            "character_ids": [
+              "buccar"
+            ],
+            "conditional": false,
             "date": "1449-09-28T12:00",
-            "gold_delta": 0,
-            "item_deltas": [],
-            "location": "",
-            "renown_delta": 200,
+            "gold_delta": -3000,
+            "item_deltas": [
+              [
+                "advanced-license",
+                1
+              ]
+            ],
+            "location": "Dagsion",
+            "relief_delta": 0,
+            "renown_delta": 0,
             "support_deltas": [],
             "turn": 0,
-            "turns_used": 2
-          },
-          {
-            "action": "Purchase advanced-license",
-            "chapter": 10,
-            "character_ids": [
-              "buccar"
-            ],
-            "conditional": false,
-            "date": "1449-09-29T00:00",
-            "gold_delta": -3000,
-            "item_deltas": [
-              [
-                "advanced-license",
-                1
-              ]
-            ],
-            "location": "Dagsion",
-            "renown_delta": 0,
-            "support_deltas": [],
-            "turn": 2,
             "turns_used": 0
           },
           {
@@ -6853,7 +7234,7 @@
               "buccar"
             ],
             "conditional": false,
-            "date": "1449-09-29T00:00",
+            "date": "1449-09-28T12:00",
             "gold_delta": 0,
             "item_deltas": [
               [
@@ -6862,9 +7243,10 @@
               ]
             ],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [],
-            "turn": 2,
+            "turn": 0,
             "turns_used": 0
           },
           {
@@ -6874,7 +7256,7 @@
               "catania"
             ],
             "conditional": false,
-            "date": "1449-09-29T00:00",
+            "date": "1449-09-28T12:00",
             "gold_delta": -3000,
             "item_deltas": [
               [
@@ -6883,9 +7265,10 @@
               ]
             ],
             "location": "Dagsion",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [],
-            "turn": 2,
+            "turn": 0,
             "turns_used": 0
           },
           {
@@ -6895,7 +7278,7 @@
               "catania"
             ],
             "conditional": false,
-            "date": "1449-09-29T00:00",
+            "date": "1449-09-28T12:00",
             "gold_delta": 0,
             "item_deltas": [
               [
@@ -6904,9 +7287,10 @@
               ]
             ],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [],
-            "turn": 2,
+            "turn": 0,
             "turns_used": 0
           },
           {
@@ -6914,10 +7298,11 @@
             "chapter": 11,
             "character_ids": [],
             "conditional": false,
-            "date": "",
+            "date": "1449-10-16T06:00",
             "gold_delta": 0,
             "item_deltas": [],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 500,
             "support_deltas": [],
             "turn": 0,
@@ -6928,7 +7313,7 @@
             "chapter": 11,
             "character_ids": [],
             "conditional": true,
-            "date": "",
+            "date": "1449-10-16T06:00",
             "gold_delta": 3000,
             "item_deltas": [
               [
@@ -6937,6 +7322,7 @@
               ]
             ],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 80,
             "support_deltas": [],
             "turn": 0,
@@ -6947,7 +7333,7 @@
             "chapter": 11,
             "character_ids": [],
             "conditional": true,
-            "date": "",
+            "date": "1449-10-16T06:00",
             "gold_delta": 2000,
             "item_deltas": [
               [
@@ -6956,6 +7342,7 @@
               ]
             ],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 80,
             "support_deltas": [],
             "turn": 0,
@@ -6966,7 +7353,7 @@
             "chapter": 11,
             "character_ids": [],
             "conditional": true,
-            "date": "",
+            "date": "1449-10-16T06:00",
             "gold_delta": 0,
             "item_deltas": [
               [
@@ -6975,24 +7362,11 @@
               ]
             ],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 100,
             "support_deltas": [],
             "turn": 0,
             "turns_used": 0
-          },
-          {
-            "action": "Temple audiences",
-            "chapter": 11,
-            "character_ids": [],
-            "conditional": true,
-            "date": "",
-            "gold_delta": 0,
-            "item_deltas": [],
-            "location": "",
-            "renown_delta": 200,
-            "support_deltas": [],
-            "turn": 0,
-            "turns_used": 2
           },
           {
             "action": "Purchase advanced-license",
@@ -7001,7 +7375,7 @@
               "mikaela"
             ],
             "conditional": false,
-            "date": "",
+            "date": "1449-10-16T06:00",
             "gold_delta": -3000,
             "item_deltas": [
               [
@@ -7010,9 +7384,10 @@
               ]
             ],
             "location": "Dagsion",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [],
-            "turn": 2,
+            "turn": 0,
             "turns_used": 0
           },
           {
@@ -7022,7 +7397,7 @@
               "mikaela"
             ],
             "conditional": false,
-            "date": "",
+            "date": "1449-10-16T06:00",
             "gold_delta": 0,
             "item_deltas": [
               [
@@ -7031,9 +7406,10 @@
               ]
             ],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [],
-            "turn": 2,
+            "turn": 0,
             "turns_used": 0
           },
           {
@@ -7045,7 +7421,8 @@
             "gold_delta": 0,
             "item_deltas": [],
             "location": "",
-            "renown_delta": 500,
+            "relief_delta": 0,
+            "renown_delta": 200,
             "support_deltas": [],
             "turn": 0,
             "turns_used": 0
@@ -7064,7 +7441,8 @@
               ]
             ],
             "location": "",
-            "renown_delta": 80,
+            "relief_delta": 0,
+            "renown_delta": 0,
             "support_deltas": [],
             "turn": 0,
             "turns_used": 0
@@ -7083,7 +7461,8 @@
               ]
             ],
             "location": "",
-            "renown_delta": 50,
+            "relief_delta": 0,
+            "renown_delta": 0,
             "support_deltas": [],
             "turn": 0,
             "turns_used": 0
@@ -7102,7 +7481,8 @@
               ]
             ],
             "location": "",
-            "renown_delta": 80,
+            "relief_delta": 0,
+            "renown_delta": 0,
             "support_deltas": [],
             "turn": 0,
             "turns_used": 0
@@ -7121,7 +7501,8 @@
               ]
             ],
             "location": "",
-            "renown_delta": 50,
+            "relief_delta": 0,
+            "renown_delta": 0,
             "support_deltas": [],
             "turn": 0,
             "turns_used": 0
@@ -7144,24 +7525,11 @@
               ]
             ],
             "location": "",
-            "renown_delta": 120,
+            "relief_delta": 0,
+            "renown_delta": 0,
             "support_deltas": [],
             "turn": 0,
             "turns_used": 0
-          },
-          {
-            "action": "Temple audiences",
-            "chapter": 12,
-            "character_ids": [],
-            "conditional": true,
-            "date": "1449-11-07T12:00",
-            "gold_delta": 0,
-            "item_deltas": [],
-            "location": "",
-            "renown_delta": 200,
-            "support_deltas": [],
-            "turn": 0,
-            "turns_used": 2
           },
           {
             "action": "Purchase advanced-license",
@@ -7170,7 +7538,7 @@
               "mu"
             ],
             "conditional": false,
-            "date": "1449-11-08T00:00",
+            "date": "1449-11-07T12:00",
             "gold_delta": -3000,
             "item_deltas": [
               [
@@ -7179,9 +7547,10 @@
               ]
             ],
             "location": "Dagsion",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [],
-            "turn": 2,
+            "turn": 0,
             "turns_used": 0
           },
           {
@@ -7191,7 +7560,7 @@
               "mu"
             ],
             "conditional": false,
-            "date": "1449-11-08T00:00",
+            "date": "1449-11-07T12:00",
             "gold_delta": 0,
             "item_deltas": [
               [
@@ -7200,9 +7569,10 @@
               ]
             ],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [],
-            "turn": 2,
+            "turn": 0,
             "turns_used": 0
           }
         ],
@@ -7933,7 +8303,7 @@
               "class_id": "priest",
               "earliest_chapter": 6,
               "gold": 500,
-              "planned_chapter": 7,
+              "planned_chapter": 6,
               "quest_ids": [],
               "recommended_level": 20,
               "requirements": [
@@ -8199,7 +8569,7 @@
               "class_id": "brigand",
               "earliest_chapter": 6,
               "gold": 500,
-              "planned_chapter": 6,
+              "planned_chapter": 7,
               "quest_ids": [],
               "recommended_level": 20,
               "requirements": [
@@ -8928,6 +9298,7 @@
           "method": "auto",
           "planned_chapter": 1,
           "planned_date": "",
+          "quest_acceptance_windows": [],
           "quest_deadlines": [],
           "quest_ids": [],
           "renown_level": 0,
@@ -8936,18 +9307,19 @@
         },
         {
           "character_id": "catania",
-          "date_precision": "chapter",
+          "date_precision": "day",
           "deadline": "1449-11-27",
           "dialogue_choices": [],
           "earliest_recruitment_chapter": 4,
-          "earliest_recruitment_date": "",
+          "earliest_recruitment_date": "1449-03-21",
           "first_contact_chapter": 4,
           "first_contact_date": "",
           "gold": 0,
           "items": [],
           "method": "tutorial",
           "planned_chapter": 4,
-          "planned_date": "",
+          "planned_date": "1449-03-21T00:00",
+          "quest_acceptance_windows": [],
           "quest_deadlines": [],
           "quest_ids": [],
           "renown_level": 2,
@@ -8956,7 +9328,7 @@
         },
         {
           "character_id": "mikaela",
-          "date_precision": "month",
+          "date_precision": "day",
           "deadline": "1449-11-27",
           "dialogue_choices": [],
           "earliest_recruitment_chapter": 4,
@@ -8966,8 +9338,9 @@
           "gold": 3000,
           "items": [],
           "method": "optional",
-          "planned_chapter": 7,
-          "planned_date": "",
+          "planned_chapter": 6,
+          "planned_date": "1449-05-20T00:00",
+          "quest_acceptance_windows": [],
           "quest_deadlines": [],
           "quest_ids": [],
           "renown_level": 6,
@@ -8988,6 +9361,7 @@
           "method": "auto",
           "planned_chapter": 1,
           "planned_date": "",
+          "quest_acceptance_windows": [],
           "quest_deadlines": [],
           "quest_ids": [],
           "renown_level": 0,
@@ -9008,6 +9382,7 @@
           "method": "auto",
           "planned_chapter": 3,
           "planned_date": "",
+          "quest_acceptance_windows": [],
           "quest_deadlines": [],
           "quest_ids": [],
           "renown_level": 0,
@@ -9016,7 +9391,7 @@
         },
         {
           "character_id": "simon",
-          "date_precision": "month",
+          "date_precision": "day",
           "deadline": "1449-11-27",
           "dialogue_choices": [
             "Tails"
@@ -9028,8 +9403,9 @@
           "gold": 500,
           "items": [],
           "method": "optional",
-          "planned_chapter": 7,
-          "planned_date": "",
+          "planned_chapter": 6,
+          "planned_date": "1449-05-20T00:00",
+          "quest_acceptance_windows": [],
           "quest_deadlines": [],
           "quest_ids": [],
           "renown_level": 6,
@@ -9050,6 +9426,7 @@
           "method": "auto",
           "planned_chapter": 1,
           "planned_date": "",
+          "quest_acceptance_windows": [],
           "quest_deadlines": [],
           "quest_ids": [],
           "renown_level": 0,
