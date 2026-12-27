@@ -135,6 +135,9 @@ class FE18Options(BaseDraftOptions):
     completed_routes: Optional[Tuple[str, ...]] = None
     prior_recruits: Optional[Mapping[str, Tuple[str, ...]]] = None
     prior_drafts: Tuple["DraftResult", ...] = ()
+    item_purchase_discount: int = 0
+    dining_discount: int = 0
+    anna_shop_cleared: bool = False
 
 
 @dataclass(frozen=True)

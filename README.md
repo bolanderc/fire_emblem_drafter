@@ -1,6 +1,6 @@
 # Fire Emblem Drafter
 
-A Python library for generating legal Fire Emblem teams, finding compatible support pairings, and reporting required routes and map coverage. Version 1.0.0 supports The Blazing Blade (FE7), The Sacred Stones (FE8), Path of Radiance (FE9), Radiant Dawn (FE10), Shadow Dragon (FE11), Awakening (FE13), Fates (FE14), Echoes: Shadows of Valentia (FE15), Three Houses (FE16), Engage (FE17), and Fortune’s Weave (FE18).
+A Python library for generating legal Fire Emblem teams, finding compatible support pairings, and reporting required routes and map coverage. Version 1.1.0 supports The Blazing Blade (FE7), The Sacred Stones (FE8), Path of Radiance (FE9), Radiant Dawn (FE10), Shadow Dragon (FE11), Awakening (FE13), Fates (FE14), Echoes: Shadows of Valentia (FE15), Three Houses (FE16), Engage (FE17), and Fortune’s Weave (FE18).
 
 ## Installation
 
@@ -752,12 +752,16 @@ salvation = draft(FE18, FE18Options(
 - `randomize_classes` returns a final class, development steps, certification ranks, class role and personal learnset. `include_limited_classes` permits the Dancer and Divine classes where available, with unique final assignments.
 - The default assumes prior completion of the four Flame Lord routes and shared quests. `fresh_start=True` removes those assumptions. Explicit `starting_gold`, `starting_inventory`, `starting_support_points`, `starting_renown_points`, `completed_quests` and `completed_routes` can describe an actual save.
 - Salvation supports independent prior route rosters via `prior_recruits` or earlier results via `prior_drafts`. Resources for Salvation are assumed available independently of earlier results.
-- First-contact dates use the published day or month when available. Planned dates are derived from documented free-action calendars. Unknown dates are left blank and identifiable via `date_precision`.
-- `budget` reports scheduled expenses, rewards, free turns, remaining resources and conditional acquisitions. Travel duration, gift/meal gains, some quest prerequisites and the Salvation calendar dates remain approximate. Learnsets for Peppe, Klapka and Anna are partial. A conditional budget is marked `verified=False` and supplies the assumptions to check during play. The solver uses seeded bounded roster sampling and conservative scheduling; it may reject a draft that is achievable with a different schedule.
+- First-contact dates use the published day or month when available. Planned dates use all five documented campaign calendars, with separate free-time windows where story battles interrupt the chapter. Quest acceptance windows and completion deadlines are reported separately. Exact first-contact hours and some in-game events remain unverified.
+- `budget` reports scheduled expenses, rewards, free turns, remaining resources, quest completion chapters and conditional acquisitions. Preparation routes use Renown; Salvation reports Relief Points separately. Gift gains use documented preference and rarity rules. The scheduler selects source-backed gifts when available, budgets a conservative meal gain using pair affinity and Renown, and uses the weekly menu limit and dated dining prices. Capital meals and temple audiences consume no free-action turns. Exact weekly meal preferences, gift rarity/stock, hidden road opening conditions and random gathering remain conditional. Both the full road graph and documented carriage connections contribute to travel estimates, with known checkpoint restrictions, travel fares and conservative round trips. A conditional budget is marked `verified=False` and supplies the assumptions to check during play. The solver uses seeded bounded roster sampling and conservative scheduling; it may reject a draft that is achievable with a different schedule.
+- Peppe, Klapka and Anna have complete native weapon, magic and Authority rank learnsets. Anna requires the Part I Golden Secret completion and 120,000G at her Part III shop. Use `item_purchase_discount=10`, `20` or `30` and `dining_discount=20` or `40` if the corresponding Boons of Salvation are unlocked. Set `anna_shop_cleared=True` to describe a save where the shop has already been bought out. Temple restoration materials and known class request prerequisites are included in the budget.
 - Coverage includes mandatory story battles and prerequisite quest battles for selected recruits and certifications. Required recruitment interactions may be performed by undrafted units.
 
 ### FE18 data sources
 
-- [Anna's Notebook](https://annasnotebook.net/en/) — route walkthroughs and calendars, character profiles, support conversations, classes, quests and shop inventories.
+- [Anna's Notebook](https://annasnotebook.net/en/) — route walkthroughs, support formulas, character profiles, class requirements, quests and shop inventories.
+- [Yu Phas's Temple](https://yuphastemple.com/calendar/) — calendar dates and paralogue acceptance windows, rank tables and quest requirements.
+- [Fire Emblem Archive](https://fire-emblem.app/en/fe18/maps) and [published world map records](https://github.com/Antiadvocate/fefw-editor/blob/main/map_spots.json) — named locations, road types, carriage fares and map node adjacency.
+- [Fortune's Weave Collections](https://github.com/LPegasus/fe-fortune-s-weave/blob/main/data/gifts.json) — corroborating character gift preferences.
 
 Cross-game chapter coverage and draft semantics were standardized in [issue #29](https://github.com/bolanderc/fire_emblem_drafter/issues/29).

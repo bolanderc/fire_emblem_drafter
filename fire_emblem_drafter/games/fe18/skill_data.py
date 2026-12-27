@@ -67,18 +67,36 @@ PERSONAL = {
     'anna': ((), (), ()),
 }
 
-# Profiles whose full indexed learnsets are unavailable.
+# Complete rank tables, cross-checked with Anna's Notebook and Yu Phas's Temple.
 PERSONAL.update({
-    "peppe": (("sword", "bow", "infantry"), ("white-magic",),
-              (("sword", "D", "Sunder", "combat-art"), ("sword", "C", "Destreza", "combat-art"),
-               ("sword", "B", "Flash Blow", "combat-art"), ("sword", "A", "Single Sunder", "combat-art"),
-               ("bow", "D", "Vital Shot", "combat-art"), ("bow", "C", "Encloser", "combat-art"),
-               ("bow", "B", "Spirit Bow", "combat-art"), ("bow", "A", "Haphazard", "combat-art"),
-               ("white-magic", "C", "Torch", "spell"), ("authority", "A", "Hunter's Order", "combat-art"))),
-    "klapka": (("spear", "white-magic", "authority"), (),
-               (("spear", "D", "Tempest Spear", "combat-art"), ("spear", "C", "Armored Blow", "combat-art"),
-                ("spear", "B", "Protective Storm", "combat-art"), ("spear", "A", "Raging Tempest", "combat-art"),
-                ("white-magic", "D", "Laia", "spell"), ("white-magic", "C", "Torch", "spell"),
-                ("white-magic", "B", "Resquia", "spell"), ("white-magic", "A", "Seraphim", "spell"))),
-    "anna": (("spear", "riding"), (), ()),
+    'peppe': (('sword', 'bow', 'infantry'), ('white-magic',), (
+        ('sword', 'D', 'Sunder', 'combat-art'), ('sword', 'C', 'Destreza', 'combat-art'), ('sword', 'B', 'Flash Blow', 'combat-art'), ('sword', 'A', 'Single Sunder', 'combat-art'),
+        ('spear', 'D', 'Gale Spear', 'combat-art'), ('spear', 'C', 'Focused Throw', 'combat-art'), ('spear', 'B', 'Graceful Blow', 'combat-art'), ('spear', 'A', 'Knightkneel', 'combat-art'),
+        ('axe', 'D', 'Smash', 'combat-art'), ('axe', 'C', 'Enrage', 'combat-art'), ('axe', 'B', 'Double Attack', 'combat-art'), ('axe', 'A', 'Killer Spike', 'combat-art'),
+        ('bow', 'D', 'Vital Shot', 'combat-art'), ('bow', 'C', 'Encloser', 'combat-art'), ('bow', 'B', 'Spirit Bow', 'combat-art'), ('bow', 'A', 'Haphazard', 'combat-art'),
+        ('gauntlet', 'D', 'Mighty Fist', 'combat-art'), ('gauntlet', 'C', 'Beatdown', 'combat-art'), ('gauntlet', 'B', 'Razor Fist', 'combat-art'), ('gauntlet', 'A', 'Spirit Fist', 'combat-art'),
+        ('black-magic', 'D', 'Wind', 'spell'), ('black-magic', 'C', 'Blizzard', 'spell'), ('black-magic', 'B', 'Cutting Gale', 'spell'), ('black-magic', 'A', 'Ice Blade', 'spell'),
+        ('white-magic', 'D', 'Laia', 'spell'), ('white-magic', 'C', 'Torch', 'spell'), ('white-magic', 'B', 'Seraphim', 'spell'), ('white-magic', 'A', 'Berserk', 'spell'),
+        ('authority', 'D', 'Lend Dexterity', 'combat-art'), ('authority', 'C', 'Swap', 'combat-art'), ('authority', 'B', 'Lend Dexterity+', 'combat-art'), ('authority', 'A', "Hunter's Order", 'combat-art'), ('authority', 'S', 'Lend Dexterity++', 'combat-art'),
+    )),
+    'klapka': (('spear', 'white-magic', 'authority'), (), (
+        ('sword', 'D', 'Wrath Strike', 'combat-art'), ('sword', 'C', 'Tiger Slash', 'combat-art'), ('sword', 'B', 'Blaze Blow', 'combat-art'), ('sword', 'A', 'Furious Strike', 'combat-art'),
+        ('spear', 'D', 'Tempest Spear', 'combat-art'), ('spear', 'C', 'Armored Blow', 'combat-art'), ('spear', 'B', 'Protective Storm', 'combat-art'), ('spear', 'A', 'Raging Tempest', 'combat-art'),
+        ('axe', 'D', 'Spike', 'combat-art'), ('axe', 'C', 'Discerning Blow', 'combat-art'), ('axe', 'B', 'Guard Spike', 'combat-art'), ('axe', 'A', 'Power Spike', 'combat-art'),
+        ('bow', 'D', 'Curved Shot', 'combat-art'), ('bow', 'C', 'Breakaway Shot', 'combat-art'), ('bow', 'B', 'Spiral Shot', 'combat-art'), ('bow', 'A', 'Leaden Draw', 'combat-art'),
+        ('gauntlet', 'D', 'Battle Blow', 'combat-art'), ('gauntlet', 'C', 'Crush Armor', 'combat-art'), ('gauntlet', 'B', 'Knockout', 'combat-art'), ('gauntlet', 'A', 'Power Combo', 'combat-art'),
+        ('black-magic', 'D', 'Fire', 'spell'), ('black-magic', 'C', 'Wind', 'spell'), ('black-magic', 'B', 'Bolganone', 'spell'), ('black-magic', 'A', 'Cutting Gale', 'spell'),
+        ('white-magic', 'D', 'Laia', 'spell'), ('white-magic', 'C', 'Torch', 'spell'), ('white-magic', 'B', 'Resquia', 'spell'), ('white-magic', 'A', 'Seraphim', 'spell'),
+        ('authority', 'D', 'Lend Defense', 'combat-art'), ('authority', 'C', 'Defense Formation', 'combat-art'), ('authority', 'B', 'Lend Defense+', 'combat-art'), ('authority', 'A', 'Defense Formation+', 'combat-art'), ('authority', 'S', 'Lend Defense++', 'combat-art'),
+    )),
+    'anna': (('spear', 'riding'), (), (
+        ('sword', 'D', 'Sunder', 'combat-art'), ('sword', 'C', 'Rend Armor', 'combat-art'), ('sword', 'B', 'Ripple Slash', 'combat-art'), ('sword', 'A', 'Furious Strike', 'combat-art'),
+        ('spear', 'D', 'Tempest Spear', 'combat-art'), ('spear', 'C', 'Quick Thrust', 'combat-art'), ('spear', 'B', 'Double Throw', 'combat-art'), ('spear', 'A', 'Brilliant Strike', 'combat-art'),
+        ('axe', 'D', 'Half Spike', 'combat-art'), ('axe', 'C', 'Careful Attack', 'combat-art'), ('axe', 'B', 'Spear Buster', 'combat-art'), ('axe', 'A', 'Power Throw', 'combat-art'),
+        ('bow', 'D', 'Vital Shot', 'combat-art'), ('bow', 'C', 'Encloser', 'combat-art'), ('bow', 'B', 'Shadow Arrow', 'combat-art'), ('bow', 'A', 'Haphazard', 'combat-art'),
+        ('gauntlet', 'D', 'Mighty Fist', 'combat-art'), ('gauntlet', 'C', 'Feint', 'combat-art'), ('gauntlet', 'B', 'Jack Hit', 'combat-art'), ('gauntlet', 'A', 'Spirit Blow', 'combat-art'),
+        ('black-magic', 'D', 'Wind', 'spell'), ('black-magic', 'C', 'Blizzard', 'spell'), ('black-magic', 'B', 'Cutting Gale', 'spell'), ('black-magic', 'A', 'Ice Blade', 'spell'),
+        ('white-magic', 'D', 'Heal', 'spell'), ('white-magic', 'C', 'Nosferatu', 'spell'), ('white-magic', 'B', 'Seraphim', 'spell'), ('white-magic', 'A', 'Warp', 'spell'),
+        ('authority', 'D', 'Counter Snipers', 'combat-art'), ('authority', 'C', 'Counter Mages', 'combat-art'), ('authority', 'B', 'Counter Cavalry', 'combat-art'), ('authority', 'A', 'Counter Fliers', 'combat-art'), ('authority', 'S', 'Frontline Gambit', 'combat-art'),
+    )),
 })

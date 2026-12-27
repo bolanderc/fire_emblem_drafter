@@ -9,7 +9,8 @@ from ...drafting.contract import DraftSearchExhausted, map_required
 from ...drafting.result import (DraftEntry, DraftResult, ChapterCoverage, ClassAssignment, FortuneDetails,
                                 FortuneRecruitment)
 from .budget import plan_recruitments, item_requirement
-from .calendar import action_date, DEADLINES
+from .calendar import action_date, DEADLINES, start_date
+from .quest_data import completion_deadline, PARALOGUE_WINDOWS
 from .classes import plan_classes
 from .data import CHARACTERS, QUESTS
 from .game import ROUTES, SALVATION, LORDS, route_recruits, salvation_recruits, story_chapters, quest_chapter, chapter_id, QUEST_ITEMS
@@ -50,23 +51,33 @@ def prior_records(options):
 
 
 def recruitment_details(route, row, chapter, turn):
-    first = "1449-" + row.date if row.date else f"1449-{row.month:02}" if row.month else ""
+    year = 1454 if route == SALVATION else 1449
+    first = f"{year}-{row.date}" if row.date else f"{year}-{row.month:02}" if row.month else ""
+    if not first and route == SALVATION and start_date(route, row.contact):
+        first = start_date(route, row.contact).date().isoformat()
     date = action_date(route, chapter, turn)
     items = list(row.items)
     items.extend(QUEST_ITEMS[q] for q in row.quests if q in QUEST_ITEMS)
-    quest_deadlines = tuple((q, QUESTS[q][2][route][1]) for q in row.quests if q in QUESTS and route in QUESTS[q][2]
+    quest_deadlines = tuple((q, completion_deadline(q, route, QUESTS[q][2][route][1])) for q in row.quests if q in QUESTS and route in QUESTS[q][2]
                             and QUESTS[q][2][route][1])
-    deadline = DEADLINES.get(route, {}).get(12, "") if route in ROUTES and row.earliest <= 12 else ""
+    acceptance_windows = tuple((q, "1449-" + begin, "1449-" + end) for q in row.quests
+                               for begin, end in PARALOGUE_WINDOWS.get(q, {}).get(route, ()))
+    earliest = first if row.contact == row.earliest else ""
+    if not earliest and start_date(route, row.earliest):
+        earliest = start_date(route, row.earliest).date().isoformat()
+    if acceptance_windows:
+        earliest = max(earliest, min(begin for _, begin, _ in acceptance_windows))
+    deadline = DEADLINES.get(route, {}).get(6 if route == SALVATION else 12, "") if row.earliest <= 12 else ""
     return FortuneRecruitment(row.unit, row.method, row.contact, first, row.earliest,
-                              first if row.contact == row.earliest else "", chapter, date, deadline,
+                              earliest, chapter, date, deadline,
                               row.renown, row.support, row.gold, tuple(item_requirement(*item) for item in items),
-                              row.quests, row.choices, row.requirement, "day" if date else "month" if first else "chapter", quest_deadlines)
+                              row.quests, row.choices, row.requirement, "day" if date else "month" if first else "chapter", quest_deadlines, acceptance_windows)
 
 
 def solve_route(game, options, rng, route, explicit_required):
     if route == SALVATION:
         records, completed_routes, quests, assume = prior_records(options)
-        recruits = salvation_recruits(records, completed_routes, quests, assume)
+        recruits = salvation_recruits(records, completed_routes, quests, assume, options.item_purchase_discount, options.anna_shop_cleared)
     else:
         recruits = route_recruits(route)
         completed_routes = tuple(sorted(options.completed_routes if options.completed_routes is not None else
@@ -171,5 +182,7 @@ def draft_fortunes_weave(game, options, explicit_required=()):
         raise ValueError("Unknown completed Flame Lord route")
     if options.campaign != "salvation" and (options.prior_drafts or options.prior_recruits is not None):
         raise ValueError("Prior draft records are only accepted for Salvation")
+    if type(options.item_purchase_discount) is not int or type(options.dining_discount) is not int or options.item_purchase_discount not in (0, 10, 20, 30) or options.dining_discount not in (0, 20, 40):
+        raise ValueError("Unsupported item purchase or dining discount")
     rng = random.Random(options.seed)
     return solve_route(game, options, rng, options.campaign, explicit_required)

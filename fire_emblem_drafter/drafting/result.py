@@ -413,6 +413,7 @@ class FortuneRecruitment:
     requirement: str = ""
     date_precision: str = "chapter"
     quest_deadlines: Tuple[Tuple[str, str], ...] = ()
+    quest_acceptance_windows: Tuple[Tuple[str, str, str], ...] = ()
 
 
 @dataclass(frozen=True)
@@ -457,6 +458,7 @@ class FortuneScheduleAction:
     support_deltas: Tuple[Tuple[str, int], ...] = ()
     turns_used: int = 0
     conditional: bool = False
+    relief_delta: int = 0
 
 
 @dataclass(frozen=True)
@@ -470,6 +472,7 @@ class FortuneBudget:
     conditional_requirements: Tuple[str, ...] = ()
     verified: bool = True
     quest_completion_chapters: Tuple[Tuple[str, int], ...] = ()
+    relief_points: int = 0
 
 
 @dataclass(frozen=True)

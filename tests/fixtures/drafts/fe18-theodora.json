@@ -1,14 +1,17 @@
 {
   "options": {
+    "anna_shop_cleared": false,
     "avatar_gender": "random",
     "campaign": "theodora",
     "campaign_pool": null,
     "completed_quests": null,
     "completed_routes": null,
     "coverage_scope": "required",
+    "dining_discount": 0,
     "excluded_characters": [],
     "fresh_start": false,
     "include_limited_classes": false,
+    "item_purchase_discount": 0,
     "lords_count_toward_size": true,
     "prior_drafts": [],
     "prior_recruits": null,
@@ -3524,47 +3527,47 @@
           ],
           [
             4,
-            2,
+            10,
             24
           ],
           [
             5,
-            40,
+            38,
             52
           ],
           [
             6,
-            114,
+            92,
             114
           ],
           [
             7,
-            146,
+            64,
             148
           ],
           [
             8,
-            38,
+            72,
             116
           ],
           [
             9,
-            2,
+            0,
             119
           ],
           [
             10,
-            2,
+            0,
             88
           ],
           [
             11,
-            2,
+            0,
             112
           ],
           [
             12,
-            2,
+            0,
             32
           ]
         ],
@@ -3636,27 +3639,26 @@
           "q-142"
         ],
         "conditional_requirements": [
-          "Confirm meal ingredients and support gain.",
-          "Confirm quest 'A Letter of Some Gravity' travel, timing and prerequisites in game.",
-          "Confirm quest 'For the Empire's Safety' travel, timing and prerequisites in game.",
-          "Confirm quest 'Send Supplies: Black-Sand Steel' travel, timing and prerequisites in game.",
-          "Confirm quest 'Send Supplies: Caltrop Flowers' travel, timing and prerequisites in game.",
-          "Confirm quest 'Send Supplies: Carna Bonito' travel, timing and prerequisites in game.",
-          "Confirm quest 'Send Supplies: Ladon Loach' travel, timing and prerequisites in game.",
-          "Confirm quest 'Send Supplies: Melara' travel, timing and prerequisites in game.",
-          "Confirm quest 'Send Supplies: Steelfish' travel, timing and prerequisites in game.",
-          "Confirm quest 'Send Supplies: Thry Fruit' travel, timing and prerequisites in game.",
-          "Confirm quest 'Send Supplies: White Trout' travel, timing and prerequisites in game.",
-          "Confirm temple audience availability during this chapter.",
-          "Obtain 2 kothar-gar from Kothar Lake; Fishing outside Dagsion",
-          "Obtain 3 giants-meat from Sand-Shadow Fort: fixed giant, one per chapter; Alecto: trade 10 Torment Grass per portion",
-          "Obtain a liked gift for dadao within the allocated 300G.",
-          "Obtain a liked gift for goliath within the allocated 300G.",
-          "Obtain a liked gift for io within the allocated 300G.",
-          "Obtain a liked gift for majide within the allocated 300G.",
+          "Confirm inherited posthouse access before buying carriage tickets.",
+          "Confirm quest 'A Letter of Some Gravity' graph-based travel, roads and prerequisites in game.",
+          "Confirm quest 'For the Empire's Safety' graph-based travel, roads and prerequisites in game.",
+          "Confirm quest 'Send Supplies: Black-Sand Steel' graph-based travel, roads and prerequisites in game.",
+          "Confirm quest 'Send Supplies: Caltrop Flowers' graph-based travel, roads and prerequisites in game.",
+          "Confirm quest 'Send Supplies: Carna Bonito' graph-based travel, roads and prerequisites in game.",
+          "Confirm quest 'Send Supplies: Ladon Loach' graph-based travel, roads and prerequisites in game.",
+          "Confirm quest 'Send Supplies: Melara' graph-based travel, roads and prerequisites in game.",
+          "Confirm quest 'Send Supplies: Steelfish' graph-based travel, roads and prerequisites in game.",
+          "Confirm quest 'Send Supplies: Thry Fruit' graph-based travel, roads and prerequisites in game.",
+          "Confirm quest 'Send Supplies: White Trout' graph-based travel, roads and prerequisites in game.",
+          "Obtain 2 kothar-gar from Kothar Lake; Fishing outside Dagsion; graph-based travel and conditional gathering.",
+          "Obtain 3 giants-meat from Sand-Shadow Fort: fixed giant, one per chapter; Alecto: trade 10 Torment Grass per portion; graph-based travel and conditional gathering.",
+          "Obtain common-coffee for io at the documented price; confirm stock.",
+          "Obtain fragrant-pastries for dadao at the documented price; confirm stock.",
+          "Obtain simple-pastries for goliath at the documented price; confirm stock.",
+          "Obtain young-ghosh for majide at the documented price; confirm stock.",
           "Prior shared quest completion is assumed unless supplied explicitly."
         ],
-        "gold_remaining": 131700,
+        "gold_remaining": 140770,
         "inventory": [
           [
             "baal-pike",
@@ -4109,7 +4111,8 @@
             8
           ]
         ],
-        "renown_points": 12550,
+        "relief_points": 0,
+        "renown_points": 10800,
         "schedule": [
           {
             "action": "Previous story battle Renown",
@@ -4120,6 +4123,7 @@
             "gold_delta": 0,
             "item_deltas": [],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 500,
             "support_deltas": [],
             "turn": 0,
@@ -4134,6 +4138,7 @@
             "gold_delta": 0,
             "item_deltas": [],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 500,
             "support_deltas": [],
             "turn": 0,
@@ -4148,6 +4153,7 @@
             "gold_delta": 0,
             "item_deltas": [],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 500,
             "support_deltas": [],
             "turn": 0,
@@ -4167,6 +4173,7 @@
               ]
             ],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [],
             "turn": 0,
@@ -4186,6 +4193,7 @@
               ]
             ],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [],
             "turn": 0,
@@ -4205,6 +4213,7 @@
               ]
             ],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 10,
             "support_deltas": [],
             "turn": 0,
@@ -4224,6 +4233,7 @@
               ]
             ],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 10,
             "support_deltas": [],
             "turn": 0,
@@ -4243,6 +4253,7 @@
               ]
             ],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 30,
             "support_deltas": [],
             "turn": 0,
@@ -4262,6 +4273,7 @@
               ]
             ],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 30,
             "support_deltas": [],
             "turn": 0,
@@ -4276,6 +4288,7 @@
             "gold_delta": 600,
             "item_deltas": [],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 30,
             "support_deltas": [],
             "turn": 0,
@@ -4290,6 +4303,7 @@
             "gold_delta": 5000,
             "item_deltas": [],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 30,
             "support_deltas": [],
             "turn": 0,
@@ -4309,6 +4323,7 @@
               ]
             ],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 30,
             "support_deltas": [],
             "turn": 0,
@@ -4328,24 +4343,71 @@
               ]
             ],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 30,
             "support_deltas": [],
             "turn": 0,
             "turns_used": 0
           },
           {
-            "action": "Temple audiences",
+            "action": "Jurah audience (Renown 2)",
             "chapter": 4,
             "character_ids": [],
-            "conditional": true,
+            "conditional": false,
             "date": "1449-03-01T12:00",
             "gold_delta": 0,
             "item_deltas": [],
-            "location": "",
-            "renown_delta": 200,
+            "location": "Dagsion",
+            "relief_delta": 0,
+            "renown_delta": 50,
             "support_deltas": [],
             "turn": 0,
-            "turns_used": 2
+            "turns_used": 0
+          },
+          {
+            "action": "Kalla audience (Renown 2)",
+            "chapter": 4,
+            "character_ids": [],
+            "conditional": false,
+            "date": "1449-03-02T00:00",
+            "gold_delta": 0,
+            "item_deltas": [],
+            "location": "Dagsion",
+            "relief_delta": 0,
+            "renown_delta": 50,
+            "support_deltas": [],
+            "turn": 2,
+            "turns_used": 0
+          },
+          {
+            "action": "Mars audience (Renown 2)",
+            "chapter": 4,
+            "character_ids": [],
+            "conditional": false,
+            "date": "1449-03-04T00:00",
+            "gold_delta": 0,
+            "item_deltas": [],
+            "location": "Dagsion",
+            "relief_delta": 0,
+            "renown_delta": 50,
+            "support_deltas": [],
+            "turn": 10,
+            "turns_used": 0
+          },
+          {
+            "action": "Smyrnos audience (Renown 2)",
+            "chapter": 4,
+            "character_ids": [],
+            "conditional": false,
+            "date": "1449-03-04T00:00",
+            "gold_delta": 0,
+            "item_deltas": [],
+            "location": "Dagsion",
+            "relief_delta": 0,
+            "renown_delta": 50,
+            "support_deltas": [],
+            "turn": 10,
+            "turns_used": 0
           },
           {
             "action": "Purchase beginner-license",
@@ -4354,7 +4416,7 @@
               "theodora"
             ],
             "conditional": false,
-            "date": "1449-03-02T00:00",
+            "date": "1449-03-04T00:00",
             "gold_delta": -300,
             "item_deltas": [
               [
@@ -4363,9 +4425,10 @@
               ]
             ],
             "location": "Dagsion",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [],
-            "turn": 2,
+            "turn": 10,
             "turns_used": 0
           },
           {
@@ -4375,7 +4438,7 @@
               "theodora"
             ],
             "conditional": false,
-            "date": "1449-03-02T00:00",
+            "date": "1449-03-04T00:00",
             "gold_delta": 0,
             "item_deltas": [
               [
@@ -4384,9 +4447,10 @@
               ]
             ],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [],
-            "turn": 2,
+            "turn": 10,
             "turns_used": 0
           },
           {
@@ -4398,6 +4462,7 @@
             "gold_delta": 0,
             "item_deltas": [],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 500,
             "support_deltas": [],
             "turn": 0,
@@ -4417,6 +4482,7 @@
               ]
             ],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 10,
             "support_deltas": [],
             "turn": 0,
@@ -4436,6 +4502,7 @@
               ]
             ],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 30,
             "support_deltas": [],
             "turn": 0,
@@ -4459,6 +4526,7 @@
               ]
             ],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 50,
             "support_deltas": [],
             "turn": 0,
@@ -4478,6 +4546,7 @@
               ]
             ],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 50,
             "support_deltas": [],
             "turn": 0,
@@ -4497,6 +4566,7 @@
               ]
             ],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 50,
             "support_deltas": [],
             "turn": 0,
@@ -4511,6 +4581,7 @@
             "gold_delta": 1500,
             "item_deltas": [],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 100,
             "support_deltas": [],
             "turn": 0,
@@ -4534,6 +4605,7 @@
               ]
             ],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 30,
             "support_deltas": [],
             "turn": 0,
@@ -4553,6 +4625,7 @@
               ]
             ],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 30,
             "support_deltas": [],
             "turn": 0,
@@ -4572,6 +4645,7 @@
               ]
             ],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 30,
             "support_deltas": [],
             "turn": 0,
@@ -4586,6 +4660,7 @@
             "gold_delta": 0,
             "item_deltas": [],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [],
             "turn": 0,
@@ -4600,6 +4675,7 @@
             "gold_delta": 0,
             "item_deltas": [],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [],
             "turn": 0,
@@ -4614,6 +4690,7 @@
             "gold_delta": 0,
             "item_deltas": [],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [],
             "turn": 0,
@@ -4628,6 +4705,7 @@
             "gold_delta": 0,
             "item_deltas": [],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [],
             "turn": 0,
@@ -4642,113 +4720,268 @@
             "gold_delta": 5500,
             "item_deltas": [],
             "location": "Wodan Pass; Gaura Grassland",
+            "relief_delta": 0,
             "renown_delta": 100,
             "support_deltas": [],
             "turn": 0,
-            "turns_used": 8
+            "turns_used": 12
           },
           {
             "action": "Complete quest: Send Supplies: White Trout",
             "chapter": 5,
             "character_ids": [],
             "conditional": true,
-            "date": "1449-03-10T12:00",
+            "date": "1449-03-11T12:00",
             "gold_delta": 5500,
             "item_deltas": [],
             "location": "Dagsion; Hightown; Kothar Lake",
+            "relief_delta": 0,
             "renown_delta": 300,
             "support_deltas": [],
-            "turn": 8,
-            "turns_used": 8
+            "turn": 12,
+            "turns_used": 6
           },
           {
-            "action": "Temple audiences",
+            "action": "Present liked gift: fragrant-pastries",
+            "chapter": 5,
+            "character_ids": [
+              "dadao"
+            ],
+            "conditional": true,
+            "date": "1449-03-13T00:00",
+            "gold_delta": -30,
+            "item_deltas": [],
+            "location": "Dagsion",
+            "relief_delta": 0,
+            "renown_delta": 0,
+            "support_deltas": [
+              [
+                "dadao",
+                65
+              ]
+            ],
+            "turn": 18,
+            "turns_used": 0
+          },
+          {
+            "action": "Present liked gift: simple-pastries",
+            "chapter": 5,
+            "character_ids": [
+              "goliath"
+            ],
+            "conditional": true,
+            "date": "1449-03-13T00:00",
+            "gold_delta": -30,
+            "item_deltas": [],
+            "location": "Dagsion",
+            "relief_delta": 0,
+            "renown_delta": 0,
+            "support_deltas": [
+              [
+                "goliath",
+                65
+              ]
+            ],
+            "turn": 18,
+            "turns_used": 0
+          },
+          {
+            "action": "Present liked gift: common-coffee",
+            "chapter": 5,
+            "character_ids": [
+              "io"
+            ],
+            "conditional": true,
+            "date": "1449-03-13T00:00",
+            "gold_delta": -100,
+            "item_deltas": [],
+            "location": "Dagsion",
+            "relief_delta": 0,
+            "renown_delta": 0,
+            "support_deltas": [
+              [
+                "io",
+                65
+              ]
+            ],
+            "turn": 18,
+            "turns_used": 0
+          },
+          {
+            "action": "Present liked gift: young-ghosh",
+            "chapter": 5,
+            "character_ids": [
+              "majide"
+            ],
+            "conditional": true,
+            "date": "1449-03-13T00:00",
+            "gold_delta": -50,
+            "item_deltas": [],
+            "location": "Dagsion",
+            "relief_delta": 0,
+            "renown_delta": 0,
+            "support_deltas": [
+              [
+                "majide",
+                65
+              ]
+            ],
+            "turn": 18,
+            "turns_used": 0
+          },
+          {
+            "action": "Share meal",
+            "chapter": 5,
+            "character_ids": [
+              "goliath",
+              "io"
+            ],
+            "conditional": false,
+            "date": "1449-03-13T00:00",
+            "gold_delta": -150,
+            "item_deltas": [],
+            "location": "Dagsion",
+            "relief_delta": 0,
+            "renown_delta": 0,
+            "support_deltas": [
+              [
+                "goliath",
+                40
+              ],
+              [
+                "io",
+                40
+              ]
+            ],
+            "turn": 18,
+            "turns_used": 0
+          },
+          {
+            "action": "Share meal",
+            "chapter": 5,
+            "character_ids": [
+              "majide",
+              "goliath"
+            ],
+            "conditional": false,
+            "date": "1449-03-13T00:00",
+            "gold_delta": -150,
+            "item_deltas": [],
+            "location": "Dagsion",
+            "relief_delta": 0,
+            "renown_delta": 0,
+            "support_deltas": [
+              [
+                "majide",
+                40
+              ],
+              [
+                "goliath",
+                40
+              ]
+            ],
+            "turn": 18,
+            "turns_used": 0
+          },
+          {
+            "action": "Share meal",
+            "chapter": 5,
+            "character_ids": [
+              "io",
+              "majide"
+            ],
+            "conditional": false,
+            "date": "1449-03-13T00:00",
+            "gold_delta": -150,
+            "item_deltas": [],
+            "location": "Dagsion",
+            "relief_delta": 0,
+            "renown_delta": 0,
+            "support_deltas": [
+              [
+                "io",
+                40
+              ],
+              [
+                "majide",
+                40
+              ]
+            ],
+            "turn": 18,
+            "turns_used": 0
+          },
+          {
+            "action": "Mars audience (Renown 4)",
             "chapter": 5,
             "character_ids": [],
-            "conditional": true,
-            "date": "1449-03-12T12:00",
+            "conditional": false,
+            "date": "1449-03-13T00:00",
             "gold_delta": 0,
             "item_deltas": [],
-            "location": "",
-            "renown_delta": 200,
+            "location": "Dagsion",
+            "relief_delta": 0,
+            "renown_delta": 50,
             "support_deltas": [],
-            "turn": 16,
-            "turns_used": 2
-          },
-          {
-            "action": "Present liked gift",
-            "chapter": 5,
-            "character_ids": [
-              "goliath"
-            ],
-            "conditional": true,
-            "date": "1449-03-13T00:00",
-            "gold_delta": -300,
-            "item_deltas": [],
-            "location": "Dagsion",
-            "renown_delta": 0,
-            "support_deltas": [
-              [
-                "goliath",
-                65
-              ]
-            ],
             "turn": 18,
             "turns_used": 0
           },
           {
-            "action": "Present liked gift",
+            "action": "Smyrnos audience (Renown 4)",
             "chapter": 5,
-            "character_ids": [
-              "io"
-            ],
-            "conditional": true,
-            "date": "1449-03-13T00:00",
-            "gold_delta": -300,
+            "character_ids": [],
+            "conditional": false,
+            "date": "1449-03-14T00:00",
+            "gold_delta": 0,
             "item_deltas": [],
             "location": "Dagsion",
-            "renown_delta": 0,
-            "support_deltas": [
-              [
-                "io",
-                65
-              ]
-            ],
-            "turn": 18,
+            "relief_delta": 0,
+            "renown_delta": 50,
+            "support_deltas": [],
+            "turn": 22,
             "turns_used": 0
           },
           {
-            "action": "Present liked gift",
+            "action": "Jurah audience (Renown 4)",
             "chapter": 5,
-            "character_ids": [
-              "majide"
-            ],
-            "conditional": true,
-            "date": "1449-03-13T00:00",
-            "gold_delta": -300,
+            "character_ids": [],
+            "conditional": false,
+            "date": "1449-03-15T00:00",
+            "gold_delta": 0,
             "item_deltas": [],
             "location": "Dagsion",
-            "renown_delta": 0,
-            "support_deltas": [
-              [
-                "majide",
-                65
-              ]
-            ],
-            "turn": 18,
+            "relief_delta": 0,
+            "renown_delta": 50,
+            "support_deltas": [],
+            "turn": 26,
             "turns_used": 0
           },
           {
-            "action": "Present liked gift",
+            "action": "Kalla audience (Renown 4)",
+            "chapter": 5,
+            "character_ids": [],
+            "conditional": false,
+            "date": "1449-03-16T00:00",
+            "gold_delta": 0,
+            "item_deltas": [],
+            "location": "Dagsion",
+            "relief_delta": 0,
+            "renown_delta": 50,
+            "support_deltas": [],
+            "turn": 30,
+            "turns_used": 0
+          },
+          {
+            "action": "Present liked gift: fragrant-pastries",
             "chapter": 5,
             "character_ids": [
               "dadao"
             ],
             "conditional": true,
-            "date": "1449-03-13T00:00",
-            "gold_delta": -300,
+            "date": "1449-03-18T00:00",
+            "gold_delta": -30,
             "item_deltas": [],
             "location": "Dagsion",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [
               [
@@ -4756,72 +4989,21 @@
                 65
               ]
             ],
-            "turn": 18,
+            "turn": 38,
             "turns_used": 0
           },
           {
-            "action": "Share meal",
-            "chapter": 5,
-            "character_ids": [
-              "goliath",
-              "io"
-            ],
-            "conditional": true,
-            "date": "1449-03-13T00:00",
-            "gold_delta": -200,
-            "item_deltas": [],
-            "location": "Dagsion",
-            "renown_delta": 0,
-            "support_deltas": [
-              [
-                "goliath",
-                40
-              ],
-              [
-                "io",
-                40
-              ]
-            ],
-            "turn": 18,
-            "turns_used": 1
-          },
-          {
-            "action": "Share meal",
-            "chapter": 5,
-            "character_ids": [
-              "majide",
-              "dadao"
-            ],
-            "conditional": true,
-            "date": "1449-03-13T06:00",
-            "gold_delta": -200,
-            "item_deltas": [],
-            "location": "Dagsion",
-            "renown_delta": 0,
-            "support_deltas": [
-              [
-                "majide",
-                40
-              ],
-              [
-                "dadao",
-                40
-              ]
-            ],
-            "turn": 19,
-            "turns_used": 1
-          },
-          {
-            "action": "Present liked gift",
+            "action": "Present liked gift: simple-pastries",
             "chapter": 5,
             "character_ids": [
               "goliath"
             ],
             "conditional": true,
             "date": "1449-03-18T00:00",
-            "gold_delta": -300,
+            "gold_delta": -30,
             "item_deltas": [],
             "location": "Dagsion",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [
               [
@@ -4833,16 +5015,17 @@
             "turns_used": 0
           },
           {
-            "action": "Present liked gift",
+            "action": "Present liked gift: common-coffee",
             "chapter": 5,
             "character_ids": [
               "io"
             ],
             "conditional": true,
             "date": "1449-03-18T00:00",
-            "gold_delta": -300,
+            "gold_delta": -100,
             "item_deltas": [],
             "location": "Dagsion",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [
               [
@@ -4854,41 +5037,21 @@
             "turns_used": 0
           },
           {
-            "action": "Present liked gift",
+            "action": "Present liked gift: young-ghosh",
             "chapter": 5,
             "character_ids": [
               "majide"
             ],
             "conditional": true,
             "date": "1449-03-18T00:00",
-            "gold_delta": -300,
+            "gold_delta": -50,
             "item_deltas": [],
             "location": "Dagsion",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [
               [
                 "majide",
-                65
-              ]
-            ],
-            "turn": 38,
-            "turns_used": 0
-          },
-          {
-            "action": "Present liked gift",
-            "chapter": 5,
-            "character_ids": [
-              "dadao"
-            ],
-            "conditional": true,
-            "date": "1449-03-18T00:00",
-            "gold_delta": -300,
-            "item_deltas": [],
-            "location": "Dagsion",
-            "renown_delta": 0,
-            "support_deltas": [
-              [
-                "dadao",
                 65
               ]
             ],
@@ -4902,11 +5065,12 @@
               "goliath",
               "io"
             ],
-            "conditional": true,
+            "conditional": false,
             "date": "1449-03-18T00:00",
-            "gold_delta": -200,
+            "gold_delta": -150,
             "item_deltas": [],
             "location": "Dagsion",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [
               [
@@ -4919,20 +5083,21 @@
               ]
             ],
             "turn": 38,
-            "turns_used": 1
+            "turns_used": 0
           },
           {
             "action": "Share meal",
             "chapter": 5,
             "character_ids": [
               "majide",
-              "dadao"
+              "goliath"
             ],
-            "conditional": true,
-            "date": "1449-03-18T06:00",
-            "gold_delta": -200,
+            "conditional": false,
+            "date": "1449-03-18T00:00",
+            "gold_delta": -150,
             "item_deltas": [],
             "location": "Dagsion",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [
               [
@@ -4940,22 +5105,50 @@
                 40
               ],
               [
-                "dadao",
+                "goliath",
                 40
               ]
             ],
-            "turn": 39,
-            "turns_used": 1
+            "turn": 38,
+            "turns_used": 0
+          },
+          {
+            "action": "Share meal",
+            "chapter": 5,
+            "character_ids": [
+              "io",
+              "majide"
+            ],
+            "conditional": false,
+            "date": "1449-03-18T00:00",
+            "gold_delta": -150,
+            "item_deltas": [],
+            "location": "Dagsion",
+            "relief_delta": 0,
+            "renown_delta": 0,
+            "support_deltas": [
+              [
+                "io",
+                40
+              ],
+              [
+                "majide",
+                40
+              ]
+            ],
+            "turn": 38,
+            "turns_used": 0
           },
           {
             "action": "Previous story battle Renown",
             "chapter": 6,
             "character_ids": [],
             "conditional": false,
-            "date": "",
+            "date": "1449-03-23T00:00",
             "gold_delta": 0,
             "item_deltas": [],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 500,
             "support_deltas": [],
             "turn": 0,
@@ -4966,7 +5159,7 @@
             "chapter": 6,
             "character_ids": [],
             "conditional": true,
-            "date": "",
+            "date": "1449-03-23T00:00",
             "gold_delta": 2000,
             "item_deltas": [
               [
@@ -4975,6 +5168,7 @@
               ]
             ],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 50,
             "support_deltas": [],
             "turn": 0,
@@ -4985,10 +5179,11 @@
             "chapter": 6,
             "character_ids": [],
             "conditional": true,
-            "date": "",
+            "date": "1449-03-23T00:00",
             "gold_delta": 2000,
             "item_deltas": [],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 50,
             "support_deltas": [],
             "turn": 0,
@@ -4999,7 +5194,7 @@
             "chapter": 6,
             "character_ids": [],
             "conditional": true,
-            "date": "",
+            "date": "1449-03-23T00:00",
             "gold_delta": 0,
             "item_deltas": [
               [
@@ -5008,6 +5203,7 @@
               ]
             ],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 10,
             "support_deltas": [],
             "turn": 0,
@@ -5018,7 +5214,7 @@
             "chapter": 6,
             "character_ids": [],
             "conditional": true,
-            "date": "",
+            "date": "1449-03-23T00:00",
             "gold_delta": 2000,
             "item_deltas": [
               [
@@ -5027,6 +5223,7 @@
               ]
             ],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 30,
             "support_deltas": [],
             "turn": 0,
@@ -5037,7 +5234,7 @@
             "chapter": 6,
             "character_ids": [],
             "conditional": true,
-            "date": "",
+            "date": "1449-03-23T00:00",
             "gold_delta": 3000,
             "item_deltas": [
               [
@@ -5046,6 +5243,7 @@
               ]
             ],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 80,
             "support_deltas": [],
             "turn": 0,
@@ -5056,10 +5254,11 @@
             "chapter": 6,
             "character_ids": [],
             "conditional": true,
-            "date": "",
+            "date": "1449-03-23T00:00",
             "gold_delta": 5500,
             "item_deltas": [],
             "location": "Dagsion; Hightown; Niraga Mine",
+            "relief_delta": 0,
             "renown_delta": 320,
             "support_deltas": [],
             "turn": 0,
@@ -5070,40 +5269,50 @@
             "chapter": 6,
             "character_ids": [],
             "conditional": true,
-            "date": "",
+            "date": "1449-03-25T00:00",
             "gold_delta": 5500,
             "item_deltas": [],
             "location": "Dagsion; Hightown; Gaura Grassland",
+            "relief_delta": 0,
             "renown_delta": 320,
             "support_deltas": [],
             "turn": 8,
             "turns_used": 8
           },
           {
-            "action": "Temple audiences",
+            "action": "Present liked gift: fragrant-pastries",
             "chapter": 6,
-            "character_ids": [],
+            "character_ids": [
+              "dadao"
+            ],
             "conditional": true,
-            "date": "",
-            "gold_delta": 0,
+            "date": "1449-03-27T00:00",
+            "gold_delta": -30,
             "item_deltas": [],
-            "location": "",
-            "renown_delta": 200,
-            "support_deltas": [],
+            "location": "Dagsion",
+            "relief_delta": 0,
+            "renown_delta": 0,
+            "support_deltas": [
+              [
+                "dadao",
+                65
+              ]
+            ],
             "turn": 16,
-            "turns_used": 2
+            "turns_used": 0
           },
           {
-            "action": "Present liked gift",
+            "action": "Present liked gift: simple-pastries",
             "chapter": 6,
             "character_ids": [
               "goliath"
             ],
             "conditional": true,
-            "date": "",
-            "gold_delta": -300,
+            "date": "1449-03-27T00:00",
+            "gold_delta": -30,
             "item_deltas": [],
             "location": "Dagsion",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [
               [
@@ -5111,20 +5320,21 @@
                 65
               ]
             ],
-            "turn": 18,
+            "turn": 16,
             "turns_used": 0
           },
           {
-            "action": "Present liked gift",
+            "action": "Present liked gift: common-coffee",
             "chapter": 6,
             "character_ids": [
               "io"
             ],
             "conditional": true,
-            "date": "",
-            "gold_delta": -300,
+            "date": "1449-03-27T00:00",
+            "gold_delta": -100,
             "item_deltas": [],
             "location": "Dagsion",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [
               [
@@ -5132,20 +5342,21 @@
                 65
               ]
             ],
-            "turn": 18,
+            "turn": 16,
             "turns_used": 0
           },
           {
-            "action": "Present liked gift",
+            "action": "Present liked gift: young-ghosh",
             "chapter": 6,
             "character_ids": [
               "majide"
             ],
             "conditional": true,
-            "date": "",
-            "gold_delta": -300,
+            "date": "1449-03-27T00:00",
+            "gold_delta": -50,
             "item_deltas": [],
             "location": "Dagsion",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [
               [
@@ -5153,28 +5364,7 @@
                 65
               ]
             ],
-            "turn": 18,
-            "turns_used": 0
-          },
-          {
-            "action": "Present liked gift",
-            "chapter": 6,
-            "character_ids": [
-              "dadao"
-            ],
-            "conditional": true,
-            "date": "",
-            "gold_delta": -300,
-            "item_deltas": [],
-            "location": "Dagsion",
-            "renown_delta": 0,
-            "support_deltas": [
-              [
-                "dadao",
-                65
-              ]
-            ],
-            "turn": 18,
+            "turn": 16,
             "turns_used": 0
           },
           {
@@ -5184,11 +5374,12 @@
               "goliath",
               "io"
             ],
-            "conditional": true,
-            "date": "",
-            "gold_delta": -200,
+            "conditional": false,
+            "date": "1449-03-27T00:00",
+            "gold_delta": -300,
             "item_deltas": [],
             "location": "Dagsion",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [
               [
@@ -5200,21 +5391,22 @@
                 52
               ]
             ],
-            "turn": 18,
-            "turns_used": 1
+            "turn": 16,
+            "turns_used": 0
           },
           {
             "action": "Share meal",
             "chapter": 6,
             "character_ids": [
               "majide",
-              "dadao"
+              "goliath"
             ],
-            "conditional": true,
-            "date": "",
-            "gold_delta": -200,
+            "conditional": false,
+            "date": "1449-03-27T00:00",
+            "gold_delta": -300,
             "item_deltas": [],
             "location": "Dagsion",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [
               [
@@ -5222,24 +5414,74 @@
                 52
               ],
               [
-                "dadao",
+                "goliath",
                 52
               ]
             ],
-            "turn": 19,
-            "turns_used": 1
+            "turn": 16,
+            "turns_used": 0
           },
           {
-            "action": "Present liked gift",
+            "action": "Share meal",
+            "chapter": 6,
+            "character_ids": [
+              "io",
+              "majide"
+            ],
+            "conditional": false,
+            "date": "1449-03-27T00:00",
+            "gold_delta": -300,
+            "item_deltas": [],
+            "location": "Dagsion",
+            "relief_delta": 0,
+            "renown_delta": 0,
+            "support_deltas": [
+              [
+                "io",
+                52
+              ],
+              [
+                "majide",
+                52
+              ]
+            ],
+            "turn": 16,
+            "turns_used": 0
+          },
+          {
+            "action": "Present liked gift: fragrant-pastries",
+            "chapter": 6,
+            "character_ids": [
+              "dadao"
+            ],
+            "conditional": true,
+            "date": "1449-04-01T00:00",
+            "gold_delta": -30,
+            "item_deltas": [],
+            "location": "Dagsion",
+            "relief_delta": 0,
+            "renown_delta": 0,
+            "support_deltas": [
+              [
+                "dadao",
+                65
+              ]
+            ],
+            "turn": 36,
+            "turns_used": 0
+          },
+          {
+            "action": "Present liked gift: simple-pastries",
             "chapter": 6,
             "character_ids": [
               "goliath"
             ],
             "conditional": true,
-            "date": "",
-            "gold_delta": -300,
+            "date": "1449-04-01T00:00",
+            "gold_delta": -30,
             "item_deltas": [],
             "location": "Dagsion",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [
               [
@@ -5247,20 +5489,21 @@
                 65
               ]
             ],
-            "turn": 28,
+            "turn": 36,
             "turns_used": 0
           },
           {
-            "action": "Present liked gift",
+            "action": "Present liked gift: common-coffee",
             "chapter": 6,
             "character_ids": [
               "io"
             ],
             "conditional": true,
-            "date": "",
-            "gold_delta": -300,
+            "date": "1449-04-01T00:00",
+            "gold_delta": -100,
             "item_deltas": [],
             "location": "Dagsion",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [
               [
@@ -5268,20 +5511,21 @@
                 65
               ]
             ],
-            "turn": 28,
+            "turn": 36,
             "turns_used": 0
           },
           {
-            "action": "Present liked gift",
+            "action": "Present liked gift: young-ghosh",
             "chapter": 6,
             "character_ids": [
               "majide"
             ],
             "conditional": true,
-            "date": "",
-            "gold_delta": -300,
+            "date": "1449-04-01T00:00",
+            "gold_delta": -50,
             "item_deltas": [],
             "location": "Dagsion",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [
               [
@@ -5289,28 +5533,7 @@
                 65
               ]
             ],
-            "turn": 28,
-            "turns_used": 0
-          },
-          {
-            "action": "Present liked gift",
-            "chapter": 6,
-            "character_ids": [
-              "dadao"
-            ],
-            "conditional": true,
-            "date": "",
-            "gold_delta": -300,
-            "item_deltas": [],
-            "location": "Dagsion",
-            "renown_delta": 0,
-            "support_deltas": [
-              [
-                "dadao",
-                65
-              ]
-            ],
-            "turn": 28,
+            "turn": 36,
             "turns_used": 0
           },
           {
@@ -5320,11 +5543,12 @@
               "goliath",
               "io"
             ],
-            "conditional": true,
-            "date": "",
-            "gold_delta": -200,
+            "conditional": false,
+            "date": "1449-04-01T00:00",
+            "gold_delta": -150,
             "item_deltas": [],
             "location": "Dagsion",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [
               [
@@ -5336,46 +5560,97 @@
                 52
               ]
             ],
-            "turn": 28,
-            "turns_used": 1
+            "turn": 36,
+            "turns_used": 0
           },
           {
             "action": "Share meal",
             "chapter": 6,
             "character_ids": [
               "majide",
+              "goliath"
+            ],
+            "conditional": false,
+            "date": "1449-04-01T00:00",
+            "gold_delta": -150,
+            "item_deltas": [],
+            "location": "Dagsion",
+            "relief_delta": 0,
+            "renown_delta": 0,
+            "support_deltas": [
+              [
+                "majide",
+                52
+              ],
+              [
+                "goliath",
+                52
+              ]
+            ],
+            "turn": 36,
+            "turns_used": 0
+          },
+          {
+            "action": "Share meal",
+            "chapter": 6,
+            "character_ids": [
+              "io",
+              "majide"
+            ],
+            "conditional": false,
+            "date": "1449-04-01T00:00",
+            "gold_delta": -150,
+            "item_deltas": [],
+            "location": "Dagsion",
+            "relief_delta": 0,
+            "renown_delta": 0,
+            "support_deltas": [
+              [
+                "io",
+                52
+              ],
+              [
+                "majide",
+                52
+              ]
+            ],
+            "turn": 36,
+            "turns_used": 0
+          },
+          {
+            "action": "Present liked gift: fragrant-pastries",
+            "chapter": 6,
+            "character_ids": [
               "dadao"
             ],
             "conditional": true,
-            "date": "",
-            "gold_delta": -200,
+            "date": "1449-04-08T00:00",
+            "gold_delta": -30,
             "item_deltas": [],
             "location": "Dagsion",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [
-              [
-                "majide",
-                52
-              ],
               [
                 "dadao",
-                52
+                65
               ]
             ],
-            "turn": 29,
-            "turns_used": 1
+            "turn": 64,
+            "turns_used": 0
           },
           {
-            "action": "Present liked gift",
+            "action": "Present liked gift: simple-pastries",
             "chapter": 6,
             "character_ids": [
               "goliath"
             ],
             "conditional": true,
-            "date": "",
-            "gold_delta": -300,
+            "date": "1449-04-08T00:00",
+            "gold_delta": -30,
             "item_deltas": [],
             "location": "Dagsion",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [
               [
@@ -5383,20 +5658,21 @@
                 65
               ]
             ],
-            "turn": 56,
+            "turn": 64,
             "turns_used": 0
           },
           {
-            "action": "Present liked gift",
+            "action": "Present liked gift: common-coffee",
             "chapter": 6,
             "character_ids": [
               "io"
             ],
             "conditional": true,
-            "date": "",
-            "gold_delta": -300,
+            "date": "1449-04-08T00:00",
+            "gold_delta": -100,
             "item_deltas": [],
             "location": "Dagsion",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [
               [
@@ -5404,20 +5680,21 @@
                 65
               ]
             ],
-            "turn": 56,
+            "turn": 64,
             "turns_used": 0
           },
           {
-            "action": "Present liked gift",
+            "action": "Present liked gift: young-ghosh",
             "chapter": 6,
             "character_ids": [
               "majide"
             ],
             "conditional": true,
-            "date": "",
-            "gold_delta": -300,
+            "date": "1449-04-08T00:00",
+            "gold_delta": -50,
             "item_deltas": [],
             "location": "Dagsion",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [
               [
@@ -5425,7 +5702,7 @@
                 65
               ]
             ],
-            "turn": 56,
+            "turn": 64,
             "turns_used": 0
           },
           {
@@ -5435,11 +5712,12 @@
               "goliath",
               "io"
             ],
-            "conditional": true,
-            "date": "",
-            "gold_delta": -200,
+            "conditional": false,
+            "date": "1449-04-08T00:00",
+            "gold_delta": -150,
             "item_deltas": [],
             "location": "Dagsion",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [
               [
@@ -5451,41 +5729,97 @@
                 52
               ]
             ],
-            "turn": 56,
-            "turns_used": 1
+            "turn": 64,
+            "turns_used": 0
           },
           {
             "action": "Share meal",
             "chapter": 6,
             "character_ids": [
-              "majide"
+              "majide",
+              "goliath"
             ],
-            "conditional": true,
-            "date": "",
-            "gold_delta": -200,
+            "conditional": false,
+            "date": "1449-04-08T00:00",
+            "gold_delta": -150,
             "item_deltas": [],
             "location": "Dagsion",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [
               [
                 "majide",
                 52
+              ],
+              [
+                "goliath",
+                52
               ]
             ],
-            "turn": 57,
-            "turns_used": 1
+            "turn": 64,
+            "turns_used": 0
           },
           {
-            "action": "Present liked gift",
+            "action": "Share meal",
+            "chapter": 6,
+            "character_ids": [
+              "io",
+              "majide"
+            ],
+            "conditional": false,
+            "date": "1449-04-08T00:00",
+            "gold_delta": -150,
+            "item_deltas": [],
+            "location": "Dagsion",
+            "relief_delta": 0,
+            "renown_delta": 0,
+            "support_deltas": [
+              [
+                "io",
+                52
+              ],
+              [
+                "majide",
+                52
+              ]
+            ],
+            "turn": 64,
+            "turns_used": 0
+          },
+          {
+            "action": "Present liked gift: fragrant-pastries",
+            "chapter": 6,
+            "character_ids": [
+              "dadao"
+            ],
+            "conditional": true,
+            "date": "1449-04-15T00:00",
+            "gold_delta": -30,
+            "item_deltas": [],
+            "location": "Dagsion",
+            "relief_delta": 0,
+            "renown_delta": 0,
+            "support_deltas": [
+              [
+                "dadao",
+                65
+              ]
+            ],
+            "turn": 92,
+            "turns_used": 0
+          },
+          {
+            "action": "Present liked gift: simple-pastries",
             "chapter": 6,
             "character_ids": [
               "goliath"
             ],
             "conditional": true,
-            "date": "",
-            "gold_delta": -300,
+            "date": "1449-04-15T00:00",
+            "gold_delta": -30,
             "item_deltas": [],
             "location": "Dagsion",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [
               [
@@ -5493,20 +5827,21 @@
                 65
               ]
             ],
-            "turn": 84,
+            "turn": 92,
             "turns_used": 0
           },
           {
-            "action": "Present liked gift",
+            "action": "Present liked gift: common-coffee",
             "chapter": 6,
             "character_ids": [
               "io"
             ],
             "conditional": true,
-            "date": "",
-            "gold_delta": -300,
+            "date": "1449-04-15T00:00",
+            "gold_delta": -100,
             "item_deltas": [],
             "location": "Dagsion",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [
               [
@@ -5514,20 +5849,21 @@
                 65
               ]
             ],
-            "turn": 84,
+            "turn": 92,
             "turns_used": 0
           },
           {
-            "action": "Present liked gift",
+            "action": "Present liked gift: young-ghosh",
             "chapter": 6,
             "character_ids": [
               "majide"
             ],
             "conditional": true,
-            "date": "",
-            "gold_delta": -300,
+            "date": "1449-04-15T00:00",
+            "gold_delta": -50,
             "item_deltas": [],
             "location": "Dagsion",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [
               [
@@ -5535,7 +5871,7 @@
                 65
               ]
             ],
-            "turn": 84,
+            "turn": 92,
             "turns_used": 0
           },
           {
@@ -5545,11 +5881,12 @@
               "goliath",
               "io"
             ],
-            "conditional": true,
-            "date": "",
-            "gold_delta": -200,
+            "conditional": false,
+            "date": "1449-04-15T00:00",
+            "gold_delta": -150,
             "item_deltas": [],
             "location": "Dagsion",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [
               [
@@ -5561,139 +5898,62 @@
                 52
               ]
             ],
-            "turn": 84,
-            "turns_used": 1
+            "turn": 92,
+            "turns_used": 0
           },
           {
             "action": "Share meal",
             "chapter": 6,
             "character_ids": [
-              "majide"
-            ],
-            "conditional": true,
-            "date": "",
-            "gold_delta": -200,
-            "item_deltas": [],
-            "location": "Dagsion",
-            "renown_delta": 0,
-            "support_deltas": [
-              [
-                "majide",
-                52
-              ]
-            ],
-            "turn": 85,
-            "turns_used": 1
-          },
-          {
-            "action": "Present liked gift",
-            "chapter": 6,
-            "character_ids": [
+              "majide",
               "goliath"
             ],
-            "conditional": true,
-            "date": "",
-            "gold_delta": -300,
+            "conditional": false,
+            "date": "1449-04-15T00:00",
+            "gold_delta": -150,
             "item_deltas": [],
             "location": "Dagsion",
-            "renown_delta": 0,
-            "support_deltas": [
-              [
-                "goliath",
-                65
-              ]
-            ],
-            "turn": 112,
-            "turns_used": 0
-          },
-          {
-            "action": "Present liked gift",
-            "chapter": 6,
-            "character_ids": [
-              "io"
-            ],
-            "conditional": true,
-            "date": "",
-            "gold_delta": -300,
-            "item_deltas": [],
-            "location": "Dagsion",
-            "renown_delta": 0,
-            "support_deltas": [
-              [
-                "io",
-                65
-              ]
-            ],
-            "turn": 112,
-            "turns_used": 0
-          },
-          {
-            "action": "Present liked gift",
-            "chapter": 6,
-            "character_ids": [
-              "majide"
-            ],
-            "conditional": true,
-            "date": "",
-            "gold_delta": -300,
-            "item_deltas": [],
-            "location": "Dagsion",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [
               [
                 "majide",
-                65
-              ]
-            ],
-            "turn": 112,
-            "turns_used": 0
-          },
-          {
-            "action": "Share meal",
-            "chapter": 6,
-            "character_ids": [
-              "goliath",
-              "io"
-            ],
-            "conditional": true,
-            "date": "",
-            "gold_delta": -200,
-            "item_deltas": [],
-            "location": "Dagsion",
-            "renown_delta": 0,
-            "support_deltas": [
-              [
-                "goliath",
                 52
               ],
               [
-                "io",
+                "goliath",
                 52
               ]
             ],
-            "turn": 112,
-            "turns_used": 1
+            "turn": 92,
+            "turns_used": 0
           },
           {
             "action": "Share meal",
             "chapter": 6,
             "character_ids": [
+              "io",
               "majide"
             ],
-            "conditional": true,
-            "date": "",
-            "gold_delta": -200,
+            "conditional": false,
+            "date": "1449-04-15T00:00",
+            "gold_delta": -150,
             "item_deltas": [],
             "location": "Dagsion",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [
+              [
+                "io",
+                52
+              ],
               [
                 "majide",
                 52
               ]
             ],
-            "turn": 113,
-            "turns_used": 1
+            "turn": 92,
+            "turns_used": 0
           },
           {
             "action": "Purchase specialty-license",
@@ -5702,7 +5962,7 @@
               "sofia"
             ],
             "conditional": false,
-            "date": "",
+            "date": "1449-04-15T00:00",
             "gold_delta": -500,
             "item_deltas": [
               [
@@ -5711,9 +5971,10 @@
               ]
             ],
             "location": "Dagsion",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [],
-            "turn": 114,
+            "turn": 92,
             "turns_used": 0
           },
           {
@@ -5723,7 +5984,7 @@
               "sofia"
             ],
             "conditional": false,
-            "date": "",
+            "date": "1449-04-15T00:00",
             "gold_delta": 0,
             "item_deltas": [
               [
@@ -5732,9 +5993,10 @@
               ]
             ],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [],
-            "turn": 114,
+            "turn": 92,
             "turns_used": 0
           },
           {
@@ -5744,7 +6006,7 @@
               "theodora"
             ],
             "conditional": false,
-            "date": "",
+            "date": "1449-04-15T00:00",
             "gold_delta": -500,
             "item_deltas": [
               [
@@ -5753,9 +6015,10 @@
               ]
             ],
             "location": "Dagsion",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [],
-            "turn": 114,
+            "turn": 92,
             "turns_used": 0
           },
           {
@@ -5765,7 +6028,7 @@
               "theodora"
             ],
             "conditional": false,
-            "date": "",
+            "date": "1449-04-15T00:00",
             "gold_delta": 0,
             "item_deltas": [
               [
@@ -5774,9 +6037,10 @@
               ]
             ],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [],
-            "turn": 114,
+            "turn": 92,
             "turns_used": 0
           },
           {
@@ -5788,6 +6052,7 @@
             "gold_delta": 0,
             "item_deltas": [],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 500,
             "support_deltas": [],
             "turn": 0,
@@ -5807,6 +6072,7 @@
               ]
             ],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 80,
             "support_deltas": [],
             "turn": 0,
@@ -5826,6 +6092,7 @@
               ]
             ],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 30,
             "support_deltas": [],
             "turn": 0,
@@ -5840,6 +6107,7 @@
             "gold_delta": 1000,
             "item_deltas": [],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 50,
             "support_deltas": [],
             "turn": 0,
@@ -5859,6 +6127,7 @@
               ]
             ],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 50,
             "support_deltas": [],
             "turn": 0,
@@ -5878,6 +6147,7 @@
               ]
             ],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 80,
             "support_deltas": [],
             "turn": 0,
@@ -5905,6 +6175,7 @@
               ]
             ],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 100,
             "support_deltas": [],
             "turn": 0,
@@ -5919,160 +6190,253 @@
             "gold_delta": 5500,
             "item_deltas": [],
             "location": "Dagsion; Hightown; Elissa Pass",
+            "relief_delta": 0,
             "renown_delta": 320,
             "support_deltas": [],
             "turn": 0,
-            "turns_used": 8
+            "turns_used": 6
+          },
+          {
+            "action": "Carriage fares: Send Supplies: Carna Bonito",
+            "chapter": 7,
+            "character_ids": [],
+            "conditional": true,
+            "date": "1449-04-23T00:00",
+            "gold_delta": -400,
+            "item_deltas": [],
+            "location": "Dagsion; Hightown; Peluza Cape",
+            "relief_delta": 0,
+            "renown_delta": 0,
+            "support_deltas": [],
+            "turn": 6,
+            "turns_used": 0
           },
           {
             "action": "Complete quest: Send Supplies: Carna Bonito",
             "chapter": 7,
             "character_ids": [],
             "conditional": true,
-            "date": "1449-04-23T12:00",
+            "date": "1449-04-23T00:00",
             "gold_delta": 5500,
             "item_deltas": [],
             "location": "Dagsion; Hightown; Peluza Cape",
+            "relief_delta": 0,
             "renown_delta": 320,
             "support_deltas": [],
-            "turn": 8,
-            "turns_used": 8
+            "turn": 6,
+            "turns_used": 12
           },
           {
-            "action": "Temple audiences",
+            "action": "Present liked gift: fragrant-pastries",
+            "chapter": 7,
+            "character_ids": [
+              "dadao"
+            ],
+            "conditional": true,
+            "date": "1449-04-26T00:00",
+            "gold_delta": -30,
+            "item_deltas": [],
+            "location": "Dagsion",
+            "relief_delta": 0,
+            "renown_delta": 0,
+            "support_deltas": [
+              [
+                "dadao",
+                65
+              ]
+            ],
+            "turn": 18,
+            "turns_used": 0
+          },
+          {
+            "action": "Present liked gift: simple-pastries",
+            "chapter": 7,
+            "character_ids": [
+              "goliath"
+            ],
+            "conditional": true,
+            "date": "1449-04-26T00:00",
+            "gold_delta": -30,
+            "item_deltas": [],
+            "location": "Dagsion",
+            "relief_delta": 0,
+            "renown_delta": 0,
+            "support_deltas": [
+              [
+                "goliath",
+                65
+              ]
+            ],
+            "turn": 18,
+            "turns_used": 0
+          },
+          {
+            "action": "Present liked gift: common-coffee",
+            "chapter": 7,
+            "character_ids": [
+              "io"
+            ],
+            "conditional": true,
+            "date": "1449-04-26T00:00",
+            "gold_delta": -100,
+            "item_deltas": [],
+            "location": "Dagsion",
+            "relief_delta": 0,
+            "renown_delta": 0,
+            "support_deltas": [
+              [
+                "io",
+                65
+              ]
+            ],
+            "turn": 18,
+            "turns_used": 0
+          },
+          {
+            "action": "Present liked gift: young-ghosh",
+            "chapter": 7,
+            "character_ids": [
+              "majide"
+            ],
+            "conditional": true,
+            "date": "1449-04-26T00:00",
+            "gold_delta": -50,
+            "item_deltas": [],
+            "location": "Dagsion",
+            "relief_delta": 0,
+            "renown_delta": 0,
+            "support_deltas": [
+              [
+                "majide",
+                65
+              ]
+            ],
+            "turn": 18,
+            "turns_used": 0
+          },
+          {
+            "action": "Share meal",
+            "chapter": 7,
+            "character_ids": [
+              "goliath",
+              "io"
+            ],
+            "conditional": false,
+            "date": "1449-04-26T00:00",
+            "gold_delta": -300,
+            "item_deltas": [],
+            "location": "Dagsion",
+            "relief_delta": 0,
+            "renown_delta": 0,
+            "support_deltas": [
+              [
+                "goliath",
+                52
+              ],
+              [
+                "io",
+                52
+              ]
+            ],
+            "turn": 18,
+            "turns_used": 0
+          },
+          {
+            "action": "Share meal",
+            "chapter": 7,
+            "character_ids": [
+              "majide",
+              "goliath"
+            ],
+            "conditional": false,
+            "date": "1449-04-26T00:00",
+            "gold_delta": -300,
+            "item_deltas": [],
+            "location": "Dagsion",
+            "relief_delta": 0,
+            "renown_delta": 0,
+            "support_deltas": [
+              [
+                "majide",
+                52
+              ],
+              [
+                "goliath",
+                52
+              ]
+            ],
+            "turn": 18,
+            "turns_used": 0
+          },
+          {
+            "action": "Share meal",
+            "chapter": 7,
+            "character_ids": [
+              "io",
+              "majide"
+            ],
+            "conditional": false,
+            "date": "1449-04-26T00:00",
+            "gold_delta": -300,
+            "item_deltas": [],
+            "location": "Dagsion",
+            "relief_delta": 0,
+            "renown_delta": 0,
+            "support_deltas": [
+              [
+                "io",
+                52
+              ],
+              [
+                "majide",
+                52
+              ]
+            ],
+            "turn": 18,
+            "turns_used": 0
+          },
+          {
+            "action": "Jurah audience (Renown 6)",
             "chapter": 7,
             "character_ids": [],
-            "conditional": true,
-            "date": "1449-04-25T12:00",
+            "conditional": false,
+            "date": "1449-04-26T00:00",
             "gold_delta": 0,
             "item_deltas": [],
-            "location": "",
-            "renown_delta": 200,
+            "location": "Dagsion",
+            "relief_delta": 0,
+            "renown_delta": 50,
             "support_deltas": [],
-            "turn": 16,
-            "turns_used": 2
-          },
-          {
-            "action": "Present liked gift",
-            "chapter": 7,
-            "character_ids": [
-              "goliath"
-            ],
-            "conditional": true,
-            "date": "1449-04-26T00:00",
-            "gold_delta": -300,
-            "item_deltas": [],
-            "location": "Dagsion",
-            "renown_delta": 0,
-            "support_deltas": [
-              [
-                "goliath",
-                65
-              ]
-            ],
             "turn": 18,
             "turns_used": 0
           },
           {
-            "action": "Present liked gift",
+            "action": "Kalla audience (Renown 6)",
             "chapter": 7,
-            "character_ids": [
-              "io"
-            ],
-            "conditional": true,
-            "date": "1449-04-26T00:00",
-            "gold_delta": -300,
+            "character_ids": [],
+            "conditional": false,
+            "date": "1449-04-27T00:00",
+            "gold_delta": 0,
             "item_deltas": [],
             "location": "Dagsion",
-            "renown_delta": 0,
-            "support_deltas": [
-              [
-                "io",
-                65
-              ]
-            ],
-            "turn": 18,
+            "relief_delta": 0,
+            "renown_delta": 50,
+            "support_deltas": [],
+            "turn": 22,
             "turns_used": 0
           },
           {
-            "action": "Present liked gift",
-            "chapter": 7,
-            "character_ids": [
-              "majide"
-            ],
-            "conditional": true,
-            "date": "1449-04-26T00:00",
-            "gold_delta": -300,
-            "item_deltas": [],
-            "location": "Dagsion",
-            "renown_delta": 0,
-            "support_deltas": [
-              [
-                "majide",
-                65
-              ]
-            ],
-            "turn": 18,
-            "turns_used": 0
-          },
-          {
-            "action": "Share meal",
-            "chapter": 7,
-            "character_ids": [
-              "goliath",
-              "io"
-            ],
-            "conditional": true,
-            "date": "1449-04-26T00:00",
-            "gold_delta": -200,
-            "item_deltas": [],
-            "location": "Dagsion",
-            "renown_delta": 0,
-            "support_deltas": [
-              [
-                "goliath",
-                52
-              ],
-              [
-                "io",
-                52
-              ]
-            ],
-            "turn": 18,
-            "turns_used": 1
-          },
-          {
-            "action": "Share meal",
-            "chapter": 7,
-            "character_ids": [
-              "majide"
-            ],
-            "conditional": true,
-            "date": "1449-04-26T06:00",
-            "gold_delta": -200,
-            "item_deltas": [],
-            "location": "Dagsion",
-            "renown_delta": 0,
-            "support_deltas": [
-              [
-                "majide",
-                52
-              ]
-            ],
-            "turn": 19,
-            "turns_used": 1
-          },
-          {
-            "action": "Present liked gift",
+            "action": "Present liked gift: simple-pastries",
             "chapter": 7,
             "character_ids": [
               "goliath"
             ],
             "conditional": true,
             "date": "1449-04-29T00:00",
-            "gold_delta": -300,
+            "gold_delta": -30,
             "item_deltas": [],
             "location": "Dagsion",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [
               [
@@ -6084,16 +6448,17 @@
             "turns_used": 0
           },
           {
-            "action": "Present liked gift",
+            "action": "Present liked gift: common-coffee",
             "chapter": 7,
             "character_ids": [
               "io"
             ],
             "conditional": true,
             "date": "1449-04-29T00:00",
-            "gold_delta": -300,
+            "gold_delta": -100,
             "item_deltas": [],
             "location": "Dagsion",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [
               [
@@ -6105,16 +6470,17 @@
             "turns_used": 0
           },
           {
-            "action": "Present liked gift",
+            "action": "Present liked gift: young-ghosh",
             "chapter": 7,
             "character_ids": [
               "majide"
             ],
             "conditional": true,
             "date": "1449-04-29T00:00",
-            "gold_delta": -300,
+            "gold_delta": -50,
             "item_deltas": [],
             "location": "Dagsion",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [
               [
@@ -6132,11 +6498,12 @@
               "goliath",
               "io"
             ],
-            "conditional": true,
+            "conditional": false,
             "date": "1449-04-29T00:00",
-            "gold_delta": -200,
+            "gold_delta": -150,
             "item_deltas": [],
             "location": "Dagsion",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [
               [
@@ -6149,40 +6516,104 @@
               ]
             ],
             "turn": 30,
-            "turns_used": 1
+            "turns_used": 0
           },
           {
             "action": "Share meal",
             "chapter": 7,
             "character_ids": [
-              "majide"
+              "majide",
+              "goliath"
             ],
-            "conditional": true,
-            "date": "1449-04-29T06:00",
-            "gold_delta": -200,
+            "conditional": false,
+            "date": "1449-04-29T00:00",
+            "gold_delta": -150,
             "item_deltas": [],
             "location": "Dagsion",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [
               [
                 "majide",
                 52
+              ],
+              [
+                "goliath",
+                52
               ]
             ],
-            "turn": 31,
-            "turns_used": 1
+            "turn": 30,
+            "turns_used": 0
           },
           {
-            "action": "Present liked gift",
+            "action": "Share meal",
+            "chapter": 7,
+            "character_ids": [
+              "io",
+              "majide"
+            ],
+            "conditional": false,
+            "date": "1449-04-29T00:00",
+            "gold_delta": -150,
+            "item_deltas": [],
+            "location": "Dagsion",
+            "relief_delta": 0,
+            "renown_delta": 0,
+            "support_deltas": [
+              [
+                "io",
+                52
+              ],
+              [
+                "majide",
+                52
+              ]
+            ],
+            "turn": 30,
+            "turns_used": 0
+          },
+          {
+            "action": "Mars audience (Renown 6)",
+            "chapter": 7,
+            "character_ids": [],
+            "conditional": false,
+            "date": "1449-04-29T00:00",
+            "gold_delta": 0,
+            "item_deltas": [],
+            "location": "Dagsion",
+            "relief_delta": 0,
+            "renown_delta": 50,
+            "support_deltas": [],
+            "turn": 30,
+            "turns_used": 0
+          },
+          {
+            "action": "Smyrnos audience (Renown 6)",
+            "chapter": 7,
+            "character_ids": [],
+            "conditional": false,
+            "date": "1449-04-29T00:00",
+            "gold_delta": 0,
+            "item_deltas": [],
+            "location": "Dagsion",
+            "relief_delta": 0,
+            "renown_delta": 50,
+            "support_deltas": [],
+            "turn": 30,
+            "turns_used": 0
+          },
+          {
+            "action": "Present liked gift: simple-pastries",
             "chapter": 7,
             "character_ids": [
               "goliath"
             ],
             "conditional": true,
             "date": "1449-05-06T00:00",
-            "gold_delta": -300,
+            "gold_delta": -30,
             "item_deltas": [],
             "location": "Dagsion",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [
               [
@@ -6194,16 +6625,17 @@
             "turns_used": 0
           },
           {
-            "action": "Present liked gift",
+            "action": "Present liked gift: common-coffee",
             "chapter": 7,
             "character_ids": [
               "io"
             ],
             "conditional": true,
             "date": "1449-05-06T00:00",
-            "gold_delta": -300,
+            "gold_delta": -100,
             "item_deltas": [],
             "location": "Dagsion",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [
               [
@@ -6215,16 +6647,17 @@
             "turns_used": 0
           },
           {
-            "action": "Present liked gift",
+            "action": "Present liked gift: young-ghosh",
             "chapter": 7,
             "character_ids": [
               "majide"
             ],
             "conditional": true,
             "date": "1449-05-06T00:00",
-            "gold_delta": -300,
+            "gold_delta": -50,
             "item_deltas": [],
             "location": "Dagsion",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [
               [
@@ -6242,11 +6675,12 @@
               "goliath",
               "io"
             ],
-            "conditional": true,
+            "conditional": false,
             "date": "1449-05-06T00:00",
-            "gold_delta": -200,
+            "gold_delta": -150,
             "item_deltas": [],
             "location": "Dagsion",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [
               [
@@ -6259,129 +6693,20 @@
               ]
             ],
             "turn": 58,
-            "turns_used": 1
-          },
-          {
-            "action": "Share meal",
-            "chapter": 7,
-            "character_ids": [
-              "majide"
-            ],
-            "conditional": true,
-            "date": "1449-05-06T06:00",
-            "gold_delta": -200,
-            "item_deltas": [],
-            "location": "Dagsion",
-            "renown_delta": 0,
-            "support_deltas": [
-              [
-                "majide",
-                52
-              ]
-            ],
-            "turn": 59,
-            "turns_used": 1
-          },
-          {
-            "action": "Present liked gift",
-            "chapter": 7,
-            "character_ids": [
-              "goliath"
-            ],
-            "conditional": true,
-            "date": "1449-05-13T00:00",
-            "gold_delta": -300,
-            "item_deltas": [],
-            "location": "Dagsion",
-            "renown_delta": 0,
-            "support_deltas": [
-              [
-                "goliath",
-                65
-              ]
-            ],
-            "turn": 86,
-            "turns_used": 0
-          },
-          {
-            "action": "Present liked gift",
-            "chapter": 7,
-            "character_ids": [
-              "io"
-            ],
-            "conditional": true,
-            "date": "1449-05-13T00:00",
-            "gold_delta": -300,
-            "item_deltas": [],
-            "location": "Dagsion",
-            "renown_delta": 0,
-            "support_deltas": [
-              [
-                "io",
-                65
-              ]
-            ],
-            "turn": 86,
-            "turns_used": 0
-          },
-          {
-            "action": "Present liked gift",
-            "chapter": 7,
-            "character_ids": [
-              "majide"
-            ],
-            "conditional": true,
-            "date": "1449-05-13T00:00",
-            "gold_delta": -300,
-            "item_deltas": [],
-            "location": "Dagsion",
-            "renown_delta": 0,
-            "support_deltas": [
-              [
-                "majide",
-                65
-              ]
-            ],
-            "turn": 86,
             "turns_used": 0
           },
           {
             "action": "Share meal",
             "chapter": 7,
             "character_ids": [
-              "goliath",
-              "io"
-            ],
-            "conditional": true,
-            "date": "1449-05-13T00:00",
-            "gold_delta": -200,
-            "item_deltas": [],
-            "location": "Dagsion",
-            "renown_delta": 0,
-            "support_deltas": [
-              [
-                "goliath",
-                52
-              ],
-              [
-                "io",
-                52
-              ]
-            ],
-            "turn": 86,
-            "turns_used": 1
-          },
-          {
-            "action": "Share meal",
-            "chapter": 7,
-            "character_ids": [
               "majide"
             ],
-            "conditional": true,
-            "date": "1449-05-13T06:00",
-            "gold_delta": -200,
+            "conditional": false,
+            "date": "1449-05-06T00:00",
+            "gold_delta": -150,
             "item_deltas": [],
             "location": "Dagsion",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [
               [
@@ -6389,180 +6714,7 @@
                 52
               ]
             ],
-            "turn": 87,
-            "turns_used": 1
-          },
-          {
-            "action": "Present liked gift",
-            "chapter": 7,
-            "character_ids": [
-              "goliath"
-            ],
-            "conditional": true,
-            "date": "1449-05-20T00:00",
-            "gold_delta": -300,
-            "item_deltas": [],
-            "location": "Dagsion",
-            "renown_delta": 0,
-            "support_deltas": [
-              [
-                "goliath",
-                65
-              ]
-            ],
-            "turn": 114,
-            "turns_used": 0
-          },
-          {
-            "action": "Present liked gift",
-            "chapter": 7,
-            "character_ids": [
-              "io"
-            ],
-            "conditional": true,
-            "date": "1449-05-20T00:00",
-            "gold_delta": -300,
-            "item_deltas": [],
-            "location": "Dagsion",
-            "renown_delta": 0,
-            "support_deltas": [
-              [
-                "io",
-                65
-              ]
-            ],
-            "turn": 114,
-            "turns_used": 0
-          },
-          {
-            "action": "Present liked gift",
-            "chapter": 7,
-            "character_ids": [
-              "majide"
-            ],
-            "conditional": true,
-            "date": "1449-05-20T00:00",
-            "gold_delta": -300,
-            "item_deltas": [],
-            "location": "Dagsion",
-            "renown_delta": 0,
-            "support_deltas": [
-              [
-                "majide",
-                65
-              ]
-            ],
-            "turn": 114,
-            "turns_used": 0
-          },
-          {
-            "action": "Share meal",
-            "chapter": 7,
-            "character_ids": [
-              "goliath",
-              "io"
-            ],
-            "conditional": true,
-            "date": "1449-05-20T00:00",
-            "gold_delta": -200,
-            "item_deltas": [],
-            "location": "Dagsion",
-            "renown_delta": 0,
-            "support_deltas": [
-              [
-                "goliath",
-                52
-              ],
-              [
-                "io",
-                52
-              ]
-            ],
-            "turn": 114,
-            "turns_used": 1
-          },
-          {
-            "action": "Share meal",
-            "chapter": 7,
-            "character_ids": [
-              "majide"
-            ],
-            "conditional": true,
-            "date": "1449-05-20T06:00",
-            "gold_delta": -200,
-            "item_deltas": [],
-            "location": "Dagsion",
-            "renown_delta": 0,
-            "support_deltas": [
-              [
-                "majide",
-                52
-              ]
-            ],
-            "turn": 115,
-            "turns_used": 1
-          },
-          {
-            "action": "Present liked gift",
-            "chapter": 7,
-            "character_ids": [
-              "goliath"
-            ],
-            "conditional": true,
-            "date": "1449-05-27T00:00",
-            "gold_delta": -300,
-            "item_deltas": [],
-            "location": "Dagsion",
-            "renown_delta": 0,
-            "support_deltas": [
-              [
-                "goliath",
-                65
-              ]
-            ],
-            "turn": 142,
-            "turns_used": 0
-          },
-          {
-            "action": "Present liked gift",
-            "chapter": 7,
-            "character_ids": [
-              "io"
-            ],
-            "conditional": true,
-            "date": "1449-05-27T00:00",
-            "gold_delta": -300,
-            "item_deltas": [],
-            "location": "Dagsion",
-            "renown_delta": 0,
-            "support_deltas": [
-              [
-                "io",
-                65
-              ]
-            ],
-            "turn": 142,
-            "turns_used": 0
-          },
-          {
-            "action": "Present liked gift",
-            "chapter": 7,
-            "character_ids": [
-              "majide"
-            ],
-            "conditional": true,
-            "date": "1449-05-27T00:00",
-            "gold_delta": -300,
-            "item_deltas": [],
-            "location": "Dagsion",
-            "renown_delta": 0,
-            "support_deltas": [
-              [
-                "majide",
-                65
-              ]
-            ],
-            "turn": 142,
+            "turn": 58,
             "turns_used": 0
           },
           {
@@ -6572,7 +6724,7 @@
               "dadao"
             ],
             "conditional": true,
-            "date": "1449-05-27T00:00",
+            "date": "1449-05-06T00:00",
             "gold_delta": 0,
             "item_deltas": [
               [
@@ -6581,10 +6733,11 @@
               ]
             ],
             "location": "Kothar Lake; Fishing outside Dagsion",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [],
-            "turn": 142,
-            "turns_used": 4
+            "turn": 58,
+            "turns_used": 6
           },
           {
             "action": "Recruit dadao",
@@ -6593,7 +6746,7 @@
               "dadao"
             ],
             "conditional": false,
-            "date": "1449-05-28T00:00",
+            "date": "1449-05-07T12:00",
             "gold_delta": 0,
             "item_deltas": [
               [
@@ -6602,9 +6755,10 @@
               ]
             ],
             "location": "Dagsion",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [],
-            "turn": 146,
+            "turn": 64,
             "turns_used": 0
           },
           {
@@ -6614,7 +6768,7 @@
               "dadao"
             ],
             "conditional": false,
-            "date": "1449-05-28T00:00",
+            "date": "1449-05-07T12:00",
             "gold_delta": -500,
             "item_deltas": [
               [
@@ -6623,9 +6777,10 @@
               ]
             ],
             "location": "Dagsion",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [],
-            "turn": 146,
+            "turn": 64,
             "turns_used": 0
           },
           {
@@ -6635,7 +6790,7 @@
               "dadao"
             ],
             "conditional": false,
-            "date": "1449-05-28T00:00",
+            "date": "1449-05-07T12:00",
             "gold_delta": 0,
             "item_deltas": [
               [
@@ -6644,9 +6799,10 @@
               ]
             ],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [],
-            "turn": 146,
+            "turn": 64,
             "turns_used": 0
           },
           {
@@ -6654,10 +6810,11 @@
             "chapter": 8,
             "character_ids": [],
             "conditional": false,
-            "date": "",
+            "date": "1449-06-01T12:00",
             "gold_delta": 0,
             "item_deltas": [],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 500,
             "support_deltas": [],
             "turn": 0,
@@ -6668,7 +6825,7 @@
             "chapter": 8,
             "character_ids": [],
             "conditional": true,
-            "date": "",
+            "date": "1449-06-01T12:00",
             "gold_delta": 1500,
             "item_deltas": [
               [
@@ -6681,6 +6838,7 @@
               ]
             ],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 80,
             "support_deltas": [],
             "turn": 0,
@@ -6691,10 +6849,11 @@
             "chapter": 8,
             "character_ids": [],
             "conditional": true,
-            "date": "",
+            "date": "1449-06-01T12:00",
             "gold_delta": 2500,
             "item_deltas": [],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 50,
             "support_deltas": [],
             "turn": 0,
@@ -6705,7 +6864,7 @@
             "chapter": 8,
             "character_ids": [],
             "conditional": true,
-            "date": "",
+            "date": "1449-06-01T12:00",
             "gold_delta": 1500,
             "item_deltas": [
               [
@@ -6714,6 +6873,7 @@
               ]
             ],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 80,
             "support_deltas": [],
             "turn": 0,
@@ -6724,7 +6884,7 @@
             "chapter": 8,
             "character_ids": [],
             "conditional": true,
-            "date": "",
+            "date": "1449-06-01T12:00",
             "gold_delta": 8000,
             "item_deltas": [
               [
@@ -6733,7 +6893,23 @@
               ]
             ],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 100,
+            "support_deltas": [],
+            "turn": 0,
+            "turns_used": 0
+          },
+          {
+            "action": "Carriage fares: A Letter of Some Gravity",
+            "chapter": 8,
+            "character_ids": [],
+            "conditional": true,
+            "date": "1449-06-01T12:00",
+            "gold_delta": -400,
+            "item_deltas": [],
+            "location": "Dagsion; Unmanned Storehouse",
+            "relief_delta": 0,
+            "renown_delta": 0,
             "support_deltas": [],
             "turn": 0,
             "turns_used": 0
@@ -6743,21 +6919,37 @@
             "chapter": 8,
             "character_ids": [],
             "conditional": true,
-            "date": "",
+            "date": "1449-06-01T12:00",
             "gold_delta": 1000,
             "item_deltas": [],
             "location": "Dagsion; Unmanned Storehouse",
+            "relief_delta": 0,
             "renown_delta": 30,
             "support_deltas": [],
             "turn": 0,
-            "turns_used": 8
+            "turns_used": 10
+          },
+          {
+            "action": "Carriage fares: For the Empire's Safety",
+            "chapter": 8,
+            "character_ids": [],
+            "conditional": true,
+            "date": "1449-06-04T00:00",
+            "gold_delta": -400,
+            "item_deltas": [],
+            "location": "Dagsion; Lower Temple Row; Unmanned Storehouse",
+            "relief_delta": 0,
+            "renown_delta": 0,
+            "support_deltas": [],
+            "turn": 10,
+            "turns_used": 0
           },
           {
             "action": "Complete quest: For the Empire's Safety",
             "chapter": 8,
             "character_ids": [],
             "conditional": true,
-            "date": "",
+            "date": "1449-06-04T00:00",
             "gold_delta": 0,
             "item_deltas": [
               [
@@ -6766,52 +6958,176 @@
               ]
             ],
             "location": "Dagsion; Lower Temple Row; Unmanned Storehouse",
+            "relief_delta": 0,
             "renown_delta": 200,
             "support_deltas": [],
-            "turn": 8,
-            "turns_used": 8
+            "turn": 10,
+            "turns_used": 10
           },
           {
             "action": "Complete quest: Send Supplies: Steelfish",
             "chapter": 8,
             "character_ids": [],
             "conditional": true,
-            "date": "",
+            "date": "1449-06-06T12:00",
             "gold_delta": 5500,
             "item_deltas": [],
             "location": "Dagsion; Hightown; Pasha Bay",
+            "relief_delta": 0,
             "renown_delta": 320,
             "support_deltas": [],
-            "turn": 16,
-            "turns_used": 8
+            "turn": 20,
+            "turns_used": 10
+          },
+          {
+            "action": "Carriage fares: Send Supplies: Ladon Loach",
+            "chapter": 8,
+            "character_ids": [],
+            "conditional": true,
+            "date": "1449-06-09T00:00",
+            "gold_delta": -400,
+            "item_deltas": [],
+            "location": "Dagsion; Hightown; Ladon Lake",
+            "relief_delta": 0,
+            "renown_delta": 0,
+            "support_deltas": [],
+            "turn": 30,
+            "turns_used": 0
           },
           {
             "action": "Complete quest: Send Supplies: Ladon Loach",
             "chapter": 8,
             "character_ids": [],
             "conditional": true,
-            "date": "",
+            "date": "1449-06-09T00:00",
             "gold_delta": 5500,
             "item_deltas": [],
             "location": "Dagsion; Hightown; Ladon Lake",
+            "relief_delta": 0,
             "renown_delta": 320,
             "support_deltas": [],
-            "turn": 24,
-            "turns_used": 8
+            "turn": 30,
+            "turns_used": 12
           },
           {
-            "action": "Temple audiences",
+            "action": "Mars audience (Renown 8)",
             "chapter": 8,
             "character_ids": [],
-            "conditional": true,
-            "date": "",
+            "conditional": false,
+            "date": "1449-06-12T00:00",
             "gold_delta": 0,
             "item_deltas": [],
-            "location": "",
-            "renown_delta": 200,
+            "location": "Dagsion",
+            "relief_delta": 0,
+            "renown_delta": 50,
             "support_deltas": [],
-            "turn": 32,
-            "turns_used": 2
+            "turn": 42,
+            "turns_used": 0
+          },
+          {
+            "action": "Mars audience (Renown 9)",
+            "chapter": 8,
+            "character_ids": [],
+            "conditional": false,
+            "date": "1449-06-12T00:00",
+            "gold_delta": 0,
+            "item_deltas": [],
+            "location": "Dagsion",
+            "relief_delta": 0,
+            "renown_delta": 50,
+            "support_deltas": [],
+            "turn": 42,
+            "turns_used": 0
+          },
+          {
+            "action": "Smyrnos audience (Renown 8)",
+            "chapter": 8,
+            "character_ids": [],
+            "conditional": false,
+            "date": "1449-06-13T00:00",
+            "gold_delta": 0,
+            "item_deltas": [],
+            "location": "Dagsion",
+            "relief_delta": 0,
+            "renown_delta": 50,
+            "support_deltas": [],
+            "turn": 46,
+            "turns_used": 0
+          },
+          {
+            "action": "Smyrnos audience (Renown 9)",
+            "chapter": 8,
+            "character_ids": [],
+            "conditional": false,
+            "date": "1449-06-13T00:00",
+            "gold_delta": 0,
+            "item_deltas": [],
+            "location": "Dagsion",
+            "relief_delta": 0,
+            "renown_delta": 50,
+            "support_deltas": [],
+            "turn": 46,
+            "turns_used": 0
+          },
+          {
+            "action": "Jurah audience (Renown 8)",
+            "chapter": 8,
+            "character_ids": [],
+            "conditional": false,
+            "date": "1449-06-14T00:00",
+            "gold_delta": 0,
+            "item_deltas": [],
+            "location": "Dagsion",
+            "relief_delta": 0,
+            "renown_delta": 50,
+            "support_deltas": [],
+            "turn": 50,
+            "turns_used": 0
+          },
+          {
+            "action": "Jurah audience (Renown 9)",
+            "chapter": 8,
+            "character_ids": [],
+            "conditional": false,
+            "date": "1449-06-14T00:00",
+            "gold_delta": 0,
+            "item_deltas": [],
+            "location": "Dagsion",
+            "relief_delta": 0,
+            "renown_delta": 50,
+            "support_deltas": [],
+            "turn": 50,
+            "turns_used": 0
+          },
+          {
+            "action": "Kalla audience (Renown 8)",
+            "chapter": 8,
+            "character_ids": [],
+            "conditional": false,
+            "date": "1449-06-15T00:00",
+            "gold_delta": 0,
+            "item_deltas": [],
+            "location": "Dagsion",
+            "relief_delta": 0,
+            "renown_delta": 50,
+            "support_deltas": [],
+            "turn": 54,
+            "turns_used": 0
+          },
+          {
+            "action": "Kalla audience (Renown 9)",
+            "chapter": 8,
+            "character_ids": [],
+            "conditional": false,
+            "date": "1449-06-15T00:00",
+            "gold_delta": 0,
+            "item_deltas": [],
+            "location": "Dagsion",
+            "relief_delta": 0,
+            "renown_delta": 50,
+            "support_deltas": [],
+            "turn": 54,
+            "turns_used": 0
           },
           {
             "action": "Obtain giants-meat",
@@ -6820,8 +7136,8 @@
               "goliath"
             ],
             "conditional": true,
-            "date": "",
-            "gold_delta": 0,
+            "date": "1449-06-15T00:00",
+            "gold_delta": -400,
             "item_deltas": [
               [
                 "giants-meat",
@@ -6829,10 +7145,11 @@
               ]
             ],
             "location": "Sand-Shadow Fort: fixed giant, one per chapter; Alecto: trade 10 Torment Grass per portion",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [],
-            "turn": 34,
-            "turns_used": 4
+            "turn": 54,
+            "turns_used": 18
           },
           {
             "action": "Recruit goliath",
@@ -6841,7 +7158,7 @@
               "goliath"
             ],
             "conditional": false,
-            "date": "",
+            "date": "1449-06-19T12:00",
             "gold_delta": 0,
             "item_deltas": [
               [
@@ -6850,9 +7167,10 @@
               ]
             ],
             "location": "Dagsion",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [],
-            "turn": 38,
+            "turn": 72,
             "turns_used": 0
           },
           {
@@ -6862,13 +7180,14 @@
               "majide"
             ],
             "conditional": false,
-            "date": "",
+            "date": "1449-06-19T12:00",
             "gold_delta": 0,
             "item_deltas": [],
             "location": "Dagsion",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [],
-            "turn": 38,
+            "turn": 72,
             "turns_used": 0
           },
           {
@@ -6878,7 +7197,7 @@
               "goliath"
             ],
             "conditional": false,
-            "date": "",
+            "date": "1449-06-19T12:00",
             "gold_delta": 0,
             "item_deltas": [
               [
@@ -6887,9 +7206,10 @@
               ]
             ],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [],
-            "turn": 38,
+            "turn": 72,
             "turns_used": 0
           },
           {
@@ -6899,7 +7219,7 @@
               "majide"
             ],
             "conditional": false,
-            "date": "",
+            "date": "1449-06-19T12:00",
             "gold_delta": -500,
             "item_deltas": [
               [
@@ -6908,9 +7228,10 @@
               ]
             ],
             "location": "Dagsion",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [],
-            "turn": 38,
+            "turn": 72,
             "turns_used": 0
           },
           {
@@ -6920,7 +7241,7 @@
               "majide"
             ],
             "conditional": false,
-            "date": "",
+            "date": "1449-06-19T12:00",
             "gold_delta": 0,
             "item_deltas": [
               [
@@ -6929,9 +7250,10 @@
               ]
             ],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [],
-            "turn": 38,
+            "turn": 72,
             "turns_used": 0
           },
           {
@@ -6939,10 +7261,11 @@
             "chapter": 9,
             "character_ids": [],
             "conditional": false,
-            "date": "",
+            "date": "1449-07-01T18:00",
             "gold_delta": 0,
             "item_deltas": [],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 500,
             "support_deltas": [],
             "turn": 0,
@@ -6953,10 +7276,11 @@
             "chapter": 9,
             "character_ids": [],
             "conditional": true,
-            "date": "",
+            "date": "1449-07-01T18:00",
             "gold_delta": 2000,
             "item_deltas": [],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 50,
             "support_deltas": [],
             "turn": 0,
@@ -6967,7 +7291,7 @@
             "chapter": 9,
             "character_ids": [],
             "conditional": true,
-            "date": "",
+            "date": "1449-07-01T18:00",
             "gold_delta": 4000,
             "item_deltas": [
               [
@@ -6976,6 +7300,7 @@
               ]
             ],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 50,
             "support_deltas": [],
             "turn": 0,
@@ -6986,7 +7311,7 @@
             "chapter": 9,
             "character_ids": [],
             "conditional": true,
-            "date": "",
+            "date": "1449-07-01T18:00",
             "gold_delta": 6000,
             "item_deltas": [
               [
@@ -6995,6 +7320,7 @@
               ]
             ],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 50,
             "support_deltas": [],
             "turn": 0,
@@ -7005,7 +7331,7 @@
             "chapter": 9,
             "character_ids": [],
             "conditional": true,
-            "date": "",
+            "date": "1449-07-01T18:00",
             "gold_delta": 10000,
             "item_deltas": [
               [
@@ -7014,6 +7340,7 @@
               ]
             ],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 50,
             "support_deltas": [],
             "turn": 0,
@@ -7024,7 +7351,7 @@
             "chapter": 9,
             "character_ids": [],
             "conditional": true,
-            "date": "",
+            "date": "1449-07-01T18:00",
             "gold_delta": 0,
             "item_deltas": [
               [
@@ -7033,24 +7360,71 @@
               ]
             ],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 50,
             "support_deltas": [],
             "turn": 0,
             "turns_used": 0
           },
           {
-            "action": "Temple audiences",
+            "action": "Mars audience (Renown 10)",
             "chapter": 9,
             "character_ids": [],
-            "conditional": true,
-            "date": "",
+            "conditional": false,
+            "date": "1449-07-01T18:00",
             "gold_delta": 0,
             "item_deltas": [],
-            "location": "",
-            "renown_delta": 200,
+            "location": "Dagsion",
+            "relief_delta": 0,
+            "renown_delta": 50,
             "support_deltas": [],
             "turn": 0,
-            "turns_used": 2
+            "turns_used": 0
+          },
+          {
+            "action": "Smyrnos audience (Renown 10)",
+            "chapter": 9,
+            "character_ids": [],
+            "conditional": false,
+            "date": "1449-07-01T18:00",
+            "gold_delta": 0,
+            "item_deltas": [],
+            "location": "Dagsion",
+            "relief_delta": 0,
+            "renown_delta": 50,
+            "support_deltas": [],
+            "turn": 0,
+            "turns_used": 0
+          },
+          {
+            "action": "Jurah audience (Renown 10)",
+            "chapter": 9,
+            "character_ids": [],
+            "conditional": false,
+            "date": "1449-07-01T18:00",
+            "gold_delta": 0,
+            "item_deltas": [],
+            "location": "Dagsion",
+            "relief_delta": 0,
+            "renown_delta": 50,
+            "support_deltas": [],
+            "turn": 0,
+            "turns_used": 0
+          },
+          {
+            "action": "Kalla audience (Renown 10)",
+            "chapter": 9,
+            "character_ids": [],
+            "conditional": false,
+            "date": "1449-07-01T18:00",
+            "gold_delta": 0,
+            "item_deltas": [],
+            "location": "Dagsion",
+            "relief_delta": 0,
+            "renown_delta": 50,
+            "support_deltas": [],
+            "turn": 0,
+            "turns_used": 0
           },
           {
             "action": "Recruit io",
@@ -7059,13 +7433,14 @@
               "io"
             ],
             "conditional": false,
-            "date": "",
+            "date": "1449-07-01T18:00",
             "gold_delta": -4000,
             "item_deltas": [],
             "location": "Dagsion",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [],
-            "turn": 2,
+            "turn": 0,
             "turns_used": 0
           },
           {
@@ -7077,6 +7452,7 @@
             "gold_delta": 0,
             "item_deltas": [],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 500,
             "support_deltas": [],
             "turn": 0,
@@ -7096,6 +7472,7 @@
               ]
             ],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 50,
             "support_deltas": [],
             "turn": 0,
@@ -7119,6 +7496,7 @@
               ]
             ],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 80,
             "support_deltas": [],
             "turn": 0,
@@ -7138,6 +7516,7 @@
               ]
             ],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 80,
             "support_deltas": [],
             "turn": 0,
@@ -7157,24 +7536,11 @@
               ]
             ],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 100,
             "support_deltas": [],
             "turn": 0,
             "turns_used": 0
-          },
-          {
-            "action": "Temple audiences",
-            "chapter": 10,
-            "character_ids": [],
-            "conditional": true,
-            "date": "1449-08-25T12:00",
-            "gold_delta": 0,
-            "item_deltas": [],
-            "location": "",
-            "renown_delta": 200,
-            "support_deltas": [],
-            "turn": 0,
-            "turns_used": 2
           },
           {
             "action": "Purchase advanced-license",
@@ -7183,7 +7549,7 @@
               "io"
             ],
             "conditional": false,
-            "date": "1449-08-26T00:00",
+            "date": "1449-08-25T12:00",
             "gold_delta": -3000,
             "item_deltas": [
               [
@@ -7192,9 +7558,10 @@
               ]
             ],
             "location": "Dagsion",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [],
-            "turn": 2,
+            "turn": 0,
             "turns_used": 0
           },
           {
@@ -7204,7 +7571,7 @@
               "io"
             ],
             "conditional": false,
-            "date": "1449-08-26T00:00",
+            "date": "1449-08-25T12:00",
             "gold_delta": 0,
             "item_deltas": [
               [
@@ -7213,9 +7580,10 @@
               ]
             ],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [],
-            "turn": 2,
+            "turn": 0,
             "turns_used": 0
           },
           {
@@ -7225,7 +7593,7 @@
               "sofia"
             ],
             "conditional": false,
-            "date": "1449-08-26T00:00",
+            "date": "1449-08-25T12:00",
             "gold_delta": -3000,
             "item_deltas": [
               [
@@ -7234,9 +7602,10 @@
               ]
             ],
             "location": "Dagsion",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [],
-            "turn": 2,
+            "turn": 0,
             "turns_used": 0
           },
           {
@@ -7246,7 +7615,7 @@
               "sofia"
             ],
             "conditional": false,
-            "date": "1449-08-26T00:00",
+            "date": "1449-08-25T12:00",
             "gold_delta": 0,
             "item_deltas": [
               [
@@ -7255,9 +7624,10 @@
               ]
             ],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [],
-            "turn": 2,
+            "turn": 0,
             "turns_used": 0
           },
           {
@@ -7269,7 +7639,8 @@
             "gold_delta": 0,
             "item_deltas": [],
             "location": "",
-            "renown_delta": 500,
+            "relief_delta": 0,
+            "renown_delta": 490,
             "support_deltas": [],
             "turn": 0,
             "turns_used": 0
@@ -7288,7 +7659,8 @@
               ]
             ],
             "location": "",
-            "renown_delta": 80,
+            "relief_delta": 0,
+            "renown_delta": 0,
             "support_deltas": [],
             "turn": 0,
             "turns_used": 0
@@ -7307,7 +7679,8 @@
               ]
             ],
             "location": "",
-            "renown_delta": 80,
+            "relief_delta": 0,
+            "renown_delta": 0,
             "support_deltas": [],
             "turn": 0,
             "turns_used": 0
@@ -7326,24 +7699,11 @@
               ]
             ],
             "location": "",
-            "renown_delta": 100,
+            "relief_delta": 0,
+            "renown_delta": 0,
             "support_deltas": [],
             "turn": 0,
             "turns_used": 0
-          },
-          {
-            "action": "Temple audiences",
-            "chapter": 11,
-            "character_ids": [],
-            "conditional": true,
-            "date": "1449-09-17T12:00",
-            "gold_delta": 0,
-            "item_deltas": [],
-            "location": "",
-            "renown_delta": 200,
-            "support_deltas": [],
-            "turn": 0,
-            "turns_used": 2
           },
           {
             "action": "Purchase advanced-license",
@@ -7352,7 +7712,7 @@
               "goliath"
             ],
             "conditional": false,
-            "date": "1449-09-18T00:00",
+            "date": "1449-09-17T12:00",
             "gold_delta": -3000,
             "item_deltas": [
               [
@@ -7361,9 +7721,10 @@
               ]
             ],
             "location": "Dagsion",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [],
-            "turn": 2,
+            "turn": 0,
             "turns_used": 0
           },
           {
@@ -7373,7 +7734,7 @@
               "goliath"
             ],
             "conditional": false,
-            "date": "1449-09-18T00:00",
+            "date": "1449-09-17T12:00",
             "gold_delta": 0,
             "item_deltas": [
               [
@@ -7382,9 +7743,10 @@
               ]
             ],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [],
-            "turn": 2,
+            "turn": 0,
             "turns_used": 0
           },
           {
@@ -7396,7 +7758,8 @@
             "gold_delta": 0,
             "item_deltas": [],
             "location": "",
-            "renown_delta": 500,
+            "relief_delta": 0,
+            "renown_delta": 0,
             "support_deltas": [],
             "turn": 0,
             "turns_used": 0
@@ -7415,7 +7778,8 @@
               ]
             ],
             "location": "",
-            "renown_delta": 80,
+            "relief_delta": 0,
+            "renown_delta": 0,
             "support_deltas": [],
             "turn": 0,
             "turns_used": 0
@@ -7434,7 +7798,8 @@
               ]
             ],
             "location": "",
-            "renown_delta": 50,
+            "relief_delta": 0,
+            "renown_delta": 0,
             "support_deltas": [],
             "turn": 0,
             "turns_used": 0
@@ -7453,7 +7818,8 @@
               ]
             ],
             "location": "",
-            "renown_delta": 80,
+            "relief_delta": 0,
+            "renown_delta": 0,
             "support_deltas": [],
             "turn": 0,
             "turns_used": 0
@@ -7472,7 +7838,8 @@
               ]
             ],
             "location": "",
-            "renown_delta": 50,
+            "relief_delta": 0,
+            "renown_delta": 0,
             "support_deltas": [],
             "turn": 0,
             "turns_used": 0
@@ -7495,24 +7862,11 @@
               ]
             ],
             "location": "",
-            "renown_delta": 120,
+            "relief_delta": 0,
+            "renown_delta": 0,
             "support_deltas": [],
             "turn": 0,
             "turns_used": 0
-          },
-          {
-            "action": "Temple audiences",
-            "chapter": 12,
-            "character_ids": [],
-            "conditional": true,
-            "date": "1449-10-16T12:00",
-            "gold_delta": 0,
-            "item_deltas": [],
-            "location": "",
-            "renown_delta": 200,
-            "support_deltas": [],
-            "turn": 0,
-            "turns_used": 2
           },
           {
             "action": "Purchase advanced-license",
@@ -7521,7 +7875,7 @@
               "theodora"
             ],
             "conditional": false,
-            "date": "1449-10-17T00:00",
+            "date": "1449-10-16T12:00",
             "gold_delta": -3000,
             "item_deltas": [
               [
@@ -7530,9 +7884,10 @@
               ]
             ],
             "location": "Dagsion",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [],
-            "turn": 2,
+            "turn": 0,
             "turns_used": 0
           },
           {
@@ -7542,7 +7897,7 @@
               "theodora"
             ],
             "conditional": false,
-            "date": "1449-10-17T00:00",
+            "date": "1449-10-16T12:00",
             "gold_delta": 0,
             "item_deltas": [
               [
@@ -7551,9 +7906,10 @@
               ]
             ],
             "location": "",
+            "relief_delta": 0,
             "renown_delta": 0,
             "support_deltas": [],
-            "turn": 2,
+            "turn": 0,
             "turns_used": 0
           }
         ],
@@ -9088,7 +9444,8 @@
           ],
           "method": "optional",
           "planned_chapter": 7,
-          "planned_date": "1449-05-28T00:00",
+          "planned_date": "1449-05-07T12:00",
+          "quest_acceptance_windows": [],
           "quest_deadlines": [],
           "quest_ids": [],
           "renown_level": 5,
@@ -9097,7 +9454,7 @@
         },
         {
           "character_id": "goliath",
-          "date_precision": "month",
+          "date_precision": "day",
           "deadline": "1449-10-24",
           "dialogue_choices": [],
           "earliest_recruitment_chapter": 5,
@@ -9118,7 +9475,8 @@
           ],
           "method": "optional",
           "planned_chapter": 8,
-          "planned_date": "",
+          "planned_date": "1449-06-19T12:00",
+          "quest_acceptance_windows": [],
           "quest_deadlines": [],
           "quest_ids": [],
           "renown_level": 9,
@@ -9127,7 +9485,7 @@
         },
         {
           "character_id": "io",
-          "date_precision": "month",
+          "date_precision": "day",
           "deadline": "1449-10-24",
           "dialogue_choices": [],
           "earliest_recruitment_chapter": 5,
@@ -9138,7 +9496,8 @@
           "items": [],
           "method": "optional",
           "planned_chapter": 9,
-          "planned_date": "",
+          "planned_date": "1449-07-01T18:00",
+          "quest_acceptance_windows": [],
           "quest_deadlines": [],
           "quest_ids": [],
           "renown_level": 10,
@@ -9147,7 +9506,7 @@
         },
         {
           "character_id": "majide",
-          "date_precision": "month",
+          "date_precision": "day",
           "deadline": "1449-10-24",
           "dialogue_choices": [
             "Yes to each question"
@@ -9160,7 +9519,8 @@
           "items": [],
           "method": "optional",
           "planned_chapter": 8,
-          "planned_date": "",
+          "planned_date": "1449-06-19T12:00",
+          "quest_acceptance_windows": [],
           "quest_deadlines": [],
           "quest_ids": [],
           "renown_level": 8,
@@ -9181,6 +9541,7 @@
           "method": "tutorial",
           "planned_chapter": 5,
           "planned_date": "1449-03-08T12:00",
+          "quest_acceptance_windows": [],
           "quest_deadlines": [],
           "quest_ids": [],
           "renown_level": 2,
@@ -9201,6 +9562,7 @@
           "method": "lord",
           "planned_chapter": 1,
           "planned_date": "",
+          "quest_acceptance_windows": [],
           "quest_deadlines": [],
           "quest_ids": [],
           "renown_level": 0,
