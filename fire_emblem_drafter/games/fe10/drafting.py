@@ -5,6 +5,7 @@ import random
 from dataclasses import replace
 
 from ...drafting.coverage import covering_quota_slots
+from ...drafting.contract import is_exempt
 from ...drafting.engine import _slot_ids
 from ...drafting.options import FE10Options
 from ...drafting.result import ChapterCoverage, DraftEntry, DraftResult, RouteResult, TowerResult
@@ -65,7 +66,7 @@ def _army_requirements(chapters, pinned_army=None, pinned_units=frozenset()):
 def _coverage_requirements(chapters):
     return [
         (set(chapter.available_character_ids), 1)
-        for chapter in chapters if chapter.number not in ARMY_MAPS
+        for chapter in chapters if chapter.number not in ARMY_MAPS and not is_exempt("fe10", chapter)
     ] + _army_requirements(chapters)
 
 
@@ -137,7 +138,7 @@ def _can_share_map(pair, scenarios, selected, tower, require_coverage, ranked):
     return False
 
 
-def draft_radiant_dawn(game, options: FE10Options):
+def draft_radiant_dawn(game, options, explicit_required=()):
     if options.lord_scope not in ("protagonists", "commanders"):
         raise ValueError("Lord scope must be protagonists or commanders")
     tower_enabled = options.include_tower or options.tower_size is not None
@@ -162,7 +163,8 @@ def draft_radiant_dawn(game, options: FE10Options):
     eligible = set(roster) - excluded
     if not required <= eligible:
         raise ValueError("A required character is unavailable in the selected campaign")
-    free_lords = required & lords if not options.lords_count_toward_size else set()
+    free_lords = ((required if options.require_lords else _slot_ids(game, explicit_required) | (TOWER_MANDATORY if tower_enabled else set())) & lords
+                  if not options.lords_count_toward_size else set())
 
     # A Tower heron is required, even with coverage disabled. When the lord
     # policy is free, enumerate which heron occupies that extra free slot.

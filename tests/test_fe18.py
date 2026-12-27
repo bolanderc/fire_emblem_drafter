@@ -19,7 +19,7 @@ class FortuneDraftTests(unittest.TestCase):
             self.assertEqual([entry.id for entry in result.free], [route])
             self.assertEqual(result.team_size, 6)
             self.assertTrue(result.coverage_feasible)
-            self.assertEqual(len(result.chapter_coverage) - len(result.required_chapters), 18)
+            self.assertEqual(len([row for row in result.chapter_coverage if not row.chapter.optional]), 18)
             with self.assertRaises(ValueError):
                 draft(FE18, replace(options, team_size=1))
 
@@ -62,7 +62,7 @@ class FortuneDraftTests(unittest.TestCase):
         limited = [p.final_class_id for p in details.class_paths if p.final_class_id in DIVINE_ITEMS or p.final_class_id == "dancer"]
         self.assertTrue(limited)
         self.assertEqual(len(limited), len(set(limited)))
-        self.assertEqual(len(result.chapter_coverage) - len(result.required_chapters), 11)
+        self.assertEqual(len([row for row in result.chapter_coverage if not row.chapter.optional]), 11)
         self.assertTrue(result.coverage_feasible)
         self.assertTrue(set(p.character_id for p in details.class_paths) <=
                         {e.id for e in earlier.drafted + earlier.free} | {"eshmel", "troy", "hong-hua", "centurio", "aswan", "tahonia"})
@@ -72,7 +72,7 @@ class FortuneDraftTests(unittest.TestCase):
     def test_random_campaign_and_validation(self):
         options = FE18Options("random", 5, campaign_pool=("cai", "leda"), seed=42)
         self.assertIn(draft(FE18, options).campaign, options.campaign_pool)
-        for invalid in (replace(options, campaign_pool=()), replace(options, campaign_pool=("salvation",)),
+        for invalid in (replace(options, campaign_pool=()), replace(options, campaign_pool=("unknown",)),
                         replace(options, starting_gold=-1), replace(options, avatar_gender="unknown"),
                         replace(options, completed_quests=("unknown",)), replace(options, completed_routes=("unknown",)),
                         replace(options, route_choices={"route": "cai"})):

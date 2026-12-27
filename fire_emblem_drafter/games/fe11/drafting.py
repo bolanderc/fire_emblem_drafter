@@ -5,6 +5,7 @@ import random
 from dataclasses import replace
 
 from ...drafting.coverage import covering_quota_slots
+from ...drafting.contract import map_required
 from ...drafting.engine import _slot_ids
 from ...drafting.options import FE11Options
 from ...drafting.result import ChapterCoverage, DraftEntry, DraftResult, PrologueCasualties, RouteResult
@@ -42,7 +43,8 @@ _PROTECTED_RECRUITERS = (
 def _scenario_requirements(chapters, eligible, total_size, norne, reservations, options):
     requirements = []
     if options.require_chapter_coverage:
-        requirements.extend((set(chapter.available_character_ids) & eligible, 1) for chapter in chapters)
+        requirements.extend((set(chapter.available_character_ids) & eligible, 1) for chapter in chapters
+                            if map_required("fe11", chapter, options))
     if options.campaign == "normal":
         survivor_limit = 3 if norne else 4
         requirements.append((eligible - PROLOGUE_COMPANIONS, max(0, total_size - survivor_limit)))
@@ -115,7 +117,7 @@ def _prologue_casualties(selected, rng):
     return PrologueCasualties(decoy, other_losses)
 
 
-def draft_shadow_dragon(game, options: FE11Options):
+def draft_shadow_dragon(game, options, explicit_required=()):
     roster = {character.id: character for character in game.characters
               if character.id in RECRUITMENT[options.campaign]}
     required = _slot_ids(game, options.required_characters)
@@ -127,7 +129,7 @@ def draft_shadow_dragon(game, options: FE11Options):
     eligible = set(roster) - excluded
     if not required <= eligible:
         raise ValueError("A required character is unavailable in the selected campaign")
-    free = {"marth"} if "marth" in required and not options.lords_count_toward_size else set()
+    free = {"marth"} if "marth" in (required if options.require_lords else _slot_ids(game, explicit_required)) and not options.lords_count_toward_size else set()
     total_size = options.team_size + len(free)
     if len(required) > total_size:
         raise ValueError("Team size is smaller than the number of required draft slots")
@@ -188,6 +190,10 @@ def draft_shadow_dragon(game, options: FE11Options):
     required_chapters = tuple(
         coverage.chapter for coverage in chapter_coverage if coverage.chapter.number in required_gaidens
     )
+    required_ids = {chapter.id for chapter in required_chapters}
+    feasible = any(all(selected & set(chapter.available_character_ids) & candidates
+                       for chapter in chapters if map_required(game.id, chapter, options, required_ids))
+                   for _, chapters, candidates, *_ in compatible)
     supports = tuple(
         replace(support, maximum_rank=rank_for_points(
             support.starting_points + maximum_shared_maps[support.character_ids],
@@ -208,5 +214,5 @@ def draft_shadow_dragon(game, options: FE11Options):
     return DraftResult(
         game.id, options.campaign, False, drafted, free_entries, supports, routes,
         required_chapters=required_chapters, chapter_coverage=chapter_coverage,
-        class_assignments=assignments, prologue_casualties=casualties,
+        class_assignments=assignments, prologue_casualties=casualties, coverage_feasible=feasible,
     )

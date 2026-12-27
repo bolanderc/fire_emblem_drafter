@@ -2,7 +2,9 @@
   "options": {
     "both_routes_cleared": false,
     "campaign": "story",
+    "campaign_pool": null,
     "completed_story_clears": 1,
+    "coverage_scope": "required",
     "difficulty": "normal",
     "excluded_characters": [],
     "include_gaidens": false,
@@ -16,6 +18,8 @@
     "randomize_classes": false,
     "require_chapter_coverage": true,
     "require_lords": false,
+    "require_recruit_supports": false,
+    "require_retainers": false,
     "required_characters": [],
     "route_choices": {},
     "seed": 42,
@@ -46,6 +50,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "micaiah"
         ]
@@ -70,6 +77,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "micaiah",
           "nolan"
@@ -97,6 +107,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "micaiah",
           "nolan",
@@ -127,6 +140,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "micaiah",
           "nolan",
@@ -158,6 +174,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "micaiah",
           "nolan",
@@ -190,6 +209,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "micaiah",
           "nolan",
@@ -226,6 +248,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "micaiah",
           "nolan",
@@ -263,6 +288,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "micaiah",
           "nolan",
@@ -303,6 +331,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "micaiah",
           "nolan",
@@ -343,6 +374,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "micaiah",
           "nolan",
@@ -370,6 +404,12 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "exempt",
+        "coverage_required": false,
+        "scripted_free_character_ids": [
+          "micaiah",
+          "black-knight"
+        ],
         "usable_character_ids": [
           "micaiah"
         ]
@@ -410,6 +450,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "micaiah",
           "nolan",
@@ -439,6 +482,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "leanne"
         ]
@@ -462,6 +508,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "heather"
         ]
@@ -490,6 +539,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "leanne",
           "heather",
@@ -518,6 +570,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "astrid",
           "danved"
@@ -555,6 +610,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "leanne",
           "heather",
@@ -591,6 +649,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "ike",
           "shinon"
@@ -623,6 +684,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "ike",
           "shinon"
@@ -660,6 +724,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "heather",
           "ike",
@@ -698,6 +765,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "heather",
           "ike",
@@ -741,6 +811,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "heather",
           "lethe",
@@ -781,6 +854,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "heather",
           "ike",
@@ -817,6 +893,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "micaiah",
           "nolan",
@@ -866,6 +945,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "heather",
           "lethe",
@@ -916,6 +998,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "heather",
           "lethe",
@@ -947,6 +1032,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "astrid",
           "danved",
@@ -995,6 +1083,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "heather",
           "lethe",
@@ -1053,6 +1144,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "leanne",
           "heather",
@@ -1094,6 +1188,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "micaiah",
           "nolan",
@@ -1131,6 +1228,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "micaiah",
           "nolan",
@@ -1189,6 +1289,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "heather",
           "lethe",
@@ -1259,6 +1362,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "micaiah",
           "nolan",
@@ -1334,6 +1440,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "nolan",
           "volug",
@@ -1406,6 +1515,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "nolan",
           "volug",
@@ -1480,6 +1592,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "micaiah",
           "nolan",
@@ -1559,6 +1674,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "nolan",
           "volug",
@@ -1635,6 +1753,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "nolan",
           "volug",
@@ -1734,6 +1855,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "micaiah",
           "nolan",
@@ -1834,6 +1958,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "micaiah",
           "nolan",
@@ -1934,6 +2061,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "micaiah",
           "nolan",
@@ -2036,6 +2166,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "micaiah",
           "nolan",
@@ -2139,6 +2272,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "micaiah",
           "nolan",
@@ -3979,6 +4115,434 @@
         "id": "ena"
       }
     ],
+    "eligible_support_partners": [
+      [
+        "astrid",
+        [
+          "calill",
+          "danved",
+          "heather",
+          "ike",
+          "janaff",
+          "leanne",
+          "lethe",
+          "micaiah",
+          "naesala",
+          "nolan",
+          "sanaki",
+          "shinon",
+          "sothe",
+          "tauroneo",
+          "tibarn",
+          "vika",
+          "volug"
+        ]
+      ],
+      [
+        "calill",
+        [
+          "astrid",
+          "danved",
+          "heather",
+          "ike",
+          "janaff",
+          "leanne",
+          "lethe",
+          "micaiah",
+          "naesala",
+          "nolan",
+          "sanaki",
+          "shinon",
+          "sothe",
+          "tauroneo",
+          "tibarn",
+          "vika",
+          "volug"
+        ]
+      ],
+      [
+        "danved",
+        [
+          "astrid",
+          "calill",
+          "ena",
+          "heather",
+          "ike",
+          "janaff",
+          "kurthnaga",
+          "leanne",
+          "lethe",
+          "micaiah",
+          "naesala",
+          "nolan",
+          "sanaki",
+          "shinon",
+          "sothe",
+          "tauroneo",
+          "tibarn",
+          "vika",
+          "volug"
+        ]
+      ],
+      [
+        "ena",
+        [
+          "danved",
+          "ike",
+          "kurthnaga",
+          "leanne",
+          "micaiah",
+          "nolan",
+          "sanaki",
+          "shinon",
+          "sothe",
+          "tibarn",
+          "volug"
+        ]
+      ],
+      [
+        "heather",
+        [
+          "astrid",
+          "calill",
+          "danved",
+          "ike",
+          "janaff",
+          "leanne",
+          "lethe",
+          "micaiah",
+          "naesala",
+          "nolan",
+          "sanaki",
+          "shinon",
+          "sothe",
+          "tauroneo",
+          "tibarn",
+          "vika",
+          "volug"
+        ]
+      ],
+      [
+        "ike",
+        [
+          "astrid",
+          "calill",
+          "danved",
+          "ena",
+          "heather",
+          "janaff",
+          "kurthnaga",
+          "leanne",
+          "lethe",
+          "micaiah",
+          "nolan",
+          "sanaki",
+          "shinon",
+          "sothe",
+          "tibarn",
+          "vika",
+          "volug"
+        ]
+      ],
+      [
+        "janaff",
+        [
+          "astrid",
+          "calill",
+          "danved",
+          "heather",
+          "ike",
+          "leanne",
+          "lethe",
+          "micaiah",
+          "naesala",
+          "nolan",
+          "sanaki",
+          "shinon",
+          "sothe",
+          "tauroneo",
+          "tibarn",
+          "vika",
+          "volug"
+        ]
+      ],
+      [
+        "kurthnaga",
+        [
+          "danved",
+          "ena",
+          "ike",
+          "leanne",
+          "micaiah",
+          "nolan",
+          "sanaki",
+          "shinon",
+          "sothe",
+          "tibarn",
+          "volug"
+        ]
+      ],
+      [
+        "leanne",
+        [
+          "astrid",
+          "calill",
+          "danved",
+          "ena",
+          "heather",
+          "ike",
+          "janaff",
+          "kurthnaga",
+          "lethe",
+          "micaiah",
+          "naesala",
+          "nolan",
+          "sanaki",
+          "shinon",
+          "sothe",
+          "tibarn",
+          "volug"
+        ]
+      ],
+      [
+        "lethe",
+        [
+          "astrid",
+          "calill",
+          "danved",
+          "heather",
+          "ike",
+          "janaff",
+          "leanne",
+          "micaiah",
+          "naesala",
+          "nolan",
+          "sanaki",
+          "shinon",
+          "sothe",
+          "tauroneo",
+          "tibarn",
+          "vika",
+          "volug"
+        ]
+      ],
+      [
+        "micaiah",
+        [
+          "astrid",
+          "calill",
+          "danved",
+          "ena",
+          "heather",
+          "ike",
+          "janaff",
+          "kurthnaga",
+          "leanne",
+          "lethe",
+          "naesala",
+          "nolan",
+          "sanaki",
+          "shinon",
+          "sothe",
+          "tauroneo",
+          "tibarn",
+          "vika",
+          "volug"
+        ]
+      ],
+      [
+        "naesala",
+        [
+          "astrid",
+          "calill",
+          "danved",
+          "heather",
+          "janaff",
+          "leanne",
+          "lethe",
+          "micaiah",
+          "nolan",
+          "sanaki",
+          "shinon",
+          "sothe",
+          "volug"
+        ]
+      ],
+      [
+        "nolan",
+        [
+          "astrid",
+          "calill",
+          "danved",
+          "ena",
+          "heather",
+          "ike",
+          "janaff",
+          "kurthnaga",
+          "leanne",
+          "lethe",
+          "micaiah",
+          "naesala",
+          "sanaki",
+          "shinon",
+          "sothe",
+          "tauroneo",
+          "tibarn",
+          "vika",
+          "volug"
+        ]
+      ],
+      [
+        "sanaki",
+        [
+          "astrid",
+          "calill",
+          "danved",
+          "ena",
+          "heather",
+          "ike",
+          "janaff",
+          "kurthnaga",
+          "leanne",
+          "lethe",
+          "micaiah",
+          "naesala",
+          "nolan",
+          "shinon",
+          "sothe",
+          "tibarn",
+          "volug"
+        ]
+      ],
+      [
+        "shinon",
+        [
+          "astrid",
+          "calill",
+          "danved",
+          "ena",
+          "heather",
+          "ike",
+          "janaff",
+          "kurthnaga",
+          "leanne",
+          "lethe",
+          "micaiah",
+          "naesala",
+          "nolan",
+          "sanaki",
+          "sothe",
+          "tauroneo",
+          "tibarn",
+          "vika",
+          "volug"
+        ]
+      ],
+      [
+        "sothe",
+        [
+          "astrid",
+          "calill",
+          "danved",
+          "ena",
+          "heather",
+          "ike",
+          "janaff",
+          "kurthnaga",
+          "leanne",
+          "lethe",
+          "micaiah",
+          "naesala",
+          "nolan",
+          "sanaki",
+          "shinon",
+          "tauroneo",
+          "tibarn",
+          "vika",
+          "volug"
+        ]
+      ],
+      [
+        "tauroneo",
+        [
+          "astrid",
+          "calill",
+          "danved",
+          "heather",
+          "janaff",
+          "lethe",
+          "micaiah",
+          "nolan",
+          "shinon",
+          "sothe",
+          "tibarn",
+          "volug"
+        ]
+      ],
+      [
+        "tibarn",
+        [
+          "astrid",
+          "calill",
+          "danved",
+          "ena",
+          "heather",
+          "ike",
+          "janaff",
+          "kurthnaga",
+          "leanne",
+          "lethe",
+          "micaiah",
+          "nolan",
+          "sanaki",
+          "shinon",
+          "sothe",
+          "tauroneo",
+          "volug"
+        ]
+      ],
+      [
+        "vika",
+        [
+          "astrid",
+          "calill",
+          "danved",
+          "heather",
+          "ike",
+          "janaff",
+          "lethe",
+          "micaiah",
+          "nolan",
+          "shinon",
+          "sothe",
+          "volug"
+        ]
+      ],
+      [
+        "volug",
+        [
+          "astrid",
+          "calill",
+          "danved",
+          "ena",
+          "heather",
+          "ike",
+          "janaff",
+          "kurthnaga",
+          "leanne",
+          "lethe",
+          "micaiah",
+          "naesala",
+          "nolan",
+          "sanaki",
+          "shinon",
+          "sothe",
+          "tauroneo",
+          "tibarn",
+          "vika"
+        ]
+      ]
+    ],
     "engage": null,
     "fates": null,
     "fortunes_weave": null,
@@ -4021,6 +4585,8 @@
     "postlude_unlocks": [],
     "prologue_casualties": null,
     "required_chapters": [],
+    "required_support_character_ids": [],
+    "retainer_ids": [],
     "routes": [
       {
         "compatible_choices": [

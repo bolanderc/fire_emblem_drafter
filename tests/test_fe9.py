@@ -59,15 +59,18 @@ class FE9DraftTests(unittest.TestCase):
         result = draft(FE9, DraftOptions("story", 1, seed=5))
         self.assertEqual([e.id for e in result.drafted], ["ike"])
         self.assertEqual(len(result.chapter_coverage), 34)
-        self.assertTrue(all(c.covered for c in result.chapter_coverage))
-        with self.assertRaises(ValueError):
-            draft(FE9, DraftOptions("story", 10, excluded_characters=("ike",)))
+        self.assertTrue(all(c.covered for c in result.chapter_coverage if c.coverage_required))
+        without_ike = draft(FE9, DraftOptions("story", 10, excluded_characters=("ike",), seed=42))
+        self.assertTrue(without_ike.coverage_feasible)
+        self.assertNotIn("ike", {c.id for c in without_ike.characters})
+        self.assertEqual(without_ike.chapter_coverage[0].scripted_free_character_ids, ("ike",))
         result = draft(FE9, DraftOptions("story", 0, require_lords=True, lords_count_toward_size=False))
         self.assertEqual([e.id for e in result.free], ["ike"])
-        self.assertTrue(all(c.covered for c in result.chapter_coverage))
+        self.assertTrue(all(c.covered for c in result.chapter_coverage if c.coverage_required))
         result = draft(FE9, DraftOptions("story", 1, required_characters=("mist",),
                                          require_chapter_coverage=False))
-        self.assertFalse(result.chapter_coverage[0].covered)
+        self.assertTrue(result.chapter_coverage[0].covered)
+        self.assertFalse(result.coverage_feasible)
         self.assertTrue(next(c for c in result.chapter_coverage if c.chapter.id == "story:27-2").covered)
 
     def test_routes_and_maximum_story_roster(self):
@@ -113,7 +116,7 @@ class FE9DraftTests(unittest.TestCase):
                 result = draft(FE9, DraftOptions("trial-maps", 5, difficulty=difficulty,
                                                 linked_gba_games=links, seed=1))
                 self.assertEqual({c.chapter.number for c in result.chapter_coverage}, expected)
-                self.assertTrue(all(c.covered for c in result.chapter_coverage))
+                self.assertTrue(all(c.covered for c in result.chapter_coverage if c.coverage_required))
                 self.assertTrue(all(not c.postlude_unlock for c in result.characters))
                 self.assertTrue(all("oliver" not in c.chapter.available_character_ids
                                     for c in result.chapter_coverage))
@@ -128,7 +131,7 @@ class FE9DraftTests(unittest.TestCase):
                 result = draft(FE9, DraftOptions("trial-maps", 1, required_characters=(character,),
                                                 completed_story_clears=clears))
                 self.assertEqual(result.drafted[0].id, character)
-                self.assertTrue(all(c.covered for c in result.chapter_coverage))
+                self.assertTrue(all(c.covered for c in result.chapter_coverage if c.coverage_required))
                 self.assertEqual(result.postlude_unlocks[0].character_id, character)
         result = draft(FE9, DraftOptions("trial-maps", 4, completed_story_clears=15,
             required_characters=("jill", "shiharam", "ashnard", "petrine")))
@@ -145,7 +148,7 @@ class FE9DraftTests(unittest.TestCase):
         self.assertEqual(result, draft(FE9, options))
         self.assertTrue(result.include_postlude)
         self.assertEqual(len(result.chapter_coverage), 36)
-        self.assertTrue(all(c.covered for c in result.chapter_coverage))
+        self.assertTrue(all(c.covered for c in result.chapter_coverage if c.coverage_required))
         self.assertTrue(all("oliver" not in c.usable_character_ids
                             for c in result.chapter_coverage if c.chapter.campaign == "story"))
         self.assertTrue(all("oliver" in c.usable_character_ids

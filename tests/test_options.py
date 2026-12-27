@@ -21,7 +21,8 @@ class GameOptionsTests(unittest.TestCase):
         self.assertEqual(common, {
             "campaign", "team_size", "require_lords", "lords_count_toward_size",
             "required_characters", "excluded_characters", "route_choices", "seed",
-            "require_chapter_coverage",
+            "require_chapter_coverage", "campaign_pool", "require_retainers", "require_recruit_supports",
+            "coverage_scope", "randomize_classes",
         })
         expected = {
             FE7Options: {"include_lyn"},

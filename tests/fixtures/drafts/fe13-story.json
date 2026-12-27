@@ -2,6 +2,8 @@
   "options": {
     "avatar_gender": "random",
     "campaign": "story",
+    "campaign_pool": null,
+    "coverage_scope": "required",
     "excluded_characters": [],
     "include_children": true,
     "include_dlc_classes": false,
@@ -11,6 +13,8 @@
     "randomize_classes": false,
     "require_chapter_coverage": true,
     "require_lords": false,
+    "require_recruit_supports": false,
+    "require_retainers": false,
     "required_characters": [],
     "required_marriages": [],
     "route_choices": {},
@@ -111,19 +115,6 @@
           ]
         },
         {
-          "class_id": "mage",
-          "stats": [
-            0,
-            4,
-            2,
-            0,
-            0,
-            0,
-            0,
-            0
-          ]
-        },
-        {
           "class_id": "manakete",
           "stats": [
             2,
@@ -185,6 +176,19 @@
             2,
             0,
             2,
+            0
+          ]
+        },
+        {
+          "class_id": "swordmaster",
+          "stats": [
+            0,
+            0,
+            0,
+            5,
+            3,
+            0,
+            0,
             0
           ]
         },
@@ -975,314 +979,6 @@
               "required_chapter_ids": []
             }
           ]
-        },
-        {
-          "character_id": "laurent",
-          "choices": [
-            {
-              "class_ids": [
-                "barbarian",
-                "berserker",
-                "bow-knight",
-                "dark-knight",
-                "dark-mage",
-                "fighter",
-                "hero",
-                "mage",
-                "mercenary",
-                "sage",
-                "sorcerer",
-                "villager",
-                "warrior"
-              ],
-              "grandparent_choices": [],
-              "parent_ids": [
-                "donnel",
-                "miriel"
-              ],
-              "recruitment_class_id": "mage",
-              "required_chapter_ids": [
-                "story:p1"
-              ]
-            },
-            {
-              "class_ids": [
-                "barbarian",
-                "berserker",
-                "cavalier",
-                "dark-knight",
-                "dark-mage",
-                "general",
-                "great-knight",
-                "griffon-rider",
-                "knight",
-                "mage",
-                "paladin",
-                "sage",
-                "sorcerer",
-                "warrior",
-                "wyvern-lord",
-                "wyvern-rider"
-              ],
-              "grandparent_choices": [],
-              "parent_ids": [
-                "frederick",
-                "miriel"
-              ],
-              "recruitment_class_id": "mage",
-              "required_chapter_ids": []
-            },
-            {
-              "class_ids": [
-                "assassin",
-                "barbarian",
-                "berserker",
-                "dark-knight",
-                "dark-mage",
-                "fighter",
-                "hero",
-                "mage",
-                "myrmidon",
-                "sage",
-                "sorcerer",
-                "swordmaster",
-                "thief",
-                "trickster",
-                "warrior"
-              ],
-              "grandparent_choices": [],
-              "parent_ids": [
-                "gaius",
-                "miriel"
-              ],
-              "recruitment_class_id": "mage",
-              "required_chapter_ids": []
-            },
-            {
-              "class_ids": [
-                "assassin",
-                "barbarian",
-                "berserker",
-                "bow-knight",
-                "dark-knight",
-                "dark-mage",
-                "hero",
-                "mage",
-                "mercenary",
-                "myrmidon",
-                "sage",
-                "sorcerer",
-                "swordmaster",
-                "warrior"
-              ],
-              "grandparent_choices": [],
-              "parent_ids": [
-                "gregor",
-                "miriel"
-              ],
-              "recruitment_class_id": "mage",
-              "required_chapter_ids": []
-            },
-            {
-              "class_ids": [
-                "assassin",
-                "barbarian",
-                "berserker",
-                "dark-knight",
-                "dark-mage",
-                "mage",
-                "sage",
-                "sorcerer",
-                "thief",
-                "trickster",
-                "warrior"
-              ],
-              "grandparent_choices": [],
-              "parent_ids": [
-                "henry",
-                "miriel"
-              ],
-              "recruitment_class_id": "mage",
-              "required_chapter_ids": []
-            },
-            {
-              "class_ids": [
-                "assassin",
-                "barbarian",
-                "berserker",
-                "dark-knight",
-                "dark-mage",
-                "general",
-                "great-knight",
-                "knight",
-                "mage",
-                "priest",
-                "sage",
-                "sorcerer",
-                "thief",
-                "trickster",
-                "war-monk",
-                "warrior"
-              ],
-              "grandparent_choices": [],
-              "parent_ids": [
-                "kellam",
-                "miriel"
-              ],
-              "recruitment_class_id": "mage",
-              "required_chapter_ids": []
-            },
-            {
-              "class_ids": [
-                "barbarian",
-                "berserker",
-                "dark-knight",
-                "dark-mage",
-                "mage",
-                "priest",
-                "sage",
-                "sorcerer",
-                "war-monk",
-                "warrior"
-              ],
-              "grandparent_choices": [],
-              "parent_ids": [
-                "libra",
-                "miriel"
-              ],
-              "recruitment_class_id": "mage",
-              "required_chapter_ids": []
-            },
-            {
-              "class_ids": [
-                "assassin",
-                "barbarian",
-                "berserker",
-                "dark-knight",
-                "dark-mage",
-                "griffon-rider",
-                "mage",
-                "myrmidon",
-                "sage",
-                "sorcerer",
-                "swordmaster",
-                "thief",
-                "trickster",
-                "warrior",
-                "wyvern-lord",
-                "wyvern-rider"
-              ],
-              "grandparent_choices": [],
-              "parent_ids": [
-                "lonqu",
-                "miriel"
-              ],
-              "recruitment_class_id": "mage",
-              "required_chapter_ids": []
-            },
-            {
-              "class_ids": [
-                "archer",
-                "barbarian",
-                "berserker",
-                "bow-knight",
-                "cavalier",
-                "dark-knight",
-                "dark-mage",
-                "great-knight",
-                "mage",
-                "paladin",
-                "sage",
-                "sniper",
-                "sorcerer",
-                "warrior"
-              ],
-              "grandparent_choices": [],
-              "parent_ids": [
-                "miriel",
-                "ricken"
-              ],
-              "recruitment_class_id": "mage",
-              "required_chapter_ids": []
-            },
-            {
-              "class_ids": [
-                "archer",
-                "assassin",
-                "barbarian",
-                "berserker",
-                "bow-knight",
-                "cavalier",
-                "dark-knight",
-                "dark-mage",
-                "great-knight",
-                "mage",
-                "myrmidon",
-                "paladin",
-                "sage",
-                "sniper",
-                "sorcerer",
-                "swordmaster",
-                "warrior"
-              ],
-              "grandparent_choices": [],
-              "parent_ids": [
-                "miriel",
-                "stahl"
-              ],
-              "recruitment_class_id": "mage",
-              "required_chapter_ids": []
-            },
-            {
-              "class_ids": [
-                "assassin",
-                "barbarian",
-                "berserker",
-                "dark-knight",
-                "dark-mage",
-                "fighter",
-                "hero",
-                "mage",
-                "sage",
-                "sorcerer",
-                "thief",
-                "trickster",
-                "warrior"
-              ],
-              "grandparent_choices": [],
-              "parent_ids": [
-                "miriel",
-                "vaike"
-              ],
-              "recruitment_class_id": "mage",
-              "required_chapter_ids": []
-            },
-            {
-              "class_ids": [
-                "archer",
-                "barbarian",
-                "berserker",
-                "bow-knight",
-                "dark-knight",
-                "dark-mage",
-                "griffon-rider",
-                "mage",
-                "sage",
-                "sniper",
-                "sorcerer",
-                "warrior",
-                "wyvern-lord",
-                "wyvern-rider"
-              ],
-              "grandparent_choices": [],
-              "parent_ids": [
-                "miriel",
-                "virion"
-              ],
-              "recruitment_class_id": "mage",
-              "required_chapter_ids": []
-            }
-          ]
         }
       ],
       "parent_draft_policy": "any",
@@ -1309,6 +1005,12 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "exempt",
+        "coverage_required": false,
+        "scripted_free_character_ids": [
+          "chrom",
+          "robin"
+        ],
         "usable_character_ids": [
           "robin"
         ]
@@ -1333,6 +1035,12 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "exempt",
+        "coverage_required": false,
+        "scripted_free_character_ids": [
+          "chrom",
+          "robin"
+        ],
         "usable_character_ids": [
           "robin",
           "lissa"
@@ -1360,6 +1068,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "robin",
           "lissa",
@@ -1391,6 +1102,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "robin",
           "lissa",
@@ -1424,6 +1138,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "robin",
           "lissa",
@@ -1458,6 +1175,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "robin",
           "lissa",
@@ -1495,6 +1215,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "robin",
           "lissa",
@@ -1535,6 +1258,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "robin",
           "lissa",
@@ -1576,6 +1302,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "robin",
           "lissa",
@@ -1619,6 +1348,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "robin",
           "lissa",
@@ -1664,6 +1396,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "robin",
           "lissa",
@@ -1710,6 +1445,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "robin",
           "lissa",
@@ -1757,6 +1495,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "robin",
           "lissa",
@@ -1806,6 +1547,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "robin",
           "lissa",
@@ -1856,6 +1600,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "robin",
           "lissa",
@@ -1918,6 +1665,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "robin",
           "lissa",
@@ -1927,8 +1677,7 @@
           "henry",
           "inigo",
           "brady",
-          "cynthia",
-          "laurent"
+          "cynthia"
         ]
       },
       {
@@ -1986,6 +1735,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "robin",
           "lissa",
@@ -1993,10 +1745,10 @@
           "lonqu",
           "olivia",
           "henry",
+          "sayri",
           "inigo",
           "brady",
-          "cynthia",
-          "laurent"
+          "cynthia"
         ]
       },
       {
@@ -2054,6 +1806,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "robin",
           "lissa",
@@ -2061,10 +1816,10 @@
           "lonqu",
           "olivia",
           "henry",
+          "sayri",
           "inigo",
           "brady",
-          "cynthia",
-          "laurent"
+          "cynthia"
         ]
       },
       {
@@ -2123,6 +1878,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "robin",
           "lissa",
@@ -2130,10 +1888,10 @@
           "lonqu",
           "olivia",
           "henry",
+          "sayri",
           "inigo",
           "brady",
-          "cynthia",
-          "laurent"
+          "cynthia"
         ]
       },
       {
@@ -2192,6 +1950,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "robin",
           "lissa",
@@ -2199,10 +1960,10 @@
           "lonqu",
           "olivia",
           "henry",
+          "sayri",
           "inigo",
           "brady",
-          "cynthia",
-          "laurent"
+          "cynthia"
         ]
       },
       {
@@ -2262,6 +2023,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "robin",
           "lissa",
@@ -2269,11 +2033,11 @@
           "lonqu",
           "olivia",
           "henry",
+          "sayri",
           "tiki",
           "inigo",
           "brady",
-          "cynthia",
-          "laurent"
+          "cynthia"
         ]
       },
       {
@@ -2333,6 +2097,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "robin",
           "lissa",
@@ -2340,11 +2107,11 @@
           "lonqu",
           "olivia",
           "henry",
+          "sayri",
           "tiki",
           "inigo",
           "brady",
-          "cynthia",
-          "laurent"
+          "cynthia"
         ]
       },
       {
@@ -2404,6 +2171,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "robin",
           "lissa",
@@ -2411,11 +2181,11 @@
           "lonqu",
           "olivia",
           "henry",
+          "sayri",
           "tiki",
           "inigo",
           "brady",
-          "cynthia",
-          "laurent"
+          "cynthia"
         ]
       },
       {
@@ -2475,6 +2245,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "robin",
           "lissa",
@@ -2482,11 +2255,11 @@
           "lonqu",
           "olivia",
           "henry",
+          "sayri",
           "tiki",
           "inigo",
           "brady",
-          "cynthia",
-          "laurent"
+          "cynthia"
         ]
       },
       {
@@ -2548,6 +2321,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "robin",
           "lissa",
@@ -2555,12 +2331,12 @@
           "lonqu",
           "olivia",
           "henry",
+          "sayri",
           "tiki",
           "flavia",
           "inigo",
           "brady",
-          "cynthia",
-          "laurent"
+          "cynthia"
         ]
       },
       {
@@ -2622,6 +2398,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "robin",
           "lissa",
@@ -2629,12 +2408,12 @@
           "lonqu",
           "olivia",
           "henry",
+          "sayri",
           "tiki",
           "flavia",
           "inigo",
           "brady",
-          "cynthia",
-          "laurent"
+          "cynthia"
         ]
       },
       {
@@ -2696,6 +2475,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "robin",
           "lissa",
@@ -2703,12 +2485,12 @@
           "lonqu",
           "olivia",
           "henry",
+          "sayri",
           "tiki",
           "flavia",
           "inigo",
           "brady",
-          "cynthia",
-          "laurent"
+          "cynthia"
         ]
       },
       {
@@ -2770,6 +2552,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "robin",
           "lissa",
@@ -2777,12 +2562,12 @@
           "lonqu",
           "olivia",
           "henry",
+          "sayri",
           "tiki",
           "flavia",
           "inigo",
           "brady",
-          "cynthia",
-          "laurent"
+          "cynthia"
         ]
       },
       {
@@ -2813,6 +2598,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "optional",
+        "coverage_required": false,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "robin",
           "lissa",
@@ -2850,6 +2638,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "optional",
+        "coverage_required": false,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "robin",
           "lissa",
@@ -2891,6 +2682,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "optional",
+        "coverage_required": false,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "robin",
           "lissa",
@@ -2937,6 +2731,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "optional",
+        "coverage_required": false,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "robin",
           "lissa",
@@ -2974,8 +2771,7 @@
             "cherche",
             "henry",
             "lucina",
-            "owain",
-            "laurent"
+            "owain"
           ],
           "campaign": "story",
           "free_guest_character_ids": [],
@@ -2989,14 +2785,16 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "optional",
+        "coverage_required": false,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "robin",
           "lissa",
           "sully",
           "lonqu",
           "olivia",
-          "henry",
-          "laurent"
+          "henry"
         ]
       },
       {
@@ -3052,6 +2850,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "prerequisite",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "robin",
           "lissa",
@@ -3060,8 +2861,7 @@
           "olivia",
           "henry",
           "inigo",
-          "cynthia",
-          "laurent"
+          "cynthia"
         ]
       },
       {
@@ -3118,6 +2918,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "prerequisite",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "robin",
           "lissa",
@@ -3127,8 +2930,7 @@
           "henry",
           "inigo",
           "brady",
-          "cynthia",
-          "laurent"
+          "cynthia"
         ]
       },
       {
@@ -3175,6 +2977,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "optional",
+        "coverage_required": false,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "robin",
           "lissa",
@@ -3241,6 +3046,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "prerequisite",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "robin",
           "lissa",
@@ -3248,11 +3056,11 @@
           "lonqu",
           "olivia",
           "henry",
+          "sayri",
           "tiki",
           "inigo",
           "brady",
-          "cynthia",
-          "laurent"
+          "cynthia"
         ]
       },
       {
@@ -3299,6 +3107,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "optional",
+        "coverage_required": false,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "robin",
           "lissa",
@@ -3341,8 +3152,7 @@
             "sayri",
             "inigo",
             "brady",
-            "gerome",
-            "laurent"
+            "gerome"
           ],
           "campaign": "story",
           "free_guest_character_ids": [],
@@ -3356,6 +3166,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "optional",
+        "coverage_required": false,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "robin",
           "lissa",
@@ -3363,9 +3176,9 @@
           "lonqu",
           "olivia",
           "henry",
+          "sayri",
           "inigo",
-          "brady",
-          "laurent"
+          "brady"
         ]
       },
       {
@@ -3405,8 +3218,7 @@
             "inigo",
             "brady",
             "cynthia",
-            "morgan",
-            "laurent"
+            "morgan"
           ],
           "campaign": "story",
           "free_guest_character_ids": [],
@@ -3420,6 +3232,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "optional",
+        "coverage_required": false,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "robin",
           "lissa",
@@ -3427,12 +3242,12 @@
           "lonqu",
           "olivia",
           "henry",
+          "sayri",
           "tiki",
           "flavia",
           "inigo",
           "brady",
-          "cynthia",
-          "laurent"
+          "cynthia"
         ]
       },
       {
@@ -3479,6 +3294,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "optional",
+        "coverage_required": false,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "robin",
           "lissa",
@@ -3518,10 +3336,6 @@
             "cherche",
             "henry",
             "lucina",
-            "kjelle",
-            "severa",
-            "morgan",
-            "yarne",
             "laurent"
           ],
           "campaign": "story",
@@ -3536,14 +3350,16 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "optional",
+        "coverage_required": false,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "robin",
           "lissa",
           "sully",
           "lonqu",
           "olivia",
-          "henry",
-          "laurent"
+          "henry"
         ]
       },
       {
@@ -3576,7 +3392,6 @@
             "cherche",
             "henry",
             "lucina",
-            "laurent",
             "noire"
           ],
           "campaign": "story",
@@ -3591,14 +3406,16 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "optional",
+        "coverage_required": false,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "robin",
           "lissa",
           "sully",
           "lonqu",
           "olivia",
-          "henry",
-          "laurent"
+          "henry"
         ]
       },
       {
@@ -3631,7 +3448,6 @@
             "cherche",
             "henry",
             "lucina",
-            "laurent",
             "nah"
           ],
           "campaign": "story",
@@ -3646,14 +3462,16 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "optional",
+        "coverage_required": false,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "robin",
           "lissa",
           "sully",
           "lonqu",
           "olivia",
-          "henry",
-          "laurent"
+          "henry"
         ]
       },
       {
@@ -3712,6 +3530,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "prerequisite",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "robin",
           "lissa",
@@ -3719,10 +3540,10 @@
           "lonqu",
           "olivia",
           "henry",
+          "sayri",
           "inigo",
           "brady",
-          "cynthia",
-          "laurent"
+          "cynthia"
         ]
       }
     ],
@@ -3782,6 +3603,15 @@
         "promotion_weapon_type": ""
       },
       {
+        "assigned_class_id": "swordmaster",
+        "canon_class_id": "swordmaster",
+        "character_id": "sayri",
+        "earliest_reclass_chapter_id": "",
+        "intermediate_class_ids": [],
+        "promotion_class_id": "",
+        "promotion_weapon_type": ""
+      },
+      {
         "assigned_class_id": "manakete",
         "canon_class_id": "manakete",
         "character_id": "tiki",
@@ -3821,15 +3651,6 @@
         "assigned_class_id": "pegasus-knight",
         "canon_class_id": "pegasus-knight",
         "character_id": "cynthia",
-        "earliest_reclass_chapter_id": "",
-        "intermediate_class_ids": [],
-        "promotion_class_id": "",
-        "promotion_weapon_type": ""
-      },
-      {
-        "assigned_class_id": "mage",
-        "canon_class_id": "mage",
-        "character_id": "laurent",
         "earliest_reclass_chapter_id": "",
         "intermediate_class_ids": [],
         "promotion_class_id": "",
@@ -4091,6 +3912,29 @@
             "affinity": "",
             "draft_slot_id": "",
             "free": false,
+            "id": "sayri",
+            "is_lord": false,
+            "name": "Say'ri",
+            "postlude_minimum_clears": 0,
+            "postlude_unlock": "",
+            "recruitment_chapter_ids": [
+              "story:15"
+            ],
+            "recruitment_requirement": "Chrom talks to Say'ri",
+            "support_partner_ids": [
+              "robin",
+              "tiki"
+            ]
+          }
+        ],
+        "id": "sayri"
+      },
+      {
+        "characters": [
+          {
+            "affinity": "",
+            "draft_slot_id": "",
+            "free": false,
             "id": "tiki",
             "is_lord": false,
             "name": "Tiki",
@@ -4229,38 +4073,123 @@
           }
         ],
         "id": "cynthia"
-      },
-      {
-        "characters": [
-          {
-            "affinity": "",
-            "draft_slot_id": "",
-            "free": false,
-            "id": "laurent",
-            "is_lord": false,
-            "name": "Laurent",
-            "postlude_minimum_clears": 0,
-            "postlude_unlock": "",
-            "recruitment_chapter_ids": [
-              "story:p14"
-            ],
-            "recruitment_requirement": "Chrom or Miriel visits the southwestern village",
-            "support_partner_ids": [
-              "cynthia",
-              "gerome",
-              "kjelle",
-              "lucina",
-              "morgan",
-              "nah",
-              "noire",
-              "robin",
-              "severa",
-              "yarne"
-            ]
-          }
-        ],
-        "id": "laurent"
       }
+    ],
+    "eligible_support_partners": [
+      [
+        "brady",
+        [
+          "cynthia",
+          "henry",
+          "inigo",
+          "lonqu",
+          "robin"
+        ]
+      ],
+      [
+        "cynthia",
+        [
+          "brady",
+          "henry",
+          "inigo",
+          "robin"
+        ]
+      ],
+      [
+        "flavia",
+        [
+          "robin"
+        ]
+      ],
+      [
+        "henry",
+        [
+          "brady",
+          "cynthia",
+          "inigo",
+          "lissa",
+          "olivia",
+          "robin",
+          "sully"
+        ]
+      ],
+      [
+        "inigo",
+        [
+          "brady",
+          "cynthia",
+          "henry",
+          "lonqu",
+          "olivia",
+          "robin"
+        ]
+      ],
+      [
+        "lissa",
+        [
+          "henry",
+          "lonqu",
+          "robin"
+        ]
+      ],
+      [
+        "lonqu",
+        [
+          "brady",
+          "inigo",
+          "lissa",
+          "olivia",
+          "robin",
+          "sully"
+        ]
+      ],
+      [
+        "olivia",
+        [
+          "henry",
+          "inigo",
+          "lonqu",
+          "robin"
+        ]
+      ],
+      [
+        "robin",
+        [
+          "brady",
+          "cynthia",
+          "flavia",
+          "henry",
+          "inigo",
+          "lissa",
+          "lonqu",
+          "olivia",
+          "sayri",
+          "sully",
+          "tiki"
+        ]
+      ],
+      [
+        "sayri",
+        [
+          "robin",
+          "tiki"
+        ]
+      ],
+      [
+        "sully",
+        [
+          "henry",
+          "lonqu",
+          "robin"
+        ]
+      ],
+      [
+        "tiki",
+        [
+          "robin",
+          "sayri"
+        ]
+      ]
     ],
     "engage": null,
     "fates": null,
@@ -4463,53 +4392,6 @@
           "cherche",
           "henry",
           "lucina",
-          "kjelle",
-          "severa",
-          "morgan",
-          "yarne",
-          "laurent"
-        ],
-        "campaign": "story",
-        "free_guest_character_ids": [],
-        "id": "story:p14",
-        "linked_game_ids": [],
-        "minimum_clear_difficulty": "",
-        "name": "Shadow in the Sands",
-        "number": "p14",
-        "optional": true,
-        "requirement": "After Chapter 13, Miriel is married and the world-map path is open",
-        "requires_prelude": false,
-        "route_choice_id": null
-      },
-      {
-        "available_character_ids": [
-          "robin",
-          "chrom",
-          "lissa",
-          "frederick",
-          "sully",
-          "virion",
-          "stahl",
-          "vaike",
-          "miriel",
-          "sumia",
-          "kellam",
-          "donnel",
-          "lonqu",
-          "ricken",
-          "maribelle",
-          "panne",
-          "gaius",
-          "cordelia",
-          "gregor",
-          "nowi",
-          "libra",
-          "tharja",
-          "anna",
-          "olivia",
-          "cherche",
-          "henry",
-          "lucina",
           "sayri",
           "owain",
           "inigo",
@@ -4537,6 +4419,8 @@
         "route_choice_id": null
       }
     ],
+    "required_support_character_ids": [],
+    "retainer_ids": [],
     "routes": [],
     "supports": [
       {
@@ -4978,65 +4862,6 @@
             "critical_avoid": 10,
             "defense": 0,
             "hit": 10
-          },
-          {
-            "attack": 0,
-            "avoid": 10,
-            "critical": 10,
-            "critical_avoid": 10,
-            "defense": 0,
-            "hit": 15
-          }
-        ],
-        "chapter_requirements": null,
-        "character_ids": [
-          "cynthia",
-          "laurent"
-        ],
-        "directional": false,
-        "family_conditions": [],
-        "family_point_requirements": [],
-        "family_starting_rank": "",
-        "maximum_rank": "S",
-        "ordinary_support": true,
-        "point_requirements": [
-          4,
-          8,
-          13,
-          18
-        ],
-        "starting_points": 0,
-        "starting_rank": ""
-      },
-      {
-        "affinities": [
-          "",
-          ""
-        ],
-        "bonuses": [
-          {
-            "attack": 0,
-            "avoid": 10,
-            "critical": 0,
-            "critical_avoid": 0,
-            "defense": 0,
-            "hit": 10
-          },
-          {
-            "attack": 0,
-            "avoid": 10,
-            "critical": 0,
-            "critical_avoid": 10,
-            "defense": 0,
-            "hit": 10
-          },
-          {
-            "attack": 0,
-            "avoid": 10,
-            "critical": 10,
-            "critical_avoid": 10,
-            "defense": 0,
-            "hit": 10
           }
         ],
         "chapter_requirements": null,
@@ -5150,67 +4975,6 @@
             [
               "henry",
               "olivia"
-            ]
-          ]
-        ],
-        "family_point_requirements": [
-          0,
-          4,
-          11
-        ],
-        "family_starting_rank": "C",
-        "maximum_rank": "A",
-        "ordinary_support": false,
-        "point_requirements": [
-          0,
-          4,
-          11
-        ],
-        "starting_points": 0,
-        "starting_rank": ""
-      },
-      {
-        "affinities": [
-          "",
-          ""
-        ],
-        "bonuses": [
-          {
-            "attack": 0,
-            "avoid": 10,
-            "critical": 0,
-            "critical_avoid": 0,
-            "defense": 0,
-            "hit": 10
-          },
-          {
-            "attack": 0,
-            "avoid": 10,
-            "critical": 0,
-            "critical_avoid": 10,
-            "defense": 0,
-            "hit": 10
-          },
-          {
-            "attack": 0,
-            "avoid": 10,
-            "critical": 10,
-            "critical_avoid": 10,
-            "defense": 0,
-            "hit": 10
-          }
-        ],
-        "chapter_requirements": null,
-        "character_ids": [
-          "henry",
-          "laurent"
-        ],
-        "directional": false,
-        "family_conditions": [
-          [
-            [
-              "henry",
-              "miriel"
             ]
           ]
         ],
@@ -5748,126 +5512,6 @@
             "critical_avoid": 10,
             "defense": 0,
             "hit": 10
-          }
-        ],
-        "chapter_requirements": null,
-        "character_ids": [
-          "laurent",
-          "lonqu"
-        ],
-        "directional": false,
-        "family_conditions": [
-          [
-            [
-              "lonqu",
-              "miriel"
-            ]
-          ]
-        ],
-        "family_point_requirements": [
-          0,
-          4,
-          11
-        ],
-        "family_starting_rank": "C",
-        "maximum_rank": "A",
-        "ordinary_support": false,
-        "point_requirements": [
-          0,
-          4,
-          11
-        ],
-        "starting_points": 0,
-        "starting_rank": ""
-      },
-      {
-        "affinities": [
-          "",
-          ""
-        ],
-        "bonuses": [
-          {
-            "attack": 0,
-            "avoid": 10,
-            "critical": 0,
-            "critical_avoid": 0,
-            "defense": 0,
-            "hit": 10
-          },
-          {
-            "attack": 0,
-            "avoid": 10,
-            "critical": 0,
-            "critical_avoid": 10,
-            "defense": 0,
-            "hit": 10
-          },
-          {
-            "attack": 0,
-            "avoid": 10,
-            "critical": 10,
-            "critical_avoid": 10,
-            "defense": 0,
-            "hit": 10
-          },
-          {
-            "attack": 0,
-            "avoid": 10,
-            "critical": 10,
-            "critical_avoid": 10,
-            "defense": 0,
-            "hit": 15
-          }
-        ],
-        "chapter_requirements": null,
-        "character_ids": [
-          "laurent",
-          "robin"
-        ],
-        "directional": false,
-        "family_conditions": [],
-        "family_point_requirements": [],
-        "family_starting_rank": "",
-        "maximum_rank": "S",
-        "ordinary_support": true,
-        "point_requirements": [
-          4,
-          8,
-          13,
-          18
-        ],
-        "starting_points": 0,
-        "starting_rank": ""
-      },
-      {
-        "affinities": [
-          "",
-          ""
-        ],
-        "bonuses": [
-          {
-            "attack": 0,
-            "avoid": 10,
-            "critical": 0,
-            "critical_avoid": 0,
-            "defense": 0,
-            "hit": 10
-          },
-          {
-            "attack": 0,
-            "avoid": 10,
-            "critical": 0,
-            "critical_avoid": 10,
-            "defense": 0,
-            "hit": 10
-          },
-          {
-            "attack": 0,
-            "avoid": 10,
-            "critical": 10,
-            "critical_avoid": 10,
-            "defense": 0,
-            "hit": 10
           },
           {
             "attack": 0,
@@ -6209,6 +5853,56 @@
         "chapter_requirements": null,
         "character_ids": [
           "robin",
+          "sayri"
+        ],
+        "directional": false,
+        "family_conditions": [],
+        "family_point_requirements": [],
+        "family_starting_rank": "",
+        "maximum_rank": "A",
+        "ordinary_support": true,
+        "point_requirements": [
+          3,
+          8,
+          15
+        ],
+        "starting_points": 0,
+        "starting_rank": ""
+      },
+      {
+        "affinities": [
+          "",
+          ""
+        ],
+        "bonuses": [
+          {
+            "attack": 0,
+            "avoid": 10,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 10
+          },
+          {
+            "attack": 0,
+            "avoid": 10,
+            "critical": 0,
+            "critical_avoid": 10,
+            "defense": 0,
+            "hit": 10
+          },
+          {
+            "attack": 0,
+            "avoid": 10,
+            "critical": 10,
+            "critical_avoid": 10,
+            "defense": 0,
+            "hit": 10
+          }
+        ],
+        "chapter_requirements": null,
+        "character_ids": [
+          "robin",
           "sully"
         ],
         "directional": false,
@@ -6274,6 +5968,56 @@
         ],
         "starting_points": 0,
         "starting_rank": ""
+      },
+      {
+        "affinities": [
+          "",
+          ""
+        ],
+        "bonuses": [
+          {
+            "attack": 0,
+            "avoid": 10,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 10
+          },
+          {
+            "attack": 0,
+            "avoid": 10,
+            "critical": 0,
+            "critical_avoid": 10,
+            "defense": 0,
+            "hit": 10
+          },
+          {
+            "attack": 0,
+            "avoid": 10,
+            "critical": 10,
+            "critical_avoid": 10,
+            "defense": 0,
+            "hit": 10
+          }
+        ],
+        "chapter_requirements": null,
+        "character_ids": [
+          "sayri",
+          "tiki"
+        ],
+        "directional": false,
+        "family_conditions": [],
+        "family_point_requirements": [],
+        "family_starting_rank": "",
+        "maximum_rank": "A",
+        "ordinary_support": true,
+        "point_requirements": [
+          3,
+          8,
+          15
+        ],
+        "starting_points": 0,
+        "starting_rank": ""
       }
     ],
     "three_houses": null,
@@ -6288,12 +6032,12 @@
       "lonqu",
       "olivia",
       "henry",
+      "sayri",
       "tiki",
       "flavia",
       "inigo",
       "brady",
-      "cynthia",
-      "laurent"
+      "cynthia"
     ],
     "covered_chapter_ids": [
       "story:premonition",
@@ -6349,12 +6093,12 @@
       "Lon'qu",
       "Olivia",
       "Henry",
+      "Say'ri",
       "Tiki",
       "Flavia",
       "Inigo",
       "Brady",
-      "Cynthia",
-      "Laurent"
+      "Cynthia"
     ],
     "free_names": [],
     "required_route_ids": [],

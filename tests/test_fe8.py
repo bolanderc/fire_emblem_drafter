@@ -75,7 +75,7 @@ class FE8DraftTests(unittest.TestCase):
                         excluded_characters=(excluded_lord,), seed=4,
                     ))
                     self.assertEqual(character_ids(result), {chosen_lord, companion})
-                    self.assertTrue(all(coverage.covered for coverage in result.chapter_coverage))
+                    self.assertTrue(all(coverage.covered for coverage in result.chapter_coverage if coverage.coverage_required))
                     self.assertEqual(len(result.chapter_coverage), 24)
         with self.assertRaisesRegex(ValueError, "covers"):
             draft(FE8, DraftOptions("eirika", 1, required_characters=("eirika",)))
@@ -86,7 +86,7 @@ class FE8DraftTests(unittest.TestCase):
         result = draft(FE8, DraftOptions("ephraim", 0, require_lords=True, lords_count_toward_size=False, seed=3))
         self.assertEqual(result.drafted, ())
         self.assertEqual({entry.id for entry in result.free}, {"eirika", "ephraim"})
-        self.assertTrue(all(map_.covered for map_ in result.chapter_coverage))
+        self.assertTrue(all(map_.covered for map_ in result.chapter_coverage if map_.coverage_required))
         self.assertEqual(len(result.supports), 1)
 
     def test_optional_postlude_and_unlocks(self):
@@ -97,7 +97,7 @@ class FE8DraftTests(unittest.TestCase):
         self.assertEqual(character_ids(result), {"seth", "forde", "orson", "lyon"})
         self.assertEqual({unlock.character_id for unlock in result.postlude_unlocks}, {"orson", "lyon"})
         self.assertEqual(len(result.chapter_coverage), 42)
-        self.assertTrue(all(coverage.covered for coverage in result.chapter_coverage))
+        self.assertTrue(all(coverage.covered for coverage in result.chapter_coverage if coverage.coverage_required))
         for coverage in result.chapter_coverage:
             self.assertFalse({"orson", "lyon"} & set(coverage.usable_character_ids))
         guest_map = next(coverage for coverage in result.chapter_coverage if coverage.chapter.id == "eirika:5x")
@@ -111,7 +111,7 @@ class FE8DraftTests(unittest.TestCase):
         self.assertTrue(result.include_postlude)
         self.assertIn("lyon", character_ids(result))
         self.assertEqual(len(result.chapter_coverage), 18)
-        self.assertTrue(all(coverage.covered for coverage in result.chapter_coverage))
+        self.assertTrue(all(coverage.covered for coverage in result.chapter_coverage if coverage.coverage_required))
         self.assertTrue(all("lyon" not in coverage.usable_character_ids for coverage in result.chapter_coverage))
         for coverage in (True, False):
             with self.assertRaisesRegex(ValueError, "postlude starter"):
@@ -138,4 +138,4 @@ class FE8DraftTests(unittest.TestCase):
                 result = draft(FE8, options)
                 self.assertEqual(result, draft(FE8, options))
                 self.assertEqual(result.team_size, 12)
-                self.assertTrue(all(coverage.covered for coverage in result.chapter_coverage))
+                self.assertTrue(all(coverage.covered for coverage in result.chapter_coverage if coverage.coverage_required))

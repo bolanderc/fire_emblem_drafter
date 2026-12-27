@@ -5,6 +5,7 @@ import random
 from dataclasses import replace
 
 from ...drafting.coverage import covering_slots
+from ...drafting.contract import map_required
 from ...drafting.engine import _slot_ids
 from ...drafting.result import ArmyAssignment, ChapterCoverage, DraftEntry, DraftResult, RouteResult, ValentiaDetails
 from .classes import assign_classes
@@ -64,8 +65,8 @@ def _scenarios(game, options, eligible):
 
 
 def _requirements(active, candidates, options):
-    requirements = [set(chapter.available_character_ids) for chapter in active if not chapter.optional
-                    and options.require_chapter_coverage]
+    requirements = [set(chapter.available_character_ids) for chapter in active
+                    if map_required("fe15", chapter, options) and options.require_chapter_coverage]
     if options.thabes_size is not None or (options.require_chapter_coverage and any(
             chapter.id == "6:thabes" for chapter in active)):
         requirements.append(LORDS & candidates)
@@ -120,13 +121,13 @@ def _route_results(game, scenarios, selected, armies, options):
                  for route in game.route_restrictions)
 
 
-def draft_valentia(game, options):
+def draft_valentia(game, options, explicit_required=()):
     quotas = _validate_options(options)
     required = _slot_ids(game, options.required_characters)
     excluded = _slot_ids(game, options.excluded_characters)
     if options.require_lords:
         required.update(LORDS)
-    free = required & LORDS if not options.lords_count_toward_size else set()
+    free = (required if options.require_lords else _slot_ids(game, explicit_required)) & LORDS if not options.lords_count_toward_size else set()
     if required & excluded:
         raise ValueError("A character cannot be both required and excluded")
     if options.thabes_size is not None and options.thabes_size > options.team_size + len(free):
@@ -174,8 +175,6 @@ def draft_valentia(game, options):
         thabes = tuple([leader] + rng.sample(sorted(selected - {leader}), options.thabes_size - 1))
     coverage = []
     for chapter in active:
-        if chapter.optional:
-            continue
         usable = selected & set(chapter.available_character_ids)
         if chapter.id == "6:thabes" and thabes:
             usable &= set(thabes)
@@ -185,6 +184,6 @@ def draft_valentia(game, options):
                              tuple(requirements_by_unit), thabes, pitchforks)
     return DraftResult(game.id, options.campaign, False, tuple(drafted), tuple(free_entries), supports, routes,
                        required_chapters, tuple(coverage), options.include_postlude or options.campaign == "act6",
-                       coverage_feasible=all(item.covered for item in coverage) and (
+                       coverage_feasible=all(item.covered for item in coverage if map_required("fe15", item.chapter, options, required_maps)) and (
                            not any(item.chapter.id == "6:thabes" for item in coverage) or bool(selected & LORDS)),
                        class_assignments=assignments, valentia=details)

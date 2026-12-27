@@ -2,7 +2,9 @@
   "options": {
     "both_routes_cleared": false,
     "campaign": "lyn",
+    "campaign_pool": null,
     "completed_story_clears": 1,
+    "coverage_scope": "required",
     "difficulty": "normal",
     "excluded_characters": [],
     "include_gaidens": false,
@@ -16,6 +18,8 @@
     "randomize_classes": false,
     "require_chapter_coverage": true,
     "require_lords": true,
+    "require_recruit_supports": false,
+    "require_retainers": false,
     "required_characters": [],
     "route_choices": {},
     "seed": 42,
@@ -44,6 +48,11 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "exempt",
+        "coverage_required": false,
+        "scripted_free_character_ids": [
+          "lyn"
+        ],
         "usable_character_ids": [
           "lyn"
         ]
@@ -67,6 +76,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "lyn",
           "sain"
@@ -91,6 +103,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "lyn",
           "sain"
@@ -117,6 +132,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "lyn",
           "sain",
@@ -146,6 +164,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "lyn",
           "sain",
@@ -178,6 +199,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "lyn",
           "sain",
@@ -213,6 +237,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "lyn",
           "sain",
@@ -250,6 +277,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "lyn",
           "sain",
@@ -288,6 +318,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "optional",
+        "coverage_required": false,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "lyn",
           "sain",
@@ -326,6 +359,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "lyn",
           "sain",
@@ -365,6 +401,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "lyn",
           "sain",
@@ -405,6 +444,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "lyn",
           "sain",
@@ -418,7 +460,7 @@
       }
     ],
     "class_assignments": [],
-    "coverage_feasible": null,
+    "coverage_feasible": true,
     "drafted": [
       {
         "characters": [
@@ -648,6 +690,40 @@
         "id": "wallace"
       }
     ],
+    "eligible_support_partners": [
+      [
+        "dorcas",
+        []
+      ],
+      [
+        "florina",
+        []
+      ],
+      [
+        "lyn",
+        []
+      ],
+      [
+        "nils",
+        []
+      ],
+      [
+        "sain",
+        []
+      ],
+      [
+        "serra",
+        []
+      ],
+      [
+        "wallace",
+        []
+      ],
+      [
+        "wil",
+        []
+      ]
+    ],
     "engage": null,
     "fates": null,
     "fortunes_weave": null,
@@ -659,6 +735,8 @@
     "postlude_unlocks": [],
     "prologue_casualties": null,
     "required_chapters": [],
+    "required_support_character_ids": [],
+    "retainer_ids": [],
     "routes": [],
     "supports": [],
     "three_houses": null,

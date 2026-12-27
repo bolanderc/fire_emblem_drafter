@@ -5,6 +5,7 @@
     "campaign_pool": null,
     "completed_quests": null,
     "completed_routes": null,
+    "coverage_scope": "required",
     "excluded_characters": [],
     "fresh_start": false,
     "include_limited_classes": true,
@@ -16,6 +17,7 @@
     "require_chapter_coverage": true,
     "require_lords": false,
     "require_recruit_supports": false,
+    "require_retainers": false,
     "required_characters": [],
     "route_choices": {},
     "seed": 42,
@@ -56,6 +58,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "orchel",
           "troy"
@@ -138,6 +143,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "buccar",
           "catania",
@@ -228,6 +236,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "buccar",
           "catania",
@@ -318,6 +329,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "buccar",
           "catania",
@@ -408,6 +422,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "buccar",
           "catania",
@@ -500,6 +517,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "buccar",
           "catania",
@@ -592,6 +612,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "buccar",
           "catania",
@@ -685,6 +708,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "buccar",
           "catania",
@@ -778,6 +804,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "buccar",
           "catania",
@@ -871,6 +900,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "buccar",
           "catania",
@@ -964,6 +996,101 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
+        "usable_character_ids": [
+          "buccar",
+          "catania",
+          "fianna",
+          "guzran",
+          "halvin",
+          "inyoni",
+          "loretta",
+          "olympia",
+          "orchel",
+          "troy"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "alexandra",
+            "anatolia",
+            "anna",
+            "benditz",
+            "bertrand",
+            "bonaventure",
+            "buccar",
+            "cai",
+            "catania",
+            "creek",
+            "dadao",
+            "dante",
+            "diego",
+            "dietrich",
+            "eshmel",
+            "esmeralda",
+            "fabio",
+            "fianna",
+            "gaitz",
+            "goliath",
+            "guzran",
+            "halvin",
+            "hong-hua",
+            "inyoni",
+            "io",
+            "jasmine",
+            "jester",
+            "kiroc",
+            "leda",
+            "lilian",
+            "loretta",
+            "ludia",
+            "lysander",
+            "majide",
+            "mikaela",
+            "mu",
+            "nathan",
+            "nezha",
+            "ninae",
+            "noctula",
+            "nuzzuo",
+            "nydine",
+            "olympia",
+            "orchel",
+            "peppe",
+            "peter",
+            "seteth",
+            "sha-lan",
+            "simon",
+            "sirocco",
+            "sofia",
+            "talimun",
+            "theodora",
+            "tialla",
+            "tobias",
+            "troy",
+            "ultand",
+            "ursula",
+            "yang-jie",
+            "zarcone"
+          ],
+          "campaign": "salvation",
+          "free_guest_character_ids": [],
+          "id": "salvation:quest:q-079",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "Rescue Centurio",
+          "number": "2",
+          "optional": true,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "coverage_reason": "optional",
+        "coverage_required": false,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "buccar",
           "catania",
@@ -1932,6 +2059,58 @@
         ],
         "id": "fianna"
       }
+    ],
+    "eligible_support_partners": [
+      [
+        "buccar",
+        [
+          "olympia"
+        ]
+      ],
+      [
+        "catania",
+        []
+      ],
+      [
+        "fianna",
+        [
+          "olympia",
+          "orchel"
+        ]
+      ],
+      [
+        "guzran",
+        []
+      ],
+      [
+        "halvin",
+        []
+      ],
+      [
+        "inyoni",
+        []
+      ],
+      [
+        "loretta",
+        []
+      ],
+      [
+        "olympia",
+        [
+          "buccar",
+          "fianna"
+        ]
+      ],
+      [
+        "orchel",
+        [
+          "fianna"
+        ]
+      ],
+      [
+        "troy",
+        []
+      ]
     ],
     "engage": null,
     "fates": null,
@@ -6960,6 +7139,8 @@
     "postlude_unlocks": [],
     "prologue_casualties": null,
     "required_chapters": [],
+    "required_support_character_ids": [],
+    "retainer_ids": [],
     "routes": [],
     "supports": [
       {
@@ -9925,7 +10106,8 @@
       "salvation:section:5:battle:3",
       "salvation:section:6",
       "salvation:section:6:battle:2",
-      "salvation:section:6:battle:3"
+      "salvation:section:6:battle:3",
+      "salvation:quest:q-079"
     ],
     "drafted_names": [
       "Orchel",

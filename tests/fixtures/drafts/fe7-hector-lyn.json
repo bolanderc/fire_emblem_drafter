@@ -2,7 +2,9 @@
   "options": {
     "both_routes_cleared": false,
     "campaign": "hector",
+    "campaign_pool": null,
     "completed_story_clears": 1,
+    "coverage_scope": "required",
     "difficulty": "normal",
     "excluded_characters": [],
     "include_gaidens": false,
@@ -16,6 +18,8 @@
     "randomize_classes": false,
     "require_chapter_coverage": true,
     "require_lords": false,
+    "require_recruit_supports": false,
+    "require_retainers": false,
     "required_characters": [
       "geitz",
       "harken"
@@ -47,9 +51,12 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
-        "usable_character_ids": [
+        "coverage_reason": "exempt",
+        "coverage_required": false,
+        "scripted_free_character_ids": [
           "lyn"
-        ]
+        ],
+        "usable_character_ids": []
       },
       {
         "chapter": {
@@ -70,8 +77,12 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
-          "lyn"
+          "sain",
+          "kent"
         ]
       },
       {
@@ -93,8 +104,12 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
-          "lyn"
+          "sain",
+          "kent"
         ]
       },
       {
@@ -118,8 +133,12 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
-          "lyn"
+          "sain",
+          "kent"
         ]
       },
       {
@@ -144,8 +163,12 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
-          "lyn"
+          "sain",
+          "kent"
         ]
       },
       {
@@ -172,8 +195,13 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
-          "lyn",
+          "sain",
+          "kent",
+          "serra",
           "erk"
         ]
       },
@@ -203,8 +231,13 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
-          "lyn",
+          "sain",
+          "kent",
+          "serra",
           "erk",
           "matthew"
         ]
@@ -237,8 +270,13 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
-          "lyn",
+          "sain",
+          "kent",
+          "serra",
           "erk",
           "matthew",
           "nils"
@@ -272,8 +310,13 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "optional",
+        "coverage_required": false,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
-          "lyn",
+          "sain",
+          "kent",
+          "serra",
           "erk",
           "matthew",
           "nils"
@@ -307,8 +350,13 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
-          "lyn",
+          "sain",
+          "kent",
+          "serra",
           "erk",
           "matthew",
           "nils"
@@ -343,8 +391,13 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
-          "lyn",
+          "sain",
+          "kent",
+          "serra",
           "erk",
           "matthew",
           "nils"
@@ -379,8 +432,13 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
-          "lyn",
+          "sain",
+          "kent",
+          "serra",
           "erk",
           "matthew",
           "nils"
@@ -404,6 +462,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "matthew",
           "hector"
@@ -435,8 +496,13 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
+          "serra",
           "matthew",
+          "rebecca",
           "bartre",
           "hector"
         ]
@@ -468,11 +534,15 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
+          "serra",
           "matthew",
+          "rebecca",
           "bartre",
-          "hector",
-          "guy"
+          "hector"
         ]
       },
       {
@@ -502,11 +572,15 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "optional",
+        "coverage_required": false,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
+          "serra",
           "matthew",
+          "rebecca",
           "bartre",
-          "hector",
-          "guy"
+          "hector"
         ]
       },
       {
@@ -539,12 +613,17 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
+          "serra",
           "erk",
           "matthew",
+          "rebecca",
           "bartre",
           "hector",
-          "guy"
+          "priscilla"
         ]
       },
       {
@@ -577,12 +656,17 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
+          "serra",
           "erk",
           "matthew",
+          "rebecca",
           "bartre",
           "hector",
-          "guy"
+          "priscilla"
         ]
       },
       {
@@ -620,13 +704,19 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
-          "lyn",
+          "sain",
+          "kent",
+          "serra",
           "erk",
           "matthew",
+          "rebecca",
           "bartre",
           "hector",
-          "guy"
+          "priscilla"
         ]
       },
       {
@@ -666,13 +756,19 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
-          "lyn",
+          "sain",
+          "kent",
+          "serra",
           "erk",
           "matthew",
+          "rebecca",
           "bartre",
           "hector",
-          "guy"
+          "priscilla"
         ]
       },
       {
@@ -713,13 +809,19 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "optional",
+        "coverage_required": false,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
-          "lyn",
+          "sain",
+          "kent",
+          "serra",
           "erk",
           "matthew",
+          "rebecca",
           "bartre",
           "hector",
-          "guy"
+          "priscilla"
         ]
       },
       {
@@ -760,13 +862,19 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
-          "lyn",
+          "sain",
+          "kent",
+          "serra",
           "erk",
           "matthew",
+          "rebecca",
           "bartre",
           "hector",
-          "guy"
+          "priscilla"
         ]
       },
       {
@@ -809,14 +917,19 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
-          "lyn",
+          "sain",
+          "kent",
+          "serra",
           "erk",
           "matthew",
+          "rebecca",
           "bartre",
           "hector",
-          "guy",
-          "dart"
+          "priscilla"
         ]
       },
       {
@@ -859,14 +972,19 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "optional",
+        "coverage_required": false,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
-          "lyn",
+          "sain",
+          "kent",
+          "serra",
           "erk",
           "matthew",
+          "rebecca",
           "bartre",
           "hector",
-          "guy",
-          "dart"
+          "priscilla"
         ]
       },
       {
@@ -909,14 +1027,19 @@
           "requires_prelude": true,
           "route_choice_id": null
         },
+        "coverage_reason": "optional",
+        "coverage_required": false,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
-          "lyn",
+          "sain",
+          "kent",
+          "serra",
           "erk",
           "matthew",
+          "rebecca",
           "bartre",
           "hector",
-          "guy",
-          "dart"
+          "priscilla"
         ]
       },
       {
@@ -960,15 +1083,19 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
-          "lyn",
+          "sain",
+          "kent",
+          "serra",
           "erk",
           "matthew",
+          "rebecca",
           "bartre",
           "hector",
-          "guy",
-          "dart",
-          "legault"
+          "priscilla"
         ]
       },
       {
@@ -1013,15 +1140,19 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
-          "lyn",
+          "sain",
+          "kent",
+          "serra",
           "erk",
           "matthew",
+          "rebecca",
           "bartre",
           "hector",
-          "guy",
-          "dart",
-          "legault",
+          "priscilla",
           "ninian"
         ]
       },
@@ -1070,15 +1201,19 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
-          "lyn",
+          "sain",
+          "kent",
+          "serra",
           "erk",
           "matthew",
+          "rebecca",
           "bartre",
           "hector",
-          "guy",
-          "dart",
-          "legault",
+          "priscilla",
           "ninian"
         ]
       },
@@ -1128,15 +1263,19 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
-          "lyn",
+          "sain",
+          "kent",
+          "serra",
           "erk",
           "matthew",
+          "rebecca",
           "bartre",
           "hector",
-          "guy",
-          "dart",
-          "legault",
+          "priscilla",
           "ninian"
         ]
       },
@@ -1186,15 +1325,19 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "optional",
+        "coverage_required": false,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
-          "lyn",
+          "sain",
+          "kent",
+          "serra",
           "erk",
           "matthew",
+          "rebecca",
           "bartre",
           "hector",
-          "guy",
-          "dart",
-          "legault",
+          "priscilla",
           "ninian"
         ]
       },
@@ -1245,15 +1388,19 @@
           "requires_prelude": false,
           "route_choice_id": "linus"
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
-          "lyn",
+          "sain",
+          "kent",
+          "serra",
           "erk",
           "matthew",
+          "rebecca",
           "bartre",
           "hector",
-          "guy",
-          "dart",
-          "legault",
+          "priscilla",
           "ninian",
           "geitz"
         ]
@@ -1307,15 +1454,19 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
-          "lyn",
+          "sain",
+          "kent",
+          "serra",
           "erk",
           "matthew",
+          "rebecca",
           "bartre",
           "hector",
-          "guy",
-          "dart",
-          "legault",
+          "priscilla",
           "ninian",
           "geitz"
         ]
@@ -1371,18 +1522,21 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
-          "lyn",
+          "sain",
+          "kent",
+          "serra",
           "erk",
           "matthew",
+          "rebecca",
           "bartre",
           "hector",
-          "guy",
-          "dart",
-          "legault",
+          "priscilla",
           "ninian",
-          "geitz",
-          "pent"
+          "geitz"
         ]
       },
       {
@@ -1438,18 +1592,21 @@
           "requires_prelude": false,
           "route_choice_id": "kenneth"
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
-          "lyn",
+          "sain",
+          "kent",
+          "serra",
           "erk",
           "matthew",
+          "rebecca",
           "bartre",
           "hector",
-          "guy",
-          "dart",
-          "legault",
+          "priscilla",
           "ninian",
           "geitz",
-          "pent",
           "harken"
         ]
       },
@@ -1506,18 +1663,21 @@
           "requires_prelude": false,
           "route_choice_id": "jerme"
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
-          "lyn",
+          "sain",
+          "kent",
+          "serra",
           "erk",
           "matthew",
+          "rebecca",
           "bartre",
           "hector",
-          "guy",
-          "dart",
-          "legault",
+          "priscilla",
           "ninian",
           "geitz",
-          "pent",
           "harken"
         ]
       },
@@ -1575,18 +1735,21 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
-          "lyn",
+          "sain",
+          "kent",
+          "serra",
           "erk",
           "matthew",
+          "rebecca",
           "bartre",
           "hector",
-          "guy",
-          "dart",
-          "legault",
+          "priscilla",
           "ninian",
           "geitz",
-          "pent",
           "harken"
         ]
       },
@@ -1645,18 +1808,21 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "optional",
+        "coverage_required": false,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
-          "lyn",
+          "sain",
+          "kent",
+          "serra",
           "erk",
           "matthew",
+          "rebecca",
           "bartre",
           "hector",
-          "guy",
-          "dart",
-          "legault",
+          "priscilla",
           "ninian",
           "geitz",
-          "pent",
           "harken"
         ]
       },
@@ -1716,18 +1882,21 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
-          "lyn",
+          "sain",
+          "kent",
+          "serra",
           "erk",
           "matthew",
+          "rebecca",
           "bartre",
           "hector",
-          "guy",
-          "dart",
-          "legault",
+          "priscilla",
           "ninian",
           "geitz",
-          "pent",
           "harken"
         ]
       },
@@ -1786,18 +1955,21 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
-          "lyn",
+          "sain",
+          "kent",
+          "serra",
           "erk",
           "matthew",
           "nils",
+          "rebecca",
           "bartre",
           "hector",
-          "guy",
-          "dart",
-          "legault",
+          "priscilla",
           "geitz",
-          "pent",
           "harken"
         ]
       },
@@ -1856,17 +2028,20 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
-          "lyn",
+          "sain",
+          "kent",
+          "serra",
           "erk",
           "matthew",
+          "rebecca",
           "bartre",
           "hector",
-          "guy",
-          "dart",
-          "legault",
+          "priscilla",
           "geitz",
-          "pent",
           "harken"
         ]
       },
@@ -1926,17 +2101,20 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "exempt",
+        "coverage_required": false,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
-          "lyn",
+          "sain",
+          "kent",
+          "serra",
           "erk",
           "matthew",
+          "rebecca",
           "bartre",
           "hector",
-          "guy",
-          "dart",
-          "legault",
+          "priscilla",
           "geitz",
-          "pent",
           "harken"
         ]
       },
@@ -1998,18 +2176,21 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
-          "lyn",
+          "sain",
+          "kent",
+          "serra",
           "erk",
           "matthew",
           "nils",
+          "rebecca",
           "bartre",
           "hector",
-          "guy",
-          "dart",
-          "legault",
+          "priscilla",
           "geitz",
-          "pent",
           "harken"
         ]
       },
@@ -2070,18 +2251,21 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "optional",
+        "coverage_required": false,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
-          "lyn",
+          "sain",
+          "kent",
+          "serra",
           "erk",
           "matthew",
           "nils",
+          "rebecca",
           "bartre",
           "hector",
-          "guy",
-          "dart",
-          "legault",
+          "priscilla",
           "geitz",
-          "pent",
           "harken"
         ]
       },
@@ -2143,18 +2327,21 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
-          "lyn",
+          "sain",
+          "kent",
+          "serra",
           "erk",
           "matthew",
           "nils",
+          "rebecca",
           "bartre",
           "hector",
-          "guy",
-          "dart",
-          "legault",
+          "priscilla",
           "geitz",
-          "pent",
           "harken"
         ]
       },
@@ -2216,24 +2403,27 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
-          "lyn",
+          "sain",
+          "kent",
+          "serra",
           "erk",
           "matthew",
           "nils",
+          "rebecca",
           "bartre",
           "hector",
-          "guy",
-          "dart",
-          "legault",
+          "priscilla",
           "geitz",
-          "pent",
           "harken"
         ]
       }
     ],
     "class_assignments": [],
-    "coverage_feasible": null,
+    "coverage_feasible": true,
     "drafted": [
       {
         "characters": [
@@ -2241,29 +2431,88 @@
             "affinity": "wind",
             "draft_slot_id": "",
             "free": false,
-            "id": "lyn",
-            "is_lord": true,
-            "name": "Lyn",
+            "id": "sain",
+            "is_lord": false,
+            "name": "Sain",
             "postlude_minimum_clears": 0,
             "postlude_unlock": "",
             "recruitment_chapter_ids": [
-              "lyn:p",
+              "lyn:1",
               "eliwood:15",
               "hector:16"
             ],
             "recruitment_requirement": "",
             "support_partner_ids": [
-              "eliwood",
-              "hector",
-              "florina",
-              "rath",
+              "rebecca",
+              "serra",
+              "priscilla",
               "kent",
-              "wil",
-              "wallace"
+              "fiora",
+              "louise",
+              "isadora"
             ]
           }
         ],
-        "id": "lyn"
+        "id": "sain"
+      },
+      {
+        "characters": [
+          {
+            "affinity": "anima",
+            "draft_slot_id": "",
+            "free": false,
+            "id": "kent",
+            "is_lord": false,
+            "name": "Kent",
+            "postlude_minimum_clears": 0,
+            "postlude_unlock": "",
+            "recruitment_chapter_ids": [
+              "lyn:1",
+              "eliwood:15",
+              "hector:16"
+            ],
+            "recruitment_requirement": "",
+            "support_partner_ids": [
+              "lyn",
+              "sain",
+              "fiora",
+              "farina",
+              "wallace",
+              "heath"
+            ]
+          }
+        ],
+        "id": "kent"
+      },
+      {
+        "characters": [
+          {
+            "affinity": "thunder",
+            "draft_slot_id": "",
+            "free": false,
+            "id": "serra",
+            "is_lord": false,
+            "name": "Serra",
+            "postlude_minimum_clears": 0,
+            "postlude_unlock": "",
+            "recruitment_chapter_ids": [
+              "lyn:5",
+              "eliwood:13",
+              "hector:12"
+            ],
+            "recruitment_requirement": "",
+            "support_partner_ids": [
+              "hector",
+              "oswin",
+              "matthew",
+              "florina",
+              "sain",
+              "lucius",
+              "erk"
+            ]
+          }
+        ],
+        "id": "serra"
       },
       {
         "characters": [
@@ -2367,6 +2616,35 @@
       {
         "characters": [
           {
+            "affinity": "fire",
+            "draft_slot_id": "",
+            "free": false,
+            "id": "rebecca",
+            "is_lord": false,
+            "name": "Rebecca",
+            "postlude_minimum_clears": 0,
+            "postlude_unlock": "",
+            "recruitment_chapter_ids": [
+              "eliwood:11",
+              "hector:12"
+            ],
+            "recruitment_requirement": "",
+            "support_partner_ids": [
+              "lowen",
+              "wil",
+              "sain",
+              "dart",
+              "louise",
+              "raven",
+              "nino"
+            ]
+          }
+        ],
+        "id": "rebecca"
+      },
+      {
+        "characters": [
+          {
             "affinity": "thunder",
             "draft_slot_id": "",
             "free": false,
@@ -2423,83 +2701,33 @@
       {
         "characters": [
           {
-            "affinity": "fire",
+            "affinity": "wind",
             "draft_slot_id": "",
             "free": false,
-            "id": "guy",
+            "id": "priscilla",
             "is_lord": false,
-            "name": "Guy",
+            "name": "Priscilla",
             "postlude_minimum_clears": 0,
             "postlude_unlock": "",
             "recruitment_chapter_ids": [
-              "eliwood:13",
-              "hector:13"
+              "eliwood:14",
+              "eliwood:15",
+              "hector:14",
+              "hector:15"
             ],
             "recruitment_requirement": "",
             "support_partner_ids": [
-              "matthew",
-              "rath",
-              "karel",
-              "priscilla",
-              "louise"
-            ]
-          }
-        ],
-        "id": "guy"
-      },
-      {
-        "characters": [
-          {
-            "affinity": "fire",
-            "draft_slot_id": "",
-            "free": false,
-            "id": "dart",
-            "is_lord": false,
-            "name": "Dart",
-            "postlude_minimum_clears": 0,
-            "postlude_unlock": "",
-            "recruitment_chapter_ids": [
-              "eliwood:18",
-              "hector:19"
-            ],
-            "recruitment_requirement": "",
-            "support_partner_ids": [
-              "rebecca",
-              "wil",
-              "farina",
-              "geitz",
-              "karel"
-            ]
-          }
-        ],
-        "id": "dart"
-      },
-      {
-        "characters": [
-          {
-            "affinity": "ice",
-            "draft_slot_id": "",
-            "free": false,
-            "id": "legault",
-            "is_lord": false,
-            "name": "Legault",
-            "postlude_minimum_clears": 0,
-            "postlude_unlock": "",
-            "recruitment_chapter_ids": [
-              "eliwood:19",
-              "hector:20"
-            ],
-            "recruitment_requirement": "",
-            "support_partner_ids": [
-              "matthew",
-              "nino",
-              "isadora",
-              "jaffar",
+              "oswin",
+              "guy",
+              "erk",
+              "raven",
+              "lucius",
+              "sain",
               "heath"
             ]
           }
         ],
-        "id": "legault"
+        "id": "priscilla"
       },
       {
         "characters": [
@@ -2531,33 +2759,6 @@
       {
         "characters": [
           {
-            "affinity": "ice",
-            "draft_slot_id": "",
-            "free": false,
-            "id": "pent",
-            "is_lord": false,
-            "name": "Pent",
-            "postlude_minimum_clears": 0,
-            "postlude_unlock": "",
-            "recruitment_chapter_ids": [
-              "eliwood:24",
-              "hector:26"
-            ],
-            "recruitment_requirement": "",
-            "support_partner_ids": [
-              "erk",
-              "canas",
-              "fiora",
-              "hawkeye",
-              "louise"
-            ]
-          }
-        ],
-        "id": "pent"
-      },
-      {
-        "characters": [
-          {
             "affinity": "fire",
             "draft_slot_id": "",
             "free": false,
@@ -2584,6 +2785,86 @@
         ],
         "id": "harken"
       }
+    ],
+    "eligible_support_partners": [
+      [
+        "bartre",
+        []
+      ],
+      [
+        "erk",
+        [
+          "priscilla",
+          "serra"
+        ]
+      ],
+      [
+        "geitz",
+        []
+      ],
+      [
+        "harken",
+        []
+      ],
+      [
+        "hector",
+        [
+          "matthew",
+          "serra"
+        ]
+      ],
+      [
+        "kent",
+        [
+          "sain"
+        ]
+      ],
+      [
+        "matthew",
+        [
+          "hector",
+          "serra"
+        ]
+      ],
+      [
+        "nils",
+        []
+      ],
+      [
+        "ninian",
+        []
+      ],
+      [
+        "priscilla",
+        [
+          "erk",
+          "sain"
+        ]
+      ],
+      [
+        "rebecca",
+        [
+          "sain"
+        ]
+      ],
+      [
+        "sain",
+        [
+          "kent",
+          "priscilla",
+          "rebecca",
+          "serra"
+        ]
+      ],
+      [
+        "serra",
+        [
+          "erk",
+          "hector",
+          "matthew",
+          "sain"
+        ]
+      ]
     ],
     "engage": null,
     "fates": null,
@@ -2624,6 +2905,8 @@
     "postlude_unlocks": [],
     "prologue_casualties": null,
     "required_chapters": [],
+    "required_support_character_ids": [],
+    "retainer_ids": [],
     "routes": [
       {
         "compatible_choices": [
@@ -2675,39 +2958,39 @@
     "supports": [
       {
         "affinities": [
-          "thunder",
+          "fire",
           "wind"
         ],
         "bonuses": [
           {
-            "attack": 0,
+            "attack": 1,
             "avoid": 2,
             "critical": 5,
-            "critical_avoid": 5,
+            "critical_avoid": 2,
             "defense": 0,
-            "hit": 2
-          },
-          {
-            "attack": 1,
-            "avoid": 5,
-            "critical": 10,
-            "critical_avoid": 10,
-            "defense": 1,
             "hit": 5
           },
           {
-            "attack": 1,
+            "attack": 2,
+            "avoid": 5,
+            "critical": 10,
+            "critical_avoid": 5,
+            "defense": 0,
+            "hit": 10
+          },
+          {
+            "attack": 3,
             "avoid": 7,
             "critical": 15,
-            "critical_avoid": 15,
-            "defense": 1,
-            "hit": 7
+            "critical_avoid": 7,
+            "defense": 0,
+            "hit": 15
           }
         ],
         "chapter_requirements": null,
         "character_ids": [
-          "hector",
-          "lyn"
+          "rebecca",
+          "sain"
         ],
         "directional": false,
         "maximum_rank": "",
@@ -2757,80 +3040,39 @@
       },
       {
         "affinities": [
-          "wind",
-          "fire"
-        ],
-        "bonuses": [
-          {
-            "attack": 1,
-            "avoid": 2,
-            "critical": 5,
-            "critical_avoid": 2,
-            "defense": 0,
-            "hit": 5
-          },
-          {
-            "attack": 2,
-            "avoid": 5,
-            "critical": 10,
-            "critical_avoid": 5,
-            "defense": 0,
-            "hit": 10
-          },
-          {
-            "attack": 3,
-            "avoid": 7,
-            "critical": 15,
-            "critical_avoid": 7,
-            "defense": 0,
-            "hit": 15
-          }
-        ],
-        "chapter_requirements": null,
-        "character_ids": [
-          "matthew",
-          "guy"
-        ],
-        "directional": false,
-        "maximum_rank": "",
-        "starting_points": 0,
-        "starting_rank": ""
-      },
-      {
-        "affinities": [
-          "wind",
-          "ice"
+          "thunder",
+          "thunder"
         ],
         "bonuses": [
           {
             "attack": 0,
-            "avoid": 2,
-            "critical": 2,
-            "critical_avoid": 5,
-            "defense": 0,
-            "hit": 5
-          },
-          {
-            "attack": 1,
             "avoid": 5,
             "critical": 5,
-            "critical_avoid": 10,
+            "critical_avoid": 5,
             "defense": 1,
-            "hit": 10
+            "hit": 0
           },
           {
-            "attack": 1,
-            "avoid": 7,
-            "critical": 7,
+            "attack": 0,
+            "avoid": 10,
+            "critical": 10,
+            "critical_avoid": 10,
+            "defense": 2,
+            "hit": 0
+          },
+          {
+            "attack": 0,
+            "avoid": 15,
+            "critical": 15,
             "critical_avoid": 15,
-            "defense": 1,
-            "hit": 15
+            "defense": 3,
+            "hit": 0
           }
         ],
         "chapter_requirements": null,
         "character_ids": [
-          "matthew",
-          "legault"
+          "hector",
+          "serra"
         ],
         "directional": false,
         "maximum_rank": "",
@@ -2840,38 +3082,38 @@
       {
         "affinities": [
           "thunder",
-          "ice"
+          "wind"
         ],
         "bonuses": [
           {
             "attack": 0,
-            "avoid": 5,
-            "critical": 2,
+            "avoid": 2,
+            "critical": 5,
             "critical_avoid": 5,
-            "defense": 1,
+            "defense": 0,
             "hit": 2
           },
           {
-            "attack": 0,
-            "avoid": 10,
-            "critical": 5,
+            "attack": 1,
+            "avoid": 5,
+            "critical": 10,
             "critical_avoid": 10,
-            "defense": 2,
+            "defense": 1,
             "hit": 5
           },
           {
-            "attack": 0,
-            "avoid": 15,
-            "critical": 7,
+            "attack": 1,
+            "avoid": 7,
+            "critical": 15,
             "critical_avoid": 15,
-            "defense": 3,
+            "defense": 1,
             "hit": 7
           }
         ],
         "chapter_requirements": null,
         "character_ids": [
-          "erk",
-          "pent"
+          "serra",
+          "matthew"
         ],
         "directional": false,
         "maximum_rank": "",
@@ -2880,7 +3122,48 @@
       },
       {
         "affinities": [
-          "fire",
+          "thunder",
+          "wind"
+        ],
+        "bonuses": [
+          {
+            "attack": 0,
+            "avoid": 2,
+            "critical": 5,
+            "critical_avoid": 5,
+            "defense": 0,
+            "hit": 2
+          },
+          {
+            "attack": 1,
+            "avoid": 5,
+            "critical": 10,
+            "critical_avoid": 10,
+            "defense": 1,
+            "hit": 5
+          },
+          {
+            "attack": 1,
+            "avoid": 7,
+            "critical": 15,
+            "critical_avoid": 15,
+            "defense": 1,
+            "hit": 7
+          }
+        ],
+        "chapter_requirements": null,
+        "character_ids": [
+          "serra",
+          "sain"
+        ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
+        "starting_rank": ""
+      },
+      {
+        "affinities": [
+          "thunder",
           "thunder"
         ],
         "bonuses": [
@@ -2888,31 +3171,154 @@
             "attack": 0,
             "avoid": 5,
             "critical": 5,
-            "critical_avoid": 2,
+            "critical_avoid": 5,
+            "defense": 1,
+            "hit": 0
+          },
+          {
+            "attack": 0,
+            "avoid": 10,
+            "critical": 10,
+            "critical_avoid": 10,
+            "defense": 2,
+            "hit": 0
+          },
+          {
+            "attack": 0,
+            "avoid": 15,
+            "critical": 15,
+            "critical_avoid": 15,
+            "defense": 3,
+            "hit": 0
+          }
+        ],
+        "chapter_requirements": null,
+        "character_ids": [
+          "serra",
+          "erk"
+        ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
+        "starting_rank": ""
+      },
+      {
+        "affinities": [
+          "thunder",
+          "wind"
+        ],
+        "bonuses": [
+          {
+            "attack": 0,
+            "avoid": 2,
+            "critical": 5,
+            "critical_avoid": 5,
             "defense": 0,
             "hit": 2
           },
           {
             "attack": 1,
-            "avoid": 10,
+            "avoid": 5,
             "critical": 10,
-            "critical_avoid": 5,
+            "critical_avoid": 10,
             "defense": 1,
             "hit": 5
           },
           {
             "attack": 1,
-            "avoid": 15,
+            "avoid": 7,
             "critical": 15,
-            "critical_avoid": 7,
+            "critical_avoid": 15,
             "defense": 1,
             "hit": 7
           }
         ],
         "chapter_requirements": null,
         "character_ids": [
-          "dart",
-          "geitz"
+          "erk",
+          "priscilla"
+        ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
+        "starting_rank": ""
+      },
+      {
+        "affinities": [
+          "wind",
+          "wind"
+        ],
+        "bonuses": [
+          {
+            "attack": 1,
+            "avoid": 0,
+            "critical": 5,
+            "critical_avoid": 5,
+            "defense": 0,
+            "hit": 5
+          },
+          {
+            "attack": 2,
+            "avoid": 0,
+            "critical": 10,
+            "critical_avoid": 10,
+            "defense": 0,
+            "hit": 10
+          },
+          {
+            "attack": 3,
+            "avoid": 0,
+            "critical": 15,
+            "critical_avoid": 15,
+            "defense": 0,
+            "hit": 15
+          }
+        ],
+        "chapter_requirements": null,
+        "character_ids": [
+          "priscilla",
+          "sain"
+        ],
+        "directional": false,
+        "maximum_rank": "",
+        "starting_points": 0,
+        "starting_rank": ""
+      },
+      {
+        "affinities": [
+          "anima",
+          "wind"
+        ],
+        "bonuses": [
+          {
+            "attack": 1,
+            "avoid": 2,
+            "critical": 2,
+            "critical_avoid": 5,
+            "defense": 0,
+            "hit": 2
+          },
+          {
+            "attack": 2,
+            "avoid": 5,
+            "critical": 5,
+            "critical_avoid": 10,
+            "defense": 1,
+            "hit": 5
+          },
+          {
+            "attack": 3,
+            "avoid": 7,
+            "critical": 7,
+            "critical_avoid": 15,
+            "defense": 1,
+            "hit": 7
+          }
+        ],
+        "chapter_requirements": null,
+        "character_ids": [
+          "kent",
+          "sain"
         ],
         "directional": false,
         "maximum_rank": "",
@@ -2926,18 +3332,18 @@
   },
   "summary": {
     "character_ids": [
-      "lyn",
+      "sain",
+      "kent",
+      "serra",
       "erk",
       "matthew",
       "nils",
       "ninian",
+      "rebecca",
       "bartre",
       "hector",
-      "guy",
-      "dart",
-      "legault",
+      "priscilla",
       "geitz",
-      "pent",
       "harken",
       "merlinus"
     ],
@@ -2989,17 +3395,17 @@
       "hector:f2"
     ],
     "drafted_names": [
-      "Lyn",
+      "Sain",
+      "Kent",
+      "Serra",
       "Erk",
       "Matthew",
       "Nils/Ninian",
+      "Rebecca",
       "Bartre",
       "Hector",
-      "Guy",
-      "Dart",
-      "Legault",
+      "Priscilla",
       "Geitz",
-      "Pent",
       "Harken"
     ],
     "free_names": [

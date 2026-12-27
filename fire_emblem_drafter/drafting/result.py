@@ -31,10 +31,13 @@ class RouteResult:
 class ChapterCoverage:
     chapter: Chapter
     usable_character_ids: Tuple[str, ...]
+    coverage_required: bool = True
+    coverage_reason: str = "story"
+    scripted_free_character_ids: Tuple[str, ...] = ()
 
     @property
     def covered(self) -> bool:
-        return bool(self.usable_character_ids)
+        return bool(self.usable_character_ids or self.scripted_free_character_ids or self.coverage_reason == "exempt")
 
 
 @dataclass(frozen=True)
@@ -62,6 +65,18 @@ class ClassAssignment:
     earliest_reclass_chapter_id: str = ""
     intermediate_class_ids: Tuple[str, ...] = ()
     promotion_weapon_type: str = ""
+
+    @property
+    def final_class_id(self) -> str:
+        return self.promotion_class_id or self.assigned_class_id
+
+    @property
+    def development_class_ids(self) -> Tuple[str, ...]:
+        if self.promotion_class_id:
+            path = (self.canon_class_id, self.assigned_class_id, *self.intermediate_class_ids, self.promotion_class_id)
+        else:
+            path = (self.canon_class_id, *self.intermediate_class_ids, self.assigned_class_id)
+        return tuple(dict.fromkeys(class_id for class_id in path if class_id))
 
 
 @dataclass(frozen=True)
@@ -491,6 +506,9 @@ class DraftResult:
     three_houses: Optional[ThreeHousesDetails] = None
     engage: Optional[EngageDetails] = None
     fortunes_weave: Optional[FortuneDetails] = None
+    retainer_ids: Tuple[str, ...] = ()
+    eligible_support_partners: Tuple[Tuple[str, Tuple[str, ...]], ...] = ()
+    required_support_character_ids: Tuple[str, ...] = ()
 
     @property
     def team_size(self) -> int:
