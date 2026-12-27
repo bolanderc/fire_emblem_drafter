@@ -16,7 +16,8 @@ class FatesTests(unittest.TestCase):
                 result = draft(FE14, FE14Options(campaign, 12, seed=42))
                 self.assertEqual(result.team_size, 12)
                 self.assertTrue(result.coverage_feasible)
-                self.assertIn("corrin", {character.id for character in result.characters})
+                self.assertEqual(next(row for row in result.chapter_coverage if row.chapter.number == "0").scripted_free_character_ids, ("corrin",))
+                self.assertTrue(all(row.covered for row in result.chapter_coverage if row.coverage_required))
                 self.assertEqual(29, sum(not report.chapter.optional for report in result.chapter_coverage))
                 self.assertTrue(validate_fates_relationships(result, complete=False))
         result = draft(FE14, FE14Options("conquest", 4, require_lords=True,
@@ -151,7 +152,7 @@ class FatesTests(unittest.TestCase):
         for changes in ({"avatar_gender": "unknown"}, {"avatar_talent": "songstress"},
                         {"lord_scope": "unknown"}, {"parent_draft_policy": "unknown"},
                         {"owned_campaign_count": 0}, {"route_choices": {"shura": "kill"}},
-                        {"required_marriages": (("corrin",),)}, {"excluded_characters": ("corrin",)},
+                        {"required_marriages": (("corrin",),)}, {"require_lords": True, "excluded_characters": ("corrin",)},
                         {"include_children": False, "required_characters": ("kana",)}):
             with self.subTest(changes=changes), self.assertRaises(ValueError):
                 draft(FE14, replace(options, **changes))

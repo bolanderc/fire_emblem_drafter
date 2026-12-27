@@ -2,7 +2,9 @@
   "options": {
     "both_routes_cleared": false,
     "campaign": "creature-campaign",
+    "campaign_pool": null,
     "completed_story_clears": 1,
+    "coverage_scope": "required",
     "difficulty": "normal",
     "excluded_characters": [],
     "include_gaidens": false,
@@ -16,6 +18,8 @@
     "randomize_classes": false,
     "require_chapter_coverage": true,
     "require_lords": false,
+    "require_recruit_supports": false,
+    "require_retainers": false,
     "required_characters": [
       "lyon"
     ],
@@ -78,6 +82,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "moulder",
           "ross",
@@ -139,6 +146,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "moulder",
           "ross",
@@ -200,6 +210,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "moulder",
           "ross",
@@ -261,6 +274,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "moulder",
           "ross",
@@ -322,6 +338,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "moulder",
           "ross",
@@ -383,6 +402,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "moulder",
           "ross",
@@ -444,6 +466,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "moulder",
           "ross",
@@ -505,6 +530,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "moulder",
           "ross",
@@ -566,6 +594,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "moulder",
           "ross",
@@ -627,6 +658,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "moulder",
           "ross",
@@ -688,6 +722,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "moulder",
           "ross",
@@ -749,6 +786,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "moulder",
           "ross",
@@ -810,6 +850,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "moulder",
           "ross",
@@ -871,6 +914,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "moulder",
           "ross",
@@ -932,6 +978,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "moulder",
           "ross",
@@ -993,6 +1042,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "moulder",
           "ross",
@@ -1054,6 +1106,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "moulder",
           "ross",
@@ -1115,6 +1170,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "moulder",
           "ross",
@@ -1238,7 +1296,7 @@
         "promotion_weapon_type": ""
       }
     ],
-    "coverage_feasible": null,
+    "coverage_feasible": true,
     "drafted": [
       {
         "characters": [
@@ -1538,6 +1596,72 @@
         "id": "lyon"
       }
     ],
+    "eligible_support_partners": [
+      [
+        "colm",
+        [
+          "marisa",
+          "moulder"
+        ]
+      ],
+      [
+        "dozla",
+        []
+      ],
+      [
+        "duessel",
+        []
+      ],
+      [
+        "fado",
+        []
+      ],
+      [
+        "ismaire",
+        []
+      ],
+      [
+        "joshua",
+        [
+          "marisa"
+        ]
+      ],
+      [
+        "lyon",
+        []
+      ],
+      [
+        "marisa",
+        [
+          "colm",
+          "joshua",
+          "tana",
+          "tethys"
+        ]
+      ],
+      [
+        "moulder",
+        [
+          "colm"
+        ]
+      ],
+      [
+        "ross",
+        []
+      ],
+      [
+        "tana",
+        [
+          "marisa"
+        ]
+      ],
+      [
+        "tethys",
+        [
+          "marisa"
+        ]
+      ]
+    ],
     "engage": null,
     "fates": null,
     "fortunes_weave": null,
@@ -1562,6 +1686,8 @@
     ],
     "prologue_casualties": null,
     "required_chapters": [],
+    "required_support_character_ids": [],
+    "retainer_ids": [],
     "routes": [],
     "supports": [
       {

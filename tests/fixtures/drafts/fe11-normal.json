@@ -2,7 +2,9 @@
   "options": {
     "both_routes_cleared": false,
     "campaign": "normal",
+    "campaign_pool": null,
     "completed_story_clears": 1,
+    "coverage_scope": "required",
     "difficulty": "normal",
     "excluded_characters": [],
     "include_gaidens": false,
@@ -16,6 +18,8 @@
     "randomize_classes": false,
     "require_chapter_coverage": true,
     "require_lords": false,
+    "require_recruit_supports": false,
+    "require_retainers": false,
     "required_characters": [
       "frey",
       "norne"
@@ -47,9 +51,12 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
-        "usable_character_ids": [
+        "coverage_reason": "exempt",
+        "coverage_required": false,
+        "scripted_free_character_ids": [
           "marth"
-        ]
+        ],
+        "usable_character_ids": []
       },
       {
         "chapter": {
@@ -70,8 +77,12 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "exempt",
+        "coverage_required": false,
+        "scripted_free_character_ids": [
+          "marth"
+        ],
         "usable_character_ids": [
-          "marth",
           "frey"
         ]
       },
@@ -96,8 +107,12 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "exempt",
+        "coverage_required": false,
+        "scripted_free_character_ids": [
+          "marth"
+        ],
         "usable_character_ids": [
-          "marth",
           "frey"
         ]
       },
@@ -123,9 +138,14 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "exempt",
+        "coverage_required": false,
+        "scripted_free_character_ids": [
+          "marth"
+        ],
         "usable_character_ids": [
-          "marth",
-          "frey"
+          "frey",
+          "gordin"
         ]
       },
       {
@@ -133,8 +153,8 @@
           "available_character_ids": [
             "marth",
             "frey",
-            "cain",
-            "jagen",
+            "abel",
+            "gordin",
             "draug",
             "norne",
             "caeda",
@@ -152,9 +172,12 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
-          "marth",
           "frey",
+          "gordin",
           "norne"
         ]
       },
@@ -163,8 +186,8 @@
           "available_character_ids": [
             "marth",
             "frey",
-            "cain",
-            "jagen",
+            "abel",
+            "gordin",
             "draug",
             "norne",
             "caeda",
@@ -188,11 +211,15 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
-          "marth",
           "frey",
+          "gordin",
           "norne",
-          "barst"
+          "barst",
+          "bord"
         ]
       },
       {
@@ -200,8 +227,8 @@
           "available_character_ids": [
             "marth",
             "frey",
-            "cain",
-            "jagen",
+            "abel",
+            "gordin",
             "draug",
             "norne",
             "caeda",
@@ -228,12 +255,16 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
-          "marth",
           "frey",
+          "gordin",
           "norne",
           "barst",
-          "lena"
+          "bord",
+          "navarre"
         ]
       },
       {
@@ -241,8 +272,8 @@
           "available_character_ids": [
             "marth",
             "frey",
-            "cain",
-            "jagen",
+            "abel",
+            "gordin",
             "draug",
             "norne",
             "caeda",
@@ -271,12 +302,16 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
-          "marth",
           "frey",
+          "gordin",
           "norne",
           "barst",
-          "lena"
+          "bord",
+          "navarre"
         ]
       },
       {
@@ -284,8 +319,8 @@
           "available_character_ids": [
             "marth",
             "frey",
-            "cain",
-            "jagen",
+            "abel",
+            "gordin",
             "draug",
             "norne",
             "caeda",
@@ -320,14 +355,16 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
-          "marth",
           "frey",
+          "gordin",
           "norne",
           "barst",
-          "lena",
-          "wolf",
-          "vyland"
+          "bord",
+          "navarre"
         ]
       },
       {
@@ -335,8 +372,8 @@
           "available_character_ids": [
             "marth",
             "frey",
-            "cain",
-            "jagen",
+            "abel",
+            "gordin",
             "draug",
             "norne",
             "caeda",
@@ -372,14 +409,16 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
-          "marth",
           "frey",
+          "gordin",
           "norne",
           "barst",
-          "lena",
-          "wolf",
-          "vyland"
+          "bord",
+          "navarre"
         ]
       },
       {
@@ -387,8 +426,8 @@
           "available_character_ids": [
             "marth",
             "frey",
-            "cain",
-            "jagen",
+            "abel",
+            "gordin",
             "draug",
             "norne",
             "caeda",
@@ -425,14 +464,16 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
-          "marth",
           "frey",
+          "gordin",
           "norne",
           "barst",
-          "lena",
-          "wolf",
-          "vyland"
+          "bord",
+          "navarre"
         ]
       },
       {
@@ -440,8 +481,8 @@
           "available_character_ids": [
             "marth",
             "frey",
-            "cain",
-            "jagen",
+            "abel",
+            "gordin",
             "draug",
             "norne",
             "caeda",
@@ -481,14 +522,16 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
-          "marth",
           "frey",
+          "gordin",
           "norne",
           "barst",
-          "lena",
-          "wolf",
-          "vyland"
+          "bord",
+          "navarre"
         ]
       },
       {
@@ -496,8 +539,8 @@
           "available_character_ids": [
             "marth",
             "frey",
-            "cain",
-            "jagen",
+            "abel",
+            "gordin",
             "draug",
             "norne",
             "caeda",
@@ -538,14 +581,16 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
-          "marth",
           "frey",
+          "gordin",
           "norne",
           "barst",
-          "lena",
-          "wolf",
-          "vyland"
+          "bord",
+          "navarre"
         ]
       },
       {
@@ -553,8 +598,8 @@
           "available_character_ids": [
             "marth",
             "frey",
-            "cain",
-            "jagen",
+            "abel",
+            "gordin",
             "draug",
             "norne",
             "caeda",
@@ -597,15 +642,17 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
-          "marth",
           "frey",
+          "gordin",
           "norne",
           "barst",
-          "lena",
-          "wolf",
-          "vyland",
-          "minerva"
+          "bord",
+          "navarre",
+          "maria"
         ]
       },
       {
@@ -613,8 +660,8 @@
           "available_character_ids": [
             "marth",
             "frey",
-            "cain",
-            "jagen",
+            "abel",
+            "gordin",
             "draug",
             "norne",
             "caeda",
@@ -659,16 +706,17 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
-          "marth",
           "frey",
+          "gordin",
           "norne",
           "barst",
-          "lena",
-          "wolf",
-          "vyland",
-          "minerva",
-          "linde"
+          "bord",
+          "navarre",
+          "maria"
         ]
       },
       {
@@ -676,8 +724,8 @@
           "available_character_ids": [
             "marth",
             "frey",
-            "cain",
-            "jagen",
+            "abel",
+            "gordin",
             "draug",
             "norne",
             "caeda",
@@ -727,17 +775,19 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
-          "marth",
           "frey",
+          "gordin",
           "norne",
           "barst",
-          "lena",
-          "wolf",
-          "vyland",
-          "minerva",
-          "linde",
-          "dolph"
+          "bord",
+          "navarre",
+          "maria",
+          "midia",
+          "boah"
         ]
       },
       {
@@ -745,8 +795,8 @@
           "available_character_ids": [
             "marth",
             "frey",
-            "cain",
-            "jagen",
+            "abel",
+            "gordin",
             "draug",
             "norne",
             "caeda",
@@ -798,18 +848,19 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
-          "marth",
           "frey",
+          "gordin",
           "norne",
           "barst",
-          "lena",
-          "wolf",
-          "vyland",
-          "minerva",
-          "linde",
-          "dolph",
-          "astram"
+          "bord",
+          "navarre",
+          "maria",
+          "midia",
+          "boah"
         ]
       },
       {
@@ -817,8 +868,8 @@
           "available_character_ids": [
             "marth",
             "frey",
-            "cain",
-            "jagen",
+            "abel",
+            "gordin",
             "draug",
             "norne",
             "caeda",
@@ -872,18 +923,19 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
-          "marth",
           "frey",
+          "gordin",
           "norne",
           "barst",
-          "lena",
-          "wolf",
-          "vyland",
-          "minerva",
-          "linde",
-          "dolph",
-          "astram",
+          "bord",
+          "navarre",
+          "maria",
+          "midia",
+          "boah",
           "catria"
         ]
       },
@@ -892,8 +944,8 @@
           "available_character_ids": [
             "marth",
             "frey",
-            "cain",
-            "jagen",
+            "abel",
+            "gordin",
             "draug",
             "norne",
             "caeda",
@@ -947,18 +999,19 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
-          "marth",
           "frey",
+          "gordin",
           "norne",
           "barst",
-          "lena",
-          "wolf",
-          "vyland",
-          "minerva",
-          "linde",
-          "dolph",
-          "astram",
+          "bord",
+          "navarre",
+          "maria",
+          "midia",
+          "boah",
           "catria"
         ]
       },
@@ -967,8 +1020,8 @@
           "available_character_ids": [
             "marth",
             "frey",
-            "cain",
-            "jagen",
+            "abel",
+            "gordin",
             "draug",
             "norne",
             "caeda",
@@ -1025,19 +1078,21 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
-          "marth",
           "frey",
+          "gordin",
           "norne",
           "barst",
-          "lena",
-          "wolf",
-          "vyland",
-          "minerva",
-          "linde",
-          "dolph",
-          "astram",
-          "catria"
+          "bord",
+          "navarre",
+          "maria",
+          "midia",
+          "boah",
+          "catria",
+          "xane"
         ]
       },
       {
@@ -1045,8 +1100,8 @@
           "available_character_ids": [
             "marth",
             "frey",
-            "cain",
-            "jagen",
+            "abel",
+            "gordin",
             "draug",
             "norne",
             "caeda",
@@ -1103,19 +1158,21 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
-          "marth",
           "frey",
+          "gordin",
           "norne",
           "barst",
-          "lena",
-          "wolf",
-          "vyland",
-          "minerva",
-          "linde",
-          "dolph",
-          "astram",
-          "catria"
+          "bord",
+          "navarre",
+          "maria",
+          "midia",
+          "boah",
+          "catria",
+          "xane"
         ]
       },
       {
@@ -1123,8 +1180,8 @@
           "available_character_ids": [
             "marth",
             "frey",
-            "cain",
-            "jagen",
+            "abel",
+            "gordin",
             "draug",
             "norne",
             "caeda",
@@ -1182,19 +1239,21 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
-          "marth",
           "frey",
+          "gordin",
           "norne",
           "barst",
-          "lena",
-          "wolf",
-          "vyland",
-          "minerva",
-          "linde",
-          "dolph",
-          "astram",
-          "catria"
+          "bord",
+          "navarre",
+          "maria",
+          "midia",
+          "boah",
+          "catria",
+          "xane"
         ]
       },
       {
@@ -1202,8 +1261,8 @@
           "available_character_ids": [
             "marth",
             "frey",
-            "cain",
-            "jagen",
+            "abel",
+            "gordin",
             "draug",
             "norne",
             "caeda",
@@ -1262,19 +1321,22 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
-          "marth",
           "frey",
+          "gordin",
           "norne",
           "barst",
-          "lena",
-          "wolf",
-          "vyland",
-          "minerva",
-          "linde",
-          "dolph",
-          "astram",
-          "catria"
+          "bord",
+          "navarre",
+          "maria",
+          "midia",
+          "boah",
+          "catria",
+          "xane",
+          "tiki"
         ]
       },
       {
@@ -1282,8 +1344,8 @@
           "available_character_ids": [
             "marth",
             "frey",
-            "cain",
-            "jagen",
+            "abel",
+            "gordin",
             "draug",
             "norne",
             "caeda",
@@ -1343,19 +1405,22 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
-          "marth",
           "frey",
+          "gordin",
           "norne",
           "barst",
-          "lena",
-          "wolf",
-          "vyland",
-          "minerva",
-          "linde",
-          "dolph",
-          "astram",
-          "catria"
+          "bord",
+          "navarre",
+          "maria",
+          "midia",
+          "boah",
+          "catria",
+          "xane",
+          "tiki"
         ]
       },
       {
@@ -1363,8 +1428,8 @@
           "available_character_ids": [
             "marth",
             "frey",
-            "cain",
-            "jagen",
+            "abel",
+            "gordin",
             "draug",
             "norne",
             "caeda",
@@ -1424,19 +1489,22 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
-          "marth",
           "frey",
+          "gordin",
           "norne",
           "barst",
-          "lena",
-          "wolf",
-          "vyland",
-          "minerva",
-          "linde",
-          "dolph",
-          "astram",
-          "catria"
+          "bord",
+          "navarre",
+          "maria",
+          "midia",
+          "boah",
+          "catria",
+          "xane",
+          "tiki"
         ]
       },
       {
@@ -1444,8 +1512,8 @@
           "available_character_ids": [
             "marth",
             "frey",
-            "cain",
-            "jagen",
+            "abel",
+            "gordin",
             "draug",
             "norne",
             "caeda",
@@ -1505,19 +1573,22 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
-          "marth",
           "frey",
+          "gordin",
           "norne",
           "barst",
-          "lena",
-          "wolf",
-          "vyland",
-          "minerva",
-          "linde",
-          "dolph",
-          "astram",
-          "catria"
+          "bord",
+          "navarre",
+          "maria",
+          "midia",
+          "boah",
+          "catria",
+          "xane",
+          "tiki"
         ]
       },
       {
@@ -1525,8 +1596,8 @@
           "available_character_ids": [
             "marth",
             "frey",
-            "cain",
-            "jagen",
+            "abel",
+            "gordin",
             "draug",
             "norne",
             "caeda",
@@ -1586,19 +1657,22 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
-          "marth",
           "frey",
+          "gordin",
           "norne",
           "barst",
-          "lena",
-          "wolf",
-          "vyland",
-          "minerva",
-          "linde",
-          "dolph",
-          "astram",
-          "catria"
+          "bord",
+          "navarre",
+          "maria",
+          "midia",
+          "boah",
+          "catria",
+          "xane",
+          "tiki"
         ]
       },
       {
@@ -1606,8 +1680,8 @@
           "available_character_ids": [
             "marth",
             "frey",
-            "cain",
-            "jagen",
+            "abel",
+            "gordin",
             "draug",
             "norne",
             "caeda",
@@ -1668,19 +1742,22 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
-          "marth",
           "frey",
+          "gordin",
           "norne",
           "barst",
-          "lena",
-          "wolf",
-          "vyland",
-          "minerva",
-          "linde",
-          "dolph",
-          "astram",
-          "catria"
+          "bord",
+          "navarre",
+          "maria",
+          "midia",
+          "boah",
+          "catria",
+          "xane",
+          "tiki"
         ]
       },
       {
@@ -1688,8 +1765,8 @@
           "available_character_ids": [
             "marth",
             "frey",
-            "cain",
-            "jagen",
+            "abel",
+            "gordin",
             "draug",
             "norne",
             "caeda",
@@ -1751,32 +1828,26 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
-          "marth",
           "frey",
+          "gordin",
           "norne",
           "barst",
-          "lena",
-          "wolf",
-          "vyland",
-          "minerva",
-          "linde",
-          "dolph",
-          "astram",
-          "catria"
+          "bord",
+          "navarre",
+          "maria",
+          "midia",
+          "boah",
+          "catria",
+          "xane",
+          "tiki"
         ]
       }
     ],
     "class_assignments": [
-      {
-        "assigned_class_id": "lord",
-        "canon_class_id": "lord",
-        "character_id": "marth",
-        "earliest_reclass_chapter_id": "",
-        "intermediate_class_ids": [],
-        "promotion_class_id": "",
-        "promotion_weapon_type": ""
-      },
       {
         "assigned_class_id": "cavalier",
         "canon_class_id": "cavalier",
@@ -1784,6 +1855,15 @@
         "earliest_reclass_chapter_id": "normal:4",
         "intermediate_class_ids": [],
         "promotion_class_id": "paladin",
+        "promotion_weapon_type": ""
+      },
+      {
+        "assigned_class_id": "archer",
+        "canon_class_id": "archer",
+        "character_id": "gordin",
+        "earliest_reclass_chapter_id": "normal:4",
+        "intermediate_class_ids": [],
+        "promotion_class_id": "sniper",
         "promotion_weapon_type": ""
       },
       {
@@ -1805,64 +1885,46 @@
         "promotion_weapon_type": ""
       },
       {
+        "assigned_class_id": "fighter",
+        "canon_class_id": "fighter",
+        "character_id": "bord",
+        "earliest_reclass_chapter_id": "normal:4",
+        "intermediate_class_ids": [],
+        "promotion_class_id": "warrior",
+        "promotion_weapon_type": ""
+      },
+      {
+        "assigned_class_id": "myrmidon",
+        "canon_class_id": "myrmidon",
+        "character_id": "navarre",
+        "earliest_reclass_chapter_id": "normal:4",
+        "intermediate_class_ids": [],
+        "promotion_class_id": "swordmaster",
+        "promotion_weapon_type": ""
+      },
+      {
         "assigned_class_id": "cleric",
         "canon_class_id": "cleric",
-        "character_id": "lena",
-        "earliest_reclass_chapter_id": "normal:4",
+        "character_id": "maria",
+        "earliest_reclass_chapter_id": "normal:11",
         "intermediate_class_ids": [],
         "promotion_class_id": "bishop",
         "promotion_weapon_type": ""
       },
       {
-        "assigned_class_id": "horseman",
-        "canon_class_id": "horseman",
-        "character_id": "wolf",
-        "earliest_reclass_chapter_id": "normal:6",
-        "intermediate_class_ids": [],
-        "promotion_class_id": "",
-        "promotion_weapon_type": ""
-      },
-      {
-        "assigned_class_id": "cavalier",
-        "canon_class_id": "cavalier",
-        "character_id": "vyland",
-        "earliest_reclass_chapter_id": "normal:6",
-        "intermediate_class_ids": [],
-        "promotion_class_id": "paladin",
-        "promotion_weapon_type": ""
-      },
-      {
-        "assigned_class_id": "dracoknight",
-        "canon_class_id": "dracoknight",
-        "character_id": "minerva",
-        "earliest_reclass_chapter_id": "normal:11",
-        "intermediate_class_ids": [],
-        "promotion_class_id": "",
-        "promotion_weapon_type": ""
-      },
-      {
-        "assigned_class_id": "mage",
-        "canon_class_id": "mage",
-        "character_id": "linde",
-        "earliest_reclass_chapter_id": "normal:12",
-        "intermediate_class_ids": [],
-        "promotion_class_id": "sage",
-        "promotion_weapon_type": ""
-      },
-      {
-        "assigned_class_id": "knight",
-        "canon_class_id": "knight",
-        "character_id": "dolph",
+        "assigned_class_id": "paladin",
+        "canon_class_id": "paladin",
+        "character_id": "midia",
         "earliest_reclass_chapter_id": "normal:13",
         "intermediate_class_ids": [],
-        "promotion_class_id": "general",
+        "promotion_class_id": "",
         "promotion_weapon_type": ""
       },
       {
-        "assigned_class_id": "hero",
-        "canon_class_id": "hero",
-        "character_id": "astram",
-        "earliest_reclass_chapter_id": "normal:14",
+        "assigned_class_id": "bishop",
+        "canon_class_id": "bishop",
+        "character_id": "boah",
+        "earliest_reclass_chapter_id": "normal:13",
         "intermediate_class_ids": [],
         "promotion_class_id": "",
         "promotion_weapon_type": ""
@@ -1875,65 +1937,28 @@
         "intermediate_class_ids": [],
         "promotion_class_id": "dracoknight",
         "promotion_weapon_type": ""
+      },
+      {
+        "assigned_class_id": "freelancer",
+        "canon_class_id": "freelancer",
+        "character_id": "xane",
+        "earliest_reclass_chapter_id": "",
+        "intermediate_class_ids": [],
+        "promotion_class_id": "",
+        "promotion_weapon_type": ""
+      },
+      {
+        "assigned_class_id": "manakete",
+        "canon_class_id": "manakete",
+        "character_id": "tiki",
+        "earliest_reclass_chapter_id": "",
+        "intermediate_class_ids": [],
+        "promotion_class_id": "",
+        "promotion_weapon_type": ""
       }
     ],
-    "coverage_feasible": null,
+    "coverage_feasible": true,
     "drafted": [
-      {
-        "characters": [
-          {
-            "affinity": "",
-            "draft_slot_id": "",
-            "free": false,
-            "id": "marth",
-            "is_lord": true,
-            "name": "Marth",
-            "postlude_minimum_clears": 0,
-            "postlude_unlock": "",
-            "recruitment_chapter_ids": [
-              "normal:p1",
-              "hard:1"
-            ],
-            "recruitment_requirement": "",
-            "support_partner_ids": [
-              "caeda",
-              "elice",
-              "frey",
-              "abel",
-              "cain",
-              "jagen",
-              "gordin",
-              "draug",
-              "norne",
-              "wrys",
-              "castor",
-              "darros",
-              "merric",
-              "hardin",
-              "wendell",
-              "rickard",
-              "athena",
-              "jeorge",
-              "maria",
-              "minerva",
-              "linde",
-              "boah",
-              "horace",
-              "beck",
-              "catria",
-              "arran",
-              "samson",
-              "xane",
-              "etzel",
-              "tiki",
-              "ymir",
-              "nagi",
-              "gotoh"
-            ]
-          }
-        ],
-        "id": "marth"
-      },
       {
         "characters": [
           {
@@ -1957,6 +1982,31 @@
           }
         ],
         "id": "frey"
+      },
+      {
+        "characters": [
+          {
+            "affinity": "",
+            "draft_slot_id": "",
+            "free": false,
+            "id": "gordin",
+            "is_lord": false,
+            "name": "Gordin",
+            "postlude_minimum_clears": 0,
+            "postlude_unlock": "",
+            "recruitment_chapter_ids": [
+              "normal:p4",
+              "hard:1"
+            ],
+            "recruitment_requirement": "",
+            "support_partner_ids": [
+              "marth",
+              "draug",
+              "norne"
+            ]
+          }
+        ],
+        "id": "gordin"
       },
       {
         "characters": [
@@ -2013,9 +2063,34 @@
             "affinity": "",
             "draft_slot_id": "",
             "free": false,
-            "id": "lena",
+            "id": "bord",
             "is_lord": false,
-            "name": "Lena",
+            "name": "Bord",
+            "postlude_minimum_clears": 0,
+            "postlude_unlock": "",
+            "recruitment_chapter_ids": [
+              "normal:2",
+              "hard:2"
+            ],
+            "recruitment_requirement": "",
+            "support_partner_ids": [
+              "barst",
+              "ogma",
+              "cord"
+            ]
+          }
+        ],
+        "id": "bord"
+      },
+      {
+        "characters": [
+          {
+            "affinity": "",
+            "draft_slot_id": "",
+            "free": false,
+            "id": "navarre",
+            "is_lord": false,
+            "name": "Navarre",
             "postlude_minimum_clears": 0,
             "postlude_unlock": "",
             "recruitment_chapter_ids": [
@@ -2024,13 +2099,12 @@
             ],
             "recruitment_requirement": "",
             "support_partner_ids": [
-              "julian",
-              "matthis",
-              "jake"
+              "ogma",
+              "caeda"
             ]
           }
         ],
-        "id": "lena"
+        "id": "navarre"
       },
       {
         "characters": [
@@ -2038,98 +2112,24 @@
             "affinity": "",
             "draft_slot_id": "",
             "free": false,
-            "id": "wolf",
+            "id": "maria",
             "is_lord": false,
-            "name": "Wolf",
-            "postlude_minimum_clears": 0,
-            "postlude_unlock": "",
-            "recruitment_chapter_ids": [
-              "normal:5",
-              "hard:5"
-            ],
-            "recruitment_requirement": "",
-            "support_partner_ids": [
-              "hardin"
-            ]
-          }
-        ],
-        "id": "wolf"
-      },
-      {
-        "characters": [
-          {
-            "affinity": "",
-            "draft_slot_id": "",
-            "free": false,
-            "id": "vyland",
-            "is_lord": false,
-            "name": "Vyland",
-            "postlude_minimum_clears": 0,
-            "postlude_unlock": "",
-            "recruitment_chapter_ids": [
-              "normal:5",
-              "hard:5"
-            ],
-            "recruitment_requirement": "",
-            "support_partner_ids": [
-              "hardin"
-            ]
-          }
-        ],
-        "id": "vyland"
-      },
-      {
-        "characters": [
-          {
-            "affinity": "",
-            "draft_slot_id": "",
-            "free": false,
-            "id": "minerva",
-            "is_lord": false,
-            "name": "Minerva",
+            "name": "Maria",
             "postlude_minimum_clears": 0,
             "postlude_unlock": "",
             "recruitment_chapter_ids": [
               "normal:10",
               "hard:10"
             ],
-            "recruitment_requirement": "Recruit Maria first, then speak to Minerva with Marth",
-            "support_partner_ids": [
-              "maria",
-              "marth",
-              "jake",
-              "palla",
-              "catria",
-              "est"
-            ]
-          }
-        ],
-        "id": "minerva"
-      },
-      {
-        "characters": [
-          {
-            "affinity": "",
-            "draft_slot_id": "",
-            "free": false,
-            "id": "linde",
-            "is_lord": false,
-            "name": "Linde",
-            "postlude_minimum_clears": 0,
-            "postlude_unlock": "",
-            "recruitment_chapter_ids": [
-              "normal:11",
-              "hard:11"
-            ],
             "recruitment_requirement": "",
             "support_partner_ids": [
               "marth",
-              "merric",
+              "minerva",
               "jake"
             ]
           }
         ],
-        "id": "linde"
+        "id": "maria"
       },
       {
         "characters": [
@@ -2137,9 +2137,36 @@
             "affinity": "",
             "draft_slot_id": "",
             "free": false,
-            "id": "dolph",
+            "id": "midia",
             "is_lord": false,
-            "name": "Dolph",
+            "name": "Midia",
+            "postlude_minimum_clears": 0,
+            "postlude_unlock": "",
+            "recruitment_chapter_ids": [
+              "normal:12",
+              "hard:12"
+            ],
+            "recruitment_requirement": "",
+            "support_partner_ids": [
+              "astram",
+              "boah",
+              "dolph",
+              "macellan",
+              "tomas"
+            ]
+          }
+        ],
+        "id": "midia"
+      },
+      {
+        "characters": [
+          {
+            "affinity": "",
+            "draft_slot_id": "",
+            "free": false,
+            "id": "boah",
+            "is_lord": false,
+            "name": "Boah",
             "postlude_minimum_clears": 0,
             "postlude_unlock": "",
             "recruitment_chapter_ids": [
@@ -2149,37 +2176,15 @@
             "recruitment_requirement": "",
             "support_partner_ids": [
               "midia",
+              "dolph",
               "macellan",
               "tomas",
-              "boah"
+              "marth",
+              "astram"
             ]
           }
         ],
-        "id": "dolph"
-      },
-      {
-        "characters": [
-          {
-            "affinity": "",
-            "draft_slot_id": "",
-            "free": false,
-            "id": "astram",
-            "is_lord": false,
-            "name": "Astram",
-            "postlude_minimum_clears": 0,
-            "postlude_unlock": "",
-            "recruitment_chapter_ids": [
-              "normal:13",
-              "hard:13"
-            ],
-            "recruitment_requirement": "Recruit Astram with Midia",
-            "support_partner_ids": [
-              "midia",
-              "boah"
-            ]
-          }
-        ],
-        "id": "astram"
+        "id": "boah"
       },
       {
         "characters": [
@@ -2206,7 +2211,127 @@
           }
         ],
         "id": "catria"
+      },
+      {
+        "characters": [
+          {
+            "affinity": "",
+            "draft_slot_id": "",
+            "free": false,
+            "id": "xane",
+            "is_lord": false,
+            "name": "Xane",
+            "postlude_minimum_clears": 0,
+            "postlude_unlock": "",
+            "recruitment_chapter_ids": [
+              "normal:16",
+              "hard:16"
+            ],
+            "recruitment_requirement": "",
+            "support_partner_ids": [
+              "tiki",
+              "marth",
+              "nagi"
+            ]
+          }
+        ],
+        "id": "xane"
+      },
+      {
+        "characters": [
+          {
+            "affinity": "",
+            "draft_slot_id": "",
+            "free": false,
+            "id": "tiki",
+            "is_lord": false,
+            "name": "Tiki",
+            "postlude_minimum_clears": 0,
+            "postlude_unlock": "",
+            "recruitment_chapter_ids": [
+              "normal:19",
+              "hard:19"
+            ],
+            "recruitment_requirement": "Recruit Tiki with Bantu",
+            "support_partner_ids": [
+              "bantu",
+              "xane",
+              "marth"
+            ]
+          }
+        ],
+        "id": "tiki"
       }
+    ],
+    "eligible_support_partners": [
+      [
+        "barst",
+        [
+          "bord"
+        ]
+      ],
+      [
+        "boah",
+        [
+          "midia"
+        ]
+      ],
+      [
+        "bord",
+        [
+          "barst"
+        ]
+      ],
+      [
+        "catria",
+        [
+          "frey"
+        ]
+      ],
+      [
+        "frey",
+        [
+          "catria"
+        ]
+      ],
+      [
+        "gordin",
+        [
+          "norne"
+        ]
+      ],
+      [
+        "maria",
+        []
+      ],
+      [
+        "midia",
+        [
+          "boah"
+        ]
+      ],
+      [
+        "navarre",
+        []
+      ],
+      [
+        "norne",
+        [
+          "gordin"
+        ]
+      ],
+      [
+        "tiki",
+        [
+          "xane"
+        ]
+      ],
+      [
+        "xane",
+        [
+          "tiki"
+        ]
+      ]
     ],
     "engage": null,
     "fates": null,
@@ -2219,11 +2344,13 @@
     "postlude_unlocks": [],
     "prologue_casualties": {
       "additional_loss_character_ids": [
-        "abel"
+        "jagen"
       ],
-      "decoy_character_id": "gordin"
+      "decoy_character_id": "cain"
     },
     "required_chapters": [],
+    "required_support_character_ids": [],
+    "retainer_ids": [],
     "routes": [
       {
         "compatible_choices": [
@@ -2263,51 +2390,6 @@
       }
     ],
     "supports": [
-      {
-        "affinities": [
-          "",
-          ""
-        ],
-        "bonuses": [
-          {
-            "attack": 0,
-            "avoid": 5,
-            "critical": 0,
-            "critical_avoid": 0,
-            "defense": 0,
-            "hit": 5
-          },
-          {
-            "attack": 0,
-            "avoid": 10,
-            "critical": 0,
-            "critical_avoid": 0,
-            "defense": 0,
-            "hit": 10
-          },
-          {
-            "attack": 0,
-            "avoid": 10,
-            "critical": 5,
-            "critical_avoid": 5,
-            "defense": 0,
-            "hit": 10
-          }
-        ],
-        "chapter_requirements": [
-          5,
-          9,
-          14
-        ],
-        "character_ids": [
-          "frey",
-          "marth"
-        ],
-        "directional": true,
-        "maximum_rank": "A",
-        "starting_points": 0,
-        "starting_rank": ""
-      },
       {
         "affinities": [
           "",
@@ -2390,98 +2472,53 @@
           16
         ],
         "character_ids": [
+          "gordin",
+          "norne"
+        ],
+        "directional": true,
+        "maximum_rank": "A",
+        "starting_points": 0,
+        "starting_rank": ""
+      },
+      {
+        "affinities": [
+          "",
+          ""
+        ],
+        "bonuses": [
+          {
+            "attack": 0,
+            "avoid": 5,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 5
+          },
+          {
+            "attack": 0,
+            "avoid": 10,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 10
+          },
+          {
+            "attack": 0,
+            "avoid": 10,
+            "critical": 5,
+            "critical_avoid": 5,
+            "defense": 0,
+            "hit": 10
+          }
+        ],
+        "chapter_requirements": [
+          5,
+          10,
+          16
+        ],
+        "character_ids": [
           "norne",
-          "marth"
-        ],
-        "directional": true,
-        "maximum_rank": "A",
-        "starting_points": 0,
-        "starting_rank": ""
-      },
-      {
-        "affinities": [
-          "",
-          ""
-        ],
-        "bonuses": [
-          {
-            "attack": 0,
-            "avoid": 5,
-            "critical": 0,
-            "critical_avoid": 0,
-            "defense": 0,
-            "hit": 5
-          },
-          {
-            "attack": 0,
-            "avoid": 10,
-            "critical": 0,
-            "critical_avoid": 0,
-            "defense": 0,
-            "hit": 10
-          },
-          {
-            "attack": 0,
-            "avoid": 10,
-            "critical": 5,
-            "critical_avoid": 5,
-            "defense": 0,
-            "hit": 10
-          }
-        ],
-        "chapter_requirements": [
-          5,
-          8,
-          13
-        ],
-        "character_ids": [
-          "minerva",
-          "marth"
-        ],
-        "directional": true,
-        "maximum_rank": "A",
-        "starting_points": 0,
-        "starting_rank": ""
-      },
-      {
-        "affinities": [
-          "",
-          ""
-        ],
-        "bonuses": [
-          {
-            "attack": 0,
-            "avoid": 5,
-            "critical": 0,
-            "critical_avoid": 0,
-            "defense": 0,
-            "hit": 5
-          },
-          {
-            "attack": 0,
-            "avoid": 10,
-            "critical": 0,
-            "critical_avoid": 0,
-            "defense": 0,
-            "hit": 10
-          },
-          {
-            "attack": 0,
-            "avoid": 10,
-            "critical": 5,
-            "critical_avoid": 5,
-            "defense": 0,
-            "hit": 10
-          }
-        ],
-        "chapter_requirements": [
-          5,
-          8,
-          13
-        ],
-        "character_ids": [
-          "linde",
-          "marth"
+          "gordin"
         ],
         "directional": true,
         "maximum_rank": "A",
@@ -2522,11 +2559,101 @@
         "chapter_requirements": [
           5,
           11,
+          18
+        ],
+        "character_ids": [
+          "barst",
+          "bord"
+        ],
+        "directional": true,
+        "maximum_rank": "A",
+        "starting_points": 0,
+        "starting_rank": ""
+      },
+      {
+        "affinities": [
+          "",
+          ""
+        ],
+        "bonuses": [
+          {
+            "attack": 0,
+            "avoid": 5,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 5
+          },
+          {
+            "attack": 0,
+            "avoid": 10,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 10
+          },
+          {
+            "attack": 0,
+            "avoid": 10,
+            "critical": 5,
+            "critical_avoid": 5,
+            "defense": 0,
+            "hit": 10
+          }
+        ],
+        "chapter_requirements": [
+          5,
+          11,
+          18
+        ],
+        "character_ids": [
+          "bord",
+          "barst"
+        ],
+        "directional": true,
+        "maximum_rank": "A",
+        "starting_points": 0,
+        "starting_rank": ""
+      },
+      {
+        "affinities": [
+          "",
+          ""
+        ],
+        "bonuses": [
+          {
+            "attack": 0,
+            "avoid": 5,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 5
+          },
+          {
+            "attack": 0,
+            "avoid": 10,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 10
+          },
+          {
+            "attack": 0,
+            "avoid": 10,
+            "critical": 5,
+            "critical_avoid": 5,
+            "defense": 0,
+            "hit": 10
+          }
+        ],
+        "chapter_requirements": [
+          5,
+          10,
           35
         ],
         "character_ids": [
-          "catria",
-          "marth"
+          "midia",
+          "boah"
         ],
         "directional": true,
         "maximum_rank": "B",
@@ -2565,18 +2692,18 @@
           }
         ],
         "chapter_requirements": [
-          4,
-          8,
-          13
+          5,
+          11,
+          35
         ],
         "character_ids": [
-          "catria",
-          "minerva"
+          "boah",
+          "midia"
         ],
         "directional": true,
-        "maximum_rank": "A",
-        "starting_points": 4,
-        "starting_rank": "C"
+        "maximum_rank": "B",
+        "starting_points": 0,
+        "starting_rank": ""
       },
       {
         "affinities": [
@@ -2622,6 +2749,51 @@
         "maximum_rank": "B",
         "starting_points": 0,
         "starting_rank": ""
+      },
+      {
+        "affinities": [
+          "",
+          ""
+        ],
+        "bonuses": [
+          {
+            "attack": 0,
+            "avoid": 5,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 5
+          },
+          {
+            "attack": 0,
+            "avoid": 10,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 10
+          },
+          {
+            "attack": 0,
+            "avoid": 10,
+            "critical": 5,
+            "critical_avoid": 5,
+            "defense": 0,
+            "hit": 10
+          }
+        ],
+        "chapter_requirements": [
+          6,
+          9,
+          35
+        ],
+        "character_ids": [
+          "xane",
+          "tiki"
+        ],
+        "directional": true,
+        "maximum_rank": "B",
+        "starting_points": 4,
+        "starting_rank": ""
       }
     ],
     "three_houses": null,
@@ -2630,18 +2802,18 @@
   },
   "summary": {
     "character_ids": [
-      "marth",
       "frey",
+      "gordin",
       "norne",
       "barst",
-      "lena",
-      "wolf",
-      "vyland",
-      "minerva",
-      "linde",
-      "dolph",
-      "astram",
-      "catria"
+      "bord",
+      "navarre",
+      "maria",
+      "midia",
+      "boah",
+      "catria",
+      "xane",
+      "tiki"
     ],
     "covered_chapter_ids": [
       "normal:p1",
@@ -2675,18 +2847,18 @@
       "normal:endgame"
     ],
     "drafted_names": [
-      "Marth",
       "Frey",
+      "Gordin",
       "Norne",
       "Barst",
-      "Lena",
-      "Wolf",
-      "Vyland",
-      "Minerva",
-      "Linde",
-      "Dolph",
-      "Astram",
-      "Catria"
+      "Bord",
+      "Navarre",
+      "Maria",
+      "Midia",
+      "Boah",
+      "Catria",
+      "Xane",
+      "Tiki"
     ],
     "free_names": [],
     "required_route_ids": [

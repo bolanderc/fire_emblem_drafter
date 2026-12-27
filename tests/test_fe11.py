@@ -95,7 +95,7 @@ class FE11DraftTests(unittest.TestCase):
                     self.assertEqual(canon.prologue_casualties, randomized.prologue_casualties)
                     self.assertEqual(canon.chapter_coverage, randomized.chapter_coverage)
                     self.assertEqual(len(canon.chapter_coverage), map_count)
-                    self.assertTrue(all(c.covered for c in randomized.chapter_coverage))
+                    self.assertTrue(all(c.covered for c in randomized.chapter_coverage if c.coverage_required))
                     self.assertTrue(all(a.assigned_class_id == a.canon_class_id for a in canon.class_assignments))
                     self.assert_classes_legal(randomized)
         self.assertTrue(any(a.assigned_class_id != a.canon_class_id for a in randomized.class_assignments))
@@ -155,7 +155,7 @@ class FE11DraftTests(unittest.TestCase):
         self.assertEqual(len(losses), 2)
         self.assertTrue(losses <= PROLOGUE_COMPANIONS - character_ids(result))
         self.assertFalse(losses & set(covered_maps(result)["1"].chapter.available_character_ids))
-        self.assertEqual(covered_maps(result)["p1"].usable_character_ids, ("marth",))
+        self.assertEqual(covered_maps(result)["p1"].scripted_free_character_ids, ("marth",))
         for required in (tuple(sorted(PROLOGUE_COMPANIONS)),
                          ("norne", "frey", "abel", "cain", "jagen")):
             with self.assertRaisesRegex(ValueError, "No legal Shadow Dragon team"):
@@ -163,8 +163,9 @@ class FE11DraftTests(unittest.TestCase):
         for unit in ("frey", "norne"):
             with self.assertRaises(ValueError):
                 draft(FE11, DraftOptions("hard", 12, required_characters=(unit,)))
-        with self.assertRaises(ValueError):
-            draft(FE11, DraftOptions("normal", 12, excluded_characters=("marth",)))
+        result = draft(FE11, DraftOptions("normal", 12, excluded_characters=("marth",), seed=42))
+        self.assertTrue(result.coverage_feasible)
+        self.assertNotIn("marth", character_ids(result))
 
     def test_gaiden_opt_in_and_finale(self):
         recruits = ("athena", "horace", "etzel", "ymir", "nagi")
@@ -214,14 +215,14 @@ class FE11DraftTests(unittest.TestCase):
     def test_required_and_optional_routes(self):
         result = draft(FE11, DraftOptions("hard", 1, require_lords=True, include_gaidens=True))
         self.assertEqual(result.required_chapters, ())
-        self.assertTrue(all(coverage.covered for coverage in result.chapter_coverage))
+        self.assertTrue(all(coverage.covered for coverage in result.chapter_coverage if coverage.coverage_required))
         self.assertEqual(len(result.chapter_coverage), 30)
         result = draft(FE11, DraftOptions("hard", 1, require_lords=True, include_gaidens=True,
                                         route_choices={"finale": "nagi"}))
         self.assertEqual([c.number for c in result.required_chapters], ["24x"])
         result = draft(FE11, DraftOptions("normal", 0, require_lords=True, lords_count_toward_size=False))
         self.assertEqual([entry.id for entry in result.free], ["marth"])
-        self.assertTrue(all(c.covered for c in result.chapter_coverage))
+        self.assertTrue(all(c.covered for c in result.chapter_coverage if c.coverage_required))
 
     def test_support_maximum_rank_depends_on_reachable_maps(self):
         result = draft(FE11, DraftOptions("hard", 3, required_characters=("marth", "elice", "gotoh")))

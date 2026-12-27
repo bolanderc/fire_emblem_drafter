@@ -3,7 +3,9 @@
     "allow_dread_fighter_loop": false,
     "alm_team_size": null,
     "campaign": "story",
+    "campaign_pool": null,
     "celica_team_size": null,
+    "coverage_scope": "required",
     "excluded_characters": [],
     "include_dlc_supports": false,
     "include_overclasses": false,
@@ -13,6 +15,8 @@
     "randomize_classes": false,
     "require_chapter_coverage": true,
     "require_lords": false,
+    "require_recruit_supports": false,
+    "require_retainers": false,
     "required_characters": [],
     "route_choices": {},
     "seed": 42,
@@ -23,6 +27,34 @@
     "awakening": null,
     "campaign": "story",
     "chapter_coverage": [
+      {
+        "chapter": {
+          "available_character_ids": [],
+          "campaign": "story",
+          "free_guest_character_ids": [
+            "mycen",
+            "alm",
+            "celica"
+          ],
+          "id": "0:tutorial",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "Alm and Celica (childhood)",
+          "number": "0",
+          "optional": true,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "coverage_reason": "exempt",
+        "coverage_required": false,
+        "scripted_free_character_ids": [
+          "mycen",
+          "alm",
+          "celica"
+        ],
+        "usable_character_ids": []
+      },
       {
         "chapter": {
           "available_character_ids": [
@@ -43,9 +75,13 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "alm",
-          "lukas"
+          "lukas",
+          "tobin"
         ]
       },
       {
@@ -68,9 +104,42 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "alm",
-          "lukas"
+          "lukas",
+          "tobin"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "alm",
+            "lukas",
+            "gray",
+            "tobin"
+          ],
+          "campaign": "story",
+          "free_guest_character_ids": [],
+          "id": "1:thieves-shrine",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "Thieves' Shrine",
+          "number": "1",
+          "optional": true,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "coverage_reason": "optional",
+        "coverage_required": false,
+        "scripted_free_character_ids": [],
+        "usable_character_ids": [
+          "alm",
+          "lukas",
+          "tobin"
         ]
       },
       {
@@ -94,9 +163,13 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "alm",
-          "lukas"
+          "lukas",
+          "tobin"
         ]
       },
       {
@@ -120,9 +193,13 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "alm",
-          "lukas"
+          "lukas",
+          "tobin"
         ]
       },
       {
@@ -147,9 +224,13 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "alm",
-          "lukas"
+          "lukas",
+          "tobin"
         ]
       },
       {
@@ -174,9 +255,44 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "alm",
-          "lukas"
+          "lukas",
+          "tobin"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "alm",
+            "lukas",
+            "gray",
+            "tobin",
+            "silque",
+            "clair"
+          ],
+          "campaign": "story",
+          "free_guest_character_ids": [],
+          "id": "1:deliverance-hideout",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "Deliverance Hideout",
+          "number": "1",
+          "optional": true,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "coverage_reason": "prerequisite",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
+        "usable_character_ids": [
+          "alm",
+          "lukas",
+          "tobin"
         ]
       },
       {
@@ -204,9 +320,14 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "alm",
-          "lukas"
+          "lukas",
+          "python",
+          "tobin"
         ]
       },
       {
@@ -229,8 +350,11 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
-          "boey",
+          "celica",
           "mae"
         ]
       },
@@ -255,8 +379,11 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
-          "boey",
+          "celica",
           "mae",
           "saber"
         ]
@@ -282,8 +409,41 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
-          "boey",
+          "celica",
+          "mae",
+          "saber"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "celica",
+            "mae",
+            "boey",
+            "genny",
+            "saber"
+          ],
+          "campaign": "story",
+          "free_guest_character_ids": [],
+          "id": "2:pirate-throne",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "Assault on the Pirate Throne",
+          "number": "2",
+          "optional": true,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "coverage_reason": "prerequisite",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
+        "usable_character_ids": [
+          "celica",
           "mae",
           "saber"
         ]
@@ -312,8 +472,84 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
-          "boey",
+          "celica",
+          "kamui",
+          "leon",
+          "mae",
+          "saber",
+          "valbar"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "celica",
+            "mae",
+            "boey",
+            "genny",
+            "saber",
+            "valbar",
+            "kamui",
+            "leon"
+          ],
+          "campaign": "story",
+          "free_guest_character_ids": [],
+          "id": "2:beast-hunt",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "Beast Hunt",
+          "number": "2",
+          "optional": true,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "coverage_reason": "optional",
+        "coverage_required": false,
+        "scripted_free_character_ids": [],
+        "usable_character_ids": [
+          "celica",
+          "kamui",
+          "leon",
+          "mae",
+          "saber",
+          "valbar"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "celica",
+            "mae",
+            "boey",
+            "genny",
+            "saber",
+            "valbar",
+            "kamui",
+            "leon"
+          ],
+          "campaign": "story",
+          "free_guest_character_ids": [],
+          "id": "2:seabound-shrine",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "Seabound Shrine",
+          "number": "2",
+          "optional": true,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "coverage_reason": "optional",
+        "coverage_required": false,
+        "scripted_free_character_ids": [],
+        "usable_character_ids": [
+          "celica",
+          "kamui",
           "leon",
           "mae",
           "saber",
@@ -344,8 +580,12 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
-          "boey",
+          "celica",
+          "kamui",
           "leon",
           "mae",
           "saber",
@@ -376,8 +616,12 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
-          "boey",
+          "celica",
+          "kamui",
           "leon",
           "mae",
           "saber",
@@ -404,7 +648,11 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
+          "celica",
           "saber"
         ]
       },
@@ -433,9 +681,14 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "alm",
-          "lukas"
+          "lukas",
+          "python",
+          "tobin"
         ]
       },
       {
@@ -463,9 +716,14 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "alm",
-          "lukas"
+          "lukas",
+          "python",
+          "tobin"
         ]
       },
       {
@@ -493,9 +751,14 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "alm",
-          "lukas"
+          "lukas",
+          "python",
+          "tobin"
         ]
       },
       {
@@ -524,9 +787,14 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "alm",
-          "lukas"
+          "lukas",
+          "python",
+          "tobin"
         ]
       },
       {
@@ -556,10 +824,53 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "alm",
           "lukas",
-          "mathilda"
+          "mathilda",
+          "python",
+          "tobin"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "alm",
+            "lukas",
+            "gray",
+            "tobin",
+            "silque",
+            "clair",
+            "clive",
+            "forsyth",
+            "python",
+            "luthier",
+            "mathilda"
+          ],
+          "campaign": "story",
+          "free_guest_character_ids": [],
+          "id": "3:sylvan-shrine",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "Sylvan Shrine",
+          "number": "3",
+          "optional": true,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "coverage_reason": "optional",
+        "coverage_required": false,
+        "scripted_free_character_ids": [],
+        "usable_character_ids": [
+          "alm",
+          "lukas",
+          "mathilda",
+          "python",
+          "tobin"
         ]
       },
       {
@@ -589,10 +900,15 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "alm",
           "lukas",
-          "mathilda"
+          "mathilda",
+          "python",
+          "tobin"
         ]
       },
       {
@@ -622,10 +938,15 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "alm",
           "lukas",
-          "mathilda"
+          "mathilda",
+          "python",
+          "tobin"
         ]
       },
       {
@@ -654,8 +975,179 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
-          "boey",
+          "celica",
+          "kamui",
+          "leon",
+          "mae",
+          "saber",
+          "valbar"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "kliff",
+            "faye",
+            "celica",
+            "mae",
+            "boey",
+            "genny",
+            "saber",
+            "valbar",
+            "kamui",
+            "leon",
+            "palla",
+            "catria"
+          ],
+          "campaign": "story",
+          "free_guest_character_ids": [],
+          "id": "3:mountain-graveyard",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "Mountain Graveyard Skirmish",
+          "number": "3",
+          "optional": true,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "coverage_reason": "optional",
+        "coverage_required": false,
+        "scripted_free_character_ids": [],
+        "usable_character_ids": [
+          "celica",
+          "kamui",
+          "leon",
+          "mae",
+          "saber",
+          "valbar"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "kliff",
+            "faye",
+            "celica",
+            "mae",
+            "boey",
+            "genny",
+            "saber",
+            "valbar",
+            "kamui",
+            "leon",
+            "palla",
+            "catria",
+            "atlas"
+          ],
+          "campaign": "story",
+          "free_guest_character_ids": [],
+          "id": "3:desert-stronghold",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "Attack on the Desert Stronghold",
+          "number": "3",
+          "optional": true,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "coverage_reason": "prerequisite",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
+        "usable_character_ids": [
+          "celica",
+          "kamui",
+          "leon",
+          "mae",
+          "saber",
+          "valbar"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "kliff",
+            "faye",
+            "celica",
+            "mae",
+            "boey",
+            "genny",
+            "saber",
+            "valbar",
+            "kamui",
+            "leon",
+            "palla",
+            "catria",
+            "atlas",
+            "jesse"
+          ],
+          "campaign": "story",
+          "free_guest_character_ids": [],
+          "id": "3:northern-desert",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "Northern Desert Battle",
+          "number": "3",
+          "optional": true,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "coverage_reason": "optional",
+        "coverage_required": false,
+        "scripted_free_character_ids": [],
+        "usable_character_ids": [
+          "celica",
+          "jesse",
+          "kamui",
+          "leon",
+          "mae",
+          "saber",
+          "valbar"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "kliff",
+            "faye",
+            "celica",
+            "mae",
+            "boey",
+            "genny",
+            "saber",
+            "valbar",
+            "kamui",
+            "leon",
+            "palla",
+            "catria",
+            "atlas",
+            "jesse"
+          ],
+          "campaign": "story",
+          "free_guest_character_ids": [],
+          "id": "3:grieth",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "Attack on Grieth's Citadel",
+          "number": "3",
+          "optional": true,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "coverage_reason": "optional",
+        "coverage_required": false,
+        "scripted_free_character_ids": [],
+        "usable_character_ids": [
+          "celica",
+          "jesse",
+          "kamui",
           "leon",
           "mae",
           "saber",
@@ -694,15 +1186,61 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
-          "atlas",
-          "boey",
-          "catria",
+          "celica",
           "jesse",
+          "kamui",
           "leon",
           "mae",
           "saber",
-          "sonya",
+          "valbar"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "kliff",
+            "faye",
+            "celica",
+            "mae",
+            "boey",
+            "genny",
+            "saber",
+            "valbar",
+            "kamui",
+            "leon",
+            "palla",
+            "catria",
+            "atlas",
+            "jesse",
+            "sonya",
+            "est"
+          ],
+          "campaign": "story",
+          "free_guest_character_ids": [],
+          "id": "3:dragon-shrine",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "Dragon Shrine",
+          "number": "3",
+          "optional": true,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "coverage_reason": "optional",
+        "coverage_required": false,
+        "scripted_free_character_ids": [],
+        "usable_character_ids": [
+          "celica",
+          "jesse",
+          "kamui",
+          "leon",
+          "mae",
+          "saber",
           "valbar"
         ]
       },
@@ -738,15 +1276,16 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
-          "atlas",
-          "boey",
-          "catria",
+          "celica",
           "jesse",
+          "kamui",
           "leon",
           "mae",
           "saber",
-          "sonya",
           "valbar"
         ]
       },
@@ -778,11 +1317,16 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "alm",
           "delthea",
           "lukas",
-          "mathilda"
+          "mathilda",
+          "python",
+          "tobin"
         ]
       },
       {
@@ -813,11 +1357,136 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "alm",
           "delthea",
           "lukas",
-          "mathilda"
+          "mathilda",
+          "python",
+          "tobin"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "alm",
+            "lukas",
+            "gray",
+            "tobin",
+            "silque",
+            "clair",
+            "clive",
+            "forsyth",
+            "python",
+            "luthier",
+            "mathilda",
+            "delthea"
+          ],
+          "campaign": "story",
+          "free_guest_character_ids": [],
+          "id": "4:fear-mountain",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "Fear Mountain Battle",
+          "number": "4",
+          "optional": true,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "coverage_reason": "prerequisite",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
+        "usable_character_ids": [
+          "alm",
+          "delthea",
+          "lukas",
+          "mathilda",
+          "python",
+          "tobin"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "alm",
+            "lukas",
+            "gray",
+            "tobin",
+            "silque",
+            "clair",
+            "clive",
+            "forsyth",
+            "python",
+            "luthier",
+            "mathilda",
+            "delthea"
+          ],
+          "campaign": "story",
+          "free_guest_character_ids": [],
+          "id": "4:fear-mountain-shrine",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "Fear Mountain Shrine",
+          "number": "4",
+          "optional": true,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "coverage_reason": "optional",
+        "coverage_required": false,
+        "scripted_free_character_ids": [],
+        "usable_character_ids": [
+          "alm",
+          "delthea",
+          "lukas",
+          "mathilda",
+          "python",
+          "tobin"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "alm",
+            "lukas",
+            "gray",
+            "tobin",
+            "silque",
+            "clair",
+            "clive",
+            "forsyth",
+            "python",
+            "luthier",
+            "mathilda",
+            "delthea"
+          ],
+          "campaign": "story",
+          "free_guest_character_ids": [],
+          "id": "4:nuibaba",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "Siege of Nuibaba's Abode",
+          "number": "4",
+          "optional": true,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "coverage_reason": "prerequisite",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
+        "usable_character_ids": [
+          "alm",
+          "delthea",
+          "lukas",
+          "mathilda",
+          "python",
+          "tobin"
         ]
       },
       {
@@ -849,12 +1518,59 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "alm",
           "delthea",
           "lukas",
           "mathilda",
-          "tatiana"
+          "python",
+          "tobin"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "alm",
+            "lukas",
+            "gray",
+            "tobin",
+            "silque",
+            "clair",
+            "clive",
+            "forsyth",
+            "python",
+            "luthier",
+            "mathilda",
+            "delthea",
+            "tatiana",
+            "zeke"
+          ],
+          "campaign": "story",
+          "free_guest_character_ids": [],
+          "id": "4:dragons-maw",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "Fight at the Dragon's Maw",
+          "number": "4",
+          "optional": true,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "coverage_reason": "optional",
+        "coverage_required": false,
+        "scripted_free_character_ids": [],
+        "usable_character_ids": [
+          "alm",
+          "delthea",
+          "lukas",
+          "mathilda",
+          "python",
+          "tobin",
+          "zeke"
         ]
       },
       {
@@ -887,12 +1603,60 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "alm",
           "delthea",
           "lukas",
           "mathilda",
-          "tatiana"
+          "python",
+          "tobin",
+          "zeke"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "alm",
+            "lukas",
+            "gray",
+            "tobin",
+            "silque",
+            "clair",
+            "clive",
+            "forsyth",
+            "python",
+            "luthier",
+            "mathilda",
+            "delthea",
+            "tatiana",
+            "zeke"
+          ],
+          "campaign": "story",
+          "free_guest_character_ids": [],
+          "id": "4:secret-shrine",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "Secret Shrine",
+          "number": "4",
+          "optional": true,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "coverage_reason": "optional",
+        "coverage_required": false,
+        "scripted_free_character_ids": [],
+        "usable_character_ids": [
+          "alm",
+          "delthea",
+          "lukas",
+          "mathilda",
+          "python",
+          "tobin",
+          "zeke"
         ]
       },
       {
@@ -925,12 +1689,17 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "alm",
           "delthea",
           "lukas",
           "mathilda",
-          "tatiana"
+          "python",
+          "tobin",
+          "zeke"
         ]
       },
       {
@@ -963,12 +1732,17 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "alm",
           "delthea",
           "lukas",
           "mathilda",
-          "tatiana"
+          "python",
+          "tobin",
+          "zeke"
         ]
       },
       {
@@ -1004,16 +1778,64 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
-          "atlas",
-          "boey",
-          "catria",
+          "celica",
           "jesse",
+          "kamui",
           "leon",
           "mae",
           "nomah",
           "saber",
-          "sonya",
+          "valbar"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "kliff",
+            "faye",
+            "celica",
+            "mae",
+            "boey",
+            "genny",
+            "saber",
+            "valbar",
+            "kamui",
+            "leon",
+            "palla",
+            "catria",
+            "atlas",
+            "jesse",
+            "sonya",
+            "est",
+            "nomah"
+          ],
+          "campaign": "story",
+          "free_guest_character_ids": [],
+          "id": "4:mire-boneyard",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "Mire Boneyard Skirmish",
+          "number": "4",
+          "optional": true,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "coverage_reason": "optional",
+        "coverage_required": false,
+        "scripted_free_character_ids": [],
+        "usable_character_ids": [
+          "celica",
+          "jesse",
+          "kamui",
+          "leon",
+          "mae",
+          "nomah",
+          "saber",
           "valbar"
         ]
       },
@@ -1050,16 +1872,66 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
-          "atlas",
-          "boey",
-          "catria",
+          "celica",
           "jesse",
+          "kamui",
           "leon",
           "mae",
           "nomah",
           "saber",
-          "sonya",
+          "valbar"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "kliff",
+            "faye",
+            "celica",
+            "mae",
+            "boey",
+            "genny",
+            "saber",
+            "valbar",
+            "kamui",
+            "leon",
+            "palla",
+            "catria",
+            "atlas",
+            "jesse",
+            "sonya",
+            "est",
+            "nomah",
+            "conrad"
+          ],
+          "campaign": "story",
+          "free_guest_character_ids": [],
+          "id": "4:lost-treescape",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "Lost Treescape",
+          "number": "4",
+          "optional": true,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "coverage_reason": "optional",
+        "coverage_required": false,
+        "scripted_free_character_ids": [],
+        "usable_character_ids": [
+          "celica",
+          "conrad",
+          "jesse",
+          "kamui",
+          "leon",
+          "mae",
+          "nomah",
+          "saber",
           "valbar"
         ]
       },
@@ -1097,17 +1969,18 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
-          "atlas",
-          "boey",
-          "catria",
+          "celica",
           "conrad",
           "jesse",
+          "kamui",
           "leon",
           "mae",
           "nomah",
           "saber",
-          "sonya",
           "valbar"
         ]
       },
@@ -1145,17 +2018,18 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
-          "atlas",
-          "boey",
-          "catria",
+          "celica",
           "conrad",
           "jesse",
+          "kamui",
           "leon",
           "mae",
           "nomah",
           "saber",
-          "sonya",
           "valbar"
         ]
       },
@@ -1193,17 +2067,18 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
-          "atlas",
-          "boey",
-          "catria",
+          "celica",
           "conrad",
           "jesse",
+          "kamui",
           "leon",
           "mae",
           "nomah",
           "saber",
-          "sonya",
           "valbar"
         ]
       },
@@ -1238,12 +2113,17 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "alm",
           "delthea",
           "lukas",
           "mathilda",
-          "tatiana"
+          "python",
+          "tobin",
+          "zeke"
         ]
       },
       {
@@ -1263,6 +2143,11 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "exempt",
+        "coverage_required": false,
+        "scripted_free_character_ids": [
+          "alm"
+        ],
         "usable_character_ids": [
           "alm"
         ]
@@ -1284,6 +2169,11 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "exempt",
+        "coverage_required": false,
+        "scripted_free_character_ids": [
+          "alm"
+        ],
         "usable_character_ids": [
           "alm"
         ]
@@ -1305,6 +2195,11 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "exempt",
+        "coverage_required": false,
+        "scripted_free_character_ids": [
+          "alm"
+        ],
         "usable_character_ids": [
           "alm"
         ]
@@ -1358,23 +2253,26 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "alm",
-          "atlas",
-          "boey",
-          "catria",
+          "celica",
           "conrad",
           "delthea",
           "jesse",
+          "kamui",
           "leon",
           "lukas",
           "mae",
           "mathilda",
           "nomah",
+          "python",
           "saber",
-          "sonya",
-          "tatiana",
-          "valbar"
+          "tobin",
+          "valbar",
+          "zeke"
         ]
       }
     ],
@@ -1389,30 +2287,12 @@
         "promotion_weapon_type": ""
       },
       {
-        "assigned_class_id": "villager-m",
-        "canon_class_id": "villager-m",
-        "character_id": "atlas",
+        "assigned_class_id": "celica-priestess",
+        "canon_class_id": "celica-priestess",
+        "character_id": "celica",
         "earliest_reclass_chapter_id": "",
         "intermediate_class_ids": [],
-        "promotion_class_id": "",
-        "promotion_weapon_type": ""
-      },
-      {
-        "assigned_class_id": "mage-m",
-        "canon_class_id": "mage-m",
-        "character_id": "boey",
-        "earliest_reclass_chapter_id": "",
-        "intermediate_class_ids": [],
-        "promotion_class_id": "sage",
-        "promotion_weapon_type": ""
-      },
-      {
-        "assigned_class_id": "pegasus-knight",
-        "canon_class_id": "pegasus-knight",
-        "character_id": "catria",
-        "earliest_reclass_chapter_id": "",
-        "intermediate_class_ids": [],
-        "promotion_class_id": "falcon-knight",
+        "promotion_class_id": "princess",
         "promotion_weapon_type": ""
       },
       {
@@ -1437,6 +2317,17 @@
         "assigned_class_id": "mercenary",
         "canon_class_id": "mercenary",
         "character_id": "jesse",
+        "earliest_reclass_chapter_id": "",
+        "intermediate_class_ids": [
+          "myrmidon"
+        ],
+        "promotion_class_id": "dread-fighter",
+        "promotion_weapon_type": ""
+      },
+      {
+        "assigned_class_id": "mercenary",
+        "canon_class_id": "mercenary",
+        "character_id": "kamui",
         "earliest_reclass_chapter_id": "",
         "intermediate_class_ids": [
           "myrmidon"
@@ -1494,6 +2385,17 @@
         "promotion_weapon_type": ""
       },
       {
+        "assigned_class_id": "archer",
+        "canon_class_id": "archer",
+        "character_id": "python",
+        "earliest_reclass_chapter_id": "",
+        "intermediate_class_ids": [
+          "sniper"
+        ],
+        "promotion_class_id": "bow-knight",
+        "promotion_weapon_type": ""
+      },
+      {
         "assigned_class_id": "mercenary",
         "canon_class_id": "mercenary",
         "character_id": "saber",
@@ -1505,18 +2407,9 @@
         "promotion_weapon_type": ""
       },
       {
-        "assigned_class_id": "mage-f",
-        "canon_class_id": "mage-f",
-        "character_id": "sonya",
-        "earliest_reclass_chapter_id": "",
-        "intermediate_class_ids": [],
-        "promotion_class_id": "priestess",
-        "promotion_weapon_type": ""
-      },
-      {
-        "assigned_class_id": "saint",
-        "canon_class_id": "saint",
-        "character_id": "tatiana",
+        "assigned_class_id": "villager-m",
+        "canon_class_id": "villager-m",
+        "character_id": "tobin",
         "earliest_reclass_chapter_id": "",
         "intermediate_class_ids": [],
         "promotion_class_id": "",
@@ -1529,6 +2422,15 @@
         "earliest_reclass_chapter_id": "",
         "intermediate_class_ids": [],
         "promotion_class_id": "baron",
+        "promotion_weapon_type": ""
+      },
+      {
+        "assigned_class_id": "gold-knight",
+        "canon_class_id": "gold-knight",
+        "character_id": "zeke",
+        "earliest_reclass_chapter_id": "",
+        "intermediate_class_ids": [],
+        "promotion_class_id": "",
         "promotion_weapon_type": ""
       }
     ],
@@ -1593,6 +2495,57 @@
             "affinity": "",
             "draft_slot_id": "",
             "free": false,
+            "id": "tobin",
+            "is_lord": false,
+            "name": "Tobin",
+            "postlude_minimum_clears": 0,
+            "postlude_unlock": "",
+            "recruitment_chapter_ids": [
+              "1:ram-woods"
+            ],
+            "recruitment_requirement": "",
+            "support_partner_ids": [
+              "alm",
+              "celica",
+              "clair",
+              "gray",
+              "kliff",
+              "mycen"
+            ]
+          }
+        ],
+        "id": "tobin"
+      },
+      {
+        "characters": [
+          {
+            "affinity": "",
+            "draft_slot_id": "",
+            "free": false,
+            "id": "python",
+            "is_lord": false,
+            "name": "Python",
+            "postlude_minimum_clears": 0,
+            "postlude_unlock": "",
+            "recruitment_chapter_ids": [
+              "1:deliverance-hideout"
+            ],
+            "recruitment_requirement": "Recruit Clive first in the Deliverance Hideout",
+            "support_partner_ids": [
+              "clive",
+              "forsyth",
+              "lukas"
+            ]
+          }
+        ],
+        "id": "python"
+      },
+      {
+        "characters": [
+          {
+            "affinity": "",
+            "draft_slot_id": "",
+            "free": false,
             "id": "mathilda",
             "is_lord": false,
             "name": "Mathilda",
@@ -1639,21 +2592,53 @@
             "affinity": "",
             "draft_slot_id": "",
             "free": false,
-            "id": "tatiana",
+            "id": "zeke",
             "is_lord": false,
-            "name": "Tatiana",
+            "name": "Zeke",
             "postlude_minimum_clears": 0,
             "postlude_unlock": "",
             "recruitment_chapter_ids": [
-              "4:nuibaba"
+              "4:rigel-plains"
             ],
-            "recruitment_requirement": "Rescue Tatiana at Nuibaba's Abode before fighting at Rigel Plains",
+            "recruitment_requirement": "Recruit Tatiana before Rigel Plains; then recruit Zeke in Rigelian Village",
             "support_partner_ids": [
-              "zeke"
+              "tatiana"
             ]
           }
         ],
-        "id": "tatiana"
+        "id": "zeke"
+      },
+      {
+        "characters": [
+          {
+            "affinity": "",
+            "draft_slot_id": "",
+            "free": false,
+            "id": "celica",
+            "is_lord": true,
+            "name": "Celica",
+            "postlude_minimum_clears": 0,
+            "postlude_unlock": "",
+            "recruitment_chapter_ids": [
+              "2:novis-cemetery"
+            ],
+            "recruitment_requirement": "",
+            "support_partner_ids": [
+              "alm",
+              "atlas",
+              "boey",
+              "conrad",
+              "faye",
+              "genny",
+              "gray",
+              "kliff",
+              "mae",
+              "nomah",
+              "tobin"
+            ]
+          }
+        ],
+        "id": "celica"
       },
       {
         "characters": [
@@ -1679,31 +2664,6 @@
           }
         ],
         "id": "mae"
-      },
-      {
-        "characters": [
-          {
-            "affinity": "",
-            "draft_slot_id": "",
-            "free": false,
-            "id": "boey",
-            "is_lord": false,
-            "name": "Boey",
-            "postlude_minimum_clears": 0,
-            "postlude_unlock": "",
-            "recruitment_chapter_ids": [
-              "2:novis-cemetery"
-            ],
-            "recruitment_requirement": "",
-            "support_partner_ids": [
-              "celica",
-              "genny",
-              "mae",
-              "nomah"
-            ]
-          }
-        ],
-        "id": "boey"
       },
       {
         "characters": [
@@ -1756,6 +2716,29 @@
             "affinity": "",
             "draft_slot_id": "",
             "free": false,
+            "id": "kamui",
+            "is_lord": false,
+            "name": "Kamui",
+            "postlude_minimum_clears": 0,
+            "postlude_unlock": "",
+            "recruitment_chapter_ids": [
+              "2:pirate-throne"
+            ],
+            "recruitment_requirement": "Keep Kamui alive; recruit Valbar first after Pirate Throne",
+            "support_partner_ids": [
+              "leon",
+              "valbar"
+            ]
+          }
+        ],
+        "id": "kamui"
+      },
+      {
+        "characters": [
+          {
+            "affinity": "",
+            "draft_slot_id": "",
+            "free": false,
             "id": "leon",
             "is_lord": false,
             "name": "Leon",
@@ -1772,51 +2755,6 @@
           }
         ],
         "id": "leon"
-      },
-      {
-        "characters": [
-          {
-            "affinity": "",
-            "draft_slot_id": "",
-            "free": false,
-            "id": "catria",
-            "is_lord": false,
-            "name": "Catria",
-            "postlude_minimum_clears": 0,
-            "postlude_unlock": "",
-            "recruitment_chapter_ids": [
-              "3:zofian-coast"
-            ],
-            "recruitment_requirement": "Keep Catria alive at Zofian Coast; rescue Est before advancing toward Mila",
-            "support_partner_ids": [
-              "est",
-              "palla"
-            ]
-          }
-        ],
-        "id": "catria"
-      },
-      {
-        "characters": [
-          {
-            "affinity": "",
-            "draft_slot_id": "",
-            "free": false,
-            "id": "atlas",
-            "is_lord": false,
-            "name": "Atlas",
-            "postlude_minimum_clears": 0,
-            "postlude_unlock": "",
-            "recruitment_chapter_ids": [
-              "3:desert-stronghold"
-            ],
-            "recruitment_requirement": "Recruit in Mountain Village; clear Grieth's Citadel before advancing toward Mila",
-            "support_partner_ids": [
-              "celica"
-            ]
-          }
-        ],
-        "id": "atlas"
       },
       {
         "characters": [
@@ -1841,28 +2779,6 @@
           }
         ],
         "id": "jesse"
-      },
-      {
-        "characters": [
-          {
-            "affinity": "",
-            "draft_slot_id": "",
-            "free": false,
-            "id": "sonya",
-            "is_lord": false,
-            "name": "Sonya",
-            "postlude_minimum_clears": 0,
-            "postlude_unlock": "",
-            "recruitment_chapter_ids": [
-              "3:grieth"
-            ],
-            "recruitment_requirement": "Defeat Deen in the Northern Desert; recruit Sonya after Grieth's Citadel",
-            "support_partner_ids": [
-              "genny"
-            ]
-          }
-        ],
-        "id": "sonya"
       },
       {
         "characters": [
@@ -1913,6 +2829,109 @@
         "id": "conrad"
       }
     ],
+    "eligible_support_partners": [
+      [
+        "alm",
+        [
+          "celica",
+          "tobin"
+        ]
+      ],
+      [
+        "celica",
+        [
+          "alm",
+          "conrad",
+          "mae",
+          "nomah",
+          "tobin"
+        ]
+      ],
+      [
+        "conrad",
+        [
+          "celica"
+        ]
+      ],
+      [
+        "delthea",
+        []
+      ],
+      [
+        "jesse",
+        [
+          "saber"
+        ]
+      ],
+      [
+        "kamui",
+        [
+          "leon",
+          "valbar"
+        ]
+      ],
+      [
+        "leon",
+        [
+          "kamui",
+          "valbar"
+        ]
+      ],
+      [
+        "lukas",
+        [
+          "python"
+        ]
+      ],
+      [
+        "mae",
+        [
+          "celica",
+          "nomah"
+        ]
+      ],
+      [
+        "mathilda",
+        []
+      ],
+      [
+        "nomah",
+        [
+          "celica",
+          "mae"
+        ]
+      ],
+      [
+        "python",
+        [
+          "lukas"
+        ]
+      ],
+      [
+        "saber",
+        [
+          "jesse"
+        ]
+      ],
+      [
+        "tobin",
+        [
+          "alm",
+          "celica"
+        ]
+      ],
+      [
+        "valbar",
+        [
+          "kamui",
+          "leon"
+        ]
+      ],
+      [
+        "zeke",
+        []
+      ]
+    ],
     "engage": null,
     "fates": null,
     "fortunes_weave": null,
@@ -1924,6 +2943,27 @@
     "postlude_unlocks": [],
     "prologue_casualties": null,
     "required_chapters": [
+      {
+        "available_character_ids": [
+          "alm",
+          "lukas",
+          "gray",
+          "tobin",
+          "silque",
+          "clair"
+        ],
+        "campaign": "story",
+        "free_guest_character_ids": [],
+        "id": "1:deliverance-hideout",
+        "linked_game_ids": [],
+        "minimum_clear_difficulty": "",
+        "name": "Deliverance Hideout",
+        "number": "1",
+        "optional": true,
+        "requirement": "",
+        "requires_prelude": false,
+        "route_choice_id": null
+      },
       {
         "available_character_ids": [
           "celica",
@@ -1966,64 +3006,6 @@
         "linked_game_ids": [],
         "minimum_clear_difficulty": "",
         "name": "Attack on the Desert Stronghold",
-        "number": "3",
-        "optional": true,
-        "requirement": "",
-        "requires_prelude": false,
-        "route_choice_id": null
-      },
-      {
-        "available_character_ids": [
-          "kliff",
-          "faye",
-          "celica",
-          "mae",
-          "boey",
-          "genny",
-          "saber",
-          "valbar",
-          "kamui",
-          "leon",
-          "palla",
-          "catria",
-          "atlas",
-          "jesse"
-        ],
-        "campaign": "story",
-        "free_guest_character_ids": [],
-        "id": "3:northern-desert",
-        "linked_game_ids": [],
-        "minimum_clear_difficulty": "",
-        "name": "Northern Desert Battle",
-        "number": "3",
-        "optional": true,
-        "requirement": "",
-        "requires_prelude": false,
-        "route_choice_id": null
-      },
-      {
-        "available_character_ids": [
-          "kliff",
-          "faye",
-          "celica",
-          "mae",
-          "boey",
-          "genny",
-          "saber",
-          "valbar",
-          "kamui",
-          "leon",
-          "palla",
-          "catria",
-          "atlas",
-          "jesse"
-        ],
-        "campaign": "story",
-        "free_guest_character_ids": [],
-        "id": "3:grieth",
-        "linked_game_ids": [],
-        "minimum_clear_difficulty": "",
-        "name": "Attack on Grieth's Citadel",
         "number": "3",
         "optional": true,
         "requirement": "",
@@ -2085,6 +3067,8 @@
         "route_choice_id": null
       }
     ],
+    "required_support_character_ids": [],
+    "retainer_ids": [],
     "routes": [
       {
         "compatible_choices": [
@@ -2095,6 +3079,14 @@
             "id": "recruit-sonya",
             "name": "Recruit Sonya",
             "requirement": "Defeat Deen in Northern Desert"
+          },
+          {
+            "excluded_character_ids": [
+              "sonya"
+            ],
+            "id": "recruit-deen",
+            "name": "Recruit Deen",
+            "requirement": "Defeat Sonya in Southern Desert"
           }
         ],
         "id": "desert",
@@ -2143,53 +3135,27 @@
           "",
           ""
         ],
-        "bonuses": [
-          {
-            "attack": 0,
-            "avoid": 0,
-            "critical": 0,
-            "critical_avoid": 0,
-            "defense": 0,
-            "hit": 5
-          },
-          {
-            "attack": 0,
-            "avoid": 0,
-            "critical": 0,
-            "critical_avoid": 0,
-            "defense": 0,
-            "hit": 10
-          },
-          {
-            "attack": 0,
-            "avoid": 0,
-            "critical": 0,
-            "critical_avoid": 3,
-            "defense": 0,
-            "hit": 10
-          }
-        ],
+        "bonuses": [],
         "chapter_requirements": null,
         "character_ids": [
-          "mae",
-          "boey"
+          "alm",
+          "tobin"
         ],
         "directional": true,
         "dlc_chapter_id": "",
-        "innate_bonus": null,
-        "maximum_rank": "A",
-        "point_requirements": [
-          20,
-          45,
-          90
-        ],
-        "starting_points": 1,
+        "innate_bonus": {
+          "attack": 0,
+          "avoid": 0,
+          "critical": 0,
+          "critical_avoid": 0,
+          "defense": 0,
+          "hit": 5
+        },
+        "maximum_rank": "",
+        "point_requirements": [],
+        "starting_points": 0,
         "starting_rank": "",
-        "unlock_acts": [
-          2,
-          3,
-          4
-        ]
+        "unlock_acts": []
       },
       {
         "affinities": [
@@ -2199,8 +3165,89 @@
         "bonuses": [],
         "chapter_requirements": null,
         "character_ids": [
-          "mae",
-          "nomah"
+          "alm",
+          "celica"
+        ],
+        "directional": true,
+        "dlc_chapter_id": "",
+        "innate_bonus": {
+          "attack": 0,
+          "avoid": 0,
+          "critical": 20,
+          "critical_avoid": 10,
+          "defense": 0,
+          "hit": 0
+        },
+        "maximum_rank": "",
+        "point_requirements": [],
+        "starting_points": 0,
+        "starting_rank": "",
+        "unlock_acts": []
+      },
+      {
+        "affinities": [
+          "",
+          ""
+        ],
+        "bonuses": [],
+        "chapter_requirements": null,
+        "character_ids": [
+          "lukas",
+          "python"
+        ],
+        "directional": true,
+        "dlc_chapter_id": "",
+        "innate_bonus": {
+          "attack": 0,
+          "avoid": 0,
+          "critical": 0,
+          "critical_avoid": 3,
+          "defense": 0,
+          "hit": 0
+        },
+        "maximum_rank": "",
+        "point_requirements": [],
+        "starting_points": 0,
+        "starting_rank": "",
+        "unlock_acts": []
+      },
+      {
+        "affinities": [
+          "",
+          ""
+        ],
+        "bonuses": [],
+        "chapter_requirements": null,
+        "character_ids": [
+          "tobin",
+          "alm"
+        ],
+        "directional": true,
+        "dlc_chapter_id": "",
+        "innate_bonus": {
+          "attack": 0,
+          "avoid": 0,
+          "critical": 3,
+          "critical_avoid": 0,
+          "defense": 0,
+          "hit": 5
+        },
+        "maximum_rank": "",
+        "point_requirements": [],
+        "starting_points": 0,
+        "starting_rank": "",
+        "unlock_acts": []
+      },
+      {
+        "affinities": [
+          "",
+          ""
+        ],
+        "bonuses": [],
+        "chapter_requirements": null,
+        "character_ids": [
+          "tobin",
+          "celica"
         ],
         "directional": true,
         "dlc_chapter_id": "",
@@ -2211,6 +3258,87 @@
           "critical_avoid": 3,
           "defense": 0,
           "hit": 0
+        },
+        "maximum_rank": "",
+        "point_requirements": [],
+        "starting_points": 0,
+        "starting_rank": "",
+        "unlock_acts": []
+      },
+      {
+        "affinities": [
+          "",
+          ""
+        ],
+        "bonuses": [],
+        "chapter_requirements": null,
+        "character_ids": [
+          "python",
+          "lukas"
+        ],
+        "directional": true,
+        "dlc_chapter_id": "",
+        "innate_bonus": {
+          "attack": 0,
+          "avoid": 0,
+          "critical": 0,
+          "critical_avoid": 0,
+          "defense": 0,
+          "hit": 5
+        },
+        "maximum_rank": "",
+        "point_requirements": [],
+        "starting_points": 0,
+        "starting_rank": "",
+        "unlock_acts": []
+      },
+      {
+        "affinities": [
+          "",
+          ""
+        ],
+        "bonuses": [],
+        "chapter_requirements": null,
+        "character_ids": [
+          "celica",
+          "alm"
+        ],
+        "directional": true,
+        "dlc_chapter_id": "",
+        "innate_bonus": {
+          "attack": 0,
+          "avoid": 0,
+          "critical": 10,
+          "critical_avoid": 20,
+          "defense": 0,
+          "hit": 0
+        },
+        "maximum_rank": "",
+        "point_requirements": [],
+        "starting_points": 0,
+        "starting_rank": "",
+        "unlock_acts": []
+      },
+      {
+        "affinities": [
+          "",
+          ""
+        ],
+        "bonuses": [],
+        "chapter_requirements": null,
+        "character_ids": [
+          "celica",
+          "tobin"
+        ],
+        "directional": true,
+        "dlc_chapter_id": "",
+        "innate_bonus": {
+          "attack": 0,
+          "avoid": 0,
+          "critical": 0,
+          "critical_avoid": 0,
+          "defense": 0,
+          "hit": 5
         },
         "maximum_rank": "",
         "point_requirements": [],
@@ -2251,7 +3379,7 @@
         ],
         "chapter_requirements": null,
         "character_ids": [
-          "boey",
+          "celica",
           "mae"
         ],
         "directional": true,
@@ -2267,8 +3395,181 @@
         "starting_rank": "",
         "unlock_acts": [
           2,
+          2,
+          3
+        ]
+      },
+      {
+        "affinities": [
+          "",
+          ""
+        ],
+        "bonuses": [
+          {
+            "attack": 0,
+            "avoid": 5,
+            "critical": 0,
+            "critical_avoid": 3,
+            "defense": 0,
+            "hit": 0
+          },
+          {
+            "attack": 0,
+            "avoid": 10,
+            "critical": 0,
+            "critical_avoid": 7,
+            "defense": 0,
+            "hit": 0
+          },
+          {
+            "attack": 0,
+            "avoid": 15,
+            "critical": 0,
+            "critical_avoid": 12,
+            "defense": 0,
+            "hit": 0
+          }
+        ],
+        "chapter_requirements": null,
+        "character_ids": [
+          "celica",
+          "nomah"
+        ],
+        "directional": true,
+        "dlc_chapter_id": "",
+        "innate_bonus": {
+          "attack": 0,
+          "avoid": 0,
+          "critical": 0,
+          "critical_avoid": 3,
+          "defense": 0,
+          "hit": 0
+        },
+        "maximum_rank": "A",
+        "point_requirements": [
+          15,
+          35,
+          60
+        ],
+        "starting_points": 1,
+        "starting_rank": "",
+        "unlock_acts": [
+          3,
           3,
           4
+        ]
+      },
+      {
+        "affinities": [
+          "",
+          ""
+        ],
+        "bonuses": [
+          {
+            "attack": 0,
+            "avoid": 5,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 5
+          },
+          {
+            "attack": 0,
+            "avoid": 5,
+            "critical": 3,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 5
+          },
+          {
+            "attack": 0,
+            "avoid": 5,
+            "critical": 3,
+            "critical_avoid": 3,
+            "defense": 0,
+            "hit": 5
+          }
+        ],
+        "chapter_requirements": null,
+        "character_ids": [
+          "celica",
+          "conrad"
+        ],
+        "directional": true,
+        "dlc_chapter_id": "",
+        "innate_bonus": {
+          "attack": 0,
+          "avoid": 0,
+          "critical": 0,
+          "critical_avoid": 0,
+          "defense": 0,
+          "hit": 5
+        },
+        "maximum_rank": "A",
+        "point_requirements": [
+          10,
+          25,
+          45
+        ],
+        "starting_points": 1,
+        "starting_rank": "",
+        "unlock_acts": [
+          3,
+          3,
+          3
+        ]
+      },
+      {
+        "affinities": [
+          "",
+          ""
+        ],
+        "bonuses": [
+          {
+            "attack": 0,
+            "avoid": 5,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 0
+          },
+          {
+            "attack": 0,
+            "avoid": 10,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 0
+          },
+          {
+            "attack": 0,
+            "avoid": 10,
+            "critical": 0,
+            "critical_avoid": 3,
+            "defense": 0,
+            "hit": 0
+          }
+        ],
+        "chapter_requirements": null,
+        "character_ids": [
+          "mae",
+          "celica"
+        ],
+        "directional": true,
+        "dlc_chapter_id": "",
+        "innate_bonus": null,
+        "maximum_rank": "A",
+        "point_requirements": [
+          20,
+          45,
+          90
+        ],
+        "starting_points": 1,
+        "starting_rank": "",
+        "unlock_acts": [
+          2,
+          2,
+          3
         ]
       },
       {
@@ -2279,7 +3580,7 @@
         "bonuses": [],
         "chapter_requirements": null,
         "character_ids": [
-          "boey",
+          "mae",
           "nomah"
         ],
         "directional": true,
@@ -2356,6 +3657,33 @@
           "",
           ""
         ],
+        "bonuses": [],
+        "chapter_requirements": null,
+        "character_ids": [
+          "valbar",
+          "kamui"
+        ],
+        "directional": true,
+        "dlc_chapter_id": "",
+        "innate_bonus": {
+          "attack": 0,
+          "avoid": 5,
+          "critical": 0,
+          "critical_avoid": 0,
+          "defense": 0,
+          "hit": 0
+        },
+        "maximum_rank": "",
+        "point_requirements": [],
+        "starting_points": 0,
+        "starting_rank": "",
+        "unlock_acts": []
+      },
+      {
+        "affinities": [
+          "",
+          ""
+        ],
         "bonuses": [
           {
             "attack": 0,
@@ -2385,6 +3713,86 @@
         "chapter_requirements": null,
         "character_ids": [
           "valbar",
+          "leon"
+        ],
+        "directional": true,
+        "dlc_chapter_id": "",
+        "innate_bonus": null,
+        "maximum_rank": "A",
+        "point_requirements": [
+          20,
+          45,
+          90
+        ],
+        "starting_points": 1,
+        "starting_rank": "",
+        "unlock_acts": [
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "affinities": [
+          "",
+          ""
+        ],
+        "bonuses": [],
+        "chapter_requirements": null,
+        "character_ids": [
+          "kamui",
+          "valbar"
+        ],
+        "directional": true,
+        "dlc_chapter_id": "",
+        "innate_bonus": {
+          "attack": 0,
+          "avoid": 0,
+          "critical": 3,
+          "critical_avoid": 0,
+          "defense": 0,
+          "hit": 0
+        },
+        "maximum_rank": "",
+        "point_requirements": [],
+        "starting_points": 0,
+        "starting_rank": "",
+        "unlock_acts": []
+      },
+      {
+        "affinities": [
+          "",
+          ""
+        ],
+        "bonuses": [
+          {
+            "attack": 0,
+            "avoid": 0,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 5
+          },
+          {
+            "attack": 0,
+            "avoid": 0,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 10
+          },
+          {
+            "attack": 0,
+            "avoid": 0,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 15
+          }
+        ],
+        "chapter_requirements": null,
+        "character_ids": [
+          "kamui",
           "leon"
         ],
         "directional": true,
@@ -2465,6 +3873,59 @@
         "bonuses": [
           {
             "attack": 0,
+            "avoid": 5,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 0
+          },
+          {
+            "attack": 0,
+            "avoid": 10,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 0
+          },
+          {
+            "attack": 0,
+            "avoid": 15,
+            "critical": 0,
+            "critical_avoid": 0,
+            "defense": 0,
+            "hit": 0
+          }
+        ],
+        "chapter_requirements": null,
+        "character_ids": [
+          "leon",
+          "kamui"
+        ],
+        "directional": true,
+        "dlc_chapter_id": "",
+        "innate_bonus": null,
+        "maximum_rank": "A",
+        "point_requirements": [
+          20,
+          45,
+          90
+        ],
+        "starting_points": 1,
+        "starting_rank": "",
+        "unlock_acts": [
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "affinities": [
+          "",
+          ""
+        ],
+        "bonuses": [
+          {
+            "attack": 0,
             "avoid": 0,
             "critical": 0,
             "critical_avoid": 0,
@@ -2515,6 +3976,66 @@
           "",
           ""
         ],
+        "bonuses": [
+          {
+            "attack": 0,
+            "avoid": 5,
+            "critical": 0,
+            "critical_avoid": 3,
+            "defense": 0,
+            "hit": 0
+          },
+          {
+            "attack": 0,
+            "avoid": 10,
+            "critical": 0,
+            "critical_avoid": 3,
+            "defense": 0,
+            "hit": 0
+          },
+          {
+            "attack": 0,
+            "avoid": 10,
+            "critical": 0,
+            "critical_avoid": 7,
+            "defense": 0,
+            "hit": 0
+          }
+        ],
+        "chapter_requirements": null,
+        "character_ids": [
+          "nomah",
+          "celica"
+        ],
+        "directional": true,
+        "dlc_chapter_id": "",
+        "innate_bonus": {
+          "attack": 0,
+          "avoid": 0,
+          "critical": 0,
+          "critical_avoid": 3,
+          "defense": 0,
+          "hit": 0
+        },
+        "maximum_rank": "A",
+        "point_requirements": [
+          15,
+          35,
+          60
+        ],
+        "starting_points": 1,
+        "starting_rank": "",
+        "unlock_acts": [
+          3,
+          3,
+          4
+        ]
+      },
+      {
+        "affinities": [
+          "",
+          ""
+        ],
         "bonuses": [],
         "chapter_requirements": null,
         "character_ids": [
@@ -2542,11 +4063,36 @@
           "",
           ""
         ],
-        "bonuses": [],
+        "bonuses": [
+          {
+            "attack": 0,
+            "avoid": 5,
+            "critical": 0,
+            "critical_avoid": 3,
+            "defense": 0,
+            "hit": 0
+          },
+          {
+            "attack": 0,
+            "avoid": 10,
+            "critical": 0,
+            "critical_avoid": 3,
+            "defense": 0,
+            "hit": 0
+          },
+          {
+            "attack": 0,
+            "avoid": 10,
+            "critical": 0,
+            "critical_avoid": 7,
+            "defense": 0,
+            "hit": 0
+          }
+        ],
         "chapter_requirements": null,
         "character_ids": [
-          "nomah",
-          "boey"
+          "conrad",
+          "celica"
         ],
         "directional": true,
         "dlc_chapter_id": "",
@@ -2554,15 +4100,23 @@
           "attack": 0,
           "avoid": 0,
           "critical": 0,
-          "critical_avoid": 0,
+          "critical_avoid": 3,
           "defense": 0,
-          "hit": 5
+          "hit": 0
         },
-        "maximum_rank": "",
-        "point_requirements": [],
-        "starting_points": 0,
+        "maximum_rank": "A",
+        "point_requirements": [
+          10,
+          25,
+          45
+        ],
+        "starting_points": 1,
         "starting_rank": "",
-        "unlock_acts": []
+        "unlock_acts": [
+          3,
+          3,
+          3
+        ]
       }
     ],
     "three_houses": null,
@@ -2575,15 +4129,7 @@
         },
         {
           "army": "celica",
-          "character_id": "atlas"
-        },
-        {
-          "army": "celica",
-          "character_id": "boey"
-        },
-        {
-          "army": "celica",
-          "character_id": "catria"
+          "character_id": "celica"
         },
         {
           "army": "celica",
@@ -2596,6 +4142,10 @@
         {
           "army": "celica",
           "character_id": "jesse"
+        },
+        {
+          "army": "celica",
+          "character_id": "kamui"
         },
         {
           "army": "celica",
@@ -2618,20 +4168,24 @@
           "character_id": "nomah"
         },
         {
+          "army": "alm",
+          "character_id": "python"
+        },
+        {
           "army": "celica",
           "character_id": "saber"
         },
         {
-          "army": "celica",
-          "character_id": "sonya"
-        },
-        {
           "army": "alm",
-          "character_id": "tatiana"
+          "character_id": "tobin"
         },
         {
           "army": "celica",
           "character_id": "valbar"
+        },
+        {
+          "army": "alm",
+          "character_id": "zeke"
         }
       ],
       "class_paths": [
@@ -2655,124 +4209,64 @@
           ]
         },
         {
-          "branch_choices": [
-            "mercenary",
-            "soldier",
-            "archer",
-            "cavalier",
-            "mage-m"
-          ],
-          "character_id": "atlas",
+          "branch_choices": [],
+          "character_id": "celica",
           "spells": [
             {
-              "class_id": "mage-m",
+              "class_id": "celica-priestess",
               "early_promotion_class_id": "",
               "early_promotion_level": null,
               "learn_level": 1,
               "name": "Fire"
             },
             {
-              "class_id": "mage-m",
+              "class_id": "celica-priestess",
+              "early_promotion_class_id": "",
+              "early_promotion_level": null,
+              "learn_level": 5,
+              "name": "Seraphim"
+            },
+            {
+              "class_id": "celica-priestess",
               "early_promotion_class_id": "",
               "early_promotion_level": null,
               "learn_level": 8,
-              "name": "Sagittae"
-            },
-            {
-              "class_id": "sage",
-              "early_promotion_class_id": "",
-              "early_promotion_level": null,
-              "learn_level": 1,
-              "name": "Recover"
-            },
-            {
-              "class_id": "sage",
-              "early_promotion_class_id": "",
-              "early_promotion_level": null,
-              "learn_level": 4,
-              "name": "Rescue"
-            }
-          ],
-          "steps": [
-            {
-              "class_id": "villager-m",
-              "method": "recruitment",
-              "minimum_level": 1,
-              "unlock_act": 0
-            }
-          ]
-        },
-        {
-          "branch_choices": [],
-          "character_id": "boey",
-          "spells": [
-            {
-              "class_id": "mage-m",
-              "early_promotion_class_id": "",
-              "early_promotion_level": null,
-              "learn_level": 1,
-              "name": "Fire"
-            },
-            {
-              "class_id": "mage-m",
-              "early_promotion_class_id": "",
-              "early_promotion_level": null,
-              "learn_level": 3,
               "name": "Thunder"
             },
             {
-              "class_id": "mage-m",
+              "class_id": "celica-priestess",
               "early_promotion_class_id": "",
               "early_promotion_level": null,
-              "learn_level": 12,
-              "name": "Sagittae"
+              "learn_level": 9,
+              "name": "Recover"
             },
             {
-              "class_id": "mage-m",
-              "early_promotion_class_id": "sage",
-              "early_promotion_level": 7,
-              "learn_level": 18,
+              "class_id": "celica-priestess",
+              "early_promotion_class_id": "",
+              "early_promotion_level": null,
+              "learn_level": 15,
               "name": "Excalibur"
             },
             {
-              "class_id": "sage",
+              "class_id": "celica-priestess",
               "early_promotion_class_id": "",
               "early_promotion_level": null,
-              "learn_level": 1,
-              "name": "Recover"
+              "learn_level": 20,
+              "name": "Ragnarok"
             }
           ],
           "steps": [
             {
-              "class_id": "mage-m",
+              "class_id": "celica-priestess",
               "method": "recruitment",
               "minimum_level": 1,
               "unlock_act": 0
             },
             {
-              "class_id": "sage",
-              "method": "promotion",
-              "minimum_level": 12,
-              "unlock_act": 0
-            }
-          ]
-        },
-        {
-          "branch_choices": [],
-          "character_id": "catria",
-          "spells": [],
-          "steps": [
-            {
-              "class_id": "pegasus-knight",
-              "method": "recruitment",
+              "class_id": "princess",
+              "method": "story",
               "minimum_level": 1,
-              "unlock_act": 0
-            },
-            {
-              "class_id": "falcon-knight",
-              "method": "promotion",
-              "minimum_level": 12,
-              "unlock_act": 0
+              "unlock_act": 3
             }
           ]
         },
@@ -2860,6 +4354,31 @@
         {
           "branch_choices": [],
           "character_id": "jesse",
+          "spells": [],
+          "steps": [
+            {
+              "class_id": "mercenary",
+              "method": "recruitment",
+              "minimum_level": 1,
+              "unlock_act": 0
+            },
+            {
+              "class_id": "myrmidon",
+              "method": "promotion",
+              "minimum_level": 7,
+              "unlock_act": 0
+            },
+            {
+              "class_id": "dread-fighter",
+              "method": "promotion",
+              "minimum_level": 10,
+              "unlock_act": 0
+            }
+          ]
+        },
+        {
+          "branch_choices": [],
+          "character_id": "kamui",
           "spells": [],
           "steps": [
             {
@@ -3064,6 +4583,31 @@
         },
         {
           "branch_choices": [],
+          "character_id": "python",
+          "spells": [],
+          "steps": [
+            {
+              "class_id": "archer",
+              "method": "recruitment",
+              "minimum_level": 1,
+              "unlock_act": 0
+            },
+            {
+              "class_id": "sniper",
+              "method": "promotion",
+              "minimum_level": 7,
+              "unlock_act": 0
+            },
+            {
+              "class_id": "bow-knight",
+              "method": "promotion",
+              "minimum_level": 10,
+              "unlock_act": 0
+            }
+          ]
+        },
+        {
+          "branch_choices": [],
           "character_id": "saber",
           "spells": [],
           "steps": [
@@ -3088,117 +4632,47 @@
           ]
         },
         {
-          "branch_choices": [],
-          "character_id": "sonya",
+          "branch_choices": [
+            "mercenary",
+            "soldier",
+            "archer",
+            "cavalier",
+            "mage-m"
+          ],
+          "character_id": "tobin",
           "spells": [
             {
-              "class_id": "mage-f",
+              "class_id": "mage-m",
               "early_promotion_class_id": "",
               "early_promotion_level": null,
               "learn_level": 1,
               "name": "Fire"
             },
             {
-              "class_id": "mage-f",
+              "class_id": "mage-m",
               "early_promotion_class_id": "",
               "early_promotion_level": null,
-              "learn_level": 1,
-              "name": "Thunder"
-            },
-            {
-              "class_id": "mage-f",
-              "early_promotion_class_id": "",
-              "early_promotion_level": null,
-              "learn_level": 1,
+              "learn_level": 6,
               "name": "Excalibur"
             },
             {
-              "class_id": "priestess",
+              "class_id": "sage",
               "early_promotion_class_id": "",
               "early_promotion_level": null,
               "learn_level": 1,
               "name": "Recover"
             },
             {
-              "class_id": "priestess",
+              "class_id": "sage",
               "early_promotion_class_id": "",
               "early_promotion_level": null,
               "learn_level": 5,
-              "name": "Rewarp"
-            },
-            {
-              "class_id": "priestess",
-              "early_promotion_class_id": "",
-              "early_promotion_level": null,
-              "learn_level": 10,
-              "name": "Entrap"
-            }
-          ],
-          "steps": [
-            {
-              "class_id": "mage-f",
-              "method": "recruitment",
-              "minimum_level": 1,
-              "unlock_act": 0
-            },
-            {
-              "class_id": "priestess",
-              "method": "promotion",
-              "minimum_level": 14,
-              "unlock_act": 0
-            }
-          ]
-        },
-        {
-          "branch_choices": [],
-          "character_id": "tatiana",
-          "spells": [
-            {
-              "class_id": "saint",
-              "early_promotion_class_id": "",
-              "early_promotion_level": null,
-              "learn_level": 1,
               "name": "Physic"
-            },
-            {
-              "class_id": "saint",
-              "early_promotion_class_id": "",
-              "early_promotion_level": null,
-              "learn_level": 1,
-              "name": "Nosferatu"
-            },
-            {
-              "class_id": "saint",
-              "early_promotion_class_id": "",
-              "early_promotion_level": null,
-              "learn_level": 4,
-              "name": "Fortify"
-            },
-            {
-              "class_id": "saint",
-              "early_promotion_class_id": "",
-              "early_promotion_level": null,
-              "learn_level": 7,
-              "name": "Invoke Pegasus"
-            },
-            {
-              "class_id": "saint",
-              "early_promotion_class_id": "",
-              "early_promotion_level": null,
-              "learn_level": 8,
-              "name": "Warp"
-            },
-            {
-              "class_id": "saint",
-              "early_promotion_class_id": "",
-              "early_promotion_level": null,
-              "learn_level": 1,
-              "name": "Seraphim"
             }
           ],
           "steps": [
             {
-              "class_id": "saint",
+              "class_id": "villager-m",
               "method": "recruitment",
               "minimum_level": 1,
               "unlock_act": 0
@@ -3223,10 +4697,27 @@
               "unlock_act": 0
             }
           ]
+        },
+        {
+          "branch_choices": [],
+          "character_id": "zeke",
+          "spells": [],
+          "steps": [
+            {
+              "class_id": "gold-knight",
+              "method": "recruitment",
+              "minimum_level": 1,
+              "unlock_act": 0
+            }
+          ]
         }
       ],
       "pitchforks_used": 0,
       "recruitment_requirements": [
+        [
+          "python",
+          "Recruit Clive first in the Deliverance Hideout"
+        ],
         [
           "mathilda",
           "Keep Mathilda alive at Desaix's Fortress and recruit her after battle"
@@ -3236,8 +4727,8 @@
           "Defeat Tatarrah and keep Delthea alive at the Sluice Gate"
         ],
         [
-          "tatiana",
-          "Rescue Tatiana at Nuibaba's Abode before fighting at Rigel Plains"
+          "zeke",
+          "Recruit Tatiana before Rigel Plains; then recruit Zeke in Rigelian Village"
         ],
         [
           "saber",
@@ -3248,24 +4739,16 @@
           "Keep Valbar alive and recruit him after Pirate Throne"
         ],
         [
+          "kamui",
+          "Keep Kamui alive; recruit Valbar first after Pirate Throne"
+        ],
+        [
           "leon",
           "Keep Leon alive; recruit Valbar first after Pirate Throne"
         ],
         [
-          "catria",
-          "Keep Catria alive at Zofian Coast; rescue Est before advancing toward Mila"
-        ],
-        [
-          "atlas",
-          "Recruit in Mountain Village; clear Grieth's Citadel before advancing toward Mila"
-        ],
-        [
           "jesse",
           "Release Jesse after Desert Stronghold"
-        ],
-        [
-          "sonya",
-          "Defeat Deen in the Northern Desert; recruit Sonya after Grieth's Citadel"
         ],
         [
           "nomah",
@@ -3279,33 +4762,39 @@
     "character_ids": [
       "alm",
       "lukas",
+      "tobin",
+      "python",
       "mathilda",
       "delthea",
-      "tatiana",
+      "zeke",
+      "celica",
       "mae",
-      "boey",
       "saber",
       "valbar",
+      "kamui",
       "leon",
-      "catria",
-      "atlas",
       "jesse",
-      "sonya",
       "nomah",
       "conrad"
     ],
     "covered_chapter_ids": [
+      "0:tutorial",
       "1:ram-woods",
       "1:fleecers-forest",
+      "1:thieves-shrine",
       "1:ram-valley",
       "1:southern-outpost",
       "1:southern-zofia-1",
       "1:southern-zofia-2",
+      "1:deliverance-hideout",
       "1:zofia-castle",
       "2:novis-cemetery",
       "2:pirate-1",
       "2:pirate-2",
+      "2:pirate-throne",
       "2:pirate-3",
+      "2:beast-hunt",
+      "2:seabound-shrine",
       "2:pirate-4",
       "2:pirate-5",
       "2:zofia-castle",
@@ -3314,19 +4803,32 @@
       "3:forest-crossroads",
       "3:desaix",
       "3:zofia-forest-2",
+      "3:sylvan-shrine",
       "3:forest-northside",
       "3:sluice-gate",
       "3:zofian-coast",
+      "3:mountain-graveyard",
+      "3:desert-stronghold",
+      "3:northern-desert",
+      "3:grieth",
       "3:valley-approach",
+      "3:dragon-shrine",
       "3:temple-of-mila",
       "4:border",
       "4:rigel-forest",
+      "4:fear-mountain",
+      "4:fear-mountain-shrine",
+      "4:nuibaba",
       "4:rigel-plains",
+      "4:dragons-maw",
       "4:rigel-falls",
+      "4:secret-shrine",
       "4:last-bastion",
       "4:rigel-castle",
       "4:dead-mans-mire",
+      "4:mire-boneyard",
       "4:dolth-keep",
+      "4:lost-treescape",
       "4:duma-gate",
       "4:swamps-of-duma",
       "4:duma-tower",
@@ -3339,25 +4841,23 @@
     "drafted_names": [
       "Alm",
       "Lukas",
+      "Tobin",
+      "Python",
       "Mathilda",
       "Delthea",
-      "Tatiana",
+      "Zeke",
+      "Celica",
       "Mae",
-      "Boey",
       "Saber",
       "Valbar",
+      "Kamui",
       "Leon",
-      "Catria",
-      "Atlas",
       "Jesse",
-      "Sonya",
       "Nomah",
       "Conrad"
     ],
     "free_names": [],
-    "required_route_ids": [
-      "desert"
-    ],
+    "required_route_ids": [],
     "team_size": 16,
     "tower_size": null
   }

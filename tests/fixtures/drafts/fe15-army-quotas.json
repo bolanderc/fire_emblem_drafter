@@ -3,7 +3,9 @@
     "allow_dread_fighter_loop": false,
     "alm_team_size": 10,
     "campaign": "story",
+    "campaign_pool": null,
     "celica_team_size": null,
+    "coverage_scope": "required",
     "excluded_characters": [],
     "include_dlc_supports": false,
     "include_overclasses": false,
@@ -13,6 +15,8 @@
     "randomize_classes": false,
     "require_chapter_coverage": true,
     "require_lords": true,
+    "require_recruit_supports": false,
+    "require_retainers": false,
     "required_characters": [
       "faye",
       "kliff",
@@ -30,6 +34,34 @@
     "awakening": null,
     "campaign": "story",
     "chapter_coverage": [
+      {
+        "chapter": {
+          "available_character_ids": [],
+          "campaign": "story",
+          "free_guest_character_ids": [
+            "mycen",
+            "alm",
+            "celica"
+          ],
+          "id": "0:tutorial",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "Alm and Celica (childhood)",
+          "number": "0",
+          "optional": true,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "coverage_reason": "exempt",
+        "coverage_required": false,
+        "scripted_free_character_ids": [
+          "mycen",
+          "alm",
+          "celica"
+        ],
+        "usable_character_ids": []
+      },
       {
         "chapter": {
           "available_character_ids": [
@@ -51,6 +83,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "alm",
           "gray",
@@ -79,6 +114,40 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
+        "usable_character_ids": [
+          "alm",
+          "gray",
+          "kliff",
+          "lukas"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "alm",
+            "lukas",
+            "gray",
+            "tobin",
+            "kliff"
+          ],
+          "campaign": "story",
+          "free_guest_character_ids": [],
+          "id": "1:thieves-shrine",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "Thieves' Shrine",
+          "number": "1",
+          "optional": true,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "coverage_reason": "prerequisite",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "alm",
           "gray",
@@ -108,6 +177,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "alm",
           "gray",
@@ -138,6 +210,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "alm",
           "gray",
@@ -169,6 +244,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "alm",
           "clair",
@@ -201,6 +279,44 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
+        "usable_character_ids": [
+          "alm",
+          "clair",
+          "gray",
+          "kliff",
+          "lukas",
+          "silque"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "alm",
+            "lukas",
+            "gray",
+            "tobin",
+            "kliff",
+            "silque",
+            "clair"
+          ],
+          "campaign": "story",
+          "free_guest_character_ids": [],
+          "id": "1:deliverance-hideout",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "Deliverance Hideout",
+          "number": "1",
+          "optional": true,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "coverage_reason": "prerequisite",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "alm",
           "clair",
@@ -236,6 +352,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "alm",
           "clair",
@@ -267,6 +386,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "boey",
           "celica",
@@ -294,6 +416,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "boey",
           "celica",
@@ -321,6 +446,39 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
+        "usable_character_ids": [
+          "boey",
+          "celica",
+          "mae"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "celica",
+            "mae",
+            "boey",
+            "genny",
+            "saber"
+          ],
+          "campaign": "story",
+          "free_guest_character_ids": [],
+          "id": "2:pirate-throne",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "Assault on the Pirate Throne",
+          "number": "2",
+          "optional": true,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "coverage_reason": "prerequisite",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "boey",
           "celica",
@@ -351,6 +509,77 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
+        "usable_character_ids": [
+          "boey",
+          "celica",
+          "leon",
+          "mae"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "celica",
+            "mae",
+            "boey",
+            "genny",
+            "saber",
+            "valbar",
+            "kamui",
+            "leon"
+          ],
+          "campaign": "story",
+          "free_guest_character_ids": [],
+          "id": "2:beast-hunt",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "Beast Hunt",
+          "number": "2",
+          "optional": true,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "coverage_reason": "optional",
+        "coverage_required": false,
+        "scripted_free_character_ids": [],
+        "usable_character_ids": [
+          "boey",
+          "celica",
+          "leon",
+          "mae"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "celica",
+            "mae",
+            "boey",
+            "genny",
+            "saber",
+            "valbar",
+            "kamui",
+            "leon"
+          ],
+          "campaign": "story",
+          "free_guest_character_ids": [],
+          "id": "2:seabound-shrine",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "Seabound Shrine",
+          "number": "2",
+          "optional": true,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "coverage_reason": "optional",
+        "coverage_required": false,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "boey",
           "celica",
@@ -382,6 +611,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "boey",
           "celica",
@@ -413,6 +645,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "boey",
           "celica",
@@ -440,6 +675,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "celica"
         ]
@@ -470,6 +708,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "alm",
           "clair",
@@ -507,6 +748,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "alm",
           "clair",
@@ -544,6 +788,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "alm",
           "clair",
@@ -582,6 +829,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "alm",
           "clair",
@@ -622,6 +872,52 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
+        "usable_character_ids": [
+          "alm",
+          "clair",
+          "clive",
+          "forsyth",
+          "gray",
+          "kliff",
+          "lukas",
+          "luthier",
+          "silque"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "alm",
+            "lukas",
+            "gray",
+            "tobin",
+            "kliff",
+            "silque",
+            "clair",
+            "clive",
+            "forsyth",
+            "python",
+            "luthier",
+            "mathilda"
+          ],
+          "campaign": "story",
+          "free_guest_character_ids": [],
+          "id": "3:sylvan-shrine",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "Sylvan Shrine",
+          "number": "3",
+          "optional": true,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "coverage_reason": "optional",
+        "coverage_required": false,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "alm",
           "clair",
@@ -662,6 +958,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "alm",
           "clair",
@@ -702,6 +1001,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "alm",
           "clair",
@@ -739,10 +1041,172 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "boey",
           "celica",
           "faye",
+          "leon",
+          "mae"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "faye",
+            "celica",
+            "mae",
+            "boey",
+            "genny",
+            "saber",
+            "valbar",
+            "kamui",
+            "leon",
+            "palla",
+            "catria"
+          ],
+          "campaign": "story",
+          "free_guest_character_ids": [],
+          "id": "3:mountain-graveyard",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "Mountain Graveyard Skirmish",
+          "number": "3",
+          "optional": true,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "coverage_reason": "optional",
+        "coverage_required": false,
+        "scripted_free_character_ids": [],
+        "usable_character_ids": [
+          "boey",
+          "celica",
+          "faye",
+          "leon",
+          "mae"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "faye",
+            "celica",
+            "mae",
+            "boey",
+            "genny",
+            "saber",
+            "valbar",
+            "kamui",
+            "leon",
+            "palla",
+            "catria",
+            "atlas"
+          ],
+          "campaign": "story",
+          "free_guest_character_ids": [],
+          "id": "3:desert-stronghold",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "Attack on the Desert Stronghold",
+          "number": "3",
+          "optional": true,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "coverage_reason": "prerequisite",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
+        "usable_character_ids": [
+          "boey",
+          "celica",
+          "faye",
+          "leon",
+          "mae"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "faye",
+            "celica",
+            "mae",
+            "boey",
+            "genny",
+            "saber",
+            "valbar",
+            "kamui",
+            "leon",
+            "palla",
+            "catria",
+            "atlas",
+            "jesse"
+          ],
+          "campaign": "story",
+          "free_guest_character_ids": [],
+          "id": "3:northern-desert",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "Northern Desert Battle",
+          "number": "3",
+          "optional": true,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "coverage_reason": "prerequisite",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
+        "usable_character_ids": [
+          "boey",
+          "celica",
+          "faye",
+          "jesse",
+          "leon",
+          "mae"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "faye",
+            "celica",
+            "mae",
+            "boey",
+            "genny",
+            "saber",
+            "valbar",
+            "kamui",
+            "leon",
+            "palla",
+            "catria",
+            "atlas",
+            "jesse"
+          ],
+          "campaign": "story",
+          "free_guest_character_ids": [],
+          "id": "3:grieth",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "Attack on Grieth's Citadel",
+          "number": "3",
+          "optional": true,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "coverage_reason": "prerequisite",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
+        "usable_character_ids": [
+          "boey",
+          "celica",
+          "faye",
+          "jesse",
           "leon",
           "mae"
         ]
@@ -778,6 +1242,53 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
+        "usable_character_ids": [
+          "boey",
+          "celica",
+          "faye",
+          "jesse",
+          "leon",
+          "mae",
+          "sonya"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "faye",
+            "celica",
+            "mae",
+            "boey",
+            "genny",
+            "saber",
+            "valbar",
+            "kamui",
+            "leon",
+            "palla",
+            "catria",
+            "atlas",
+            "jesse",
+            "sonya",
+            "est"
+          ],
+          "campaign": "story",
+          "free_guest_character_ids": [],
+          "id": "3:dragon-shrine",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "Dragon Shrine",
+          "number": "3",
+          "optional": true,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "coverage_reason": "optional",
+        "coverage_required": false,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "boey",
           "celica",
@@ -819,6 +1330,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "boey",
           "celica",
@@ -858,6 +1372,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "alm",
           "clair",
@@ -900,6 +1417,144 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
+        "usable_character_ids": [
+          "alm",
+          "clair",
+          "clive",
+          "delthea",
+          "forsyth",
+          "gray",
+          "kliff",
+          "lukas",
+          "luthier",
+          "silque"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "alm",
+            "lukas",
+            "gray",
+            "tobin",
+            "kliff",
+            "silque",
+            "clair",
+            "clive",
+            "forsyth",
+            "python",
+            "luthier",
+            "mathilda",
+            "delthea"
+          ],
+          "campaign": "story",
+          "free_guest_character_ids": [],
+          "id": "4:fear-mountain",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "Fear Mountain Battle",
+          "number": "4",
+          "optional": true,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "coverage_reason": "prerequisite",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
+        "usable_character_ids": [
+          "alm",
+          "clair",
+          "clive",
+          "delthea",
+          "forsyth",
+          "gray",
+          "kliff",
+          "lukas",
+          "luthier",
+          "silque"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "alm",
+            "lukas",
+            "gray",
+            "tobin",
+            "kliff",
+            "silque",
+            "clair",
+            "clive",
+            "forsyth",
+            "python",
+            "luthier",
+            "mathilda",
+            "delthea"
+          ],
+          "campaign": "story",
+          "free_guest_character_ids": [],
+          "id": "4:fear-mountain-shrine",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "Fear Mountain Shrine",
+          "number": "4",
+          "optional": true,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "coverage_reason": "optional",
+        "coverage_required": false,
+        "scripted_free_character_ids": [],
+        "usable_character_ids": [
+          "alm",
+          "clair",
+          "clive",
+          "delthea",
+          "forsyth",
+          "gray",
+          "kliff",
+          "lukas",
+          "luthier",
+          "silque"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "alm",
+            "lukas",
+            "gray",
+            "tobin",
+            "kliff",
+            "silque",
+            "clair",
+            "clive",
+            "forsyth",
+            "python",
+            "luthier",
+            "mathilda",
+            "delthea"
+          ],
+          "campaign": "story",
+          "free_guest_character_ids": [],
+          "id": "4:nuibaba",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "Siege of Nuibaba's Abode",
+          "number": "4",
+          "optional": true,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "coverage_reason": "prerequisite",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "alm",
           "clair",
@@ -943,6 +1598,57 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
+        "usable_character_ids": [
+          "alm",
+          "clair",
+          "clive",
+          "delthea",
+          "forsyth",
+          "gray",
+          "kliff",
+          "lukas",
+          "luthier",
+          "silque",
+          "tatiana"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "alm",
+            "lukas",
+            "gray",
+            "tobin",
+            "kliff",
+            "silque",
+            "clair",
+            "clive",
+            "forsyth",
+            "python",
+            "luthier",
+            "mathilda",
+            "delthea",
+            "tatiana",
+            "zeke"
+          ],
+          "campaign": "story",
+          "free_guest_character_ids": [],
+          "id": "4:dragons-maw",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "Fight at the Dragon's Maw",
+          "number": "4",
+          "optional": true,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "coverage_reason": "optional",
+        "coverage_required": false,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "alm",
           "clair",
@@ -988,6 +1694,57 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
+        "usable_character_ids": [
+          "alm",
+          "clair",
+          "clive",
+          "delthea",
+          "forsyth",
+          "gray",
+          "kliff",
+          "lukas",
+          "luthier",
+          "silque",
+          "tatiana"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "alm",
+            "lukas",
+            "gray",
+            "tobin",
+            "kliff",
+            "silque",
+            "clair",
+            "clive",
+            "forsyth",
+            "python",
+            "luthier",
+            "mathilda",
+            "delthea",
+            "tatiana",
+            "zeke"
+          ],
+          "campaign": "story",
+          "free_guest_character_ids": [],
+          "id": "4:secret-shrine",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "Secret Shrine",
+          "number": "4",
+          "optional": true,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "coverage_reason": "optional",
+        "coverage_required": false,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "alm",
           "clair",
@@ -1033,6 +1790,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "alm",
           "clair",
@@ -1078,6 +1838,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "alm",
           "clair",
@@ -1124,6 +1887,54 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
+        "usable_character_ids": [
+          "boey",
+          "celica",
+          "faye",
+          "jesse",
+          "leon",
+          "mae",
+          "sonya"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "faye",
+            "celica",
+            "mae",
+            "boey",
+            "genny",
+            "saber",
+            "valbar",
+            "kamui",
+            "leon",
+            "palla",
+            "catria",
+            "atlas",
+            "jesse",
+            "sonya",
+            "est",
+            "nomah"
+          ],
+          "campaign": "story",
+          "free_guest_character_ids": [],
+          "id": "4:mire-boneyard",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "Mire Boneyard Skirmish",
+          "number": "4",
+          "optional": true,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "coverage_reason": "optional",
+        "coverage_required": false,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "boey",
           "celica",
@@ -1166,6 +1977,55 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
+        "usable_character_ids": [
+          "boey",
+          "celica",
+          "faye",
+          "jesse",
+          "leon",
+          "mae",
+          "sonya"
+        ]
+      },
+      {
+        "chapter": {
+          "available_character_ids": [
+            "faye",
+            "celica",
+            "mae",
+            "boey",
+            "genny",
+            "saber",
+            "valbar",
+            "kamui",
+            "leon",
+            "palla",
+            "catria",
+            "atlas",
+            "jesse",
+            "sonya",
+            "est",
+            "nomah",
+            "conrad"
+          ],
+          "campaign": "story",
+          "free_guest_character_ids": [],
+          "id": "4:lost-treescape",
+          "linked_game_ids": [],
+          "minimum_clear_difficulty": "",
+          "name": "Lost Treescape",
+          "number": "4",
+          "optional": true,
+          "requirement": "",
+          "requires_prelude": false,
+          "route_choice_id": null
+        },
+        "coverage_reason": "optional",
+        "coverage_required": false,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "boey",
           "celica",
@@ -1209,6 +2069,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "boey",
           "celica",
@@ -1252,6 +2115,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "boey",
           "celica",
@@ -1295,6 +2161,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "boey",
           "celica",
@@ -1337,6 +2206,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "alm",
           "clair",
@@ -1368,6 +2240,11 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "exempt",
+        "coverage_required": false,
+        "scripted_free_character_ids": [
+          "alm"
+        ],
         "usable_character_ids": [
           "alm"
         ]
@@ -1389,6 +2266,11 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "exempt",
+        "coverage_required": false,
+        "scripted_free_character_ids": [
+          "alm"
+        ],
         "usable_character_ids": [
           "alm"
         ]
@@ -1410,6 +2292,11 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "exempt",
+        "coverage_required": false,
+        "scripted_free_character_ids": [
+          "alm"
+        ],
         "usable_character_ids": [
           "alm"
         ]
@@ -1463,6 +2350,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "alm",
           "boey",
@@ -2052,6 +2942,139 @@
         "id": "sonya"
       }
     ],
+    "eligible_support_partners": [
+      [
+        "alm",
+        [
+          "celica",
+          "clair",
+          "faye",
+          "gray",
+          "kliff"
+        ]
+      ],
+      [
+        "boey",
+        [
+          "celica",
+          "mae"
+        ]
+      ],
+      [
+        "celica",
+        [
+          "alm",
+          "boey",
+          "faye",
+          "gray",
+          "kliff",
+          "mae"
+        ]
+      ],
+      [
+        "clair",
+        [
+          "alm",
+          "clive",
+          "delthea",
+          "gray",
+          "lukas"
+        ]
+      ],
+      [
+        "clive",
+        [
+          "clair",
+          "forsyth",
+          "lukas"
+        ]
+      ],
+      [
+        "delthea",
+        [
+          "clair",
+          "luthier"
+        ]
+      ],
+      [
+        "faye",
+        [
+          "alm",
+          "celica",
+          "silque"
+        ]
+      ],
+      [
+        "forsyth",
+        [
+          "clive",
+          "lukas"
+        ]
+      ],
+      [
+        "gray",
+        [
+          "alm",
+          "celica",
+          "clair",
+          "kliff"
+        ]
+      ],
+      [
+        "jesse",
+        [
+          "silque"
+        ]
+      ],
+      [
+        "kliff",
+        [
+          "alm",
+          "celica",
+          "gray"
+        ]
+      ],
+      [
+        "leon",
+        []
+      ],
+      [
+        "lukas",
+        [
+          "clair",
+          "clive",
+          "forsyth"
+        ]
+      ],
+      [
+        "luthier",
+        [
+          "delthea"
+        ]
+      ],
+      [
+        "mae",
+        [
+          "boey",
+          "celica"
+        ]
+      ],
+      [
+        "silque",
+        [
+          "faye",
+          "jesse"
+        ]
+      ],
+      [
+        "sonya",
+        []
+      ],
+      [
+        "tatiana",
+        []
+      ]
+    ],
     "engage": null,
     "fates": null,
     "fortunes_weave": null,
@@ -2326,6 +3349,8 @@
         "route_choice_id": null
       }
     ],
+    "required_support_character_ids": [],
+    "retainer_ids": [],
     "routes": [
       {
         "compatible_choices": [
@@ -5018,17 +6043,23 @@
       "celica"
     ],
     "covered_chapter_ids": [
+      "0:tutorial",
       "1:ram-woods",
       "1:fleecers-forest",
+      "1:thieves-shrine",
       "1:ram-valley",
       "1:southern-outpost",
       "1:southern-zofia-1",
       "1:southern-zofia-2",
+      "1:deliverance-hideout",
       "1:zofia-castle",
       "2:novis-cemetery",
       "2:pirate-1",
       "2:pirate-2",
+      "2:pirate-throne",
       "2:pirate-3",
+      "2:beast-hunt",
+      "2:seabound-shrine",
       "2:pirate-4",
       "2:pirate-5",
       "2:zofia-castle",
@@ -5037,19 +6068,32 @@
       "3:forest-crossroads",
       "3:desaix",
       "3:zofia-forest-2",
+      "3:sylvan-shrine",
       "3:forest-northside",
       "3:sluice-gate",
       "3:zofian-coast",
+      "3:mountain-graveyard",
+      "3:desert-stronghold",
+      "3:northern-desert",
+      "3:grieth",
       "3:valley-approach",
+      "3:dragon-shrine",
       "3:temple-of-mila",
       "4:border",
       "4:rigel-forest",
+      "4:fear-mountain",
+      "4:fear-mountain-shrine",
+      "4:nuibaba",
       "4:rigel-plains",
+      "4:dragons-maw",
       "4:rigel-falls",
+      "4:secret-shrine",
       "4:last-bastion",
       "4:rigel-castle",
       "4:dead-mans-mire",
+      "4:mire-boneyard",
       "4:dolth-keep",
+      "4:lost-treescape",
       "4:duma-gate",
       "4:swamps-of-duma",
       "4:duma-tower",

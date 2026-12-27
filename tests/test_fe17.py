@@ -19,7 +19,7 @@ class EngageTests(unittest.TestCase):
         self.assertEqual(len(FE17.supports), 462)
         result = draft(FE17, options(36))
         self.assertTrue(result.coverage_feasible)
-        self.assertEqual(len(result.chapter_coverage), 29)
+        self.assertEqual(len([row for row in result.chapter_coverage if not row.chapter.optional]), 27)
         self.assertEqual(len(result.required_chapters), 2)
         self.assertEqual({e.id for e in result.drafted} & DLC_UNITS, set())
         self.assertTrue(all(not ring.character_id for ring in result.engage.emblems))
@@ -42,7 +42,7 @@ class EngageTests(unittest.TestCase):
             draft(FE17, options(0, require_chapter_coverage=False, randomize_emblems=True))
 
     def test_scripted_availability_and_training(self):
-        result = draft(FE17, options(1, randomize_emblems=True))
+        result = draft(FE17, options(1, required_characters=("alear",), randomize_emblems=True))
         rings = {ring.emblem_id: ring for ring in result.engage.emblems}
         for ring in rings.values():
             self.assertNotIn(22, ring.usable_story_chapters)
@@ -75,11 +75,12 @@ class EngageTests(unittest.TestCase):
         self.assertIn("veyle", chapters["story:22"].usable_character_ids)
         self.assertIn("jean", chapters["story:paralogue:budding-talent"].usable_character_ids)
         self.assertIn("anna", chapters["story:paralogue:mysterious-merchant"].usable_character_ids)
-        self.assertEqual({row.chapter.id for row in result.chapter_coverage if row.chapter.optional},
+        self.assertEqual({row.chapter.id for row in result.chapter_coverage if row.chapter.optional and row.coverage_required},
                          {"story:paralogue:budding-talent", "story:paralogue:mysterious-merchant"})
-        with self.assertRaisesRegex(ValueError, "covers every"):
-            draft(FE17, options(5, excluded_characters=("alear",)))
-        result = draft(FE17, options(5, excluded_characters=("alear",), require_chapter_coverage=False,
+        without_alear = draft(FE17, options(5, excluded_characters=("alear",)))
+        self.assertTrue(without_alear.coverage_feasible)
+        self.assertEqual(next(row for row in without_alear.chapter_coverage if row.chapter.id == "story:0").scripted_free_character_ids, ("alear",))
+        result = draft(FE17, options(1, excluded_characters=("alear",), require_chapter_coverage=False,
                                      required_characters=("seadall",)))
         self.assertFalse(result.coverage_feasible)
         self.assertIn("seadall", {entry.id for entry in result.drafted})

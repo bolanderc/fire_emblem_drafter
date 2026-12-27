@@ -52,3 +52,6 @@ from .drafting import (FE18Options, FortuneDetails, FortuneRecruitment, FortuneI
 
 __all__ += ["FE18", "FE18Options", "FortuneSupport", "FortuneDetails", "FortuneRecruitment", "FortuneItemRequirement",
             "FortuneClassStep", "FortuneClassPath", "FortuneBudget", "FortuneScheduleAction"]
+
+from .drafting import DraftSearchExhausted
+__all__ += ["DraftSearchExhausted"]

@@ -19,13 +19,14 @@ class ValentiaTests(unittest.TestCase):
         self.assertEqual(draft(FE15, BaseDraftOptions("story", 12, seed=42)),
                          draft(FE15, DraftOptions("story", 12, seed=42)))
         result = draft(FE15, FE15Options("story", 2, seed=42))
-        self.assertEqual({"alm", "celica"}, roster(result))
+        self.assertEqual(2, len(roster(result)))
+        self.assertEqual({"alm", "celica"}, {a.army for a in result.valentia.army_assignments})
         self.assertTrue(result.coverage_feasible)
-        self.assertTrue(all(item.covered and not item.chapter.optional for item in result.chapter_coverage))
+        self.assertTrue(all(item.covered for item in result.chapter_coverage if item.coverage_required))
         coverage = {item.chapter.id: item for item in result.chapter_coverage}
-        self.assertNotIn("0:tutorial", coverage)
-        self.assertNotIn("2:pirate-throne", coverage)
-        self.assertEqual(("alm",), coverage["5:vault-1"].usable_character_ids)
+        self.assertFalse(coverage["0:tutorial"].coverage_required)
+        self.assertFalse(coverage["2:pirate-throne"].coverage_required)
+        self.assertEqual(("alm",), coverage["5:vault-1"].scripted_free_character_ids)
         self.assertEqual(("celica",), coverage["2:novis-cemetery"].usable_character_ids)
         self.assertEqual(("conrad",), coverage["2:zofia-castle"].chapter.free_guest_character_ids)
 
@@ -73,7 +74,7 @@ class ValentiaTests(unittest.TestCase):
             replace(defaults, route_choices={"unknown": "alm"}),
             replace(defaults, route_choices={"desert": "invalid"}),
             replace(defaults, required_characters=("alm",), excluded_characters=("alm",)),
-            replace(defaults, excluded_characters=("alm",)),
+            replace(defaults, require_lords=True, excluded_characters=("alm",)),
             replace(defaults, alm_team_size=0), replace(defaults, alm_team_size=4),
         ):
             with self.subTest(options=options), self.assertRaises(ValueError):
@@ -89,7 +90,7 @@ class ValentiaTests(unittest.TestCase):
             subset = set(result.valentia.thabes_character_ids)
             self.assertEqual(10, len(subset))
             self.assertTrue(subset <= roster(result) and subset & LORDS)
-            self.assertEqual(subset, set(result.chapter_coverage[-1].usable_character_ids))
+            self.assertEqual(subset, set(next(row.usable_character_ids for row in result.chapter_coverage if row.chapter.id == "6:thabes")))
             self.assertTrue(result.include_postlude and result.coverage_feasible)
             if campaign == "act6":
                 self.assertEqual(4, len(result.chapter_coverage))

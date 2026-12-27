@@ -52,7 +52,8 @@ class AwakeningTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             draft(FE13, FE13Options("story", 12, include_children=False, required_characters=("morgan",)))
         result = draft(FE13, FE13Options("story", 1, required_characters=("lissa",), require_chapter_coverage=False))
-        self.assertFalse(result.coverage_feasible)
+        self.assertTrue(result.coverage_feasible)
+        self.assertEqual(maps(result)["premonition"].scripted_free_character_ids, ("chrom", "robin"))
 
     def test_parent_policies_and_full_marriage_validation(self):
         marriages = (("chrom", "sumia"), ("cordelia", "gregor"))

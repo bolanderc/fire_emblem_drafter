@@ -18,7 +18,7 @@ class ThreeHousesTests(unittest.TestCase):
                 result = draft(FE16, options)
                 self.assertEqual(result.team_size, size)
                 self.assertTrue(result.coverage_feasible)
-                self.assertEqual(len([r for r in result.chapter_coverage if r.chapter not in result.required_chapters]), maps)
+                self.assertEqual(len([r for r in result.chapter_coverage if not r.chapter.optional]), maps)
                 self.assertEqual(len(result.three_houses.class_paths), size)
 
     def test_random_campaign(self):
@@ -39,8 +39,8 @@ class ThreeHousesTests(unittest.TestCase):
             draft(FE16, options)
         self.assertFalse(draft(FE16, replace(options, require_chapter_coverage=False)).coverage_feasible)
         self.assertTrue(draft(FE16, replace(options, team_size=2, required_characters=("dimitri", "felix"))).coverage_feasible)
-        with self.assertRaises(ValueError):
-            draft(FE16, FE16Options(SS, 5, excluded_characters=("byleth",), seed=42))
+        without_byleth = draft(FE16, FE16Options(SS, 5, excluded_characters=("byleth",), seed=42))
+        self.assertTrue(without_byleth.coverage_feasible)
         result = draft(FE16, FE16Options(SS, 4, require_lords=True, lords_count_toward_size=False, seed=42))
         self.assertEqual({entry.id for entry in result.free}, {"byleth", "seteth"})
         self.assertEqual(result.team_size, 4)
@@ -49,7 +49,7 @@ class ThreeHousesTests(unittest.TestCase):
         result = draft(FE16, FE16Options(AM, 8, required_characters=("dedue",), seed=42))
         self.assertEqual(len(result.required_chapters), 1)
         self.assertIn("war-for-the-weak", result.required_chapters[0].id)
-        self.assertTrue(all(row.covered for row in result.chapter_coverage))
+        self.assertTrue(all(row.covered for row in result.chapter_coverage if row.coverage_required))
         for unit, route, first, last in (("dedue", AM, 13, 15), ("ashe", SS, 13, 15), ("lorenz", AM, 13, 16)):
             recruit = recruitment(unit, route, "male")
             for chapter in range(first, last + 1):
@@ -144,5 +144,4 @@ class ThreeHousesTests(unittest.TestCase):
                         FE16Options(AM, 8, route_choices={"wrong": "wrong"})):
             with self.subTest(options=options), self.assertRaises(ValueError):
                 draft(FE16, options)
-        with self.assertRaises(ValueError):
-            draft(FE15, FE15Options("random", 8))
+        self.assertEqual(draft(FE15, FE15Options("random", 8, seed=42)).campaign, "story")

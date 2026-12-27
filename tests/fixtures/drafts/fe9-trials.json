@@ -2,7 +2,9 @@
   "options": {
     "both_routes_cleared": false,
     "campaign": "trial-maps",
+    "campaign_pool": null,
     "completed_story_clears": 15,
+    "coverage_scope": "required",
     "difficulty": "hard",
     "excluded_characters": [],
     "include_gaidens": false,
@@ -19,6 +21,8 @@
     "randomize_classes": false,
     "require_chapter_coverage": true,
     "require_lords": false,
+    "require_recruit_supports": false,
+    "require_retainers": false,
     "required_characters": [
       "ashnard",
       "petrine"
@@ -100,6 +104,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "titania",
           "shinon",
@@ -182,6 +189,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "titania",
           "shinon",
@@ -264,6 +274,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "titania",
           "shinon",
@@ -349,6 +362,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "titania",
           "shinon",
@@ -433,6 +449,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "titania",
           "shinon",
@@ -517,6 +536,9 @@
           "requires_prelude": false,
           "route_choice_id": null
         },
+        "coverage_reason": "story",
+        "coverage_required": true,
+        "scripted_free_character_ids": [],
         "usable_character_ids": [
           "titania",
           "shinon",
@@ -643,7 +665,7 @@
         "promotion_weapon_type": ""
       }
     ],
-    "coverage_feasible": null,
+    "coverage_feasible": true,
     "drafted": [
       {
         "characters": [
@@ -924,6 +946,60 @@
         "id": "ashnard"
       }
     ],
+    "eligible_support_partners": [
+      [
+        "ashnard",
+        []
+      ],
+      [
+        "brom",
+        []
+      ],
+      [
+        "devdan",
+        []
+      ],
+      [
+        "gatrie",
+        [
+          "shinon"
+        ]
+      ],
+      [
+        "haar",
+        []
+      ],
+      [
+        "mia",
+        []
+      ],
+      [
+        "mordecai",
+        []
+      ],
+      [
+        "petrine",
+        []
+      ],
+      [
+        "shinon",
+        [
+          "gatrie"
+        ]
+      ],
+      [
+        "soren",
+        []
+      ],
+      [
+        "titania",
+        []
+      ],
+      [
+        "volke",
+        []
+      ]
+    ],
     "engage": null,
     "fates": null,
     "fortunes_weave": null,
@@ -957,6 +1033,8 @@
     ],
     "prologue_casualties": null,
     "required_chapters": [],
+    "required_support_character_ids": [],
+    "retainer_ids": [],
     "routes": [
       {
         "compatible_choices": [

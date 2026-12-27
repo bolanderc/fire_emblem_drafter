@@ -1,6 +1,6 @@
 # Fire Emblem Drafter
 
-A Python library for generating legal Fire Emblem teams, finding compatible support pairings, and reporting required routes and map coverage. Version 0.11.0 supports The Blazing Blade (FE7), The Sacred Stones (FE8), Path of Radiance (FE9), Radiant Dawn (FE10), Shadow Dragon (FE11), Awakening (FE13), Fates (FE14), Echoes: Shadows of Valentia (FE15), Three Houses (FE16), Engage (FE17), and Fortune’s Weave (FE18).
+A Python library for generating legal Fire Emblem teams, finding compatible support pairings, and reporting required routes and map coverage. Version 0.12.0 supports The Blazing Blade (FE7), The Sacred Stones (FE8), Path of Radiance (FE9), Radiant Dawn (FE10), Shadow Dragon (FE11), Awakening (FE13), Fates (FE14), Echoes: Shadows of Valentia (FE15), Three Houses (FE16), Engage (FE17), and Fortune’s Weave (FE18).
 
 ## Installation
 
@@ -46,33 +46,37 @@ The same seed and options reproduce a draft. A missing seed produces a new rando
 
 ### Options
 
-Each game has a frozen options dataclass inheriting `BaseDraftOptions`, which contains the shared campaign, team size, lord policy, character constraints, route choices, seed and chapter coverage settings.
+Each game has a frozen options dataclass inheriting `BaseDraftOptions`, which contains the shared campaign, team size, lord and retainer policies, support-partner rule, class randomization, character constraints, route choices, seed and coverage settings.
 
 | Options type | Additional settings |
 | --- | --- |
 | `FE7Options` | `include_lyn` |
-| `FE8Options` | `include_postlude`, `randomize_classes`, `both_routes_cleared` |
-| `FE9Options` | `include_postlude`, `completed_story_clears`, `difficulty`, `linked_gba_games`, `randomize_classes` |
+| `FE8Options` | `include_postlude`, `both_routes_cleared` |
+| `FE9Options` | `include_postlude`, `completed_story_clears`, `difficulty`, `linked_gba_games` |
 | `FE10Options` | `lord_scope`, `include_tower`, `tower_size`, `new_game_plus`, `transferred_a_supports` |
-| `FE11Options` | `randomize_classes`, `include_gaidens` |
-| `FE13Options` | `include_children`, `avatar_gender`, `parent_draft_policy`, `required_marriages`, `randomize_classes`, `include_spotpass_paralogues`, `include_dlc_classes` |
-| `FE14Options` | `include_children`, `avatar_gender`, `avatar_talent`, `avatar_boon`, `avatar_bane`, `lord_scope`, `parent_draft_policy`, `required_marriages`, `required_friendships`, `randomize_classes`, `include_partner_seals`, `include_friendship_seals`, `owned_campaign_count`, `include_dlc_classes`, `include_dlc_anna` |
-| `FE18Options` | `campaign_pool`, `require_auto_recruits`, `require_recruit_supports`, `randomize_classes`, `include_limited_classes`, `fresh_start`, `avatar_gender`, starting resources, completed routes and quests, prior rosters and drafts |
-| `FE17Options` | `randomize_emblems`, `randomize_classes`, `include_dlc_emblems`, `include_xenologue_recruits`, `include_xenologue_classes`, `xenologue_cleared_after_chapter` |
-| `FE16Options` | `campaign_pool`, `avatar_gender`, `randomize_classes`, `randomize_dancer`, `dancer_character_id`, `include_ashen_wolves`, `include_dlc_anna`, `include_dlc_classes`, `cindered_shadows_cleared_chapters` |
-| `FE15Options` | `alm_team_size`, `celica_team_size`, `include_postlude`, `thabes_size`, `randomize_classes`, `pitchfork_count`, `allow_dread_fighter_loop`, `include_overclasses`, `include_dlc_supports` |
+| `FE11Options` | `include_gaidens` |
+| `FE13Options` | `include_children`, `avatar_gender`, `parent_draft_policy`, `required_marriages`, `include_spotpass_paralogues`, `include_dlc_classes` |
+| `FE14Options` | `include_children`, `avatar_gender`, `avatar_talent`, `avatar_boon`, `avatar_bane`, `lord_scope`, `parent_draft_policy`, `required_marriages`, `required_friendships`, `include_partner_seals`, `include_friendship_seals`, `owned_campaign_count`, `include_dlc_classes`, `include_dlc_anna` |
+| `FE18Options` | `require_auto_recruits`, `include_limited_classes`, `fresh_start`, `avatar_gender`, starting resources, completed routes and quests, prior rosters and drafts |
+| `FE17Options` | `randomize_emblems`, `include_dlc_emblems`, `include_xenologue_recruits`, `include_xenologue_classes`, `xenologue_cleared_after_chapter` |
+| `FE16Options` | `avatar_gender`, `randomize_dancer`, `dancer_character_id`, `include_ashen_wolves`, `include_dlc_anna`, `include_dlc_classes`, `cindered_shadows_cleared_chapters` |
+| `FE15Options` | `alm_team_size`, `celica_team_size`, `include_postlude`, `thabes_size`, `pitchfork_count`, `allow_dread_fighter_loop`, `include_overclasses`, `include_dlc_supports` |
 
-Import the matching options type from `fire_emblem_drafter` and pass it to `draft(game, options)`. The constructor accepts only its applicable settings, and `draft` validates that the options type matches the game. Use `BaseDraftOptions` directly for the game's defaults. Existing `DraftOptions` calls, including the original positional parameter order and `DraftOptions(**saved_options)`, remain supported. The entry point adapts them to the matching game-specific options.
+Import the matching options type from `fire_emblem_drafter` and pass it to `draft(game, options)`. Each typed constructor retains its game-specific settings, and shared capabilities are validated for the selected game, and `draft` validates that the options type matches the game. Use `BaseDraftOptions` directly for the game's defaults. Existing `DraftOptions` calls, including the original positional parameter order and `DraftOptions(**saved_options)`, remain supported. The entry point adapts them to the matching game-specific options.
 
 | Option | Behavior |
 | --- | --- |
-| `campaign` | FE7: `lyn`, `eliwood`, `hector`. FE8: `eirika`, `ephraim`, `creature-campaign`. FE9: `story`, `trial-maps`. FE10: `story`. FE11: `normal`, `hard`. FE13: `story`. FE14: `birthright`, `conquest`, `revelation`. FE15: `story`, `act6`. FE16: `crimson-flower`, `silver-snow`, `azure-moon`, `verdant-wind`, `cindered-shadows`, `random`. FE17: `story`. FE18: `cai`, `dietrich`, `theodora`, `leda`, `salvation`, `random` |
+| `campaign` | FE7: `lyn`, `eliwood`, `hector`. FE8: `eirika`, `ephraim`, `creature-campaign`. FE9: `story`, `trial-maps`. FE10: `story`. FE11: `normal`, `hard`. FE13: `story`. FE14: `birthright`, `conquest`, `revelation`. FE15: `story`, `act6`. FE16: `crimson-flower`, `silver-snow`, `azure-moon`, `verdant-wind`, `cindered-shadows`, `random`. FE17: `story`. FE18: `cai`, `dietrich`, `theodora`, `leda`, `salvation`. All games accept `random` |
+| `campaign_pool` | Optional distinct campaign IDs for random selection. Defaults to main campaigns only |
 | `team_size` | Number of counted draft slots |
 | `include_lyn` | Include Lyn's story before a main campaign |
 | `include_postlude` | Include Creature Campaign after FE8, Trial Maps after FE9, or Act 6 after FE15's story |
 | `require_lords` | Include all lords eligible for the campaign |
 | `lords_count_toward_size` | Count required lords toward team size (default `True`) or make them free |
-| `require_chapter_coverage` | Require a usable drafted unit or required free lord on every reachable map (default `True`) |
+| `require_retainers` | Include the campaign's designated core companions as counted slots (default `False`) |
+| `require_recruit_supports` | Every optional recruit needs an attainable native support partner on the team (default `False`) |
+| `require_chapter_coverage` | Enforce coverage according to the selected scope (default `True`) |
+| `coverage_scope` | `required` (mandatory story and draft prerequisites, default), `story` (mandatory story), or `reachable` (all reachable finite maps in enabled content) |
 | `required_characters` / `excluded_characters` | Tuples of character IDs, such as `("lyn", "karel")`; a linked character ID applies to the shared slot |
 | `route_choices` | Optional mapping from a route ID to one of its choices |
 | `seed` | Optional integer for reproducible results |
@@ -85,22 +89,83 @@ Import the matching options type from `fire_emblem_drafter` and pass it to `draf
 | `new_game_plus` | FE10: permit Pelleas and Lehran after loading Clear Data (default `False`) |
 | `transferred_a_supports` | FE10: tuple of FE9 A-support character ID pairs (default empty) |
 | `include_gaidens` | FE11: permit feasible gaiden recruits (default `False`) |
-| `randomize_classes` | FE8: choose legal promotion paths. FE9: choose promotion weapon types. FE11: assign tier-legal reclasses. FE13: choose legal base/special classes and promotions. FE16: select legal final classes and development paths. FE17: select legal final classes using assigned Emblems. FE18: select final classes and certification paths (default `False`) |
+| `randomize_classes` | FE8: choose legal promotion paths. FE9: choose promotion weapon types. FE11: assign tier-legal reclasses. FE13 and FE14: choose legal base/special classes and promotions. FE15: choose development branches. FE16: select legal final classes and development paths. FE17: select legal final classes using assigned Emblems. FE18: select final classes and certification paths (default `False`) |
 | `include_children` | FE13: permit optional child recruits; Lucina remains available (default `True`) |
-| `avatar_gender` | FE13, FE14, FE16: `male`, `female`, or `random` (default) |
+| `avatar_gender` | FE13, FE14, FE16, FE18: `male`, `female`, or `random` (default). FE18 also accepts `m` and `f` |
 | `parent_draft_policy` | FE13: `any` (default), `fixed`, or `both` |
 | `required_marriages` | FE13: tuple of pairs of character IDs (default empty) |
 | `include_spotpass_paralogues` | FE13: six additional native story characters (default `False`) |
 | `include_dlc_classes` | FE13: permit Bride and Dread Fighter (default `False`) |
 | `both_routes_cleared` | FE8: permit extra trainee branches after completing both Eirika's and Ephraim's routes (default `False`) |
 
-### Chapter coverage
+### Common drafting contract
 
-Map coverage is enabled by default for all supported games, including reachable optional gaidens and postgame maps. A recruited unit counts on the first map where they can act, and temporary departures are taken into account. The result lists compatible maps and the selected characters usable on each one. Automatically free units such as Merlinus and free guests such as Orson never satisfy coverage. Required free lords can satisfy it.
+The default coverage scope requires mandatory story battles and optional battles necessary for the selected roster, route, class or assigned Emblem. The `story` scope removes optional prerequisite battles from the coverage requirement while keeping their unlock conditions. The `reachable` scope also checks enabled, legally reachable finite optional battles. An explicitly selected standalone postgame or trial mode checks its eligible battles. Disabling coverage preserves these reports and game-specific progression constraints.
 
-For example, excluding Hector from an FE7 Hector-mode draft requires Matthew to cover the opening map. With `require_chapter_coverage=False`, FE7 drafts may select teams that leave some maps uncovered, matching the original 0.1.0 drafting behavior. Uncovered maps remain visible in the result.
+Any selected unit counts from the first map on which they can act. Temporarily absent units, free utility units and guests normally do not count. Undrafted characters may perform required recruitment interactions without coverage credit. Army splits must have a jointly feasible allocation. `coverage_feasible` evaluates the scope even when enforcement is off. Each `chapter_coverage` row has `coverage_required`, `coverage_reason`, `usable_character_ids` and `scripted_free_character_ids`. A row can be covered by a designated scripted exemption without adding a draft slot. Optional reports identify reachable alternatives and do not require completion merely by appearing in the result.
 
-Coverage assumes successful recruitment and survival, and checks unit availability rather than simulating turns, combat, recruitment actions or story unlock conditions.
+Scripted free encounters are Lyn's prologue; Ike's prologue; Radiant Dawn 1-9 (Micaiah and the Black Knight); Shadow Dragon's Normal prologue; Awakening's opening tutorial; Fates' common opening Chapters 0–5; Echoes' childhood tutorial and Alm's three Act 5 solo fights; Three Houses' opening battle; and Alear's prologue. Noncombat battle preparations and fixed-army DLC battles are exempt. Exemptions only apply on those maps.
+
+The lord policy distinguishes explicitly required lords from randomly selected ones. A lord explicitly required by the player or through `require_lords` is free when `lords_count_toward_size=False`. Existing optional Tower party counting rules continue to apply.
+
+```python
+result = draft(FE10, FE10Options(
+    "story", 15, excluded_characters=("micaiah",), seed=42,
+))
+encounter = next(row for row in result.chapter_coverage if row.chapter.number == "1-9")
+assert encounter.scripted_free_character_ids == ("micaiah", "black-knight")
+assert result.coverage_feasible
+```
+
+### Retainers
+
+`require_retainers` forces a curated group of core companions associated with the campaign's protagonist or protagonists. These are counted slots. The selections are drafting conventions based on narrative relationships and core starting parties. Other automatically recruited units remain random candidates. FE7 with Lyn's prelude adds her two knights. Shadow Dragon Normal excludes mandatory casualties before forcing surviving retainers. Fortune's Weave retains its independent legacy `require_auto_recruits` option.
+
+| Game | Campaign | Designated retainers |
+| --- | --- | --- |
+| FE7 | `lyn` | Kent, Sain |
+| FE7 | `eliwood` | Marcus, Lowen |
+| FE7 | `hector` | Oswin, Matthew, Serra |
+| FE8 | `eirika` | Seth, Franz |
+| FE8 | `ephraim` | Forde, Kyle |
+| FE8 | `creature-campaign` | Seth, Forde, Kyle |
+| FE9 | `story` | Titania, Soren, Oscar, Boyd |
+| FE9 | `trial-maps` | Titania, Soren, Oscar, Boyd |
+| FE10 | `story` | Sothe, Titania, Soren |
+| FE11 | `normal` | Jagen, Cain, Abel, Gordin, Frey, Draug |
+| FE11 | `hard` | Jagen, Cain, Abel, Gordin, Draug |
+| FE13 | `story` | Frederick, Lissa |
+| FE14 | `birthright` | Jakob, Felicia |
+| FE14 | `conquest` | Jakob, Felicia |
+| FE14 | `revelation` | Jakob, Felicia |
+| FE15 | `story` | Lukas, Mae, Boey, Genny |
+| FE15 | `act6` | Lukas, Mae, Boey, Genny |
+| FE16 | `crimson-flower` | Hubert |
+| FE16 | `silver-snow` | Flayn |
+| FE16 | `azure-moon` | Dedue |
+| FE16 | `verdant-wind` | Hilda |
+| FE16 | `cindered-shadows` | Balthus, Constance, Hapi |
+| FE17 | `story` | Vander, Clanne, Framme |
+| FE18 | `cai` | Peter, Tialla |
+| FE18 | `dietrich` | Fabio, Esmeralda |
+| FE18 | `theodora` | Bonaventure, Tobias |
+| FE18 | `leda` | Buccar, Mu, Sirocco |
+| FE18 | `salvation` | Hong Hua, Troy |
+
+### Support-partner rule
+
+`require_recruit_supports=True` requires each optional recruit in the selected team to have a reachable native support partner within that team, including required free lords. Lords and mandatory automatic recruits can furnish partners and are exempt from needing one themselves. Optional retainers are subject to the same rule as other optional recruits. Fortune's Weave requires a conversation, and Shadow Dragon requires attainable support points. `eligible_support_partners` reports the qualifying pairs, while each game's native support result retains its own bonus and relationship details. Awakening and Fates validate that all required partners can exist under one compatible set of marriages, including when the player calls the relationship validator.
+
+The shared roster search considers additional partner selections and alternate rosters when an initial draw cannot meet the constraints. The bounded search raises `DraftSearchExhausted` (a `ValueError` subclass) when it reaches its limit without establishing feasibility. FE18 resource scheduling continues to report conditional estimates where exact in-game schedules remain unverified.
+
+```python
+result = draft(FE18, FE18Options(
+    "random", 8, campaign_pool=("cai", "leda"),
+    require_retainers=True, require_recruit_supports=True, seed=42,
+))
+```
+
+Recruitment and companion references include [The Blazing Blade character profiles](https://www.nintendo.com/jp/fe/en/characters/series/07.html), the Serenes Forest recruitment guides for [FE7](https://serenesforest.net/blazing-sword/characters/recruitment/), [FE8](https://serenesforest.net/the-sacred-stones/characters/recruitment/), [FE9](https://serenesforest.net/path-of-radiance/characters/recruitment/), [FE10](https://serenesforest.net/radiant-dawn/characters/recruitment/), [FE11](https://serenesforest.net/shadow-dragon/characters/recruitment/), [FE13](https://serenesforest.net/awakening/characters/recruitment/main-story/), [FE14](https://serenesforest.net/fire-emblem-fates/revelation/character-recruitment/), [FE15](https://serenesforest.net/fire-emblem-echoes-shadows-valentia/characters/recruitment/), [FE16](https://serenesforest.net/three-houses/characters/recruitment/), [FE17](https://serenesforest.net/engage/characters/recruitment/) and [Anna's Notebook](https://annasnotebook.net/en/) for FE18.
 
 ### The Blazing Blade
 
@@ -161,7 +226,7 @@ With randomization off, branching promotions remain unselected. Promotions are p
 
 ### Path of Radiance
 
-Use `FE9` with `campaign="story"`. The roster contains 46 possible story recruits across 34 story maps, with a maximum of 43 recruits on a single route. Chapter 17's four parts and Chapter 27's two parts have individual coverage reports. Ike is required by default coverage because he is the sole playable unit in the prologue. Only Ike and Mist can cover the Black Knight encounter in Chapter 27-2.
+Use `FE9` with `campaign="story"`. The roster contains 46 possible story recruits across 34 story maps, with a maximum of 43 recruits on a single route. Chapter 17's four parts and Chapter 27's two parts have individual coverage reports. Ike can be used for free in the prologue. Only Ike and Mist can cover the Black Knight encounter in Chapter 27-2.
 
 | Route | Choices |
 | --- | --- |
@@ -216,7 +281,7 @@ FE9 drafts include canon recruitment classes and fixed promotions, including Vol
 
 ### Radiant Dawn
 
-Use `FE10` with `campaign="story"`. There are 73 playable character records across 43 maps, including the Black Knight as a temporary free guest. The default draft pool has 70 regular characters; New Game+ adds Pelleas and Lehran. Micaiah is required by default map coverage because the Black Knight cannot satisfy coverage in 1-9.
+Use `FE10` with `campaign="story"`. There are 73 playable character records across 43 maps, including the Black Knight as a temporary free guest. The default draft pool has 70 regular characters; New Game+ adds Pelleas and Lehran. Micaiah and the Black Knight are free combatants in Chapter 1-9.
 
 The `commanders` lord policy includes Micaiah, Ike, Elincia, Nephenee, Lucia, Geoffrey and Tibarn. The `protagonists` policy includes Micaiah and Ike. Both use the shared `require_lords` and counted/free options.
 
@@ -307,7 +372,7 @@ FE11's 126 directional relationships report the receiving character first and th
 
 Use `FE13` and `FE13Options` with `campaign="story"`. The base pool comprises 43 native characters, including Lucina and the 12 optional child recruits. Enable `include_spotpass_paralogues` to permit Gangrel, Walhart, Emmeryn, Yen'fay, Aversa and Priam after Chapter 25. Legacy guest characters are outside the draft pool. The SpotPass option assumes access to previously obtained content; official SpotPass distribution ended in April 2024.
 
-Chrom and Robin are the required lords. Map coverage includes the Premonition, which requires at least one of them even when the lord requirement is disabled. The chapter catalog includes all 28 main maps and 23 paralogues, plus the two optional DLC class-item maps. The result reports feasible reachable paralogues, considering marriages and world-map access. Optional recruitment can be delayed; coverage uses feasible earliest recruitment schedules. Recruits who can act during their recruitment map count toward coverage. The optional DLC maps are required only when a selected class requires their items.
+Chrom and Robin are the required lords. The Premonition and prologue permit Chrom and Robin as scripted free combatants. The chapter catalog includes all 28 main maps and 23 paralogues, plus the two optional DLC class-item maps. The result reports feasible reachable paralogues, considering marriages and world-map access. Optional recruitment can be delayed; coverage uses feasible earliest recruitment schedules. Recruits who can act during their recruitment map count toward coverage. The optional DLC maps are required only when a selected class requires their items.
 
 #### Marriages and children
 
@@ -362,7 +427,7 @@ result = draft(FE14, FE14Options(
 assert validate_fates_relationships(result, complete=False)
 ```
 
-The default `lord_scope="corrin"` requires Corrin when `require_lords=True`. Use `"protagonists"` for Corrin and Azura, or `"royals"` for both and every permanent royal sibling available on the route. Chapter 1 is a solo Corrin map, so coverage itself requires Corrin even if lords are optional. Felicia and Jakob have gender-dependent availability. Revelation Scarlet is a temporary guest, while Gunter remains eligible until his departure. Conquest Chapter 15 restricts deployment to Corrin, Azura and Gunter. Conquest's `route_choices={"shura": "spare"}` or `"kill"` constrains the recruitment decision. Birthright reports the A-rank Corrin/Kaze deadline when necessary for the draft.
+The default `lord_scope="corrin"` requires Corrin when `require_lords=True`. Use `"protagonists"` for Corrin and Azura, or `"royals"` for both and every permanent royal sibling available on the route. The common opening Chapters 0–5 permit Corrin as a scripted free combatant. Felicia and Jakob have gender-dependent availability. Revelation Scarlet is a temporary guest, while Gunter remains eligible until his departure. Conquest Chapter 15 restricts deployment to Corrin, Azura and Gunter. Conquest's `route_choices={"shura": "spare"}` or `"kill"` constrains the recruitment decision. Birthright reports the A-rank Corrin/Kaze deadline when necessary for the draft.
 
 Children are optional draft candidates. The `any`, `fixed` and `both` parent policies have the same meaning as in Awakening. The family solver enforces route eligibility, one spouse per character, the special same-sex S supports, sibling restrictions, and legal recruitment prerequisites. A player's chosen relationships can be supplied through `required_marriages` and directional `required_friendships`. These are pairs of character IDs, with the Friendship Seal user first.
 
@@ -404,7 +469,7 @@ postgame = draft(FE15, FE15Options("act6", 12, thabes_size=10, seed=42))
 
 Specify either `alm_team_size` or `celica_team_size` to derive the other from `team_size`, or supply both if they sum to the total. Quotas count the same slots as `team_size` and apply to story drafts. `result.valentia.army_assignments` reports the original army for each selected unit. Use `route_choices={"kliff-army": "kliff-celica", "faye-army": "faye-alm"}` to constrain the flexible villagers. The `desert` route has `recruit-sonya` and `recruit-deen` alternatives. Recruitment requirements and optional battles needed by the chosen roster appear in `result.valentia.recruitment_requirements` and `result.required_chapters`. Undrafted units can fulfill recruitment prerequisites.
 
-Coverage checks mandatory story battles from Act 1 through the final battle, with separate army availability until reunion. The childhood tutorial and optional encounters are exempt. Novis Cemetery precedes Saber's recruitment; the Act 2 Zofia Castle battle uses Celica and Saber, with Conrad as an allied guest. Alm must cover the three Act 5 solo fights. With Act 6 enabled, coverage includes the three Archanea sea battles and Thabes; the latter requires at least one selected lord. `thabes_size` is optional and generates an exact subset of 1–10 selected units, including a lord and counting any free lord toward deployment size. The subset appears in `result.valentia.thabes_character_ids`.
+Coverage checks mandatory story battles from Act 1 through the final battle, with separate army availability until reunion. The childhood tutorial is exempt, and optional encounters follow the coverage scope. Novis Cemetery precedes Saber's recruitment; the Act 2 Zofia Castle battle uses Celica and Saber, with Conrad as an allied guest. Alm is permitted as a scripted free combatant in the three Act 5 solo fights. With Act 6 enabled, coverage includes the three Archanea sea battles and Thabes; the latter requires at least one selected lord. `thabes_size` is optional and generates an exact subset of 1–10 selected units, including a lord and counting any free lord toward deployment size. The subset appears in `result.valentia.thabes_character_ids`.
 
 Canonical class paths report recruitment classes and ordinary promotions. Villager branch choices remain open unless class randomization is enabled. The options `pitchfork_count` (0–3 available items), `allow_dread_fighter_loop` (one optional reset per unit), and `include_overclasses` are independent. With randomization enabled, the engine selects a legal path using the shared Pitchfork budget and class/gender restrictions. Enabled overclasses are additional possible final classes. Each selected unit has `result.valentia.class_paths` entries containing ordered `steps` and character-specific `spells`, including the class, level and any early-promotion adjustment. Celica and Alm have their respective scripted promotions in Acts 3 and 4. Ordinary spell levels carried across an early promotion use the listed level minus the actual level at promotion plus one. The reported adjustment uses the minimum legal promotion level where it is fixed. Training, survival and access to enabled DLC are assumed.
 
@@ -444,7 +509,7 @@ Support results report legal rank windows and thresholds, linked attack bonuses,
 
 ### Engage
 
-FE17 supports the main story, including optional Jean and Anna recruitment and the independent DLC Emblem Bracelets, Fell Xenologue recruits and Xenologue classes. Alear is the required lord when enabled. Coverage includes the solo prologue, all 26 numbered story chapters and paralogues necessary for the draft. Undrafted characters may perform required recruitment talks and story actions.
+FE17 supports the main story, including optional Jean and Anna recruitment and the independent DLC Emblem Bracelets, Fell Xenologue recruits and Xenologue classes. Alear is the required lord when enabled. The solo prologue permits Alear as a scripted free combatant. Coverage checks all 26 numbered story chapters and paralogues necessary for the draft. Undrafted characters may perform required recruitment talks and story actions.
 
 ```python
 from fire_emblem_drafter import FE17, FE17Options, draft
@@ -507,7 +572,7 @@ python -m coverage xml
 
 The coverage configuration measures the production `fire_emblem_drafter` package and requires at least 90% combined coverage. CI applies the same gate on Python 3.8 and 3.12 and uploads a coverage XML report for each version.
 
-The 56 fixed-seed JSON snapshots under `tests/fixtures/drafts/` capture all supported campaigns, optional game modes and representative special rules. Each contains its draft options, the complete structured result, and derived summary values. CI compares them using two different Python hash seeds and verifies that legacy options produce identical results to matching game-specific options.
+The 69 fixed-seed JSON snapshots under `tests/fixtures/drafts/` capture all supported campaigns, optional game modes and representative special rules. Each contains its draft options, the complete structured result, and derived summary values. CI compares them using two different Python hash seeds and verifies that legacy options produce identical results to matching game-specific options.
 
 Run the snapshot checks alone with:
 
@@ -689,4 +754,4 @@ salvation = draft(FE18, FE18Options(
 
 - [Anna's Notebook](https://annasnotebook.net/en/) — route walkthroughs and calendars, character profiles, support conversations, classes, quests and shop inventories.
 
-Cross-game chapter coverage and draft semantics will be reviewed in [issue #29](https://github.com/bolanderc/fire_emblem_drafter/issues/29).
+Cross-game chapter coverage and draft semantics were standardized in [issue #29](https://github.com/bolanderc/fire_emblem_drafter/issues/29).

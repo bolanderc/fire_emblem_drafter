@@ -28,3 +28,6 @@ __all__ += ["FE17Options", "EngageDetails", "EngageRecruitment", "EngageEmblem",
 
 __all__ += ["FE18Options", "FortuneDetails", "FortuneRecruitment", "FortuneItemRequirement", "FortuneClassStep",
             "FortuneClassPath", "FortuneBudget", "FortuneScheduleAction"]
+
+from .contract import DraftSearchExhausted
+__all__ += ["DraftSearchExhausted"]

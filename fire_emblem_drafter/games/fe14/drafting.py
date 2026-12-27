@@ -6,6 +6,7 @@ from dataclasses import replace
 from functools import lru_cache
 
 from ...drafting.engine import _slot_ids
+from ...drafting.contract import family_supports_feasible, map_required
 from ...drafting.result import (
     ChapterCoverage, ChildParentChoices, ClassAssignment, DraftEntry, DraftResult,
     FatesClassChoice, FatesClassRequirements, FatesDetails, MarriageValidation,
@@ -49,8 +50,6 @@ def _lords(options, available):
 def _choose_roster(options, gender, available, eligible, required, size, rng):
     if len(required) > size or size > len(eligible):
         return None
-    if options.require_chapter_coverage:
-        required = required | {"corrin"}
     if not required <= eligible or len(required) > size:
         return None
     adults = eligible - CHILDREN
@@ -156,7 +155,7 @@ def _validate_options(options):
                    required_friendships=_pairs(options.required_friendships))
 
 
-def draft_fates(game, options):
+def draft_fates(game, options, explicit_required=()):
     options = _validate_options(options)
     boon, bane = select_traits(options.avatar_boon, options.avatar_bane, options.seed)
     campaign = options.campaign
@@ -164,8 +163,9 @@ def draft_fates(game, options):
     available = _available(campaign, options.include_dlc_anna, shura)
     required = _slot_ids(game, options.required_characters)
     excluded = _slot_ids(game, options.excluded_characters)
-    lords = _lords(options, available) if options.require_lords else set()
-    required.update(lords)
+    lords = _lords(options, available)
+    if options.require_lords:
+        required.update(lords)
     eligible = available - excluded
     if campaign == "revelation":
         eligible.discard("scarlet")
@@ -173,7 +173,7 @@ def draft_fates(game, options):
         eligible -= CHILDREN
     if required & excluded or not required <= eligible:
         raise ValueError("A required character is unavailable with these Fates options")
-    free = lords if not options.lords_count_toward_size else set()
+    free = (required if options.require_lords else _slot_ids(game, explicit_required)) & lords if not options.lords_count_toward_size else set()
     size = options.team_size + len(free)
     rng = random.Random(options.seed)
     genders = ["male", "female"] if options.avatar_gender == "random" else [options.avatar_gender]
@@ -243,10 +243,14 @@ def draft_fates(game, options):
     if campaign == "revelation" and needs("scarlet"):
         requirements["scarlet"] = "Complete the marriage before Chapter 18"
     compatible = {}
+    schedules = []
     for witness in witnesses:
         keep_kaze = ("kaze" in selected or any("kaze" in marriage for marriage in witness.marriages)
                      or any("kaze" in friendship for friendship in witness.friendships))
-        for number, units in available_maps(campaign, gender, available, witness, dlc_maps, keep_kaze).items():
+        report_dlc = dlc_maps | (set(DLC_CLASS_MAP.values()) if options.include_dlc_classes else set())
+        schedule = available_maps(campaign, gender, available, witness, report_dlc, keep_kaze)
+        schedules.append(schedule)
+        for number, units in schedule.items():
             compatible.setdefault(number, set()).update(units)
     reports = tuple(ChapterCoverage(
         replace(chapter, available_character_ids=tuple(sorted(compatible[chapter.number] - (
@@ -255,9 +259,6 @@ def draft_fates(game, options):
                     ("scarlet",) if campaign == "revelation" and "scarlet" in compatible[chapter.number] else ())),
         tuple(sorted(selected & compatible[chapter.number])),
     ) for chapter in game.chapters if chapter.campaign == campaign and chapter.number in compatible)
-    coverage = all(report.covered for report in reports)
-    if options.require_chapter_coverage and not coverage:
-        raise ValueError("No legal Fates draft satisfies chapter coverage")
     required_maps = {RECRUITMENT[campaign][unit] for unit in selected
                      if unit in CHILDREN or unit in ("mozu", "anna")}
     required_maps.update(dlc_maps - ({"dlc-anna"} if "anna" not in selected else set()))
@@ -266,6 +267,14 @@ def draft_fates(game, options):
             continue
         if needs(unit):
             required_maps.add(RECRUITMENT[campaign][unit])
+    reports += tuple(ChapterCoverage(chapter, ()) for chapter in game.chapters
+                     if chapter.campaign == campaign and (chapter.number in required_maps or options.include_dlc_classes and chapter.number in ("dlc-royal-royale", "dlc-grandmaster"))
+                     and chapter.id not in {row.chapter.id for row in reports})
+    required_ids = {chapter.id for chapter in game.chapters if chapter.campaign == campaign and chapter.number in required_maps}
+    coverage = any(all(selected & schedule.get(chapter.number, set()) for chapter in game.chapters
+                       if chapter.campaign == campaign and map_required(game.id, chapter, options, required_ids)
+                       and (chapter.number in schedule or chapter.id in required_ids))
+                   for schedule in schedules)
     routes = ()
     if campaign == "conquest":
         compatible_choices = tuple(choice for choice in SHURA.choices
@@ -309,5 +318,11 @@ def validate_fates_relationships(result, marriages=(), friendships=(), *, comple
                   for requirement in details.class_requirements)
     solution = solver.solve(details.required_marriages + marriages, details.required_friendships + friendships,
                             rules, complete=complete)
-    return MarriageValidation(solution is not None, "" if solution is not None else
-                              "Relationships conflict with recruitment, marriage, friendship or class requirements")
+    if solution is None:
+        return MarriageValidation(False, "Relationships conflict with recruitment, marriage, friendship or class requirements")
+    if result.required_support_character_ids:
+        unmarked = replace(result, required_support_character_ids=())
+        if not family_supports_feasible(result, details.required_marriages + marriages, complete,
+                                       lambda pairs: bool(validate_fates_relationships(unmarked, pairs, friendships, complete=False))):
+            return MarriageValidation(False, "The relationships cannot satisfy all required support partners")
+    return MarriageValidation(True, "")
