@@ -123,18 +123,25 @@ def path_for(unit, recruit, initial, final, route, options, rng, ledger, join, u
                 return None
             if required:
                 for quest in required:
-                    if quest in ledger.completed:
-                        continue
-                    window = QUESTS[quest][2].get(route)
-                    first = window[0] if window and window[0] is not None else chapter
-                    if first > chapter or not any(ledger.quest(quest, when) for when in range(first, chapter + 1)):
+                    if quest not in ledger.completed_at:
+                        window = QUESTS[quest][2].get(route)
+                        first = window[0] if window and window[0] is not None else chapter
+                        if not any(ledger.quest(quest, when) for when in range(first, last + 1)):
+                            return None
+                    chapter = max(chapter, ledger.completed_at[quest])
+                    if chapter > last:
                         return None
-            if cid in DIVINE_ITEMS and "diadem-keys" not in ledger.completed:
-                if not ledger.action(chapter, "Recover five Keys of the Diadem and unlock the temple",
-                                     location="Heretics' Cave; Sand-Shadow Fort; Cougar Woodlands; Giant's-Print Fort; Enno Isle; Temple of the Diadem",
-                                     turns=20, conditional="Confirm all five dungeon chest keys and travel to the Temple of the Diadem."):
-                    return None
-                ledger.completed.add("diadem-keys")
+            if cid in DIVINE_ITEMS:
+                if "diadem-keys" not in ledger.completed_at:
+                    for when in range(chapter, last + 1):
+                        if ledger.action(when, "Recover five Keys of the Diadem and unlock the temple",
+                                         location="Heretics' Cave; Sand-Shadow Fort; Cougar Woodlands; Giant's-Print Fort; Enno Isle; Temple of the Diadem",
+                                         turns=20, conditional="Confirm all five dungeon chest keys and travel to the Temple of the Diadem."):
+                            ledger.complete("diadem-keys", when)
+                            break
+                    else:
+                        return None
+                chapter = max(chapter, ledger.completed_at["diadem-keys"])
             if item:
                 if not ledger.acquire(item, 1, chapter, unit, conditional=cid == "dancer" or cid in DIVINE_ITEMS):
                     # Ordinary advanced licenses are available at a finite shop

@@ -128,7 +128,7 @@ def solve_route(game, options, rng, route, explicit_required):
         if options.require_recruit_supports and any(not partners[unit] for unit in selected if recruits[unit].method == "optional"):
             continue
         quest_ids.update(q for path in paths for step in path.steps for q in step.quest_ids)
-        quests = tuple(quest_chapter(route, q, (QUESTS[q][2][route][0] or next((step.planned_chapter for path in paths for step in path.steps if q in step.quest_ids), 12)), recruits, joins)
+        quests = tuple(quest_chapter(route, q, ledger.completed_at[q], recruits, joins)
                        for q in sorted(quest_ids) if QUESTS[q][7] or q.startswith("para-") or q == "q-047")
         chapters = story_chapters(route, recruits, joins)
         optional = tuple(quest_chapter(route, q, data[2][route][0], recruits, joins)
@@ -172,17 +172,4 @@ def draft_fortunes_weave(game, options, explicit_required=()):
     if options.campaign != "salvation" and (options.prior_drafts or options.prior_recruits is not None):
         raise ValueError("Prior draft records are only accepted for Salvation")
     rng = random.Random(options.seed)
-    if options.campaign == "random":
-        pool = list(options.campaign_pool if options.campaign_pool is not None else ROUTES)
-        if not pool or len(set(pool)) != len(pool) or not set(pool) <= set(ROUTES):
-            raise ValueError("Random campaign pool must contain distinct Flame Lords")
-        rng.shuffle(pool)
-        for route in pool:
-            try:
-                return solve_route(game, options, rng, route, explicit_required)
-            except ValueError:
-                continue
-        raise ValueError("No feasible draft in the requested campaign pool")
-    if options.campaign_pool is not None:
-        raise ValueError("campaign_pool requires campaign=random")
     return solve_route(game, options, rng, options.campaign, explicit_required)

@@ -6,7 +6,7 @@ from typing import Dict, Iterable, List, Tuple
 from ..models import Chapter, Character, Game, RouteChoice
 from .coverage import covering_slots
 from .contract import (DraftSearchExhausted, SIDE_CAMPAIGNS, annotate, is_exempt, map_required,
-                       prerequisite_map_ids, retainer_options, support_required_ids, unsupported_recruits)
+                       prerequisite_map_ids, retainer_options, support_partners, support_required_ids, unsupported_recruits)
 from .options import DraftOptionsInput, normalize_options
 from .result import ChapterCoverage, DraftEntry, DraftResult, PostludeUnlock, RouteResult
 
@@ -190,7 +190,8 @@ def _solve_contract(game, options, retainers, explicit_required):
                 first_error = error
             # Some game-specific prerequisites only become known after
             # selecting the roster or its class paths.
-            if retries < 8 and ("recruitment-critical paralogues" in str(error)
+            if retries < 8 and (isinstance(error, DraftSearchExhausted)
+                                or "recruitment-critical paralogues" in str(error)
                                 or "covers required paralogues" in str(error)
                                 or "satisfies chapter coverage" in str(error)):
                 pending.append((replace(attempt, seed=rng.randrange(2**32)), retries + 1))
@@ -225,12 +226,12 @@ def _solve_contract(game, options, retainers, explicit_required):
         required = set(attempt.required_characters)
         excluded = set(attempt.excluded_characters)
         candidates = next(c.support_partner_ids for c in game.characters if c.id == unit)
-        if unit not in required:
-            pending.append((replace(attempt, excluded_characters=tuple(sorted(excluded | {unit}))), 0))
         alternatives = sorted(set(candidates) - excluded - required)
         rng.shuffle(alternatives)
         for partner in alternatives:
             pending.append((replace(attempt, required_characters=tuple(sorted(required | {unit, partner}))), 0))
+        if unit not in required:
+            pending.append((replace(attempt, excluded_characters=tuple(sorted(excluded | {unit}))), 0))
     if pending or search_exhausted:
         raise DraftSearchExhausted("Common roster constraints could not be resolved within the search budget")
     if first_error is not None and len(visited) == 1:
@@ -364,6 +365,35 @@ def _draft_native(game: Game, options: DraftOptionsInput, explicit_required=()) 
                              game.id, locked_postlude, checked, selected))]
     feasible = bool(covered_scenarios)
     compatible = covered_scenarios if options.require_chapter_coverage and feasible else legal_scenarios
+    support_ids = {
+        character.id for entry in drafted + free for character in entry.characters
+        if not character.free
+    }
+    supports = tuple(
+        support for support in game.supports
+        if options.campaign in game.support_campaigns and set(support.character_ids) <= support_ids
+    )
+    if options.require_recruit_supports:
+        # Marginal pairs in mutually exclusive route reports cannot establish
+        # one legal support plan. Evaluate all requirements on one witness.
+        def unsupported(candidate):
+            rows = tuple(ChapterCoverage(chapter, tuple(unit for unit in chapter.available_character_ids
+                                                         if unit in support_ids))
+                         for chapter in candidate.chapters)
+            provisional = DraftResult(game.id, options.campaign, include_lyn, drafted, free, supports, (),
+                                      chapter_coverage=rows)
+            provisional = replace(provisional, eligible_support_partners=support_partners(provisional))
+            return unsupported_recruits(provisional, options)
+
+        evaluated = [(candidate, unsupported(candidate)) for candidate in compatible]
+        supported = [candidate for candidate, missing in evaluated if not missing]
+        if supported:
+            compatible = supported
+        else:
+            # Return one repairable witness instead of a union which could
+            # falsely appear to satisfy every partner requirement.
+            compatible = [min(evaluated, key=lambda item: len(item[1]))[0]]
+        feasible = any(candidate in covered_scenarios for candidate in compatible)
     compatible_choice_ids = {choice.id for candidate in compatible for choice in candidate.choices}
     routes = tuple(
         RouteResult(
@@ -372,14 +402,6 @@ def _draft_native(game: Game, options: DraftOptionsInput, explicit_required=()) 
         )
         for restriction in game.route_restrictions
         if options.campaign in restriction.campaigns
-    )
-    support_ids = {
-        character.id for entry in drafted + free for character in entry.characters
-        if not character.free
-    }
-    supports = tuple(
-        support for support in game.supports
-        if options.campaign in game.support_campaigns and set(support.character_ids) <= support_ids
     )
     innate_supports = tuple(
         support for support in game.innate_supports
