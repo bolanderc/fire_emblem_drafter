@@ -134,3 +134,34 @@ class FortuneReleaseTests(unittest.TestCase):
         self.assertEqual(attainable_ranks(support, "cai", set(pair) | {"mu"}), ("C",))
         self.assertEqual(attainable_ranks(support, "salvation", set(pair) | {"mu"}), ("C",))
         self.assertIsNotNone(support.combat_bonus("leda", 5))
+
+    def test_timed_quest_must_finish_before_deadline(self):
+        options = FE18Options("cai", 1, fresh_start=True)
+        ledger = Ledger("cai", options)
+        self.assertTrue(ledger.action(10, "Prior activity", turns=36))
+        self.assertFalse(ledger.quest("para-bertrand", 10))
+        self.assertNotIn("para-bertrand", ledger.completed_at)
+        early = Ledger("cai", options)
+        self.assertTrue(early.action(10, "Prior activity", turns=32))
+        self.assertTrue(early.quest("para-bertrand", 10))
+        self.assertEqual(early.completed_at["para-bertrand"], 10)
+
+    def test_certification_resource_and_renown_failures(self):
+        recruit = route_recruits("cai")["cai"]
+        options = FE18Options("cai", 1, fresh_start=True, starting_gold=0)
+        ledger = Ledger("cai", options)
+        self.assertIsNone(path_for("cai", recruit, "gladiator", "warrior", "cai", options,
+                                   random.Random(42), ledger, 1, set()))
+        options = FE18Options("salvation", 1, starting_gold=100000)
+        ledger = Ledger("salvation", options)
+        path = path_for("cai", recruit, "sentinel", "elephant-rider", "salvation", options,
+                        random.Random(42), ledger, 2, set())
+        self.assertIsNotNone(path)
+        self.assertEqual(path.steps[-1].certification_item, "elephant-license")
+        self.assertIn("q-083", ledger.completed_at)
+        options = FE18Options("salvation", 1, starting_gold=100000, include_limited_classes=True)
+        ledger = Ledger("salvation", options)
+        for chapter in (4, 5, 6):
+            self.assertTrue(ledger.action(chapter, "Reserve all time", turns=ledger.capacity(chapter)))
+        self.assertIsNone(path_for("cai", recruit, "sentinel", "the-trident", "salvation", options,
+                                   random.Random(42), ledger, 2, set()))

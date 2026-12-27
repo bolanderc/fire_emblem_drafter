@@ -4,9 +4,13 @@ import itertools
 import random
 import unittest
 from unittest.mock import patch
+from dataclasses import replace
 
 from fire_emblem_drafter import BaseDraftOptions, DraftSearchExhausted, draft
 from fire_emblem_drafter.models import Chapter, Character, Game, RouteChoice, RouteRestriction, Support, SupportBonus
+from fire_emblem_drafter.models.support import AwakeningSupport
+from fire_emblem_drafter.drafting.contract import family_supports_feasible
+from fire_emblem_drafter.drafting.result import DraftResult
 
 
 def small_game(units, maps, pairs, choices=()):
@@ -109,3 +113,34 @@ class PublicSolverOracleTests(unittest.TestCase):
                 draft(game, BaseDraftOptions("story", 1))
         with self.assertRaisesRegex(ValueError, "Retainer requirements are unavailable"):
             draft(game, BaseDraftOptions("story", 1, require_retainers=True))
+
+
+class FamilySupportOracleTests(unittest.TestCase):
+    def test_relationship_witnesses_against_exhaustive_matchings(self):
+        rng = random.Random(118)
+        possible = tuple(itertools.product(("m1", "m2", "m3"), ("f1", "f2", "f3")))
+        children = ("child1", "child2", "child3", "child4")
+
+        def distinct(pairs):
+            people = [unit for pair in pairs for unit in pair]
+            return len(set(people)) == len(people)
+
+        matchings = [frozenset(tuple(sorted(p)) for p in pairs)
+                     for count in range(4) for pairs in itertools.combinations(possible, count) if distinct(pairs)]
+        for case in range(100):
+            requirements = {unit: [frozenset(tuple(sorted(p)) for p in rng.sample(possible, rng.randint(1, 2)))
+                                   for _ in range(rng.randrange(4))] for unit in children}
+            rows = tuple(AwakeningSupport((unit, "partner"), ("", ""), (), ordinary_support=False,
+                                          family_conditions=tuple(tuple(sorted(group)) for group in requirements[unit]))
+                         for unit in children)
+            result = DraftResult("fe13", "story", False, (), (), rows, (),
+                                 eligible_support_partners=tuple((unit, ("partner",)) for unit in children),
+                                 required_support_character_ids=children)
+            fixed = rng.choice(matchings)
+            expected = any(fixed <= matching and all(any(group <= matching for group in requirements[unit])
+                                                      for unit in children) for matching in matchings)
+            with self.subTest(case=case):
+                self.assertEqual(family_supports_feasible(result, fixed, False, distinct), expected)
+                self.assertEqual(family_supports_feasible(result, fixed, True, distinct),
+                                 all(any(group <= fixed for group in requirements[unit]) for unit in children))
+        self.assertTrue(family_supports_feasible(replace(result, required_support_character_ids=()), (), False, distinct))

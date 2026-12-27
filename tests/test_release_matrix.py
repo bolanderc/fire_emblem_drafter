@@ -6,7 +6,7 @@ import unittest
 from collections import Counter
 from dataclasses import asdict, replace
 
-from fire_emblem_drafter import FE7, draft
+from fire_emblem_drafter import FE7, FE7Options, FE11, FE11Options, FE14, FE14Options, draft
 from fire_emblem_drafter.drafting.contract import RETAINERS, SCRIPTED_FREE
 from fire_emblem_drafter.games.fe18.budget import DIVINE_ITEMS
 from tests.test_common_contract import CASES
@@ -166,6 +166,16 @@ class ReleaseMatrixTests(unittest.TestCase):
                 options = profiled_options(game, template, seed)
                 with self.subTest(game=game.id, campaign=template.campaign, seed=seed):
                     assert_invariants(self, game, options, draft(game, options))
+
+    def test_native_retainer_and_lord_scope_regressions(self):
+        options = FE7Options("hector", 12, include_lyn=True, require_retainers=True, require_recruit_supports=True, seed=42)
+        assert_invariants(self, FE7, options, draft(FE7, options))
+        options = FE11Options("normal", 12, require_retainers=True, required_characters=("jagen",), seed=42)
+        assert_invariants(self, FE11, options, draft(FE11, options))
+        for scope in ("royals", "protagonists"):
+            options = FE14Options("birthright", 14, lord_scope=scope, require_lords=True,
+                                  require_recruit_supports=True, seed=42)
+            assert_invariants(self, FE14, options, draft(FE14, options))
 
     def test_required_and_excluded_roster_boundaries(self):
         for game, template in CAMPAIGNS:
